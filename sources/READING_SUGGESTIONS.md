@@ -208,6 +208,36 @@ These are reading candidates with publisher/author records, for the separate Pha
 - Brier, S. (2008). *Cybersemiotics: Why Information Is Not Enough!* University of Toronto Press. [Record](https://www.jstor.org/stable/10.3138/9781442687813).
 - Hardt, M., & Negri, A. (2004). *Multitude: War and Democracy in the Age of Empire*. [Publisher paperback record](https://www.penguinrandomhouse.com/books/292993/multitude-by-michael-hardt-and-antonio-negri/9780143035596/). Productive tension with Laclau rather than a forced synthesis.
 
+
+## Phase 2 pilot reading candidates (30 November 2026)
+
+Publisher metadata checked for the journal articles; preprints identified through indexed abstract metadata and the daily report, with full-text review pending.
+
+### Chen, Bisbee, Tucker & Nagler — *Labeling social media posts: does showing coders multimodal content produce better human annotation, and a better machine classifier?* (2026)
+
+- **Source:** Political Science Research and Methods 14(3), 1019–1031; https://doi.org/10.1017/psrm.2025.10010
+- **Why read for LaclauGPT:** EP24 paired text-only/multimodal human annotation cost and validity.
+
+### Gueorgi Kossinets — *Effects of missing data in social networks* (2006)
+
+- **Source:** Social Networks 28(3), 247–268; https://doi.org/10.1016/j.socnet.2005.07.002
+- **Why read for LaclauGPT:** AI26 source outages and uneven actor/tie observation; sensitivity and missingness.
+
+### Moses Boudourides — *LLMs for Qualitative and Mixed-Methods Social Network Analysis* (2026)
+
+- **Source:** Preprint, https://arxiv.org/abs/2607.14045
+- **Why read for LaclauGPT:** Qualitative tie interpretation, relational identities and human-led mixed-method SNA; no inference of motives from topology.
+
+### Thilo Tamme, Anton Hantel & Jakob Scheppers — *Who Writes the Codebook? An Eight-Step Framework for Auditing LLM-Generated Category Systems* (2026)
+
+- **Source:** Preprint, https://arxiv.org/abs/2611.19872
+- **Why read for LaclauGPT:** Separate candidate category construction from code assignment variance; not a change to locked Phase 1.
+
+### Jeongyeon Kim & John Mitchell — *How AI Coders Discuss, Disagree, and Reach Consensus: Challenges and Opportunities for LLM-Based Qualitative Coding* (2026)
+
+- **Source:** Preprint, https://arxiv.org/abs/2609.11109
+- **Why read for LaclauGPT:** Preserve competing first-pass proposals, disagreement and human adjudication in Hermes workflows.
+
 ## Daily-report literature triage — 30 November 2026
 
 Selected from daily reports and checked against primary records where available. These are reading candidates, not adopted changes to the locked papers. Preprints and date-cutoff limits are marked in the proposal decision sheets.
@@ -216,10 +246,8 @@ Selected from daily reports and checked against primary records where available.
 - Veronika Batzdorfer & Carlo Romano Marcello Alessandro Santagiustina (2026). *Reproducibility is not construct validity: LLM measurement of institutionally situated communication.* Preprint. https://arxiv.org/abs/2609.19866 — Direct AI Act consultation comparator; separate repeatability, construct validity and communication context.
 - Philip Leifeld & Kristijan Garic (2026). *Measuring Frame Evolution: Smoothed Temporal Framing Trajectories in Complex Policy Debates.* JCMS 64(5), 1688–1714. https://doi.org/10.1111/jcms.70119 — Priority Phase 2 reading; temporal DNA and smoothing sensitivity, not a new mandatory method.
 - Sandrine Chausson & Björn Ross (2026). *Inductive Claims Extraction at Scale.* Preprint. https://arxiv.org/abs/2610.05275v2 — Paired claim extraction and AUTHOR/DAY comparison, with reviewed source spans.
-- Moses Boudourides (2026). *LLMs for Qualitative and Mixed-Methods Social Network Analysis.* Preprint. https://arxiv.org/abs/2607.14045 — Tie meanings, relational identities and human-led interpretation.
 - Kun He, Qianru Meng, Xiangyuan Feng, Xiao Zhang & Malvina Nissim (2026). *LLM-enhanced computational grounded theory and the triadic dynamics of human-AI-society interaction.* Theory and Society 55:66. https://doi.org/10.1007/s11186-026-09734-7 — Human-led computational inquiry and recursively coupled design/use/governance; not a replacement for DA.
 - Yutian Wang & Luyao Zhang (2026). *Agentic Analysis for Agentic Infrastructure: An LLM-Powered Pipeline for Comparative Governance of DAO and Corporate AI Protocols.* Preprint. https://arxiv.org/abs/2606.26203 — Optional multilayer governance-network comparator, not DNA parity.
-- Jeongyeon Kim & John Mitchell (2026). *How AI Coders Discuss, Disagree, and Reach Consensus: Challenges and Opportunities for LLM-Based Qualitative Coding.* Preprint. https://arxiv.org/abs/2609.11109 — Preserve competing proposals and human adjudication.
 - Elena Senger, Yuri Campbell, Rob Van Der Goot & Barbara Plank (2026). *High Scores, Hidden Failures: Evaluating Codebook-Based LLM Content Analysis.* Findings of EMNLP, 1805–1820. https://aclanthology.org/2026.findings-emnlp.88/ — Label-specific validity and repeat robustness; exact date relative to Phase 1 cutoff needs checking.
 - Bogdan Mamaev, Qizhou Wang, Christopher Leckie & Matteo Vergani (2026). *Measuring Definition Sensitivity in LLM Annotation of Social Science Concepts.* Preprint. https://arxiv.org/abs/2611.13339 — Definition swaps vs paraphrase controls; later method validation, not codebook change.
 - Mandana Jafarian (2026). *Human-in-the-loop LLM-assisted thematic analysis: A validated, reproducible tutorial for large-scale qualitative research.* Behavior Research Methods, 19 October. https://doi.org/10.3758/s13428-026-03207-6 — Human-review workflow comparator, post-cutoff for Phase 1 #76.
