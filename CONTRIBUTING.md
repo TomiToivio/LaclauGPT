@@ -22,7 +22,7 @@ This is the **meta-repository** and main entry point.
 
 Contribute here when changing:
 
-* the scientific paper
+* paper feedback and proposals under `paper/drafts/` (see the paper authorship rule in [AGENTS.md](AGENTS.md))
 * theory and methodology
 * project-wide architecture
 * canonical data contracts
