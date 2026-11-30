@@ -1,3 +1,9 @@
+## TOMI-LOCKED paper authorship
+
+Tomi Toivio alone writes the research papers. Treat every manuscript, including `paper/PHASE_1_PAPER.md`, as read-only on every branch. Agents may proofread Tomi’s existing text for spelling, grammar, punctuation and typographical errors. Report suggested corrections separately by default. Apply a correction to a manuscript only when Tomi explicitly authorizes proofreading edits to that file and passage in the current task.
+
+Put substantive proposals in a separate Markdown file under `paper/drafts/`, labelled as agent suggestions for Tomi. Identify the paper and section, explain the proposed change and cite relevant evidence. Tomi decides whether to incorporate a proposal and writes the manuscript text himself. An issue requesting a new count, a sampling decision, a documentation refresh or alignment with code does not authorize editing the paper. This rule also applies to pull requests and automated updates.
+
 ## Research-paper phases and continuous software development (LaclauGPT #82)
 
 **Phases refer only to research papers and scientific programmes, never to software generations.** Collection, Analysis and Visualization are continuously maintained interoperable modules on `main`. Build, fix, test and deploy incrementally in support of real data collection, analysis and visualization. A new paper does not trigger a new pipeline, architecture, branch, dataset or migration. Prioritize operational AI26 evidence, quality, coverage and researcher review over phase-labelled rewrites. Paper-specific theories and methods are expressed in research documents, study configuration and well-scoped extensions; preserve the locked Paper 1 framework.
