@@ -59,16 +59,19 @@ ARXIV_LOOKBACK = 6
 AFFIRMATIVE = re.compile(r"http|healthy|active|\blisten\b", re.IGNORECASE)
 
 
-def load_inventory() -> tuple[set[str], dict[str, dict], set[str]]:
-    """Return (all known ports, service-port metadata, retracted ports)."""
+def load_inventory() -> tuple[set[str], dict[str, dict], set[str], dict[str, dict]]:
+    """Return (all known ports, service metadata, retracted ports, retired ports)."""
     data = json.loads(INVENTORY.read_text(encoding="utf-8"))
     services = data["ports"]
     retracted = data.get("retracted", {})
+    retired = data.get("retired", {})
     if not isinstance(services, dict) or not services:
         raise SystemExit(f"{INVENTORY} declares no service ports")
     if not isinstance(retracted, dict):
         raise SystemExit(f"{INVENTORY}: `retracted` must be an object")
-    for group, label in ((services, "ports"), (retracted, "retracted")):
+    if not isinstance(retired, dict):
+        raise SystemExit(f"{INVENTORY}: `retired` must be an object")
+    for group, label in ((services, "ports"), (retracted, "retracted"), (retired, "retired")):
         for port in group:
             if not re.fullmatch(r"\d{4,5}", port):
                 raise SystemExit(f"{INVENTORY}: {label} key {port!r} is not a port number")
@@ -78,10 +81,15 @@ def load_inventory() -> tuple[set[str], dict[str, dict], set[str]]:
     for port, meta in retracted.items():
         if not isinstance(meta, dict) or "note" not in meta:
             raise SystemExit(f"{INVENTORY}: retracted port {port} must carry a note")
-    overlap = set(services) & set(retracted)
+    for port, meta in retired.items():
+        if not isinstance(meta, dict) or "note" not in meta or "retired_on" not in meta:
+            raise SystemExit(f"{INVENTORY}: retired port {port} must carry a note and a retired_on date")
+    overlap = set(services) & (set(retracted) | set(retired))
     if overlap:
-        raise SystemExit(f"{INVENTORY}: {sorted(overlap)} cannot be both a service and retracted")
-    return set(services) | set(retracted), services, set(retracted)
+        raise SystemExit(f"{INVENTORY}: {sorted(overlap)} is declared more than once")
+    if set(retired) & set(retracted):
+        raise SystemExit(f"{INVENTORY}: {sorted(set(retired) & set(retracted))} cannot be both retired and retracted")
+    return set(services) | set(retracted) | set(retired), services, set(retracted), retired
 
 
 def cited_ports(text: str) -> Iterator[str]:
@@ -113,7 +121,30 @@ def retracted_claims(text: str, retracted: set[str]) -> list[tuple[int, str]]:
     return found
 
 
-def self_checks(known: set[str], retracted: set[str]) -> list[str]:
+def retired_claims(name: str, text: str, retired: dict[str, dict]) -> list[tuple[int, str]]:
+    """(line number, port) where a *retired* port is presented as a live health signal.
+
+    A retirement is dated. A report written before that date measured the port honestly and may say
+    so forever; a report written after it is restating a service that is stopped, which is the same
+    defect as citing a phantom — the number is no longer a measurement.
+    """
+    report_date = re.match(r"(\d{4}-\d{2}-\d{2})", Path(name).name)
+    if report_date is None:
+        return []
+    day = report_date.group(1)
+    found: list[tuple[int, str]] = []
+    for lineno, line in enumerate(text.splitlines(), 1):
+        if not AFFIRMATIVE.search(line):
+            continue
+        for port in sorted({p for p in cited_ports(line) if p in retired}):
+            if day > str(retired[port].get("retired_on", "")):
+                found.append((lineno, port))
+    return found
+
+
+def self_checks(
+    known: set[str], retracted: set[str], retired: dict[str, dict]
+) -> list[str]:
     """Assert the matcher and both rules still behave on fixed fixtures.
 
     Without these, a mutated matcher could make the guard report success while
@@ -126,7 +157,7 @@ def self_checks(known: set[str], retracted: set[str]) -> list[str]:
         problems.append("the port matcher is broken: a plain ':8501' was not read as a port")
     if not undeclared_citations("a mystery port :9999\n", known):
         problems.append("an undeclared port was not flagged")
-    if undeclared_citations("a declared port :8501\n", known):
+    if undeclared_citations("a declared port :8504\n", known):
         problems.append("a declared port was flagged as undeclared")
     phantom = sorted(retracted)[0] if retracted else None
     if phantom is not None:
@@ -134,11 +165,19 @@ def self_checks(known: set[str], retracted: set[str]) -> list[str]:
             problems.append("a retracted port was not flagged beside a health signal")
         if retracted_claims(f"retracted: :{phantom} was never a service\n", retracted):
             problems.append("retracting a port was wrongly flagged as a claim")
+    if retired:
+        port, meta = sorted(retired.items())[0]
+        before = f"{str(meta.get('retired_on', '9999'))[:4]}-01-01"
+        if retired_claims(f"{before}.md", f"dashboard :{port} HTTP 200\n", retired):
+            problems.append("a pre-retirement report was wrongly flagged for citing the port")
+        after = "9999-12-31.md"
+        if not retired_claims(after, f"dashboard :{port} HTTP 200\n", retired):
+            problems.append("a post-retirement health claim about a retired port was not flagged")
     return problems
 
 
 def main() -> int:
-    known, services, retracted = load_inventory()
+    known, services, retracted, retired = load_inventory()
 
     problems: list[str] = []
 
@@ -154,6 +193,11 @@ def main() -> int:
             problems.append(
                 f"{rel}:{lineno} cites port :{port}, which is neither a declared "
                 f"service nor a declared retraction in {INVENTORY.relative_to(ROOT)}"
+            )
+        for lineno, port in retired_claims(rel.name, text, retired):
+            problems.append(
+                f"{rel}:{lineno} presents retired port :{port} beside a health signal; it was "
+                f"stopped on {retired[port].get('retired_on')} and is no longer a measurement"
             )
         for lineno, port in retracted_claims(text, retracted):
             problems.append(
@@ -171,7 +215,7 @@ def main() -> int:
         )
 
     # 3. The guard's own matcher and both rules still work.
-    problems.extend(self_checks(known, retracted))
+    problems.extend(self_checks(known, retracted, retired))
 
     if problems:
         print("Reported-port guard FAILED:", file=sys.stderr)

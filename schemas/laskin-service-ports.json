@@ -1,12 +1,12 @@
 {
-  "comment": "Ports the meta-repo's daily reports may cite. scripts/verify_reported_ports.py fails CI when docs/reports/*.md cites a port that is neither a declared service nor a declared retraction, so a port that was never checked cannot be restated as a measurement (issue #74). Adding a service here is a deliberate act and every entry must name something really bound on the machine. `retracted` is for a port that is known NOT to be a service: a report may name it while retracting it, but never beside a health signal.",
+  "comment": "Ports the meta-repo's daily reports may cite. scripts/verify_reported_ports.py fails CI when docs/reports/*.md cites a port that is neither a declared service, a declared retirement, nor a declared retraction, so a port that was never checked cannot be restated as a measurement (issue #74). Adding a service here is a deliberate act and every entry must name something really bound on the machine. `retired` is for a port that WAS a real service and is now stopped: a report dated before `retired_on` may cite it as a measurement, and one dated after may only name it while saying it is gone. `retracted` is for a port that was NEVER a service: a report may name it only while retracting it, never beside a health signal.",
   "machine": "laskin",
   "ports": {
-    "8501": {
-      "service": "laclaugpt-visualization-ai26",
+    "8504": {
+      "service": "ai26-dashboard",
       "kind": "visualization",
       "ours": true,
-      "note": "Streamlit dashboard, bound to LACLAUGPT_VIS_SERVER_PORT. The ONLY visualization port: the service runs one Streamlit process (src/laclaugpt_visualization/service.py passes a single --server.port)."
+      "note": "The consolidated AI26 researcher dashboard (issue #337, Data-Visualization #330): user unit `ai26-dashboard.service`, one Streamlit process bound to the Tailnet address. This is the ONLY visualization port: Monitor, Explore, Networks, Records, Reports, RAG Chat, Configuration, Hermes and Diagnostics are tabs of this one app."
     },
     "11435": {
       "service": "ollama-analysis",
@@ -25,6 +25,14 @@
       "kind": "inference",
       "ours": true,
       "note": "vasamallama model gateway."
+    }
+  },
+  "retired": {
+    "8501": {
+      "service": "laclaugpt-visualization-ai26",
+      "kind": "visualization",
+      "retired_on": "2026-11-26",
+      "note": "The pre-consolidation AI26 dashboard. The single-dashboard migration (issue #337, executed 2026-11-26 14:57 EET) stopped and disabled `laclaugpt-visualization-ai26.service` and moved the researcher-facing app to :8504. Reports dated before 2026-11-26 measured this port honestly and may keep saying so; a report dated after it must not present :8501 as a live health signal, because nothing listens there. Issue #97."
     }
   },
   "retracted": {
