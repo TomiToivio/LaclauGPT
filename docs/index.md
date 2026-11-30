@@ -74,7 +74,7 @@ Data Collection → Data Analysis → Data Visualization
 
 The current flagship research programme is **LaclauGPT: Ideological contestation over AI**. The framework is grounded in discourse theory associated with Ernesto Laclau and Chantal Mouffe and is designed for human-in-the-loop computational social-science research.
 
-- [Paper draft](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md)
+- [Paper draft]({{ '/PAPER_DRAFT.html' | relative_url }})
 - [Theory and methodology]({{ '/THEORY.html' | relative_url }})
 - [Roadmap](ROADMAP.md)
 - [Canonical data contract](CANONICAL_DATA_CONTRACT.md)

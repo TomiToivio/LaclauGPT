@@ -1,3 +1,5 @@
+> **Publication status:** Phase labels in this document are historical; the former phase roadmap is retired. Current research is not phase-gated. See the umbrella [publication policy](https://github.com/TomiToivio/LaclauGPT/blob/main/AGENTS.md).
+
 # Phase 1: multimodal social-semiotic pre-analysis
 
 **Status:** Implemented in the canonical Phase 1 pipeline; empirical validation remains an ongoing research task.  

@@ -1,9 +1,6 @@
 # LaclauGPT: Ideological contestation over AI
 
-> [!IMPORTANT]
-> **Tomi's draft — agent read-only.** This is the author's manuscript and the single current paper draft. Tomi Toivio alone writes it; agents must not edit, rewrite, restructure or "improve" it, and must not treat any agent proposal as accepted text. Substantive suggestions go in `research/` as separate files (see `research/README.md`).
->
-> **This draft will be replaced.** Tomi is rewriting it soon. The new version is expected to combine what the earlier plans called Phases 1–3 into one paper, so the Phase 1–4 division no longer applies to this manuscript. Until the rewrite lands, treat everything here as provisional, including its section numbering.
+> **Tomi-owned working draft (2026-11-30):** Tomi will rewrite this manuscript soon. The old numbered publication phases are retired; the new paper may combine theory, methodology and preliminary results. Agents must not edit this manuscript without explicit permission from Tomi; submit separate suggestions in `research/drafts/`.
 
 ## Abstract
 

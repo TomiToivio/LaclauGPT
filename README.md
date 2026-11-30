@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **Continuous development:** `main` is the active code branch. Historical `phase-N` branches are archival, not synchronization targets.
 
-> **Development policy:** Collection, Analysis and Visualization evolve continuously through small, tested changes on `main`. **The project no longer divides its papers into phases:** there is one paper draft, [`PAPER_DRAFT.md`](PAPER_DRAFT.md), and it mixes theory, method and preliminary results as the argument requires. Historical phase-named files, APIs and branches remain for compatibility and as an archive, not as a plan.
+> **Development policy:** Collection, Analysis and Visualization evolve continuously through small, tested changes on `main`. **The project no longer divides its papers into phases:** there is one paper draft, [`PAPER_DRAFT.md`](PAPER_DRAFT.md), and it may combine theory, method and preliminary results as the argument requires. Historical phase-named files, APIs and branches remain for compatibility and as an archive, not as a plan.
 
 [![Meta-repo checks](https://github.com/TomiToivio/LaclauGPT/actions/workflows/ci.yml/badge.svg)](https://github.com/TomiToivio/LaclauGPT/actions/workflows/ci.yml)
 

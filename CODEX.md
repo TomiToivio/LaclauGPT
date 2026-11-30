@@ -2,7 +2,7 @@
 
 Codex and other coding agents must follow `AGENTS.md` and `skills/laclaugpt/SKILL.md`.
 
-**The paper is Tomi-locked:** never edit `PAPER_DRAFT.md` or any manuscript under `research/`; put proposals in `research/` per the *TOMI-LOCKED paper authorship* rule in `AGENTS.md`.
+**The paper is Tomi-locked:** never edit `PAPER_DRAFT.md` or any manuscript under `research/`; put proposals in `research/drafts/` per the *TOMI-LOCKED paper authorship* rule in `AGENTS.md`.
 
 **Phases are retired:** the project has one paper draft (`PAPER_DRAFT.md`), not four numbered paper phases. Do not propose a "next phase", phase-labelled branches or phase-based milestones. Archived phase-named files under `research/` are historical, not a plan.
 

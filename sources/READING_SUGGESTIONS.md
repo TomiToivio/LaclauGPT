@@ -1,3 +1,5 @@
+> **Publication status:** Phase labels in this document are historical; the former phase roadmap is retired. Current research is not phase-gated. See the umbrella [publication policy](https://github.com/TomiToivio/LaclauGPT/blob/main/AGENTS.md).
+
 # LaclauGPT reading suggestions
 
 > **Note on the section titles.** Some sections below are grouped under "Phase 1" / "Phase 2" headings because that is how the literature was filed when it was found. The project's four-phase paper plan was **retired on 2026-11-30**: there is one paper draft, [`PAPER_DRAFT.md`](../PAPER_DRAFT.md), being rewritten by Tomi. Treat the phase headings as archival filing labels, not as a plan or a queue.
