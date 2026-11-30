@@ -59,8 +59,8 @@ ARXIV_LOOKBACK = 6
 AFFIRMATIVE = re.compile(r"http|healthy|active|\blisten\b", re.IGNORECASE)
 
 
-def load_inventory() -> tuple[set[str], dict[str, dict], set[str]]:
-    """Return (all known ports, service-port metadata, retracted ports)."""
+def load_inventory() -> tuple[set[str], dict[str, dict], dict[str, dict]]:
+    """Return (all known ports, service-port metadata, retracted-port metadata)."""
     data = json.loads(INVENTORY.read_text(encoding="utf-8"))
     services = data["ports"]
     retracted = data.get("retracted", {})
@@ -81,7 +81,7 @@ def load_inventory() -> tuple[set[str], dict[str, dict], set[str]]:
     overlap = set(services) & set(retracted)
     if overlap:
         raise SystemExit(f"{INVENTORY}: {sorted(overlap)} cannot be both a service and retracted")
-    return set(services) | set(retracted), services, set(retracted)
+    return set(services) | set(retracted), services, retracted
 
 
 def cited_ports(text: str) -> Iterator[str]:
@@ -103,7 +103,12 @@ def undeclared_citations(text: str, known: set[str]) -> list[tuple[int, str]]:
 
 
 def retracted_claims(text: str, retracted: set[str]) -> list[tuple[int, str]]:
-    """(line number, port) where a retracted port sits beside a health signal."""
+    """(line number, port) where a retracted port sits beside a health signal.
+
+    ``retracted`` is the set of ports already retracted *when the report was written*: a report
+    from before a retirement may cite that port with a health signal, because it was true then.
+    Naming a retired port as live after its retirement is the defect this rule exists for.
+    """
     found: list[tuple[int, str]] = []
     for lineno, line in enumerate(text.splitlines(), 1):
         if not AFFIRMATIVE.search(line):
@@ -111,6 +116,24 @@ def retracted_claims(text: str, retracted: set[str]) -> list[tuple[int, str]]:
         for port in sorted({p for p in cited_ports(line) if p in retracted}):
             found.append((lineno, port))
     return found
+
+
+def retracted_before(retracted: dict[str, dict], report_date: str | None) -> set[str]:
+    """Ports retired on or before ``report_date``; undated reports see every retraction."""
+    if report_date is None:
+        return set(retracted)
+    active: set[str] = set()
+    for port, meta in retracted.items():
+        retired_at = str(meta.get("retracted_at") or "")
+        if not retired_at or retired_at <= report_date:
+            active.add(port)
+    return active
+
+
+def report_date(path: Path) -> str | None:
+    """The ``YYYY-MM-DD`` in a report filename, or None when the name carries no date."""
+    match = re.match(r"(\d{4}-\d{2}-\d{2})", path.name)
+    return match.group(1) if match else None
 
 
 def self_checks(known: set[str], retracted: set[str]) -> list[str]:
@@ -134,6 +157,17 @@ def self_checks(known: set[str], retracted: set[str]) -> list[str]:
             problems.append("a retracted port was not flagged beside a health signal")
         if retracted_claims(f"retracted: :{phantom} was never a service\n", retracted):
             problems.append("retracting a port was wrongly flagged as a claim")
+        # A retirement is dated: the same claim is history before it and a defect after it.
+        dated = {"8501": {"note": "fixture", "retracted_at": "2026-11-26"}}
+        claim = "dashboard :8501 HTTP 200\n"
+        if retracted_claims(claim, retracted_before(dated, "2026-11-25")):
+            problems.append("a report written before a retirement was flagged for citing the port")
+        if not retracted_claims(claim, retracted_before(dated, "2026-11-26")):
+            problems.append("the retirement date does not apply on the day it takes effect")
+        if not retracted_claims(claim, retracted_before(dated, "2026-11-30")):
+            problems.append("a claim after the retirement date was not flagged")
+        if retracted_before({"1": {"note": "no date"}}, "2026-01-01") != {"1"}:
+            problems.append("an undated retraction must apply to every report")
     return problems
 
 
@@ -155,7 +189,8 @@ def main() -> int:
                 f"{rel}:{lineno} cites port :{port}, which is neither a declared "
                 f"service nor a declared retraction in {INVENTORY.relative_to(ROOT)}"
             )
-        for lineno, port in retracted_claims(text, retracted):
+        active_retractions = retracted_before(retracted, report_date(report))
+        for lineno, port in retracted_claims(text, active_retractions):
             problems.append(
                 f"{rel}:{lineno} presents retracted port :{port} beside a health "
                 f"signal; a retracted port may only be named while retracting it"
