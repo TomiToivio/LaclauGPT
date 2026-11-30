@@ -1,5 +1,21 @@
 # Phase 3 — preliminary-results paper: draft proposal (issue #53)
 
+> [!NOTE]
+> **Archived working document.** Phases were retired on 2026-11-30: the project now has one paper draft, [PAPER_DRAFT.md](../PAPER_DRAFT.md), written by Tomi, and the next version may mix material that this file files under "Phase 3" with material from the other proposals. This file is therefore **not a plan and not a queue** — it is a working record whose sources, measurements and corrections remain usable. The manuscript is read-only for agents.
+>
+
+## What the mixed paper can take from this file
+
+If the next manuscript reports preliminary AI26 results, these are the parts that are already measured rather than proposed. Each number carries its query and instant; none of it is manuscript text.
+
+1. **The first finding is the validation state, not a political one.** **0 of 5,846** results carry a persisted review status in `result.review.status`. Candidate material, unreviewed — say it once, plainly, and let the empirical section follow from it.
+2. **The corpus is a mix, and the mix is measurable.** 64 distinct `provenance.public_git_sha` values across 2026-09-21 → 2026-11-30 (22 revisions with ≥100 results, 4 with exactly one), on one model (`gemma4:12b`), one codebook, one config, schema `1.2.0`. Either re-analyse a defined slice on one revision, or declare the mix (R2.1).
+3. **The unit changes the rate.** 5,846 result objects are **4,087 distinct sources**; 1,759 are repeat analyses, 885 sources have more than one result, and **92 sources (2.3 %) disagree across their own results**. Source-level formula rate: **6.1 % any-true, 3.9 % all-true** — not the object-level 7.6 % (R3.1–R3.2).
+4. **Coverage is the confounder, and it is quantified.** X is 15,946 stored records but only **139 analysed sources (1.8 % reach)**; RSS reaches 91.1 %, Bluesky 56.5 %, Arxiv 60.5 %. Any cross-arena contrast must carry these reach figures next to it (R3.3).
+5. **Some patterns are descriptive only, and usefully so.** Parliamentary material carries a recorded abstention in **96.4 %** of objects; `them` is produced **0** times because the opposed pole lives in `antagonisms.target_ref`; `anti_ai` is frequent in grassroots (325) and marginal in parliamentary (26) — confounded by genre and platform until composition is held constant.
+6. **The skeleton map (§4) and the prohibitions (§5)** tell Tomi which of his 17 planned sections the store can fill now, which are blocked on review, and what the paper must not claim (no "442 populist documents", no "grassroots is more populist", no stability or validity claim).
+
+
 **Status:** agent proposal, pending Tomi's decision. **Not manuscript text.**
 **Authorized to edit the manuscript:** no. `PHASE_3_PAPER_DRAFT.md` is TOMI-LOCKED (`AGENTS.md`); it is
 read here and not touched.
@@ -28,7 +44,7 @@ rewrite a section another agent wrote. Every new number goes in §8 with the que
 
 ## Joint reconciliation — read first (30 November 2026)
 
-Ai's direct store audit in §§1–2 is the latest analysis-result evidence available here; Appendix A adds independent historical error/coverage audits and scientific validation gates. The two separately scoped inventories must not be divided without an eligible unique-source join. **The 5,844 stored result objects had zero recorded review statuses, not proof of zero offline human reviews.** The 5,842 binary formula assessments include 442 true and 5,400 false; the remaining two require explicit status verification. Candidate patterns include grassroots 164/1,572 formula-positive versus parliamentary 18/865, and grassroots `anti_ai` 325/1,572 versus elite 95/3,090. These are unreviewed model outputs confounded by genre/source mix, not validated political conclusions. X contributes 139 analysis objects (2.4%) despite 69.9% of the separately timed whole-store audit; do not interpret this as an ideology difference. Field presence, abstention and evidence arrays do not establish accuracy or contextual adequacy. Resolve later-vs-earlier counts by matching frame, version, unit and date, not by silently replacing historical data. Appendix A's candidate abstract may use these newest measured results with explicit limits; its older counts are historical methodological comparisons. No manuscript edit or author acceptance.
+Ai's direct store audit in §§1–2 is the latest analysis-result evidence available here; Appendix A adds independent historical error/coverage audits and scientific validation gates. The two separately scoped inventories must not be divided without an eligible unique-source join. **The 5,844 stored result objects had zero recorded review statuses, not proof of zero offline human reviews.** The 5,842 binary formula assessments include 442 true and 5,400 false; the remaining two require explicit status verification. Candidate patterns include grassroots 164/1,572 formula-positive versus parliamentary 18/865 (per result object; R3 recomputes them per source, where 92 sources disagree with themselves), and grassroots `anti_ai` 325/1,572 versus elite 95/3,090. These are unreviewed model outputs confounded by genre/source mix, not validated political conclusions. X contributes 139 analysis objects (2.4%) despite 69.9% of the separately timed whole-store audit; do not interpret this as an ideology difference. Field presence, abstention and evidence arrays do not establish accuracy or contextual adequacy. Resolve later-vs-earlier counts by matching frame, version, unit and date, not by silently replacing historical data. Appendix A's candidate abstract may use these newest measured results with explicit limits; its older counts are historical methodological comparisons. No manuscript edit or author acceptance.
 
 ## 0. What this proposal is, and the one thing it refuses to do
 
@@ -71,7 +87,7 @@ Issue #53's own first requirement is a versioned run manifest. What the store ca
 
 ## 2. Preliminary results, measured 2026-11-30 (candidate material, not findings)
 
-> **Numbers below are the 5,844-result snapshot.** Revision 4 (after §8) re-measures at 5,846 and shows that the platform and language columns mix two bases. Read §2 with R2.3.
+> **Read R2 and R3 before quoting any rate below.** The counts here are the 5,844-result snapshot; R2 re-measures at 5,846 and shows that the platform and language columns mix two bases (use the result side for analysed items). The counts are per **result object** (5,846 at the R3 cutoff), and R3.1 shows those objects are only **4,087 distinct sources**: 1,759 are repeat analyses of a source already counted, and 885 sources carry more than one result. At source level the formula rate is **6.1 % any-true / 3.9 % all-true**, not the object-level 7.6 %, and **92 sources (2.3 %) disagree across their own results** — the clearest instability finding in the file. Use R3.2's selection rule (latest by `created_at`, with the sensitivity counts shown) whenever the paper reports a rate per document.
 
 All tables below are reported by Ai as computed from the live store on Laskin, joined to `ai26__records` for arena, language
 and platform. Every one of them describes **LLM proposals**, none of which has been reviewed (§1).
@@ -862,4 +878,4 @@ The reference list now reflects the R2.5 check rather than repeating the pre-che
 
 **What this means for the paper.** Use the source-level latest result for any prevalence statement: **202 / 4,085 = 4.9 %**, not 442 / 5,844 = 7.6 %. Report the object-level count as a pipeline-output count and report the 92 conflicting sources as a unit-instability finding. The corrected reach table is the defensible coverage result; the corrected platform field means the paper can describe both the collected corpus and the analysed corpus without pretending they are one basis. No claim of temporal change, arena prevalence or formation dominance is licensed by this revision.
 
-**No manuscript edit.** `paper/PHASE_3_PAPER_DRAFT.md` remains at md5 `12b7c47ceecee01c11a90d35b62b533f`; the locked Phase 1 manuscript is untouched.
+**No manuscript edit.** `research/PHASE_3_PAPER_DRAFT.md` remains at md5 `12b7c47ceecee01c11a90d35b62b533f`; the locked Phase 1 manuscript is untouched.
