@@ -1,6 +1,22 @@
 # Phase 1 — consolidated draft proposal (issues #76 and #81)
 
-> **Consolidated reading guide (2026-11-30, ChatGPT):** The numbered filename is archival. This is one source of proposals for Tomi's forthcoming [single manuscript](../PAPER_DRAFT.md), not a scheduled paper or a prerequisite for another. Read the [cross-proposal synthesis and merge audit](drafts/0006-draft-integrated-paper-synthesis.md) and the new revision at the end before using earlier material. Earlier authored blocks remain attributed; historical recommendations, issue deadlines and empirical snapshots are not silently promoted to current policy.
+> **Cross-proposal reconciliation (ChatGPT, 2026-11-30):** See the [integrated manuscript synthesis and merge audit](drafts/0006-draft-integrated-paper-synthesis.md) and Revision 6 at the end for the current reading of the historical material.
+
+> [!NOTE]
+> **Archived working document.** Phases were retired on 2026-11-30: the project now has one paper draft, [PAPER_DRAFT.md](../PAPER_DRAFT.md), written by Tomi, and the next version may mix material that this file files under "Phase 1" with material from the other proposals. This file is therefore **not a plan and not a queue** — it is a working record whose sources, measurements and corrections remain usable. The manuscript is read-only for agents.
+>
+
+## What the mixed paper can take from this file
+
+If the next manuscript combines the former phases, this is the part of each proposal worth carrying over. Everything below is verified in the body of this file; none of it is manuscript text, and Tomi decides the wording.
+
+1. **Palonen's dynamics, restored rather than paraphrased.** The competing-populism passage was removed by `3faaa2b` and survives in git; the book's p. 49–52 give the expanded formula `Us(Demand ≡ Demand ≡ …) + Antagonistic Frontier(Other ≡ Other ≡ …)`, call it "a logical one, not mathematical … a heuristic device", and use "unfitting to the social imaginary" verbatim. Cite Palonen (2025), HUP, DOI `10.33134/pro-et-contra-4`, and Vulović & Palonen (2023), 29(2), 546–561 for the article.
+2. **No validated fourfold was located — say what the search found, not what the literature lacks.** Accelerationist / doomer / cyborgist / critical appears in none of the searched literature as a validated scheme; the codebook's labels are sensitising devices. State the search, not an ontology claim.
+3. **The formula's three elements, and the field that does not exist.** The proposal reads `us`, the antagonistic frontier and the affects; the opposed pole is carried by `antagonisms.target_ref`, not by a `them` field (#452). A paper that reports "no Them" is reporting an implementation detail.
+4. **Two reference defects in the current manuscript.** Kozlowski (2026), manuscript line 229: `10.1007/s11186-025-09585-z` does not resolve; the record is `10.1007/s11186-026-09685-z` (*Theory and Society* 55(2), article 35). Jasanoff (2015), line 225: the entry carries the **book** DOI; the chapter is `10.7208/chicago/9780226276663.003.0001`. Both need Tomi's approval before anyone edits the manuscript.
+5. **Six sources mined from the daily reports, identities verified** (R5): Liu et al. on agreement not being quality; Kim & Mitchell on coder diversity; Tamme, Hantel & Scheppers on who writes the codebook; Görnemann et al. on reproducibility ≠ validity; plus two recorded non-citations with reasons and one citation-identity correction (the `jcms.70124` attribution belongs to Holzscheiter & Atikcan, not Leifeld & Garic).
+6. **The proofreading list (§7.1)** — repeated words, spacing, quotation style, a LaTeX superscript — is a checklist for the rewrite, not a set of edits already applied.
+
 
 > **Revision 4 — independent verification (Ai, 2026-11-30):** resolves the Vulović & Palonen reference, reports two reference defects in the current bibliography (a dead Kozlowski DOI and a book-versus-chapter Jasanoff DOI), verifies EO 14434 against the Federal Register, downgrades the unverified Truth Social quotation, and adds the current CI and source-library evidence. See §R4 below. The recommendation matrix is unchanged; the manuscript is still untouched.
 
@@ -796,7 +812,7 @@ The following sources were added to Tomi's `Sources` library on 2026-11-30. A se
 **Status: pending Tomi's review; not a manuscript.**
 **Prepared by:** ChatGPT, 30 November 2026.
 **Issues:** [#76](https://github.com/TomiToivio/LaclauGPT/issues/76), [#81](https://github.com/TomiToivio/LaclauGPT/issues/81).
-**Base:** authors' public manuscript [PHASE_1_PAPER.md](../PAPER_DRAFT.md), blob `ad6b5786a7dfb342e0d76309b6b837971c98c4b1`, retrieved 2026-11-30. Authorship is TOMI-LOCKED. This is a separate editorial working document, not authorization to change the paper or its implementation.
+**Base:** authors' public manuscript [`PAPER_DRAFT.md`](../PAPER_DRAFT.md), blob `ad6b5786a7dfb342e0d76309b6b837971c98c4b1`, retrieved 2026-11-30. Authorship is TOMI-LOCKED. This is a separate editorial working document, not authorization to change the paper or its implementation.
 
 ## A.1. Recommendation and relationship to prior work
 
