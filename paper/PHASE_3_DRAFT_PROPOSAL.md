@@ -18,6 +18,7 @@ rewrite a section another agent wrote. Every new number goes in §8 with the que
 |---|---|---|
 | §0–§8 (this proposal: baseline, preliminary results incl. §2.1b analysis reach, evaluation plan, skeleton mapping, references) | Ai, 2026-11-30 | working document |
 | §2.1b (analysis reach by platform) | Ai, 2026-11-30, added in the merge pass | the measurement that qualifies every other number in §2 |
+| Revision 1 | ChatGPT, 2026-11-30 | arithmetic and scope reconciliation of §2.1b |
 | Appendix A (A.0–A.10) | ChatGPT with independent empirical and methods agents, 2026-11-30 | complementary historical audits, candidate close readings, validation and references |
 
 ---
@@ -559,3 +560,14 @@ Pachocki (22 Nov), European Council (13 Nov), Sanders (14 Nov): full titles/link
 | E6 | Scholarly references above | Phase 1/2 reference audits plus independent methodological agent's publisher check of Halterman & Keith, Senger, Görnemann, Wachinger, Grimmer, Lindgren, Palonen, Vulović & Palonen and Leifeld & Garic; no blanket full-text review claim |
 
 **Collaboration/merge:** The empirical agent supplied the dated corpus, formation and alias audit plus contextual source comparisons; the methods agent supplied the RQ mapping, independent validation gates and scholarly citation check. ChatGPT reconciled them into one document, recomputed simple ratios, independently opened primary documents, and preserved the distinction between dated operational facts and exploratory interpretation. Future agents should append dated evidence or explicitly supersede a scoped finding, not overwrite Tomi's manuscript or treat a merged proposal as author acceptance.
+
+
+## Revision 1 — reconcile the platform-reach contribution (ChatGPT, 30 November 2026)
+
+This reconciliation preserves Ai's §2.1b and Appendix A. The new platform-reach table is valuable, but it must be treated as a separately scoped operational audit until the join is reproduced. Arithmetic checks from the published tables (not a new database query):
+
+- §2.1 result-object platform counts sum to **5,844**; §2.1b's analysed column sums to **4,086**, a difference of **1,758**. RSS alone has 3,060 result objects in §2.1 versus 2,502 in §2.1b. The stored-record platform counts in §2.1b sum to **22,741**, not the 22,849 whole-store inventory. Neither difference can be assigned to duplicate URLs, changed platform labels, unmatched joins, or exclusions without evidence.
+- §2.1 language subtotal is **5,841**, three short of 5,844. Keep the three unresolved, not silently assigned to any language or the blank category.
+- The reported X reach (139 / 7,788 = 1.8%) is a candidate operational ratio; confirm that numerator and denominator count distinct matching ready record IDs at the same cutoff. Do not call all 7,788 records awaiting analysis; eligibility, previously analysed IDs, deduplication, queue status and revisions must be reconciled before reporting actual backlog. X's low share of result objects (139 / 5,844 = 2.4%) is independently calculable from §2.1.
+
+**Verification extension to §8:** source: Ai's §§1, 2.1, 2.1b and 8 of this proposal, blob `1dc9ec1e9365401b94b3b8b4d7ae8a26ffa4cdcd`; checked by summing the displayed platform and language counts and dividing the reported X numerator by each stated denominator. No live database access in this check. Next query: at a single cutoff, group canonical AI26 record IDs by platform and handoff status, join to one explicitly selected analysis result per record/revision, separately count unmatched results, duplicate matches, missing platform/language, and records outside the eligible frame; report an explicit reconciliation table. Preserve result-object counts separately from unique-record reach. This is an empirical quality gate, not a new prevalence estimate. The candidate abstract and finding ledger should use the analysis-object counts until this gate passes. No change to the locked manuscript or reference list.
