@@ -16,7 +16,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Verify meta-repo boundaries
         run: |
-          test -d paper
+          test -f PAPER_DRAFT.md
+          test -d research
           test -f THEORY.md
           test -f docs/architecture/MODULAR_ARCHITECTURE.md
           test -f docs/installation/FULL_SYSTEM.md
