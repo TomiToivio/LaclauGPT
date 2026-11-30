@@ -37,6 +37,43 @@ This pass checked selected primary publisher records, not every full text or liv
 
 ---
 
+## Document map — who wrote what, and what supersedes what
+
+This file is a **working document with several authors**, extended across sessions. Read it in this order;
+later measurements supersede earlier measurements only when their scope matches; interpretations remain alternatives for Tomi, and each block keeps its author's voice.
+
+| block | lines | author, date | status |
+|---|---|---|---|
+| **Consolidation and D1–D4** | near top | ChatGPT, 2026-11-30 (#114, #119) | reconciled author decision sheet; citation cutoff and evidence qualifications |
+| **Main proposal** (§0–§8, incl. §0.1 reference audit, §0.2–0.3 reconciliation, §2.6 empirical checks, §7.1 proofreading) | top | Ai, 2026-11-30 (Rev. 2–3) | **working document**; the sections to act on |
+| **Revision 4** (R4.1–R4.11) | after §8 | Ai, 2026-11-30 | correction pass: resolved the Vulović attribution, two reference defects, EO 14434 primary record, the "do not cite" decisions |
+| **Appendix A** (A.1–A.7) | middle | ChatGPT, 2026-11-30 (#107) | independent editorial proposal; retained verbatim, **alternatives not cumulative requirements** |
+| **Independent editorial proposal** (unnumbered) | after A.7 | a third agent, 2026-11-30 | retained verbatim |
+| **Revision 5** (R5.1–R5.5) | end | Ai, 2026-11-30 (#113) | sources from the daily reports; adds three references and one correction |
+
+**Numbering.** `§` refers to a section of the **manuscript** unless it is written `§A.x` (appendix) or `R4.x` /
+`R5.x` (revision blocks). The appendix previously restarted at `§1`, which collided with this document's own
+numbering; it is now `§A.1–A.7` so a reader can tell the manuscript from the proposal.
+
+**House rule for the next agent.** Do not rewrite another agent's block. Add a numbered revision block, state
+what it supersedes, and put any new measurement in a verification log with the command that produced it.
+
+---
+
+## Reference status (audited 2026-11-30, at the time of the merge check)
+
+| check | result |
+|---|---|
+| DOIs cited in the audited pre-#119 snapshot | 22 distinct |
+| resolving through Crossref | **21** |
+| non-resolving | **1** — Kozlowski `10.1007/s11186-025-09585-z`; the correct record is `10.1007/s11186-026-09685-z` (§R4.2, line 229 of the manuscript) |
+| resolving but imprecise | Jasanoff chapter entry uses the book DOI `…001.0001`; the chapter is `…003.0001` (§R4.2) |
+| books cited without a DOI | Laclau & Mouffe, Castells, Luhmann, White, Deleuze & Guattari, Palonen's HUP monograph (has a DOI), Faggin, Hoffman — cited by publisher and edition, never with a synthesised identifier |
+| secondary-only quotation | the 8 October 2026 Truth Social sentence: Politico returned 403, the post itself was not retrieved; marked secondary in §R4.3 |
+| date precision, Vulović & Palonen | the entry reads “(2023) … *Nations and Nationalism, 29*(2), 546–561”. Crossref records `issued: 2022` with the article in the 2023 issue (29/2): first published online 2022, issue year 2023. `(2023)` is defensible; the online-first year should also be stated so a reader matching the DOI against a reference manager is not left thinking the entry is wrong |
+
+---
+
 ## Latest editorial decision sheet — daily-report synthesis (30 November 2026, ChatGPT + independent Phase 1 audit)
 
 **Read this before the earlier revisions and appendices.** This is a decision sheet, not a new manuscript revision. It complements R4 and records only new evidence, qualifications or author decisions. The locked manuscript remains the source of truth; daily reports are secondary monitoring notes. Scan covered the report index (75 dated files, 14 September–30 November), with targeted reading of the relevant earlier and recent reports. No live store was queried. No changes to sampling, code, or paper are authorized. Existing proposals are retained below for attribution and reproducibility.
@@ -195,7 +232,7 @@ evidence is weaker than the measurements in §2.6.
    preference: a reader following the sentence reaches nothing. Replace it with the appendix's wording
    (the paper and shared methodological documentation live in the umbrella project repository; collection,
    analysis and visualisation live in the software repositories).
-2. **The abstract can be shortened without losing left politics** (appendix §2). Its replacement moves
+2. **The abstract can be shortened without losing left politics** (appendix §A.2). Its replacement moves
    "left-wing techno-optimism" from a taxonomy slot to "heterogeneous articulations of human–AI
    integration and opposition to particular deployments". Optional, and Tomi's call, but it resolves the
    issue's taxonomic worry in one sentence rather than two.
@@ -217,7 +254,7 @@ sentence is now wrong, and leaving it wrong is the one thing a freeze must not d
 > exploratory description only; its concentration precludes a separate agreement estimate or generalisation
 > to Finnish elite discourse.
 
-**Where the appendix's evidence is thinner than §2.6:** its §5 table is a README-and-blob inventory of the
+**Where the appendix's evidence is thinner than §2.6:** its §A.5 table is a README-and-blob inventory of the
 four repositories, not a measurement. It is honest about that ("not a fresh execution or database
 inspection"), and it should stay that way — but a freeze decision on coverage needs the numbers in §2.6 and
 §4.2, not a description of what the READMEs claim.
@@ -753,7 +790,7 @@ The following sources were added to Tomi's `Sources` library on 2026-11-30. A se
 **Issues:** [#76](https://github.com/TomiToivio/LaclauGPT/issues/76), [#81](https://github.com/TomiToivio/LaclauGPT/issues/81).
 **Base:** authors' public manuscript [PHASE_1_PAPER.md](PHASE_1_PAPER.md), blob `ad6b5786a7dfb342e0d76309b6b837971c98c4b1`, retrieved 2026-11-30. Authorship is TOMI-LOCKED. This is a separate editorial working document, not authorization to change the paper or its implementation.
 
-## 1. Recommendation and relationship to prior work
+## A.1. Recommendation and relationship to prior work
 
 Phase 1 is substantively mature. Its most compelling contribution is **Laclaudian relational interpretation of AI as a contested political signifier, with an evidence-linked computational instrument**, not a newly validated ideology classifier. Preserve the four research questions, three arenas, six conceptual operations, existing validation design and all ethical boundaries.
 
@@ -764,7 +801,7 @@ This consolidates and extends two existing proposals, rather than replacing or d
 
 Both were prepared in #104; their claims remain proposals. Earlier agents' [#76 verification](https://github.com/TomiToivio/LaclauGPT/issues/76#issuecomment-6119598909) and [#81 bibliography audit](https://github.com/TomiToivio/LaclauGPT/issues/81#issuecomment-6119471871) provide additional provenance. The present pass independently located publication records for Palonen, Vulovic & Palonen, Bayne, Chalkidis et al., Oldenburg/Papyshev and Taillandier et al., and the official executive order. Page-specific Palonen evidence and historic prompt/commit verification below derive from the prior agents' documented direct inspection; I do not claim to have rerun their full-text extraction or live deployment audit.
 
-## 2. §2.1–2.3: AI as object, ideological formations as relational results
+## A.2. §2.1–2.3: AI as object, ideological formations as relational results
 
 ### Current text and proposed bounded edits
 
@@ -817,7 +854,7 @@ A useful analytical puzzle, not a finding about any individual:
 
 A case requires direct sources for both statement and action, matched to actor and date; a CEO's personal statement is not automatically a company's position. Consider sincere precaution, competition, regulatory positioning and plural commitments as unresolved alternatives. A discourse concerning model epistemics or data exploitation is not the same as a catastrophe prediction. Existing Gebru & Torres (2024) is a critical interpretation of interconnected traditions, not a membership register. Avoid naming Musk, OpenAI or Anthropic as instances until paired primary evidence is available in the approved corpus. No new collection task or organisational-network analysis.
 
-## 3. §3.1 and §3.4: restore the form/dynamic distinction (#76)
+## A.3. §3.1 and §3.4: restore the form/dynamic distinction (#76)
 
 Current §3.1 already contains the compact notation and says it is interpretive, not arithmetic. Preserve it exactly. Proposal 0001 recovers removed text from commit `3faaa2b` and the expanded form from Palonen (2025, p. 49) and the historical [prompt](https://gist.github.com/TomiToivio/6dff64f65e4b34310dd8e4a9dec39d53). The relevant book is Chapter 1, pp. 49–52, printed pagination. For the exact requested mainstream quotation see the page-specific source audit in 0001 (p. 51). Prefer paraphrase in the manuscript and check the PDF before reproducing quotation.
 
@@ -863,7 +900,7 @@ Possible footnote:
 
 Prefer this narrower official-source-only illustration, or omit it altogether. No new case study or assertion of mainstream hegemony. The earlier unsupported Musk–Trump example should not be restored.
 
-## 4. §3.2–4.3: methodology as cyborg research without a new ontology
+## A.4. §3.2–4.3: methodology as cyborg research without a new ontology
 
 Current §3.4: “The proposed workflow has six stages”. Current §4.3: “The researcher’s role as both developer and analyst should also be acknowledged when interpreting favourable assessments of the tool.”
 
@@ -889,7 +926,7 @@ Chalkidis et al. study an operationalisation centred on populist language and it
 - Castells, Harrison White, Leifeld and extended network analysis, social simulation, multi-agent governance or consciousness hypotheses are **outside the present paper**. No proposed Phase 2 design is necessary to finish Phase 1.
 - Cyborg Anthropologist / Discourse Cartographer / Cyborg Theorist can assist collection, analysis and synthesis under the same scholarly protocol. Researcher notes remain distinct from participant utterances; agent output does not validate another agent's output merely because they agree. No agent orchestration change or new evaluation regime is proposed here.
 
-## 5. §3.3–4.1: implementation alignment and freeze audit
+## A.5. §3.3–4.1: implementation alignment and freeze audit
 
 The prior registry audit in 0002 independently inspected an earlier analysis commit (`6c254a9`); the software continues to change. This session read the current main READMEs for all four modules and the umbrella canonical contract. The following is a **documentation/code-evidence inventory**, not a fresh execution or database inspection.
 
@@ -909,9 +946,9 @@ Add only if useful:
 
 > The six conceptual operations describe the research method, not individual executable stage numbers. Versioned code, prompts, source coverage and run manifests document the implemented subset and its operating conditions.
 
-§4.1's source types are prospective, not proof that every collector is working. Earlier [source coverage comment](https://github.com/TomiToivio/LaclauGPT/issues/81#issuecomment-6918824148) reported gaps in the deployed manifest as of 16 November; do not reuse those counts as current or claim they remain unresolved. Before freeze, document existing observation period, inclusion criteria, access constraints and realised coverage in the study manifest. The already-present 30 November Finnish elite caveat (§4.2, 41/42 ETLA) is not independently remeasured here and should not be altered. Distinguish planned workflow, merged implementation, tested path, executed run, validated evidence. No new data collection or deployment is authorized by this proposal.
+§4.1's source types are prospective, not proof that every collector is working. Earlier [source coverage comment](https://github.com/TomiToivio/LaclauGPT/issues/81#issuecomment-6918824148) reported gaps in the deployed manifest as of 16 November; do not reuse those counts as current or claim they remain unresolved. Before freeze, document existing observation period, inclusion criteria, access constraints and realised coverage in the study manifest. The already-present 30 November Finnish elite caveat (§4.2, 41/42 ETLA) is not independently remeasured here and should not be altered. **[Superseded by §0.3, measured: the cell is 59 records across four sources after #527, ETLA 41 — the caution against altering the manuscript stands; 41/42 remains a historical snapshot, not a current denominator.]** Distinguish planned workflow, merged implementation, tested path, executed run, validated evidence. No new data collection or deployment is authorized by this proposal.
 
-## 6. Selective bibliography and evidence quality
+## A.6. Selective bibliography and evidence quality
 
 **Recommended new scholarly references: three, at most four.** All fall before 10 October 2026; the existing 2025 Palonen monograph is the anchor rather than a new bibliography entry. DOI links are persistent source identifiers. Prior agent metadata checks and present independent records are distinguished.
 
@@ -936,7 +973,7 @@ Add only if useful:
 
 **Primary material, separate from scholarly literature:** EO 14434, references above; the 8 October Politico report is secondary corroboration only. Do not cite executive announcements as independent scholarly evidence. Do not claim an exhaustive review or quote text not directly checked.
 
-## 7. Scope-invariance and author freeze gate
+## A.7. Scope-invariance and author freeze gate
 
 | Proposed action | Issue | Why bounded |
 | --- | --- | --- |
