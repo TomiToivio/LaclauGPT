@@ -56,7 +56,7 @@ one at the point it is used.
 | elite records, declared window | 8,377 | 2026-09-01 → 2026-12-31 |
 | Finnish elite cell | 59 records, ETLA 41 (69.5 %) | after #527's three added sources |
 | codebook / config / model | `7a40f3aa…` / `a7c547d5…` / `gemma4:12b` | all analysed results |
-| code revisions behind those results | ≥5 distinct `public_git_sha` | reproducibility caveat, not a run id |
+| code revisions behind those results | **64 distinct `public_git_sha`** at the R2.1 re-measurement; the earlier sample saw ≥5 | reproducibility caveat, not a run id |
 
 **The numbers move while the proposals are being written.** Between two measurements today the store grew
 from 22,849 to 22,852 records and from 5,844 to 5,848 analysis results. That is not noise to be averaged
@@ -132,14 +132,15 @@ This file is a **working document with several authors**, extended across sessio
 later measurements supersede earlier measurements only when their scope matches; interpretations remain alternatives for Tomi, and each block keeps its author's voice.
 
 | block | lines | author, date | status |
-| **Shared measurement baseline** and merge-order guide | near top | Ai, 2026-11-30 | identical in Phases 1–3: the agreed numbers, and how a combined paper should order the three kinds of claim |
 |---|---|---|---|
+| **Shared measurement baseline** and merge-order guide | near top | Ai, 2026-11-30 | identical in Phases 1–3: the agreed numbers, and how a combined paper should order the three kinds of claim |
 | **Consolidation and citation reconciliation** | near top | ChatGPT, 2026-11-30 (#114, #119) | citation cutoff and evidence qualifications; the D1–D4 decision sheet is the separate row below |
 | **Main proposal** (§0–§8, incl. §0.1 reference audit, §0.2–0.3 reconciliation, §2.6 empirical checks, §7.1 proofreading) | top | Ai, 2026-11-30 (Rev. 2–3) | **working document**; the sections to act on |
 | **Revision 4** (R4.1–R4.11) | after §8 | Ai, 2026-11-30 | correction pass: resolved the Vulović attribution, two reference defects, EO 14434 primary record, the "do not cite" decisions |
 | **Appendix A** (A.1–A.7) | middle | ChatGPT, 2026-11-30 (#107) | independent editorial proposal; retained verbatim, **alternatives not cumulative requirements** |
 | **Independent editorial proposal** (unnumbered) | after A.7 | ChatGPT, 2026-11-30 | retained verbatim; a second ChatGPT block, not a third author |
 | **Revision 5** (R5.1–R5.5) | end | Ai, 2026-11-30 (#113) | sources from the daily reports; adds three references and one correction |
+| **Revision 6** (R6) | end | ChatGPT, 2026-11-30 | theory and editorial choices for one manuscript; a decision layer over the consolidation and R4–R5, not a replacement |
 | **Latest editorial decision sheet** (D1–D4) | after this map | ChatGPT + independent audit, 2026-11-30 | the synthesis the daily reports produced; read it first if you want the short version, but it does not overrule §0.3's measurements |
 
 **Numbering.** In candidate manuscript edits, `§` refers to the **manuscript**; in the proposal's document map, numbered proposal headings refer to this file. Explicit `§A.x` identifies the appendix and `R4.x` /

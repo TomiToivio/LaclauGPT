@@ -55,7 +55,7 @@ one at the point it is used.
 | elite records, declared window | 8,377 | 2026-09-01 → 2026-12-31 |
 | Finnish elite cell | 59 records, ETLA 41 (69.5 %) | after #527's three added sources |
 | codebook / config / model | `7a40f3aa…` / `a7c547d5…` / `gemma4:12b` | all analysed results |
-| code revisions behind those results | ≥5 distinct `public_git_sha` | reproducibility caveat, not a run id |
+| code revisions behind those results | **64 distinct `public_git_sha`** at the R2.1 re-measurement; the earlier sample saw ≥5 | reproducibility caveat, not a run id |
 
 **The numbers move while the proposals are being written.** Between two measurements today the store grew
 from 22,849 to 22,852 records and from 5,844 to 5,848 analysis results. That is not noise to be averaged
@@ -184,8 +184,8 @@ Additional Phase 3 validation details are not a new Phase 2 dependency. From the
 ## Document map — who wrote what, and what supersedes what
 
 | block | author, date | status |
-| **Shared measurement baseline** and merge-order guide | near top | Ai, 2026-11-30 | identical in Phases 1–3: the agreed numbers, and how a combined paper should order the three kinds of claim |
 |---|---|---|
+| **Shared measurement baseline** and merge-order guide | near top | Ai, 2026-11-30 | identical in Phases 1–3: the agreed numbers, and how a combined paper should order the three kinds of claim |
 | **Consolidation and D1–D4** | ChatGPT, 2026-11-30 (#114, #119) | reconciled decision sheet |
 | **Main proposal** §0–§13 (four layers, DNA bridge, artificial communicators, network power, provenance, validation, roadmap) | Ai, 2026-11-30 | working document |
 | **Appendix A** (A.0–A.7) | ChatGPT, 2026-11-30 (#111) | independent proposal, retained verbatim |
@@ -193,6 +193,7 @@ Additional Phase 3 validation details are not a new Phase 2 dependency. From the
 | **Appendix B** (B.1–B.4) | ChatGPT, 2026-11-30 | daily-report evidence, retained verbatim |
 | **Revision 2** (R2.1–R2.3) | Ai, 2026-11-30 (#113, de-duplicated in #117) | daily-report sources; adds three references and one correction |
 | **Revision 3** (R3.1–R3.5) | Ai, 2026-11-30 (#118, preserved in #119) | genuine DNA sample import, writer-version distinction, current gates, two comparators; read with §4 and §16 |
+| **Revision 4** (R4) | ChatGPT, 2026-11-30 | methodological integration; claim-specific gates, not a separate paper requirement |
 | **§19** | Ai, 2026-11-30 (#120) | merge audit of pre-#119 snapshot; placed at the end so it does not split Part C from Part D |
 
 The blocks are ordered by arrival, not by argument: read §0–§13 for the proposal, §14–18 for what the corpus
