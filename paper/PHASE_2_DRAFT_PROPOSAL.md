@@ -9,6 +9,60 @@
 
 ---
 
+## Latest methodological decision sheet — daily-report synthesis (30 November 2026, ChatGPT + independent Phase 2 audit)
+
+Read together with §13 and Appendix A, which remain attributed and intact. This revision adds new report-backed engineering constraints and literature, not new empirical results or mandatory software layers. The Phase 1 paper is locked; Phase 2 remains an optional methodological paper, without requirements to use every feature in Phase 3. Report index covers 75 dated files (14 September–30 November); relevant older and recent passages were examined, with independent agents auditing Phase 1 and Phase 2. Reports are secondary observations; no live systems, datasets or private records were accessed.
+
+### D1. Make temporal DNA the first optional methodological extension after native parity (§4, §10)
+
+**High-priority new scholarly anchor:** Philip Leifeld & Kristijan Garic (2026), *Measuring Frame Evolution: Smoothed Temporal Framing Trajectories in Complex Policy Debates*, *JCMS: Journal of Common Market Studies* 64(5), 1688–1714, first published 27 May, [DOI/publisher](https://doi.org/10.1111/jcms.70119). Identified in the [19 Sep](../docs/reports/2026-09-19.md) and [21 Sep](../docs/reports/2026-09-21.md) reports. Publisher full-text record verifies a temporal DNA methodology for comparing evolving frames, using relational representations and kernel smoothing. Direct methodological relevance, unlike generic AI-agent papers.
+
+**Proposed bounded insertion (§4):**
+
+> Dynamic discourse networks should represent time-stamped statements before aggregation. Recent work on trajectories of collective framing combines DNA and temporal smoothing (Leifeld & Garic, 2026). LaclauGPT could evaluate such a projection as a complementary temporal representation, keeping the original evidence, opposing positions, unsmoothed baseline and uncertainty visible. Frames and their network trajectories are not equivalent to Laclaudian articulations or hegemonic dynamics.
+
+Implementation/validation proposal: first prove native DNA statement and projection parity; then compare an unsmoothed event-window baseline with a preregistered window/bandwidth grid, preserving source-level membership and excluded/unresolved statements. Separate actual stance changes, missing observation windows and smoothing artifacts. Symmetric kernels that use future observations are retrospective only; real-time AI26 displays as-of a cutoff must use past-only computation or explicitly mark retrospective recomputation. Report edge and actor denominators per window; no inferred polarity or power from a trajectory. EP24 is a retrospective stress test; do not pool it with prospective AI26.
+
+### D2. Claim extraction, qualitative networks and human–AI reflexivity (§3–5, §7–8)
+
+| Source, independently checked | Why relevant / limitation |
+| --- | --- |
+| Sandrine Chausson & Björn Ross (2026), *Inductive Claims Extraction at Scale*, [arXiv:2610.05275v2](https://arxiv.org/abs/2610.05275v2), first 4 Oct, revised 6 Oct; [7 Oct](../docs/reports/2026-10-07.md), [7 Nov](../docs/reports/2026-11-07.md) | Preprint: LLM claim catalogues, manually annotated samples, precision/recall, ablation and qualitative error analysis. Strong comparator for paired per-post versus AUTHOR/DAY extraction, not prevalence or a validated Laclaudian chain of equivalence. Preserve attribution and source spans; inductive candidate concepts require review. |
+| Moses Boudourides (2026), *LLMs for Qualitative and Mixed-Methods Social Network Analysis*, [arXiv:2607.14045](https://arxiv.org/abs/2607.14045), July preprint revised 22 Nov per [30 Nov report](../docs/reports/2026-11-30.md) | Directly relevant to White/Lindgren: meaning of ties, narratives, relational identities, human-guided coding and abductive interpretation. A proposed research approach, not evidence of DNA parity or actual AI26 performance. |
+| Kun He, Qianru Meng, Xiangyuan Feng, Xiao Zhang & Malvina Nissim (2026), *LLM-enhanced computational grounded theory and the triadic dynamics of human-AI-society interaction*, *Theory and Society* 55:66, [DOI](https://doi.org/10.1007/s11186-026-09734-7), published 20 July (publisher date, not an August publication) | Published study of recursive design/use/governance feedback and human-led computational grounded theory. Useful analogue for Esposito/Nassehi/Lindgren and temporal asymmetries; do not import their inductive topic scheme as our codebook or claim their results generalize. |
+| Yutian Wang & Luyao Zhang (2026), *Agentic Analysis for Agentic Infrastructure: An LLM-Powered Pipeline for Comparative Governance of DAO and Corporate AI Protocols*, [arXiv:2606.26203](https://arxiv.org/abs/2606.26203); [22 Nov](../docs/reports/2026-11-22.md) | Preprint comparison of governance/infrastructure networks; use only as an optional design comparator with separately defined edge semantics. |
+| Jeongyeon Kim & John Mitchell (2026), *How AI Coders Discuss, Disagree, and Reach Consensus*, [arXiv:2609.11109](https://arxiv.org/abs/2609.11109); [18 Sep](../docs/reports/2026-09-18.md), [30 Nov](../docs/reports/2026-11-30.md) | Preprint reports context-dependent multi-agent coding performance. Preserve initial disagreement, evidence and adjudication, never replace human review with agent consensus. |
+
+**Recommendation:** Leifeld/Garic and Chausson/Ross are the most direct methodological additions; Boudourides and He et al. complement the existing White, Esposito and Lindgren synthesis. Others are reading-watch comparators, not required bibliography. Do not add another grand theoretical system. The PCM-oriented research apparatus remains compatible with methodological pluralism: agent contribution and accountability are observable, phenomenal consciousness is not inferred from a graph, generated text or agreement. Distinguish participants, researchers, and tools.
+
+### D3. Strengthen the implementation evidence and publication gate (§2, §7, §9, Appendix A.4)
+
+| Dated evidence | Required handling / acceptance test |
+| --- | --- |
+| [26 Nov late evening](../docs/reports/2026-11-26.md): Analysis PR #585 introduces stored-result inputs with stance qualifier, source/evidence identity and provenance; observed SNA only, per-layer bounded views | A typed graph projection is evidence of implemented mapping, not a native DNA project or validated graph. Keep DNA and SNA counts, quotas and missingness separate; prevent a DNA-empty case from silently losing valid SNA. Reject actor/concept conflation and unsupported co-occurrence edges. |
+| [28 Nov](../docs/reports/2026-11-28.md): Analysis commit `81816813edbc7785a617d73a2faac9827b951e06` evidence-only DNA/SNA and compatibility changes, tests reported | Pin release and exact source/document revision; independently repeat native GUI/rDNA import-export plus signed/unsigned matrix parity. A passing fixture is not validation of current real corpus. |
+| [29 Nov](../docs/reports/2026-11-29.md): export/run identity caveat (#583); explicit snapshot provenance | Require a nonempty export-run ID **as a publication gate** even if optional in adapter. Freeze input-selection UTC instant, study/cohort/source revision IDs, versioned codebook, prompt, model and commit, edge type, projection window/normalization, per-layer limits and truncation. Recover interrupted snapshot publication without duplicates or mixing revisions. |
+| [20 Nov](../docs/reports/2026-11-20.md), [30 Nov](../docs/reports/2026-11-30.md): 78 failed hourly ticks without capture spool in earlier outage; later 19.4h provider outage, 283 terminal queue failures, X capture went stale then recovered; 51 distinct new records vs 902 syncs in daily ledger | Coverage masks by platform/event time and study. Separate event time, capture time and analysis time; partial/parked/failed/retried/zero-evidence states must not become “no ties” or “actor absent.” Healthy cycle exit status does not show complete input or validated output. |
+| [30 Nov](../docs/reports/2026-11-30.md): Collection #509 uncertain attribution and reported provenance; Analysis #592–593 distributed worker leases/guarded text-only operation | Separate source/publisher/quoted speaker/attributed actor/unknown and preserve uncertainty. Validate idempotence under retried leases, same frozen input/config/model on both workers, reproducible graph output and failed snapshot recovery. No claim of verified live concurrent processing. |
+
+**Reconciliation:** §2's 30 November live-store audit and Appendix A's 15/26 November snapshots already differ in run, scope, level and denominator. The 30 November report's whole-store 22,790 records is another dated scope, not a graph-eligible or reviewed numerator. The dedicated AI26 DNA statement collection, derived graph edges and native interchange artefact are distinct. EP24's previous statement-bearing outputs can be used as authorized private methodological material, never merged with AI26's demo/corpus. Neither the new reports nor today's review establishes universal EP24 reprocessing completion or independent runtime verification.
+
+### D4. Amend the existing five-deliverable roadmap, not its implementation architecture
+
+| Gate in §9 / Appendix A.5 | Addition prompted by daily reports |
+| --- | --- |
+| 1. Native DNA/rDNA proof | Test missing vs explicit disagreement, character-offset/Unicode semantics, imported and exported IDs, qualifier/codebook mapping; validate upstream projections under identical duplicate, window and normalization settings. |
+| 2. EP24 reconstruction | Use authorized real subset and synthetic edge cases; compare text-only versus aligned ASR/OCR/frame/native-video evidence when available, record step 7/8/9 failure and modality masks, no silent inference from a summary. |
+| 3. AI26 corpus-scale DNA export | Freeze analytical scope separately from whole-store count; compare AUTHOR/DAY versus per-post on paired items. Each included statement resolves to original source post and attributed speaker; count disagreement, abstention and failure. |
+| 4. SNA baseline | Distinguish DNA actor congruence from observed communication ties; report layer-specific completeness, missingness, graph sensitivity and an unsmoothed temporal baseline. Optional smoothing only after parity and coverage. |
+| 5. RDF/publication slice | Stable export-run identity and scope, provenance and explicit review state; preserve source assertions vs inferred relations; validate recovery, privacy boundary, source-to-figure lineage and per-layer truncation. |
+
+Additional Phase 3 validation details are not a new Phase 2 dependency. From the [24 Nov](../docs/reports/2026-11-24.md) and [30 Nov](../docs/reports/2026-11-30.md) method watches, separately vary codebook meaning and harmless wording, repeat identical inputs and assess run variation, compare worst-label and overall performance, preserve disagreements and blind human adjudication. Use Senger et al. (2026, [EMNLP proceedings](https://aclanthology.org/2026.findings-emnlp.88/)), Mamaev et al. (2026, [preprint](https://arxiv.org/abs/2611.13339)) and Batzdorfer & Santagiustina (2026, [preprint](https://arxiv.org/abs/2609.19866)) as supporting literature. Distinguish the semantic validity of a codebook from application reliability and from corpus-level interpretation. Do not assert that several preprints establish a literature consensus. The [30 Nov report](../docs/reports/2026-11-30.md)'s “Who Writes the Codebook?” remains a reading lead pending independent primary-record verification; no finding from it is claimed.
+
+**Decision for Tomi:** prioritize faithful DA↔DNA↔SNA translation and source-to-figure provenance; add a compact paragraph about temporal DNA and qualitative/mixed-method network interpretation. Keep the paired multimodal and author-day validation as scoped experiments for Phase 2/3; make any temporal smoothing optional and retrospective unless validated for as-of evaluation. All previous suggestions remain available below; this sheet is the current recommendation when scopes conflict.
+
+---
+
 ## 0. Summary
 
 The Phase 2 draft is a **conceptual architecture**: four layers (articulation → discourse network → communication network → social-system context), a rule that the layers must be interoperable but not collapsed, and a source list. This proposal does three things to it:
@@ -224,6 +278,8 @@ Phase 1's §4.2 already covers human coding, agreement, abstention and controls.
 
 ## 9. Roadmap: five bounded deliverables
 
+**30 November report update:** the five tests below are retained as the original proposal; apply the stronger acceptance criteria in the latest methodological decision sheet D4, particularly separate native DNA parity, SNA observation completeness, run provenance and missingness.
+
 Ordered, each with an acceptance test. None of them requires Phase 1 to change.
 
 | # | deliverable | acceptance test |
@@ -245,6 +301,8 @@ Deliverables 1–2 are prerequisites for any claim of DNA compatibility. 3–5 a
 - **No Phase 1 rewrite.** Phase 1 stays as it is; Phase 2 cites it.
 
 ## 11. Verification log
+
+**30 November independent report audit:** consult the linked dated reports and primary publication records in the latest methodological decision sheet D1–D3. The added audit is repository/report and literature evidence, not a new live-store query. The original verification log follows.
 
 | what | how | when |
 |---|---|---|
