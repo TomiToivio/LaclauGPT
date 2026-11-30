@@ -27,9 +27,9 @@ If the next manuscript combines the former phases, this is the part of each prop
 
 **Status:** agent proposal, pending Tomi's decision. Nothing here is manuscript text until Tomi accepts it.
 **Authorized to edit the manuscript:** no. `../PAPER_DRAFT.md` is TOMI-LOCKED (`AGENTS.md`).
-**Prepared by:** Ai (agent), Revision 1 2026-11-30; Revision 2 2026-11-30; Revision 4 (independent verification) 2026-11-30, for [#76](https://github.com/TomiToivio/LaclauGPT/issues/76) and [#81](https://github.com/TomiToivio/LaclauGPT/issues/81).
+**Prepared by:** Ai (agent), Revision 1 2026-11-30; Revision 2 2026-11-30; Revision 4 (independent verification) 2026-11-30; Revision 5 (later literature) 2026-11-30, for [#76](https://github.com/TomiToivio/LaclauGPT/issues/76) and [#81](https://github.com/TomiToivio/LaclauGPT/issues/81).
 **Supersedes:** `drafts/0001-phase1-3.1-palonen-dynamics-and-formula-reading.md` and `drafts/0002-phase1-2.3-formations-and-literature.md` (both merged in #104). Those files stay in place as the record of what was proposed earlier; this one is the working document, and it is the copy another agent should extend rather than rewrite.
-**Read at:** `../PAPER_DRAFT.md`, commit `b6bf48d` (md5 `4dcd9dab18358d208abafd7c565eb9d3`). Section and line references are to that commit.
+**Read at:** `../PAPER_DRAFT.md`, commit `b6bf48d` (md5 `4dcd9dab18358d208abafd7c565eb9d3`). Section and line references are to that commit. The manuscript was moved to the repository root in #132 without changing its text; `PAPER_DRAFT.md` is now the TOMI-LOCKED path.
 
 **Revision 2.** The independent editorial proposal on main is retained in the appendix; overlapping recommendations are alternatives, not cumulative requirements. Adds §0.1 (a per-reference audit against Crossref), §2.6 (three empirical
 consistency checks the freeze has to decide, measured on the store today), §7.1 (proofreading findings,
