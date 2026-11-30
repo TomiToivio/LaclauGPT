@@ -6,7 +6,7 @@
 **Supersedes:** `paper/drafts/0001-phase1-3.1-palonen-dynamics-and-formula-reading.md` and `paper/drafts/0002-phase1-2.3-formations-and-literature.md` (both merged in #104). Those files stay in place as the record of what was proposed earlier; this one is the working document, and it is the copy another agent should extend rather than rewrite.
 **Read at:** `paper/PHASE_1_PAPER.md`, commit `1d34aa7`. Section and line references are to that commit.
 
-**Revision 2 (this edit).** Adds §0.1 (a per-reference audit against Crossref), §2.6 (three empirical
+**Revision 2.** Adds §0.1 (a per-reference audit against Crossref), §2.6 (three empirical
 consistency checks the freeze has to decide, measured on the store today), §7.1 (proofreading findings,
 reported separately as `AGENTS.md` requires), and four new open questions. Everything from Revision 1 is
 retained; the two places where Revision 1 stated something the record does not support are marked
@@ -219,9 +219,7 @@ the declared window is **8,377 records**:
 | fi | 57 |
 | ja, es, art, de, fr, qme, qst, … | 302 across 24 further tags |
 
-The Chinese records are not a detector artefact: they come from X accounts collected under the manifest
-label *"China-related AI actors on global X discourse"* (`x.com/dotey/...`, sampled). The Finnish ones are
-the elite cell discussed in #527.
+The original audit reports that sampled Chinese records came from Chinese-language X sources, rather than a detector artefact. Source-level identifiers are withheld from this public proposal. The Finnish records relate to the elite cell discussed in #527.
 
 **Three defensible resolutions, and the manuscript should name the one it takes:**
 
@@ -244,8 +242,7 @@ media posts". In the deployed manifest (67 `feed` + 30 `web_source` + 23 `x_acco
 
 - **podcast sources: 0.** A podcast collector exists (`collectors/podcast.py`) and can fetch transcripts,
   but nothing is configured for it.
-- video is present, but as five institutional YouTube channels (OpenAI, Anthropic, Google DeepMind, AI Now
-  Institute, European Commission), not as podcasts.
+- video is present, but as five institutional YouTube channels, not as podcasts.
 
 The honest edits, in increasing cost: drop "podcasts" from the list; or write "podcast and video
 appearances (video sources configured; no podcast feed active at freeze)"; or configure podcast sources —
