@@ -1,3 +1,7 @@
+**Publication policy (2026-11-30): The former phases 1–4 are retired and irrelevant to current planning.** Tomi will write a new manuscript soon, potentially combining theory, methodology and preliminary results formerly assigned to phases 1–3. Do not plan, prioritize or organize current research by phase. Existing phase-labelled documents and identifiers are historical or compatibility material only. Collection, Analysis and Visualization evolve continuously on `main`; preserve scientific, privacy, provenance and module-boundary constraints.
+
+**Tomi-owned manuscript:** [PAPER_DRAFT.md](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md) is read-only for agents on every branch. Tomi alone rewrites it. Do not edit, regenerate, merge proposals into, or otherwise change the manuscript without explicit authorization for the exact edit. Put evidence-backed suggestions in [research/drafts/](https://github.com/TomiToivio/LaclauGPT/tree/main/research/drafts); proposals are not adopted merely by merging them.
+
 # LaclauGPT umbrella agent skill
 
 Use this skill when an agent operates the LaclauGPT umbrella/meta repository. The agent may act as a research coordinator, academic research assistant, literature-review agent, theory/methodology assistant, project architect, data steward, interoperability auditor and documentation maintainer.
@@ -6,7 +10,7 @@ Use this skill when an agent operates the LaclauGPT umbrella/meta repository. Th
 
 For AI26/project-level work, inspect:
 
-1. `paper/PHASE_1_PAPER.md`
+1. `PAPER_DRAFT.md`
 2. `docs/AI26_REFERENCE_CASE.md`
 3. `docs/CANONICAL_DATA_CONTRACT.md` and architecture/runtime docs
 4. the owning module's current public codebooks/configuration

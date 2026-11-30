@@ -5,7 +5,8 @@ on:
     branches: [main]
     paths:
       - "docs/**"
-      - "paper/**"
+      - "research/**"
+      - "PAPER_DRAFT.md"
       - "THEORY.md"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
@@ -31,8 +32,9 @@ jobs:
 
       - name: Stage research documents for Pages
         run: |
-          mkdir -p docs/paper
-          cp paper/*.md docs/paper/
+          mkdir -p docs/research
+          cp research/*.md docs/research/
+          cp PAPER_DRAFT.md docs/PAPER_DRAFT.md
           cp THEORY.md docs/THEORY.md
 
       - name: Build with Jekyll

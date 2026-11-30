@@ -26,10 +26,10 @@ and passage in the current task.
 ## Naming
 
 ```
-NNNN-<paper>-<section>-<slug>.md
+NNNN-draft-<section>-<slug>.md
 ```
 
-Numbered in the order created, never reused; `0007-phase1-4.2-finnish-elite-count.md`. Use
+Numbered in the order created, never reused; `0007-draft-4.2-finnish-elite-count.md`. Use
 `TEMPLATE.md` as the starting point and keep its headings — a proposal whose evidence cannot be
 found is not reviewable.
 
@@ -47,7 +47,7 @@ found is not reviewable.
 
 ## Rules
 
-1. Never edit `paper/PHASE_*.md` (or any manuscript) from this directory's work.
+1. Never edit `PAPER_DRAFT.md` (or any manuscript) from this directory's work.
 2. A proposal is not an authorization, and merging one is not accepting it.
 3. When superseded, mark `Status: superseded by NNNN-...` and leave the file in place; the history
    of what was proposed is part of the record.

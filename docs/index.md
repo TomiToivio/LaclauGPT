@@ -4,6 +4,11 @@ title: LaclauGPT
 description: Open research framework for LLM-assisted computational discourse analysis.
 ---
 
+**Publication policy (2026-11-30): The former phases 1–4 are retired and irrelevant to current planning.** Tomi will write a new manuscript soon, potentially combining theory, methodology and preliminary results formerly assigned to phases 1–3. Do not plan, prioritize or organize current research by phase. Existing phase-labelled documents and identifiers are historical or compatibility material only. Collection, Analysis and Visualization evolve continuously on `main`; preserve scientific, privacy, provenance and module-boundary constraints.
+
+**Tomi-owned manuscript:** [PAPER_DRAFT.md](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md) is read-only for agents on every branch. Tomi alone rewrites it. Do not edit, regenerate, merge proposals into, or otherwise change the manuscript without explicit authorization for the exact edit. Put evidence-backed suggestions in [research/drafts/](https://github.com/TomiToivio/LaclauGPT/tree/main/research/drafts); proposals are not adopted merely by merging them.
+
+
 # LaclauGPT
 
 **LLM-assisted computational discourse analysis for social and political research.**
@@ -12,11 +17,11 @@ LaclauGPT is an open social-science research framework for studying large textua
 
 ## Research papers and continuous software
 
-Research phases refer to the scientific papers, **not** separate code generations. Collection, Analysis and Visualization are continuously maintained modules. Current priorities are sustained empirical AI26 collection, analysis, visualization, validation and incremental improvement.
+Numbered publication phases are retired. Collection, Analysis and Visualization are continuously maintained modules. Current priorities are sustained empirical AI26 collection, analysis, visualization, validation and incremental improvement.
 
 ## Research status
 
-> **Draft research plan.** The current Phase 1 paper is a working research-plan manuscript. It has not been formally published or peer reviewed, and its arguments, methods, scope, and wording may change as the research develops.
+> **Draft research plan.** Tomi’s current draft is a working research-plan manuscript. It has not been formally published or peer reviewed, and its arguments, methods, scope, and wording may change as the research develops.
 
 ## About and authorship
 
@@ -72,11 +77,11 @@ Data Collection → Data Analysis → Data Visualization
 
 The current flagship research programme is **LaclauGPT: Ideological contestation over AI**. The framework is grounded in discourse theory associated with Ernesto Laclau and Chantal Mouffe and is designed for human-in-the-loop computational social-science research.
 
-- [Scientific paper]({{ '/paper/PHASE_1_PAPER.html' | relative_url }})
+- [Scientific paper]({{ '/PAPER_DRAFT.html' | relative_url }})
 - [Theory and methodology]({{ '/THEORY.html' | relative_url }})
 - [Roadmap](ROADMAP.md)
 - [Canonical data contract](CANONICAL_DATA_CONTRACT.md)
-- [AI26 Phase 2 execution architecture](AI26_EXECUTION_ARCHITECTURE.md)
+- [AI26 execution architecture](AI26_EXECUTION_ARCHITECTURE.md)
 - [Plugin platform architecture](architecture/PLUGIN_PLATFORM_ARCHITECTURE.md)
 
 ## Historical research archive

@@ -1,3 +1,5 @@
+> **Publication status:** Phase labels in this document are historical; the former phase roadmap is retired. Current research is not phase-gated. See the umbrella [publication policy](https://github.com/TomiToivio/LaclauGPT/blob/main/AGENTS.md).
+
 # LaclauGPT reading suggestions
 
 This is a cumulative list of literature that appears directly relevant to LaclauGPT but has not necessarily been added as a local PDF source yet.
@@ -172,7 +174,7 @@ These three works are **reading candidates** identified via bibliographic/publis
 
 ## Phase 1 editorial proposal: issues #76 and #81 (30 November 2026)
 
-Reading candidates, not adopted manuscript references. See the [independent draft proposal](../paper/PHASE_1_DRAFT_PROPOSAL.md) for the evidence and scope decisions.
+Reading candidates, not adopted manuscript references. See the [independent draft proposal](../research/PHASE_1_DRAFT_PROPOSAL.md) for the evidence and scope decisions.
 
 - Vulović & Palonen (2023), [Nationalism, populism or peopleism?](https://doi.org/10.1111/nana.12920): compact and expanded populist formulas; priority for §3.1.
 - Chalkidis, Brandl & Aslanidis (2026), [Identifying fine-grained forms of populism](https://doi.org/10.18653/v1/2026.eacl-long.40): model- and domain-specific measurement limitations.
