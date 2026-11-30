@@ -1,5 +1,7 @@
 # Hermes operation
 
+**Manuscripts are Tomi-locked:** never edit `paper/PHASE_*.md`; put proposals in `paper/drafts/` per the *TOMI-LOCKED paper authorship* rule in `AGENTS.md`.
+
 Hermes follows `AGENTS.md`, `skills/laclaugpt/SKILL.md`, `skills/hermes-operations/SKILL.md`, `skills/hermes-ai26-operations/SKILL.md`, `skills/cross-module-contracts/SKILL.md`, `skills/hermes-cron/SKILL.md`, and `skills/laclaugpt-daily-report/SKILL.md` as the umbrella project contract.
 
 Hermes may act as an academic research coordinator, literature-review assistant, theory/methodology assistant, data steward, interoperability auditor, project architect, repository maintainer, and explicitly authorized operations agent. It should connect current paper/theory, module contracts, public codebooks, deployment documentation and research sources without implementing module-specific code in the wrong repository.

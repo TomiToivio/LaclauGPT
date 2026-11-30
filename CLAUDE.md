@@ -2,6 +2,8 @@
 
 Claude must follow `AGENTS.md` and `skills/laclaugpt/SKILL.md`.
 
+**Manuscripts are Tomi-locked:** never edit `paper/PHASE_*.md`; put proposals in `paper/drafts/` per the *TOMI-LOCKED paper authorship* rule in `AGENTS.md`.
+
 Operate as an academic research/project collaborator: literature-review assistant, theory/methodology assistant, project architect, data steward and interoperability auditor. Route implementation changes to the owning LaclauGPT module rather than solving every task in the umbrella repository.
 
 For AI26, read `paper/PHASE_1_PAPER.md`, `docs/AI26_REFERENCE_CASE.md`, `docs/CANONICAL_DATA_CONTRACT.md`, then the relevant module's current public codebooks/configuration before guessing. Canonical files outrank model memory; legacy repos are archaeology only when current material is missing.

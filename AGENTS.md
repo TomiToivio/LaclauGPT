@@ -2,7 +2,7 @@
 
 Tomi Toivio alone writes the research papers. Treat every manuscript, including `paper/PHASE_1_PAPER.md`, as read-only on every branch. Agents may proofread Tomi’s existing text for spelling, grammar, punctuation and typographical errors. Report suggested corrections separately by default. Apply a correction to a manuscript only when Tomi explicitly authorizes proofreading edits to that file and passage in the current task.
 
-Put substantive proposals in a separate Markdown file under `paper/drafts/`, labelled as agent suggestions for Tomi. Identify the paper and section, explain the proposed change and cite relevant evidence. Tomi decides whether to incorporate a proposal and writes the manuscript text himself. An issue requesting a new count, a sampling decision, a documentation refresh or alignment with code does not authorize editing the paper. This rule also applies to pull requests and automated updates.
+Put substantive proposals in a separate Markdown file under `paper/drafts/` (convention and required shape: `paper/drafts/README.md` and `paper/drafts/TEMPLATE.md`), labelled as agent suggestions for Tomi. Identify the paper and section, explain the proposed change and cite relevant evidence. Tomi decides whether to incorporate a proposal and writes the manuscript text himself. An issue requesting a new count, a sampling decision, a documentation refresh or alignment with code does not authorize editing the paper. This rule also applies to pull requests and automated updates.
 
 ## Research-paper phases and continuous software development (LaclauGPT #82)
 
