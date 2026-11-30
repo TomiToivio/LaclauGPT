@@ -71,6 +71,27 @@ Additional Phase 3 validation details are not a new Phase 2 dependency. From the
 
 ---
 
+## Document map — who wrote what, and what supersedes what
+
+| block | author, date | status |
+|---|---|---|
+| **Main proposal** §0–§13 (four layers, DNA bridge, artificial communicators, network power, provenance, validation, roadmap) | Ai, 2026-11-30 | working document |
+| **Appendix A** (A.0–A.7) | ChatGPT, 2026-11-30 (#111) | independent proposal, retained verbatim |
+| **§14–18** (measured status, reference audit, construct boundary, coverage discipline) | Ai, 2026-11-30 (#112) | measurements; §14 supersedes §2's counts |
+| **Appendix B** (B.1–B.4) | a third agent, 2026-11-30 | daily-report evidence, retained verbatim |
+| **Revision 2** (R2.1–R2.3) | Ai, 2026-11-30 (#113, de-duplicated in #116) | daily-report sources; adds three references and one correction |
+
+The blocks are ordered by arrival, not by argument: read §0–§13 for the proposal, §14–18 for what the corpus
+can support today, then the appendices for independent readings. Where a later block contradicts an earlier
+one, the later one wins **for measurements**, and neither wins **for interpretation** — that is Tomi's.
+
+**Reference status (audited 2026-11-30).** 19 distinct DOIs are cited; **all 19 resolve** through Crossref.
+Four theory sources are books without a DOI (Laclau & Mouffe, Castells, Luhmann, White, Deleuze & Guattari,
+Faggin, Hoffman) and are cited by publisher and edition — never with a synthesised identifier. This file's
+own §15 explains which layer each source may license.
+
+---
+
 ## 0. Summary
 
 The Phase 2 draft is a **conceptual architecture**: four layers (articulation → discourse network → communication network → social-system context), a rule that the layers must be interoperable but not collapsed, and a source list. This proposal does three things to it:
@@ -761,3 +782,21 @@ The 2026-11-30 daily report attributes a "DNA 3.1.x polarisation measure (Leifel
 | 10.1111/jcms.70119 | Crossref | Leifeld and Garic, *Measuring Frame Evolution*, JCMS 64(5) |
 | 10.1111/jcms.70124 | Crossref | Holzscheiter and Atikcan, *Discourse Networks and Contentious Global Public Policy*, JCMS 64, 1662–1687 |
 | 10.1140/epjds/s13688-026-00678-7 | Crossref + OpenAlex abstract | Fadda et al., *EPJ Data Science* 15:68 |
+
+---
+
+## 19. Merge audit, 2026-11-30 (what this check found)
+
+Ran because five agents have appended to this file in one day. Findings, and what was done:
+
+| finding | evidence | action |
+|---|---|---|
+| every cited DOI resolves | 19 distinct DOIs, all `HTTP 200` from `api.crossref.org/works/<doi>` | none needed; recorded in the document map |
+| no duplicated section headings | heading scan of both proposal files | none needed |
+| §2's counts were stale within the day | 22,848 → 22,849 records, 5,842 → 5,844 analysis results | already superseded by §14; §2 is annotated rather than edited |
+| the appendix and §14 use different snapshot dates | A.4 and B.2 quote 15/26/30 November reports; §14 is a live query | §B.2 already states precedence correctly ("later measurements in §14–18 … take precedence for live-store counts"); left as written |
+| block order is by arrival, not argument | appendix A, then §14–18, then appendix B, then R2 | a document map is added at the top rather than moving another agent's text |
+| four theory sources have no DOI | §15 | cited by publisher and edition; the rule "a citation licenses a vocabulary, not a measurement" is already stated there |
+
+**Not changed, deliberately:** the appendices' interpretative claims. This audit checks merges, numbering and
+references; it does not overrule another agent's reading of the theory.
