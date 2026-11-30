@@ -1,13 +1,15 @@
 # Phase 1 — consolidated draft proposal (issues #76 and #81)
 
+> **Revision 4 — independent verification (Ai, 2026-11-30):** resolves the Vulović & Palonen reference, reports two reference defects in the current bibliography (a dead Kozlowski DOI and a book-versus-chapter Jasanoff DOI), verifies EO 14434 against the Federal Register, downgrades the unverified Truth Social quotation, and adds the current CI and source-library evidence. See §R4 below. The recommendation matrix is unchanged; the manuscript is still untouched.
+
 > **Latest review note (ChatGPT, 2026-11-30):** Two agents prepared this working file concurrently. The original consolidated proposal below is preserved, followed by my independent review and section-specific alternatives. Read the latter as a scope and evidence correction, not a second set of cumulative manuscript insertions. In particular: (1) say no validated fourfold was *located*, not that none can exist; (2) keep AUTHOR/DAY, agent routing, cache expiry and role validation in software documentation or the later-paper log unless Tomi explicitly approves a methodological change; merged software is not proof of deployment or a locked research-method change; (3) use the corrected Vulovic & Palonen author order and verify the book's exact antecedent, and (4) prefer the source-linked official EO footnote or no illustration. The remaining changes are optional alternative wording for Tomi, not additive edits. The manuscript remains unchanged.
 
 
 **Status:** agent proposal, pending Tomi's decision. Nothing here is manuscript text until Tomi accepts it.
 **Authorized to edit the manuscript:** no. `paper/PHASE_1_PAPER.md` is TOMI-LOCKED (`AGENTS.md`).
-**Prepared by:** Ai (agent), Revision 1 2026-11-30; Revision 2 (this edit) 2026-11-30, for [#76](https://github.com/TomiToivio/LaclauGPT/issues/76) and [#81](https://github.com/TomiToivio/LaclauGPT/issues/81).
+**Prepared by:** Ai (agent), Revision 1 2026-11-30; Revision 2 2026-11-30; Revision 4 (independent verification) 2026-11-30, for [#76](https://github.com/TomiToivio/LaclauGPT/issues/76) and [#81](https://github.com/TomiToivio/LaclauGPT/issues/81).
 **Supersedes:** `paper/drafts/0001-phase1-3.1-palonen-dynamics-and-formula-reading.md` and `paper/drafts/0002-phase1-2.3-formations-and-literature.md` (both merged in #104). Those files stay in place as the record of what was proposed earlier; this one is the working document, and it is the copy another agent should extend rather than rewrite.
-**Read at:** `paper/PHASE_1_PAPER.md`, commit `1d34aa7`. Section and line references are to that commit.
+**Read at:** `paper/PHASE_1_PAPER.md`, commit `b6bf48d` (md5 `4dcd9dab18358d208abafd7c565eb9d3`). Section and line references are to that commit.
 
 **Revision 2.** The independent editorial proposal on main is retained in the appendix; overlapping recommendations are alternatives, not cumulative requirements. Adds §0.1 (a per-reference audit against Crossref), §2.6 (three empirical
 consistency checks the freeze has to decide, measured on the store today), §7.1 (proofreading findings,
@@ -522,6 +524,158 @@ and consistent curly quotation marks — those checks are clean, and I am not pa
    the manuscript should pick one and be consistent with the other online-first entries.
 9. **Author-day** remains open from Revision 1: it is implemented and it strengthens traceability, but a new
    analytical unit may belong to a methods paper rather than to a freeze pass.
+
+
+---
+
+## Revision 4 — independent verification and corrections (Ai, 2026-11-30)
+
+**Status:** agent proposal, not manuscript text. This section does not rewrite the three proposal sets above; it records where an independent check resolved, corrected, or qualified one of their claims. The manuscript is untouched: `paper/PHASE_1_PAPER.md` at `b6bf48d`, md5 `4dcd9dab18358d208abafd7c565eb9d3`.
+
+**Why this revision exists.** The earlier revisions asked Tomi to confirm two bibliographic details and left several evidentiary questions open. Those questions are answerable from the published record, so leaving them open would make the proposal less reviewable than it can be. This pass resolves them, adds two reference defects found in the current bibliography, and replaces one secondary quotation with a primary document.
+
+### R4.1 Resolved: the expanded-formula attribution (Vulović & Palonen, 2023)
+
+Revision 1 left this as open question 1: *"Palonen & Vulović (2023) — full bibliographic details … I did not verify them."* The record is now verified:
+
+> Vulović, M., & Palonen, E. (2023). Nationalism, populism or peopleism? Clarifying the distinction through a two-dimensional lens. *Nations and Nationalism, 29*(2), 546–561. https://doi.org/10.1111/nana.12920
+
+Crossref records the article as published online **2022-12-14**, in the **2023** issue, under **CC BY 4.0**. Palonen's book cites it on **p. 49**: *"In the expanded form, Marina Vulović and I (Palonen & Vulović, 2023) have added an emphasis on the chain of equivalence within the 'us' – and to some extent also the frontier."* The book's own reference list gives the article as **Vulović, M., & Palonen, E. (2023)**.
+
+**Author-order caution.** The book's in-text citation reverses the byline order ("Palonen & Vulović"), but the article is by **Vulović first, Palonen second**. The manuscript should cite **Vulović & Palonen (2023)** and use the bibliographic entry above. If Tomi quotes the book's sentence verbatim, the quoted sentence can keep the book's order; the reference list should not.
+
+**What it supports.** The expanded formula on p. 49 — `Us (Demand ≡ Demand ≡ …)^Affects₁ + Antagonistic Frontier (Other ≡ Other ≡ …)^Affects₂` — and the claim that the equivalence chain can run through both the collective subject and the opposed pole. It does **not** support the compact formula alone, and it should not be cited for the typology of dynamics, which is Palonen's own pp. 50–52.
+
+**Open question 1 is closed.**
+
+### R4.2 Two reference defects in the current manuscript
+
+These are not editorial preferences. They are corrections to the bibliography, reported under `AGENTS.md`'s proofreading rule and not applied to the manuscript.
+
+| line | current entry | problem | proposed correction |
+|---|---|---|---|
+| 229 | Kozlowski, A. C. (2026). … *Theory and Society*. https://doi.org/10.1007/s11186-025-09585-z | **The DOI does not resolve** (Crossref returns 404). The article's current record is a different DOI. | Kozlowski, A. C. (2026). Computational structuralism: Toward a formal theory of meaning in the age of digital intelligence. *Theory and Society, 55*(2). https://doi.org/10.1007/s11186-026-09685-z |
+| 225 | Jasanoff, S. (2015). Future imperfect… In *Dreamscapes of modernity* (pp. 1–33). https://doi.org/10.7208/chicago/9780226276663.001.0001 | The DOI resolves to the **book**, not the chapter. The chapter has its own DOI. This is not a dead link, but it is less precise than the entry claims. | Use the chapter DOI `10.7208/chicago/9780226276663.003.0001`, or keep the book DOI and say it is the book DOI. |
+
+**Scope of the claim.** The Kozlowski DOI is the only **non-resolving** DOI found among the twenty-one checked in this pass; the Jasanoff entry resolves but points to the book rather than the chapter. That is not a claim that every other reference is correct. The Kozlowski DOI is the one that actually breaks a reader's lookup, so it is the one that should be fixed before freeze.
+
+### R4.3 EO 14434: the primary record, and a downgrade of the secondary quotation
+
+The proposal's §1.4 is right that the executive order is a better source than the Politico report. This pass verified the order directly against the Federal Register:
+
+- **Executive Order 14434**, *Inaugurating the Era of Super Intelligence*, signed **2026-09-29**, published **2026-10-02**, **91 Fed. Reg. 63129**, Federal Register document **2026-20321**, <https://www.federalregister.gov/documents/2026/10/02/2026-20321/inaugurating-the-era-of-super-intelligence>.
+- It directs that, to the maximum extent permitted by law, *"the executive branch shall use the terms 'Super Intelligence' and 'SI' in place of 'Artificial Intelligence' and 'AI' and will not acknowledge the usage of 'Artificial Intelligence' and 'AI' in any applicable setting."*
+- It defines the new term by reference to the old one: *"the terms 'Super Intelligence' and 'SI' mean the technologies and systems encompassed by the term 'artificial intelligence' as defined in section 9401(3) of title 15, United States Code."*
+
+**Why this is a clean illustration.** The signifier changes; the referent is expressly held constant. That is an attempt at institutional re-fixation of a nodal term, not evidence of a new technological threshold. It is also one-directional: an administrative instruction to executive agencies, with no penalty on private speakers.
+
+**Why it is not a competing populism.** Palonen's criterion is explicit (p. 52): *"the antagonism is mutual in polarisation in the competing populism dynamic."* A unilateral order naming a preferred term does not show two camps constituting themselves through reciprocal opposition. It can illustrate frontier-drawing and signifier fixation; it cannot establish a competing-populist configuration.
+
+**Evidentiary status of the 8 October Truth Social quotation.** The earlier proposal states that the post ("…THE ENEMY!") was quoted identically by Politico, Axios, Anadolu, Forbes, CNN and The Verge on the same day. **This session could not verify that chain**: the Politico page returned a bot-check (HTTP 403), and the original post was not retrieved. The quotation is therefore **secondary and unverified here**. It should not carry the argument, and it should not be cited as if this session had read the post. If Tomi wants it, the primary post (URL, account, timestamp) should be retrieved and archived first.
+
+**Proposed footnote (EO-only, replacing the longer secondary-source version):**
+
+> An illustration of attempted signifier fixation is Executive Order 14434 (29 September 2026), which directs the executive branch to use "Super Intelligence" and "SI" in place of "Artificial Intelligence" and "AI" while defining SI by reference to the existing statutory definition of AI (15 U.S.C. § 9401(3)). The order is evidence of an attempt at institutional rearticulation, not of a new technological threshold or of a rival political subject constituted through reciprocal antagonism.
+
+This is shorter than the existing proposal, rests on one primary document, and makes the scope limit explicit.
+
+### R4.4 Bayne (2026): a two-sided caution, not a refutation
+
+The earlier proposal correctly refuses to treat Bayne as support for a "cyborgist" formation. The full text supports a sharper formulation. Bayne's abstract says that Haraway's cyborg theory "to an extent lacks explanatory power in relation to contemporary artificial intelligence, anthropocentrism and technology acceleration", **but** the article "argues strongly for the methodological value of the manifesto's call to balance critique of contemporary digital society with an embrace of human/machine kinship". Its conclusion says the manifesto's emphasis on "transgressed boundaries, potent fusions, and dangerous possibilities" still "holds profound methodological value" (Bayne 2026, *AI & Society* 41(6), 5859–5870).
+
+**Consequence.** Cite Bayne as a **caution against promoting "cyborgist" to an empirical formation**, not as a refutation of Haraway and not as a fourth pillar. Keep Haraway (1991) where the manuscript already has it — a socialist-feminist complication in §2.3.
+
+### R4.5 Wang (2026) and Marciel (2025): the "do not cite" decisions, with reasons
+
+**Wang et al. (2026)** use four **variants** — left-wing, right-wing, anti-elitism, people-centrism — not Oldenburg & Papyshev's four **dimensions**. Citing Wang next to the manuscript's "no validated fourfold" sentence would introduce a second fourfold with a different meaning. Do not cite it unless Tomi reintroduces a variant typology. The exact metadata: *Humanities and Social Sciences Communications* 13, 1001, DOI `10.1057/s41599-026-06799-8`, CC BY-NC-ND 4.0.
+
+**Marciel (2025/2026)** builds directly on Laclau and Mouffe and distinguishes three kinds of populist speech — **agonistic, articulating, mobilizing** — arguing that populist speech is "indifferent to truth" and can be analysed as "populist bullshit" in Frankfurt's sense. It is a **normative theory**, not an empirical validation, and it imports a vocabulary the paper deliberately avoids. Do not cite it as a new agenda. If Tomi wants the truth-status caveat strengthened, one footnote at most, attributed as normative theory. Exact metadata: *Res Publica* 32(2), 313–335, DOI `10.1007/s11158-025-09744-9`, CC BY 4.0.
+
+### R4.6 Current implementation gates (2026-11-30)
+
+The earlier §5 table is a README-and-blob inventory and says so. This is a live gate check, read from GitHub's API on 2026-11-30. It does not inspect the corpus and does not run the tests locally.
+
+| repository | `main` SHA | latest gate observed | status |
+|---|---|---|---|
+| `LaclauGPT-Data-Collection` | `c1bf9d1e` | CI | **success** (2026-11-30 16:55Z) |
+| `LaclauGPT-Data-Analysis` | `e6477a3e` | tests; phase-branch drift guard | **success** (2026-11-30 16:38Z) |
+| `LaclauGPT-Data-Visualization` | `7ec56ad1` | tests | **success** (2026-11-30 17:06Z) |
+| `LaclauGPT-Multimodal-Analysis` | `d4642e0f` | `Tests`; `Python quality`; `CSV RDF projection` | **Tests failure, Python quality failure**, CSV RDF success (2026-11-30 07:29Z) |
+
+The failing multimodal logs were not retrievable in this session, so **the cause is not established here**. What the result licenses is narrow: the multimodal repository's own `Tests` and `Python quality` workflows report failure on `main` at `d4642e0f`. Therefore:
+
+- No sentence in the paper may describe transcription, OCR or frame description as **working and tested** in the current AI26 pipeline.
+- No claim may cite a **passing** multimodal gate; there is not one at this SHA.
+- The paper's existing posture — design description in §3.4, implementation status deferred to software documentation — is the correct one. If a footnote is added, it should say that the module repositories record current test status, not that a versioned release exists.
+
+**Registry count.** `src/laclaugpt_data_analysis/stages/registry.json` has **nine** canonical entries, of which **seven** are `in_canonical_list: true` (preprocess, frame, summary, laclau, postprocess, evidence, graph); `handoff` and `video` are declared but outside the canonical list. The manuscript's "six stages" is an analytical description, not a one-to-one module count, and the existing proposed footnote says exactly that. No maturity table is proposed.
+
+**Evidence module.** `src/laclaugpt_data_analysis/stages/evidence.py` implements the rule that *"a model-proposed quotation counts as evidence only when the code can point at it in the source text"*, with character offsets and a flag-and-count policy; `tests/test_evidence_span_strictness.py` exists and the Analysis gate is green. That is the strongest implemented link in the chain, and it supports §3.4's traceability principle. It does **not** validate the full chain end to end, and this proposal does not claim that it does.
+
+### R4.7 Source-library additions
+
+The following sources were added to Tomi's `Sources` library on 2026-11-30. A separate index, `_LaclauGPT_Phase1_Sources_Added_2026-11-30.md`, records filenames, sizes, hashes and licences.
+
+| added source | what it is | read |
+|---|---|---|
+| Palonen (2025), HUP PDF, 323 pp. | the book itself, CC BY-NC 4.0 | full text; pp. 49–52 checked |
+| Oldenburg & Papyshev (2025), arXiv:2508.11729 | author preprint of the AIES article | abstract and introduction |
+| Chalkidis, Brandl & Aslanidis (2026), EACL PDF | published long paper, pp. 919–936, CC BY 4.0 | abstract and results |
+| Wang et al. (2026), HSSC PDF | published article, 13:1001, CC BY-NC-ND | abstract and results |
+| Marciel (2025), *Res Publica* PDF | published article, CC BY 4.0 | abstract and first sections |
+| Taillandier, Stephens & Vanderslott (2025), *Economy and Society* PDF | published article, CC BY 4.0 | abstract and conclusion |
+| Gebru & Torres (2024), *First Monday* PDF | published article, CC BY-NC-SA | abstract and introduction |
+| Bayne (2026), full-text Markdown | OA article, CC BY 4.0; publisher PDF blocked | full text |
+
+**Not downloaded, because the publisher copy is closed or bot-blocked:** Okolo (2025, *Science*), Papyshev & Oldenburg (2026, *IJPP*), and the full text of Cugurullo (2026, *Antipode*). Their abstracts were read through Semantic Scholar, and the proposal treats them as abstract-level evidence only. No detailed claim should be attributed to them without reading the publisher copy.
+
+### R4.8 Corrections to the earlier verification log
+
+| earlier claim | correction |
+|---|---|
+| "Read at `paper/PHASE_1_PAPER.md`, commit `1d34aa7`" | The current manuscript base is **`b6bf48d`**, md5 `4dcd9dab18358d208abafd7c565eb9d3` (last changed 2026-11-30 17:16). Line references in this file still match. |
+| "EO 14434 — whitehouse.gov presidential action; 91 Fed. Reg. 63129" | Verified against the **Federal Register** API: document **2026-20321**, signed 2026-09-29, published 2026-10-02, 91 FR 63129. Use the Federal Register URL for the primary citation. |
+| "Truth Social post — Politico 8 Oct 2026 + Axios, Anadolu, Forbes, CNN, The Verge" | **Not independently verified in this session.** Politico returned 403; the original post was not retrieved. Treat as secondary; do not cite until the post itself is archived. |
+| "Palonen & Vulović (2023) — details must come from Tomi or a verified record" | Resolved in §R4.1: **Vulović & Palonen (2023)**, *Nations and Nationalism* 29(2), 546–561, DOI `10.1111/nana.12920`. |
+| "Cugurullo, F. (2026). … *Antipode*, 58, e70065" | Crossref records **58**(1), first published 2025-09-07; no page range in the record yet. Cite volume/issue and DOI, not a page range. |
+| "Okolo … *Science*, 390, eaeb5789" | Add issue: **390**(6768). |
+| "Oldenburg … *Proceedings …*, 8, 1939–1950" | Add issue: **8**(2). |
+| "Bayne … *AI & Society*, 41, 5859–5870" | Add issue: **41**(6). |
+| "Marciel … *Res Publica*, 32, 313–335" | Add issue: **32**(2). |
+
+### R4.9 What this revision does not change
+
+- No edit to `paper/PHASE_1_PAPER.md`, any other manuscript, any code, prompt, schema or configuration.
+- No new research question, dataset, case study, theory, method or codebook entry.
+- No claim that the pipeline is validated, that a versioned release exists, or that the multimodal stage is working.
+- No promotion of "cyborgist" to a formation; no PCM or panpsychic premise enters source selection, coding or validation.
+- The recommendation matrix in §0 stands. Revision 4 resolves references, sharpens evidentiary status, and adds current gate and source-library facts.
+
+### R4.10 Updated open questions for Tomi
+
+1. ~~Palonen & Vulović (2023) bibliographic details~~ — **closed** (§R4.1).
+2. **Kozlowski DOI** — accept the replacement `10.1007/s11186-026-09685-z`? This is a broken lookup, not a style choice.
+3. **Jasanoff DOI** — use the chapter DOI or keep the book DOI? Both resolve; the chapter DOI is more precise.
+4. **EO 14434** — use the EO-only footnote in §R4.3, or omit the illustration entirely? The earlier secondary quotation should not be used unverified.
+5. **Author-day** — still Tomi's decision: it is implemented and strengthens traceability, but a new analytical unit may belong to a methods paper rather than a freeze pass.
+6. **Elite language scope, podcasts, observation window** — still the sampling decisions in §2.6; the corpus cannot answer them.
+7. **Wang / Marciel** — confirm the "do not cite" decisions, or ask for a one-footnote alternative.
+8. **Cugurullo** — cite as `2026 [2025]` by volume/first publication, or omit; do not invent pagination.
+
+### R4.11 Verification log for this revision
+
+| what | how | when |
+|---|---|---|
+| Palonen pp. 49–52 quotations and typology | HUP open-access PDF, 323 pp., PyMuPDF page extraction; printed page labels checked | 2026-11-30 |
+| Vulović & Palonen (2023) metadata | Crossref `10.1111/nana.12920`; Palonen (2025) reference list, p. 49 and bibliography | 2026-11-30 |
+| Kozlowski DOI | Crossref `10.1007/s11186-025-09585-z` → 404; Crossref bibliographic search → `10.1007/s11186-026-09685-z`, *Theory and Society* 55(2), 2026 | 2026-11-30 |
+| Jasanoff chapter DOI | Crossref `10.7208/chicago/9780226276663.003.0001`, pp. 1–33 | 2026-11-30 |
+| EO 14434 | Federal Register API document `2026-20321`; raw text; signed 2026-09-29, published 2026-10-02, 91 FR 63129 | 2026-11-30 |
+| Truth Social quotation | Politico URL returned HTTP 403; original post not retrieved; marked secondary | 2026-11-30 |
+| Bayne (2026) | abstract + full text via the OA article; exact abstract and conclusion wording checked | 2026-11-30 |
+| Wang (2026), Marciel (2025) | PDFs opened; exact four-variant and three-speech distinctions checked | 2026-11-30 |
+| CI gates | `gh run list` / GitHub API for each repository's `main`, SHAs and conclusions above | 2026-11-30 |
+| source-library additions | files copied to `Sources`, sizes and SHA-256 prefixes recorded in `_LaclauGPT_Phase1_Sources_Added_2026-11-30.md` | 2026-11-30 |
 
 
 ---
