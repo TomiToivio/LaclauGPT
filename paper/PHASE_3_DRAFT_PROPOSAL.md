@@ -16,7 +16,8 @@ rewrite a section another agent wrote. Every new number goes in §8 with the que
 
 | block | author, date | status |
 |---|---|---|
-| §0–§9 (this proposal: baseline, preliminary results, evaluation plan, outline, references) | Ai, 2026-11-30 | working document |
+| §0–§8 (this proposal: baseline, preliminary results incl. §2.1b analysis reach, evaluation plan, skeleton mapping, references) | Ai, 2026-11-30 | working document |
+| §2.1b (analysis reach by platform) | Ai, 2026-11-30, added in the merge pass | the measurement that qualifies every other number in §2 |
 | Appendix A (A.0–A.10) | ChatGPT with independent empirical and methods agents, 2026-11-30 | complementary historical audits, candidate close readings, validation and references |
 
 ---
@@ -89,6 +90,37 @@ and platform. Every one of them describes **LLM proposals**, none of which has b
 | x | 139 | | fr / es / zxx | 8 |
 | podcast | 1 | | | |
 
+### 2.1b Analysis reach by platform — the asymmetry that qualifies every number below
+
+Measured by joining the 5,844 analysis objects back to the record store, and comparing with what the store
+says is *ready* for analysis:
+
+| platform | stored records | handoff-ready | analysed | analysed ÷ ready |
+|---|---:|---:|---:|---:|
+| x | 15,946 | 7,788 | **139** | **1.8 %** |
+| rss | 2,747 | 2,747 | 2,502 | 91.1 % |
+| web | 2,000 | 406 | 292 | 71.9 % |
+| bluesky | 1,512 | 1,512 | 855 | 56.5 % |
+| arxiv | 377 | 377 | 228 | 60.5 % |
+| mastodon | 131 | 131 | 69 | 52.7 % |
+| openalex | 24 | 18 | 0 | 0 % |
+| podcast | 4 | 4 | 1 | 25.0 % |
+
+**This is the single most important limitation of the preliminary results.** The platform that dominates the
+corpus — X, 69.9 % of stored records in the daily-report audit — is almost entirely absent from the analysed
+material: 7,788 of its records are handoff-ready and **139 have been analysed**. RSS, by contrast, is 91 %
+analysed. So the tables in §2.2–2.4 describe an analysed corpus that is overwhelmingly institutional RSS,
+Bluesky and arXiv text, and only marginally the X discourse the literature on accelerationism actually talks
+about.
+
+Two consequences, both of which belong in the paper rather than in a footnote:
+
+1. **The arena comparison is not yet a comparison of arenas.** "Grassroots" in the analysed material is mostly
+   Bluesky and Mastodon; "elite" is mostly institutional RSS. A populism-rate difference between them may be a
+   difference between a microblog and a press-release feed.
+2. **The X backlog is a pipeline fact, not a finding.** 7,788 ready records awaiting analysis is a queue, and
+   the reason (capacity, cost, ordering) should be stated before any interpretation of X's absence.
+
 The platform mix is a **corpus fact, not a design**: the paper must say that its "elite arena" is largely
 institutional RSS, its "grassroots" largely Bluesky and Mastodon, and that X contributes 2.4 % of analysed records.
 
@@ -153,6 +185,9 @@ Two of these rows are results in themselves:
 5. **A share comparison across arenas is confounded by source mix** (institutional RSS in elites vs platform
    posts in grassroots). The Phase 1 trend discipline applies verbatim: no rate in §2.2–2.4 may be described
    as change or as a property of an arena until the composition is held constant or reported alongside.
+6. **Analysis reach is uneven by platform (§2.1b): X is 1.8 % analysed against 91.1 % for RSS**, with 7,788
+   X records ready and unanalysed. Until that queue is worked, no statement about "AI discourse" can be
+   generalised beyond the institutional and microblog text that was actually analysed.
 
 ---
 
@@ -265,8 +300,9 @@ Laclau & Mouffe (1985/2001) *Hegemony and Socialist Strategy* (Verso); Castells 
    review cover the formula, the formations, or both?
 3. **Close readings**: which two or three documents should the paper read closely? They must be Tomi's, and
    they should be chosen *because* the coding is arguable, not because it is clean.
-4. **The X gap**: is a targeted collection of X sources before the Phase 3 freeze worth delaying the paper
-   for? Current X share of analysed records is 2.4 %.
+4. **The X backlog**: 7,788 X records are handoff-ready and 139 analysed (1.8 %), against 91 % for RSS. Is
+   that a capacity queue that will clear before the freeze, a cost decision, or a pipeline gap? The answer
+   decides whether Phase 3 can say anything about the platform where most AI politics is actually argued.
 5. **Does Phase 3 include any Phase 2 layer** (DNA statements on AI26, network metrics), or is it strictly
    Phase 1 machinery against evidence? My reading of #53 is the latter, with Phase 2 material deferred.
 
@@ -280,6 +316,7 @@ Laclau & Mouffe (1985/2001) *Hegemony and Socialist Strategy* (Verso); Castells 
 | model / codebook / config / schema | distinct `provenance.model`, `codebook_sha256`, `config_sha256`, `schema_version` over all results | 2026-11-30 |
 | code revision mix | distinct `provenance.public_git_sha` → at least five values | 2026-11-30 |
 | review state | `result.review.status` for all 5,844 → none recorded | 2026-11-30 |
+| analysis reach (§2.1b) | join of 5,844 analysis objects to `ai26__records` by `source_url`; stored vs `handoff.status=ready` vs analysed, per platform | 2026-11-30 |
 | arena / language / platform | join on `source_url` to `ai26__records`; arena elites 3,090 / grassroots 1,572 / parliamentary 865 / unassigned 317; language en 4,883 / fi 541; platform rss 3,060 / bluesky 1,684 / web 434 / arxiv 317 / mastodon 209 / x 139 / podcast 1 | 2026-11-30 |
 | populist formula | `formula_of_populism.populist` counts, total and per arena | 2026-11-30 |
 | formations | multi-label counts from `analysis.formations[].label`, total and per arena | 2026-11-30 |
