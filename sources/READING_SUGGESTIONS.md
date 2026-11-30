@@ -1,5 +1,7 @@
 # LaclauGPT reading suggestions
 
+> **Note on the section titles.** Some sections below are grouped under "Phase 1" / "Phase 2" headings because that is how the literature was filed when it was found. The project's four-phase paper plan was **retired on 2026-11-30**: there is one paper draft, [`PAPER_DRAFT.md`](../PAPER_DRAFT.md), being rewritten by Tomi. Treat the phase headings as archival filing labels, not as a plan or a queue.
+
 This is a cumulative list of literature that appears directly relevant to LaclauGPT but has not necessarily been added as a local PDF source yet.
 
 Use this file for **reading candidates / related work discovered during research**. When a PDF is later added to `sources/pdfs/` and actually processed, add or update the corresponding entry in `SOURCES.md` and, when useful, `SUMMARIES.md`.
@@ -172,7 +174,7 @@ These three works are **reading candidates** identified via bibliographic/publis
 
 ## Phase 1 editorial proposal: issues #76 and #81 (30 November 2026)
 
-Reading candidates, not adopted manuscript references. See the [independent draft proposal](../paper/PHASE_1_DRAFT_PROPOSAL.md) for the evidence and scope decisions.
+Reading candidates, not adopted manuscript references. See the [independent draft proposal](../research/PHASE_1_DRAFT_PROPOSAL.md) for the evidence and scope decisions.
 
 - Vulović & Palonen (2023), [Nationalism, populism or peopleism?](https://doi.org/10.1111/nana.12920): compact and expanded populist formulas; priority for §3.1.
 - Chalkidis, Brandl & Aslanidis (2026), [Identifying fine-grained forms of populism](https://doi.org/10.18653/v1/2026.eacl-long.40): model- and domain-specific measurement limitations.

@@ -1,16 +1,16 @@
 # LaclauGPT
 
 > [!IMPORTANT]
-> **Continuous development:** `main` is the active code branch. Numbered phases refer to research papers; historical `phase-N` branches are archival, not synchronization targets.
+> **Continuous development:** `main` is the active code branch. Historical `phase-N` branches are archival, not synchronization targets.
 
-> **Development policy:** Research phases describe scientific papers only. Collection, Analysis and Visualization evolve continuously through small, tested changes on `main`. Historical phase-named APIs, branches and examples remain for compatibility, not as future development tracks.
+> **Development policy:** Collection, Analysis and Visualization evolve continuously through small, tested changes on `main`. **The project no longer divides its papers into phases:** there is one paper draft, [`PAPER_DRAFT.md`](PAPER_DRAFT.md), and it mixes theory, method and preliminary results as the argument requires. Historical phase-named files, APIs and branches remain for compatibility and as an archive, not as a plan.
 
 [![Meta-repo checks](https://github.com/TomiToivio/LaclauGPT/actions/workflows/ci.yml/badge.svg)](https://github.com/TomiToivio/LaclauGPT/actions/workflows/ci.yml)
 
 **LaclauGPT** is an open social-science research framework for **LLM-assisted computational discourse analysis** of large textual and multimodal corpora. It combines computational methods with interpretive political research while keeping model outputs traceable to source evidence, uncertainty, provenance and human review.
 
 > [!NOTE]
-> **Draft research plan.** The Phase 1 paper is a working research-plan manuscript. It has not been formally published or peer reviewed, and its arguments, methods, scope, and wording may change as the research develops.
+> **Draft.** [`PAPER_DRAFT.md`](PAPER_DRAFT.md) is Tomi Toivio's working draft. It has not been published or peer reviewed, it is being rewritten, and its arguments, methods, scope and wording may change. Agents do not edit it.
 
 
 <!-- project-background:start -->
@@ -65,12 +65,12 @@ Data Collection  ->  Data Analysis  ->  Data Visualization
         \________ shared canonical record ___/
                          |
               LaclauGPT meta-repo
-       paper + theory + shared contracts
+     paper draft + theory + shared contracts
 ```
 
 If you arrived here looking for the **paper or theory**, stay in this repository. If you want to **run or develop one pipeline stage**, use the corresponding peer repository above. If you want the **complete system**, keep the four repositories as siblings in one workspace.
 
-The current flagship research programme is **[LaclauGPT: Ideological contestation over AI](paper/PHASE_1_PAPER.md)**. The project's canonical theoretical and methodological contract is **[THEORY.md](THEORY.md)**. How the research programmes, their methodology and the one continuously maintained system co-evolve is documented in **[docs/ROADMAP.md](docs/ROADMAP.md)**; its phases are research phases, and the software is not rebuilt when one advances.
+The current flagship research programme is **[LaclauGPT: Ideological contestation over AI](PAPER_DRAFT.md)**. The project's canonical theoretical and methodological contract is **[THEORY.md](THEORY.md)**. How the research programme, its methodology and the one continuously maintained system co-evolve is documented in **[docs/ROADMAP.md](docs/ROADMAP.md)**; the software is not rebuilt when the paper changes.
 
 The current AI26 deployment runs on two machines as one system — Laskin as the primary always-on Collection + Analysis + Visualization node, and NooPunk supplying continuous browser collection with on-demand analysis. Their roles, shared namespace and cross-machine deduplication rules are documented in **[docs/AI26_EXECUTION_ARCHITECTURE.md](docs/AI26_EXECUTION_ARCHITECTURE.md)**.
 
@@ -177,7 +177,11 @@ See [`docs/architecture/MODULAR_ARCHITECTURE.md`](docs/architecture/MODULAR_ARCH
 
 ## Scientific paper and theory
 
-The scientific paper lives at [`paper/PHASE_1_PAPER.md`](paper/PHASE_1_PAPER.md). Phase 1 is the current executable research-plan paper. Future paper plans are [`PHASE_2_PAPER_DRAFT.md`](paper/PHASE_2_PAPER_DRAFT.md), [`PHASE_3_PAPER_DRAFT.md`](paper/PHASE_3_PAPER_DRAFT.md), and [`PHASE_4_PAPER_DRAFT.md`](paper/PHASE_4_PAPER_DRAFT.md); these are outline/TODO plans, not completed manuscripts or findings. [`THEORY.md`](THEORY.md) is the canonical high-level theory and methodology source. [`docs/ROADMAP.md`](docs/ROADMAP.md) describes how successive paper versions, methodological development and the one continuously maintained technical pipeline co-evolve, with AI26 continuously guiding incremental development while other research projects exercise the general framework.
+The paper is **[`PAPER_DRAFT.md`](PAPER_DRAFT.md)** at the repository root — Tomi Toivio's draft, agent read-only. It is being rewritten, and the new version is expected to combine what the earlier plans called Phases 1–3 into a single paper.
+
+**Phases are retired.** Earlier versions of this project organised its work around four numbered paper plans (Phase 1 research plan, Phase 2 expanded framework, Phase 3 preliminary results, Phase 4 final results). Those plans are archived under [`research/`](research/README.md) and **no longer describe the project's work**. Do not propose "the next phase", do not treat a phase number as a milestone, and do not assume a paper section belongs to a particular phase. See [`research/README.md`](research/README.md) for what the archived files are and how agents may use them.
+
+[`THEORY.md`](THEORY.md) is the canonical high-level theory and methodology source. [`docs/ROADMAP.md`](docs/ROADMAP.md) describes how the paper, methodological development and the one continuously maintained technical pipeline co-evolve, with AI26 continuously guiding incremental development while other research projects exercise the general framework.
 
 ## Where changes belong
 
@@ -193,8 +197,9 @@ Do not reintroduce duplicate implementation code into this repository.
 ```text
 LaclauGPT/
 ├── README.md
+├── PAPER_DRAFT.md      # Tomi's draft — agent read-only
 ├── THEORY.md
-├── paper/
+├── research/           # agent proposals, archived plans, verification notes
 ├── docs/
 └── scripts/
     ├── bootstrap-modules.sh

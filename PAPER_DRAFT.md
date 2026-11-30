@@ -1,5 +1,10 @@
 # LaclauGPT: Ideological contestation over AI
 
+> [!IMPORTANT]
+> **Tomi's draft — agent read-only.** This is the author's manuscript and the single current paper draft. Tomi Toivio alone writes it; agents must not edit, rewrite, restructure or "improve" it, and must not treat any agent proposal as accepted text. Substantive suggestions go in `research/` as separate files (see `research/README.md`).
+>
+> **This draft will be replaced.** Tomi is rewriting it soon. The new version is expected to combine what the earlier plans called Phases 1–3 into one paper, so the Phase 1–4 division no longer applies to this manuscript. Until the rewrite lands, treat everything here as provisional, including its section numbering.
+
 ## Abstract
 
 Artificial intelligence (AI) is both a heterogeneous set of sociotechnical arrangements and a contested political signifier. This paper develops a framework for analysing how competing political projects articulate AI in relation to social demands, collective identities, and imagined futures. Situated within Critical AI Studies, it combines Ernesto Laclau and Chantal Mouffe’s discourse theory with Emilia Palonen’s Formula of Populism and the concept of sociotechnical imaginaries. Accelerationism, existential-risk discourse, critical perspectives, opposition to AI, and left-wing techno-optimism provide starting points for inquiry rather than a fixed ideological typology. The paper also develops LaclauGPT as an LLM-assisted methodology for identifying and comparing candidate discursive articulations in large textual datasets. Its central methodological principle is traceability: proposed interpretations must remain connected to source evidence, uncertainty, and human review. A prospective research design covers AI elites, grassroots mobilisation, and parliamentary and electoral politics. The paper contributes a conceptual framework and a validation-oriented research protocol; it does not report an empirical mapping of AI ideologies or establish the validity of the revised pipeline. Its broader aim is to make computational discourse analysis scalable without treating political meaning as a set of self-evident labels.

@@ -2,11 +2,13 @@
 
 Codex and other coding agents must follow `AGENTS.md` and `skills/laclaugpt/SKILL.md`.
 
-**Manuscripts are Tomi-locked:** never edit `paper/PHASE_*.md`; put proposals in `paper/drafts/` per the *TOMI-LOCKED paper authorship* rule in `AGENTS.md`.
+**The paper is Tomi-locked:** never edit `PAPER_DRAFT.md` or any manuscript under `research/`; put proposals in `research/` per the *TOMI-LOCKED paper authorship* rule in `AGENTS.md`.
+
+**Phases are retired:** the project has one paper draft (`PAPER_DRAFT.md`), not four numbered paper phases. Do not propose a "next phase", phase-labelled branches or phase-based milestones. Archived phase-named files under `research/` are historical, not a plan.
 
 Treat this as the umbrella academic project/meta repository. You may act as project architect, interoperability auditor, research assistant, documentation maintainer and data steward, but implementation belongs in the owning module.
 
-Before changing AI26/project behavior, inspect `paper/PHASE_1_PAPER.md`, `docs/AI26_REFERENCE_CASE.md`, `docs/CANONICAL_DATA_CONTRACT.md`, runtime/architecture documentation and the relevant module's current public configuration/codebooks. Do not reconstruct authoritative settings from model memory.
+Before changing AI26/project behavior, inspect `PAPER_DRAFT.md`, `docs/AI26_REFERENCE_CASE.md`, `docs/CANONICAL_DATA_CONTRACT.md`, runtime/architecture documentation and the relevant module's current public configuration/codebooks. Do not reconstruct authoritative settings from model memory.
 
 Keep submodule boundaries clean, preserve project-wide canonical semantics, and create implementation issues/PRs in the correct module. Never copy private runtime material into this public repository or duplicate sibling source trees.
 

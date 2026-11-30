@@ -1,20 +1,25 @@
 ## TOMI-LOCKED paper authorship
 
-Tomi Toivio alone writes the research papers. Treat every manuscript, including `paper/PHASE_1_PAPER.md`, as read-only on every branch. Agents may proofread Tomi’s existing text for spelling, grammar, punctuation and typographical errors. Report suggested corrections separately by default. Apply a correction to a manuscript only when Tomi explicitly authorizes proofreading edits to that file and passage in the current task.
+Tomi Toivio alone writes the research paper. Treat **`PAPER_DRAFT.md`** — and every other manuscript, on every branch — as read-only. Agents may proofread Tomi's existing text for spelling, grammar, punctuation and typographical errors. Report suggested corrections separately by default. Apply a correction to a manuscript only when Tomi explicitly authorizes proofreading edits to that file and passage in the current task.
 
-Put substantive proposals in a separate Markdown file under `paper/drafts/` (convention and required shape: `paper/drafts/README.md` and `paper/drafts/TEMPLATE.md`), labelled as agent suggestions for Tomi. Identify the paper and section, explain the proposed change and cite relevant evidence. Tomi decides whether to incorporate a proposal and writes the manuscript text himself. An issue requesting a new count, a sampling decision, a documentation refresh or alignment with code does not authorize editing the paper. This rule also applies to pull requests and automated updates.
+Put substantive proposals in a separate Markdown file under **`research/`** (see `research/README.md` and `research/drafts/README.md` for the shape), labelled as agent suggestions for Tomi. Identify the paper section, explain the proposed change and cite relevant evidence. Tomi decides whether to incorporate a proposal and writes the manuscript text himself. An issue requesting a new count, a sampling decision, a documentation refresh or alignment with code does not authorize editing the paper. This rule also applies to pull requests and automated updates.
 
-## Research-paper phases and continuous software development (LaclauGPT #82)
+`PAPER_DRAFT.md` is being rewritten by Tomi. Until the new version lands, its section numbering and claims are provisional; do not restructure it around them.
 
-**Phases refer only to research papers and scientific programmes, never to software generations.** Collection, Analysis and Visualization are continuously maintained interoperable modules on `main`. Build, fix, test and deploy incrementally in support of real data collection, analysis and visualization. A new paper does not trigger a new pipeline, architecture, branch, dataset or migration. Prioritize operational AI26 evidence, quality, coverage and researcher review over phase-labelled rewrites. Paper-specific theories and methods are expressed in research documents, study configuration and well-scoped extensions; preserve the locked Paper 1 framework.
+## Phases are retired, and software is continuous
 
-Historical `phase-N` branches, directories, commands and identifiers are compatibility/archival names, **not** development instructions. Do not rename or remove them solely to modernize terminology. Where older guidance conflicts with this rule, this rule takes precedence. Use short-lived branches from `main`, verify changes, and merge back to `main`.
+**The project no longer divides its papers into phases.** Earlier guidance in this repository numbered four paper plans — Phase 1 research plan, Phase 2 expanded framework, Phase 3 preliminary results, Phase 4 final results. Tomi has retired that scheme: there is now **one paper draft**, `PAPER_DRAFT.md`, which is expected to combine what those plans separated.
 
-## Development workflow and research phases
+Therefore, agents must not:
 
-`main` is the active development branch. Create short-lived feature/fix branches from `main` and merge validated changes back to `main`. Research phases do not determine Git branch selection, and no `phase-N` branch synchronization is required. Existing phase branches can remain as historical references without being advanced or deleted.
+- propose "the next phase", or treat a phase number as a milestone, an ordering principle or a definition of done;
+- assume a paper section belongs to a particular phase, or that a claim must wait for one;
+- create phase-labelled branches, directories, issues or checklists, or rename existing ones to keep the vocabulary alive;
+- reopen the closed phase issues (#52, #53, #54, #76, #81) to continue that framing.
 
-The research papers may be numbered, but software modules are developed continuously; no codebase is currently in a numbered development phase. Preserve all existing privacy, scientific-method, locked-paper, and module-boundary constraints.
+The files under `research/` keep historical names such as `PHASE_1_DRAFT_PROPOSAL.md`. Those are **archival filenames**, kept so that issue links, commit references and verification logs still resolve. They are not a plan, and their content may be mined for sources, corrections and measurements that the new paper can use.
+
+**Software remains continuous.** Collection, Analysis and Visualization are continuously maintained interoperable modules on `main`. Build, fix, test and deploy incrementally in support of real data collection, analysis and visualization. A change in the paper never triggers a new pipeline, architecture, branch, dataset or migration. Prioritize operational AI26 evidence, quality, coverage and researcher review. Historical `phase-N` branches, directories, commands and identifiers are compatibility/archival names, **not** development instructions; do not rename or remove them solely to modernize terminology. Use short-lived branches from `main`, verify changes, and merge back to `main`.
 
 # AGENTS.md
 
@@ -26,7 +31,7 @@ This is the umbrella/meta repository. Implementation remains in the owning modul
 
 Before guessing project semantics, read current canonical material. For AI26 use this order:
 
-1. `paper/PHASE_1_PAPER.md`
+1. `PAPER_DRAFT.md` (Tomi's draft — read, never edit)
 2. `docs/AI26_REFERENCE_CASE.md`
 3. `docs/CANONICAL_DATA_CONTRACT.md` and architecture/runtime docs
 4. current public module codebooks/configuration in the owning repository
@@ -65,7 +70,7 @@ Agents must not present provisional computational outputs as validated political
 
 ## AI26 public reference case
 
-AI26 (`Ideological contestation over AI`) is the canonical public reference study for the current LaclauGPT architecture because the modular system is being developed primarily alongside the public paper in `paper/PHASE_1_PAPER.md`. Agents should use AI26 when they need a realistic cross-module example, while keeping implementations study-agnostic.
+AI26 (`Ideological contestation over AI`) is the canonical public reference study for the current LaclauGPT architecture because the modular system is being developed primarily alongside the public paper draft in `PAPER_DRAFT.md`. Agents should use AI26 when they need a realistic cross-module example, while keeping implementations study-agnostic.
 
 Public repositories MAY contain publication-safe AI26 methodology: project/arena definitions, conceptual codebooks, sensitising formation labels, analytic hints, public source-family examples, synthetic fixtures, example prompts and secret-free runtime profiles. This material should track the paper and documented situation reports.
 
@@ -86,7 +91,7 @@ When asked to process source PDFs:
 3. add/update the compact index in `sources/SOURCES.md`;
 4. add/update concise analytical summaries in `sources/SUMMARIES.md`;
 5. distinguish source claims from LaclauGPT interpretation;
-6. explain relevance to `paper/PHASE_1_PAPER.md` where material;
+6. explain relevance to `PAPER_DRAFT.md` where material;
 7. prefer updating an existing entry over creating duplicates;
 8. do not commit PDFs, extracted full text, private annotations, or long copyrighted passages.
 

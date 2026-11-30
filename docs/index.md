@@ -10,13 +10,15 @@ description: Open research framework for LLM-assisted computational discourse an
 
 LaclauGPT is an open social-science research framework for studying large textual and multimodal corpora with computational methods and LLM assistance. It keeps interpretation traceable to source evidence, uncertainty, provenance, and human researcher review.
 
-## Research papers and continuous software
+## One paper, continuous software
 
-Research phases refer to the scientific papers, **not** separate code generations. Collection, Analysis and Visualization are continuously maintained modules. Current priorities are sustained empirical AI26 collection, analysis, visualization, validation and incremental improvement.
+The project has **one paper draft**, [`PAPER_DRAFT.md`](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md), written by Tomi Toivio. It is being rewritten and is expected to combine what earlier plans called Phases 1–3. **The four-phase division of the papers is retired:** there is no "next phase" to advance to.
+
+Collection, Analysis and Visualization remain continuously maintained modules. Current priorities are sustained empirical AI26 collection, analysis, visualization, validation and incremental improvement.
 
 ## Research status
 
-> **Draft research plan.** The current Phase 1 paper is a working research-plan manuscript. It has not been formally published or peer reviewed, and its arguments, methods, scope, and wording may change as the research develops.
+> **Draft.** `PAPER_DRAFT.md` is a working manuscript. It has not been published or peer reviewed, it is being rewritten, and its arguments, methods, scope and wording may change.
 
 ## About and authorship
 
@@ -72,11 +74,11 @@ Data Collection → Data Analysis → Data Visualization
 
 The current flagship research programme is **LaclauGPT: Ideological contestation over AI**. The framework is grounded in discourse theory associated with Ernesto Laclau and Chantal Mouffe and is designed for human-in-the-loop computational social-science research.
 
-- [Scientific paper]({{ '/paper/PHASE_1_PAPER.html' | relative_url }})
+- [Paper draft](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md)
 - [Theory and methodology]({{ '/THEORY.html' | relative_url }})
 - [Roadmap](ROADMAP.md)
 - [Canonical data contract](CANONICAL_DATA_CONTRACT.md)
-- [AI26 Phase 2 execution architecture](AI26_EXECUTION_ARCHITECTURE.md)
+- [AI26 execution architecture](AI26_EXECUTION_ARCHITECTURE.md)
 - [Plugin platform architecture](architecture/PLUGIN_PLATFORM_ARCHITECTURE.md)
 
 ## Historical research archive

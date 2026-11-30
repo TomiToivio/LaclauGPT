@@ -33,7 +33,7 @@ The meta-repository is the canonical front door. It defines the scientific and i
 
 ## Start points
 
-- [Scientific paper](https://github.com/TomiToivio/LaclauGPT/blob/main/paper/PHASE_1_PAPER.md)
+- [Scientific paper](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md)
 - [Theory and methodology](https://github.com/TomiToivio/LaclauGPT/blob/main/THEORY.md)
 - [Roadmap](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/ROADMAP.md)
 - [Canonical data contract](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/CANONICAL_DATA_CONTRACT.md)

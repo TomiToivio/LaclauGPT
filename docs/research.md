@@ -19,8 +19,11 @@ The framework is grounded in discourse theory associated with Ernesto Laclau and
 
 ## Core research documents
 
+The project has **one paper draft**; the earlier four-phase division of the papers is retired and its plans are archived under [`research/`](https://github.com/TomiToivio/LaclauGPT/tree/main/research).
+
+
 - [Theory and methodology](https://github.com/TomiToivio/LaclauGPT/blob/main/THEORY.md)
-- [Phase 1 scientific paper](https://github.com/TomiToivio/LaclauGPT/blob/main/paper/PHASE_1_PAPER.md)
+- [Paper draft](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md) — Tomi Toivio's manuscript, agent read-only
 - [Roadmap](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/ROADMAP.md)
 - [Validation protocol](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/VALIDATION_PROTOCOL.md)
 - [Confidence and uncertainty](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/CONFIDENCE_AND_UNCERTAINTY.md)

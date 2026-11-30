@@ -1,6 +1,9 @@
 # LaclauGPT research-paper roadmap and continuous technical development
 
-**Numbered phases describe research papers, not software generations.** Collection, Analysis and Visualization evolve continuously on `main` through small validated improvements. The current priority is real data collection, analysis, visualization and human review, not phase-triggered rewrites. Historical phase-named interfaces stay compatible.
+> [!IMPORTANT]
+> **Phases are retired (2026-11-30).** This document used to plan four numbered papers. Tomi has replaced that with **one paper draft**, [`PAPER_DRAFT.md`](../PAPER_DRAFT.md), which is being rewritten and is expected to combine what the plans called Phases 1–3. The four phase sections below are kept as a **historical record** of how the programme was planned and what each stage was meant to accomplish. They are **not** a plan, not milestones, and not a definition of done.
+>
+> Collection, Analysis and Visualization continue to evolve continuously on `main` through small validated improvements. The current priority is real data collection, analysis, visualization and human review — not completing a numbered stage. Historical phase-named interfaces stay compatible.
 
 LaclauGPT is developed as a research framework in a continuous loop between **scientific writing**, **methodological development**, **technical implementation**, and **real research use**.
 
@@ -8,7 +11,15 @@ The current flagship programme, **AI26: Ideological contestation over AI**, is t
 
 At the same time, LaclauGPT is a general research framework and is continuously used for other research projects. Features developed through AI26 should therefore remain reusable across other studies rather than becoming hard-coded AI26-specific behavior.
 
-The roadmap is iterative rather than strictly linear. New empirical findings can require methodological or technical changes, and new methods or technologies can require revisions to the paper. The four phases describe increasing research maturity rather than rigid software releases.
+The roadmap is iterative rather than strictly linear. New empirical findings can require methodological or technical changes, and new methods or technologies can require revisions to the paper. The four phase sections below record increasing research maturity as it was once planned; they no longer sequence the work.
+
+## The current plan
+
+There is one paper. It is written by Tomi, it lives at [`PAPER_DRAFT.md`](../PAPER_DRAFT.md), and it is being rewritten to combine theory, method and preliminary AI26 results in a single argument. Around it:
+
+- **Evidence** comes from the continuously running AI26 pipeline, measured and timestamped (see `docs/reports/` and the Phase 3 proposal's verification logs under `research/`).
+- **Method** is documented in [`THEORY.md`](../THEORY.md) and `docs/`, and is validated by human review rather than by stage completion.
+- **Sources and corrections** accumulated in `research/` remain usable: they are archived working notes, not a stage to finish.
 
 ## Near-term operational priority
 
@@ -39,13 +50,13 @@ Revisions to theory, methods and technology
      ↺
 ```
 
-Three tracks evolve together throughout all phases:
+Three tracks evolve together continuously:
 
 1. **Paper(s) and theory** — the scientific argument, research questions, theoretical framework, methodological justification and empirical findings.
 2. **Methodology** — operationalisation of discourse theory, computational and LLM-assisted methods, validation, uncertainty, provenance and human-in-the-loop interpretation.
 3. **Technology** — the real-time Collection → Analysis → Visualization pipeline, shared contracts, deployment profiles and research-facing interfaces.
 
-## Phase 1 — Research plan and working pipeline
+## Historical — Phase 1: research plan and working pipeline
 
 ### Paper(s) and theory
 
@@ -91,7 +102,7 @@ Phase 1 therefore prioritizes a working research instrument over feature complet
 
 A first publishable research-plan/methodology paper and a functioning AI26 pipeline that can already be used to develop and test LaclauGPT against real research material.
 
-## Phase 2 — Expanded framework and operational AI26 observatory
+## Historical — Phase 2: expanded framework and operational AI26 observatory
 
 ### Paper(s) and theory
 
@@ -141,7 +152,7 @@ AI26 acts as the primary live integration test, while other projects test whethe
 
 A more mature theoretical and methodological publication and an operational AI26 research observatory continuously producing inspectable research material.
 
-## Phase 3 — Preliminary empirical results
+## Historical — Phase 3: preliminary empirical results
 
 ### Paper(s) and theory
 
@@ -184,7 +195,7 @@ The pipeline now supports sustained empirical research rather than primarily fra
 
 One or more papers presenting preliminary AI26 findings together with an empirically tested account of the LaclauGPT methodology and its limitations.
 
-## Phase 4 — Final AI26 results
+## Historical — Phase 4: final AI26 results
 
 ### Paper(s) and theory
 
@@ -225,9 +236,9 @@ AI26 may conclude as a research project, but the pipeline and methodological fra
 
 Final AI26 research publications plus a mature LaclauGPT framework that has been developed, stress-tested and documented through continuous real-world research use.
 
-## Cross-phase principles
+## Principles that hold across the whole programme
 
-The following principles apply throughout all four phases:
+The following principles apply to the programme as a whole:
 
 - **AI26 guides development continuously.** It is the main live reference case, not a one-time benchmark performed after development.
 - **Other research projects remain first-class users.** AI26-driven features must be designed so they can generalize to other corpora and research questions.
