@@ -67,7 +67,7 @@ Agents should append newly discovered LaclauGPT-related books and papers here wh
 
 ### Timnit Gebru & Émile P. Torres — TESCREAL / ideological genealogy work
 
-- **Starting point:** First Monday work on the TESCREAL bundle and longtermist/transhumanist ideological genealogy
+- **Source:** Gebru, T., & Torres, É. P. (2024). *The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence*. First Monday, 29(4). https://doi.org/10.5210/fm.v29i4.13636 (publisher-confirmed)
 - **Topics:** transhumanism; singularitarianism; cosmism; Rationalism; Effective Altruism; longtermism; AGI ideology
 - **Why read for LaclauGPT:** Substantive overlap with the ideological formations around AGI, even where the theoretical framework differs from LaclauGPT. Useful as a competing genealogy and critical-AI framing.
 
@@ -261,3 +261,8 @@ Selected from daily reports and checked against primary records where available.
 - Liu et al. (2026). *Agreement Is Not Quality: Blind Expert Verification of Human and LLM Qualitative Coding When Human Consensus Is Not Ground Truth*. Preprint, https://arxiv.org/abs/2607.28890 — Candidate for independent quality checks; full byline and full text still need independent verification.
 - Turobov & Coyle (2026). *Governing the evidence base: An empirical framework of AI archetypes for policy analysis*. Data & Policy. https://doi.org/10.1017/dap.2026.10100 — Publisher-confirmed comparative analysis configurations, deferred Phase 3 reading rather than a Phase 1 validation source.
 - Fadda, Motta, Osborne & Reforgiato Recupero (2026). *Integrating Large Language Models and knowledge graphs to capture political viewpoints in news media*. EPJ Data Science 15:68. https://doi.org/10.1140/epjds/s13688-026-00678-7 — Prior agent's recorded metadata and abstract check; independent full-text confirmation pending. Hybrid graph construction comparator, not proof of DNA parity.
+
+## Phase 2 Revision 3 validation reading leads
+
+- Dutta, U., Hosseinmardi, H., Ghasemian, A., Clauset, A., & Watts, D. J. (2026). *Asymmetric rhetorical strategies drive partisanship in television news*. Preprint, https://arxiv.org/abs/2611.25140 — Multi-dimensional rhetoric benchmark; prior agent's abstract-level metadata, independent full-text verification pending.
+- Bafna, S., MacComas, M., Bader, M., & Gligorić, K. (2026). *Can LLM-simulated respondents pre-test survey questions? Evidence from preregistered prospective validation*. Preprint, https://arxiv.org/abs/2611.31532 — Prospective preregistration comparator, not evidence of LaclauGPT validity; prior agent's abstract-level metadata, independent full-text verification pending.
