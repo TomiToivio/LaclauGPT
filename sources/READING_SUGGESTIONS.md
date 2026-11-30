@@ -169,3 +169,17 @@ These three works are **reading candidates** identified via bibliographic/publis
 - **Why read:** Distinct analytical strategies for discourse and systems observation; a methodological model for triangulation without declaring ontological identity.
 
 **Phase boundary:** These are Phase 2 exploratory literature candidates. They do not amend the locked Phase 1 paper or its method.
+
+## Phase 1 editorial proposal: issues #76 and #81 (30 November 2026)
+
+Reading candidates, not adopted manuscript references. See the [independent draft proposal](../paper/PHASE_1_DRAFT_PROPOSAL.md) for the evidence and scope decisions.
+
+- Vulović & Palonen (2023), [Nationalism, populism or peopleism?](https://doi.org/10.1111/nana.12920): compact and expanded populist formulas; priority for §3.1.
+- Chalkidis, Brandl & Aslanidis (2026), [Identifying fine-grained forms of populism](https://doi.org/10.18653/v1/2026.eacl-long.40): model- and domain-specific measurement limitations.
+- Oldenburg & Papyshev (2025), [The stories we govern by](https://doi.org/10.1609/aies.v8i2.36686): three risk imaginaries, not exhaustive actor classes.
+- Taillandier, Stephens & Vanderslott (2025), [Effective altruism, technoscience and the making of philanthropic value](https://doi.org/10.1080/03085147.2024.2439715): philanthropic metrics, expertise and internal tensions.
+- Okolo (2025), [The paradox of AI accelerationism and the promise of public interest AI](https://doi.org/10.1126/science.aeb5789): optional public-interest perspective.
+- Bayne (2026), [Haraway's cyborg manifesto in education: After AI](https://doi.org/10.1007/s00146-026-02972-4): cyborg imaginary and critical posthumanism; not evidence for a coherent AI26 formation.
+- Cugurullo (2026), [AIdeology](https://doi.org/10.1111/anti.70065): spatial and material stakes of AI ideology; primarily a PCM follow-up.
+
+The proposal treats Wang et al. and Marciel, mentioned in #76, as unverified/deferred candidates, not manuscript-ready references.

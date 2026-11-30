@@ -301,3 +301,47 @@ Bayne, S. (2026). Haraway's cyborg manifesto in education: After AI. AI & Societ
 3. **Author-day** — is a new analytical unit acceptable in Phase 1, or does it belong to Phase 2 as a methods paper? It is implemented, but that is not the same as belonging here.
 4. **Super Intelligence** — footnote, or nothing? My reading is that it is a good illustration of re-fixation and a poor one of competing populism.
 5. **Wang et al. (2026)** — confirm initials if it is to be cited at all.
+
+
+---
+
+## Phase 1 — independent editorial proposal for Tomi
+
+**Status:** Pending author review. **Not Tomi's manuscript, not an accepted revision, not a new research protocol.** Prepared by ChatGPT, 30 November 2026, for [#76](https://github.com/TomiToivio/LaclauGPT/issues/76) and [#81](https://github.com/TomiToivio/LaclauGPT/issues/81). Read against [the locked paper at b9ef99d](https://github.com/TomiToivio/LaclauGPT/blob/b9ef99d2bb72c3d232ae7c781d684c5d17fc4909/paper/PHASE_1_PAPER.md) (last manuscript commit b6bf48d). No edits to any manuscript.
+
+### Executive recommendation
+
+Keep the paper's four research questions, three arenas, Laclaudian ontology of articulation, Palonen's form of populism, sociotechnical imaginaries, Critical AI Studies, and the existing validation protocol. The most productive revision is **not another theoretical expansion**. It is to say more precisely what the existing conceptual apparatus lets one infer, what the current research instrument can produce, and what a human researcher still must establish.
+
+1. Restore the distinction between **populist form** (the construction of a collective subject via equivalence, frontier and affect) and **populist dynamics** (how that antagonistic articulation is positioned in a field). Competing populism requires mutual constitution, not two contrary sentiments. Add a short explanation of reading evidence-linked results; leave the exact formula unchanged.
+2. Use three well-grounded orientations (accelerationist, existential-risk, critical) plus a **cross-cutting cyborg/human–AI integration imaginary**. The shorthand Accel / Doomer / Cyborgist / Critical is a useful exploratory reading aid, not a partition of society. I would replace “Doomer” in scholarly narration with “existential-risk”; retain it only as an emic label. Do not elevate left accelerationism/FALC into an equal empirical camp without evidence; retain it as a political-economic contrast that tests the independence of ownership, governance and pace.
+3. Cite a small number of strong additions: Vulović & Palonen (2023) for the expanded heuristic, Papyshev & Oldenburg (2026) for governance horizons, Chalkidis et al. (2026) for limits of LLM classification, Taillandier et al. (2025) for EA's contested expertise, and optionally Okolo (2025) and Bayne (2026). Do not expand the bibliography merely to reflect novelty.
+4. Keep the article a prospective **design and method paper**, not a report of empirical findings. Explicitly distinguish the active text-first AI26 run, the earlier EP24 multimodal experiment, archive-only attachments, provisional new code, and the independent human evaluation still required.
+5. Document sampling/access constraints and the observation-window decision. Counts are frame-dependent, not proof of representativeness; avoid another unapproved count edit. No additional research questions.
+
+### Detailed drafts
+
+- [Issue #76: populist dynamics, formula interpretation and bounded illustrative material](drafts/0003-phase1-3.1-populist-dynamics-chatgpt.md).
+- [Issue #81: formations, literature, implementation audit and PCM boundary](drafts/0004-phase1-2.3-methodology-pcm-chatgpt.md).
+
+These are independently prepared proposals, not replacements for any other agent's proposals. Each provides candidate prose, evidence, limitations and an author decision. The existing consolidated proposal above and all other proposals are retained verbatim.
+
+### Where the recent PCM discussions matter — and where they do not
+
+The emerging PCM synthesis (posthumanism + Laclau + Hardt/Negri) helps explain *why* a research instrument can be understood as a human–technical assemblage, why political meaning is relational, and why AI imaginaries matter. But it is not necessary to accept panpsychism, idealism, quantum mind or a particular theory of consciousness to carry out Phase 1. A researcher who rejects every one of those positions should still be able to reconstruct and criticize the coding protocol.
+
+I would frame the bridge in terms of **analytical division of labour** rather than a grand unification: Laclau/Mouffe and Palonen specify the political relations under inquiry; Lindgren's Data Theory and AC/DT connect computational and interpretive work; Jasanoff specifies collective future-making; DeLanda provides a limited assemblage orientation. Haraway is already a productive contextual counterpoint. This accommodates a cyborg research practice without turning the human–LLM–language–internet relation into an ontological premise or empirical result.
+
+PCM proper may develop Haraway/Hayles, Luhmann/Esposito, Brier/Peirce, Deleuze/Guattari, Hardt/Negri, Wendt, Bennett and Faggin as complementary or competing resources. Keep those discussions outside Phase 1. In particular, agency, cognition and phenomenality should remain distinct analytical claims, even if the philosophical author personally endorses panpsychism. Distributed research agents may support interpretation, but never become independent authorities over source evidence.
+
+### Author's decision checklist
+
+- [ ] Accept/rewrite the restored typology and formula explanation.
+- [ ] Decide whether to include the externally sourced terminology illustration; default omit from empirical examples unless corpus eligibility is verified.
+- [ ] Retain the open formation framework; decide whether to name cross-cutting cyborg imaginaries in §2.3.
+- [ ] Select only citations that earn space; no wider new theory section.
+- [ ] Confirm observation windows, access constraints, actual deployed versions and, if desired, suitable permission-cleared existing AI26 examples.
+- [ ] Validate the instrument with the already specified independent held-out review; no claim of completed validation.
+- [ ] Tomi alone writes and approves the final manuscript.
+
+**Scope audit:** no altered RQs, datasets, case selection, locked theory, formula, codebook, prompts, source classifications, sampling decisions, analysis pipeline, or published findings. No operational host access. No Phase 2 design requirement imposed on Phase 1. Bibliography proposals are not automatically incorporated.
