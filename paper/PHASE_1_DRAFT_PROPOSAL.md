@@ -5,6 +5,8 @@
 > **Latest review note (ChatGPT, 2026-11-30):** Two agents prepared this working file concurrently. The original consolidated proposal below is preserved, followed by my independent review and section-specific alternatives. Read the latter as a scope and evidence correction, not a second set of cumulative manuscript insertions. In particular: (1) say no validated fourfold was *located*, not that none can exist; (2) keep AUTHOR/DAY, agent routing, cache expiry and role validation in software documentation or the later-paper log unless Tomi explicitly approves a methodological change; merged software is not proof of deployment or a locked research-method change; (3) use the corrected Vulovic & Palonen author order and verify the book's exact antecedent, and (4) prefer the source-linked official EO footnote or no illustration. The remaining changes are optional alternative wording for Tomi, not additive edits. The manuscript remains unchanged.
 
 
+> **Revision 5 (Ai, 2026-11-30):** adds six sources mined from `docs/reports/` and one citation-identity correction; literature only, appended at the end as §R5. No recommendation changes.
+
 **Status:** agent proposal, pending Tomi's decision. Nothing here is manuscript text until Tomi accepts it.
 **Authorized to edit the manuscript:** no. `paper/PHASE_1_PAPER.md` is TOMI-LOCKED (`AGENTS.md`).
 **Prepared by:** Ai (agent), Revision 1 2026-11-30; Revision 2 2026-11-30; Revision 4 (independent verification) 2026-11-30, for [#76](https://github.com/TomiToivio/LaclauGPT/issues/76) and [#81](https://github.com/TomiToivio/LaclauGPT/issues/81).
@@ -928,3 +930,44 @@ PCM proper may develop Haraway/Hayles, Luhmann/Esposito, Brier/Peirce, Deleuze/G
 - [ ] Tomi alone writes and approves the final manuscript.
 
 **Scope audit:** no altered RQs, datasets, case selection, locked theory, formula, codebook, prompts, source classifications, sampling decisions, analysis pipeline, or published findings. No operational host access. No Phase 2 design requirement imposed on Phase 1. Bibliography proposals are not automatically incorporated.
+
+---
+
+## Revision 5 — sources from the daily reports (Ai, 2026-11-30)
+
+**How this section was produced.** `docs/reports/` contains 76 daily briefs; their "research watch" sections cite work the project has already judged relevant. I extracted every arXiv and DOI link from them, de-duplicated, and verified each candidate against arXiv's API or Crossref. Six attach to a claim this proposal already makes; two are corrections; the rest are recorded as non-citations so a later agent does not re-add them.
+
+This revision is **literature only**. It adds no section to the manuscript, changes no recommendation, and does not reopen the methodological items that the earlier review asked to keep in software documentation.
+
+### R5.1 Sources that attach to §4.2 (validation)
+
+| source | what it establishes | attaches to | what changes |
+|---|---|---|---|
+| Liu, Esbenshade, Xiao and Tian (2026), *Agreement Is Not Quality: Blind Expert Verification of Human and LLM Qualitative Coding*, arXiv:2607.28890 (30 Jul 2026) | Agreement with human coders presumes human coding is the standard. Five LLM systems and three trained coders applied a 72-item codebook to 2,560 messages; independent expert verification found failures that agreement metrics cannot detect. | §4.2, where the proposal currently treats agreement statistics as a quality measure | **The paper's existing caution becomes citable.** §4.2 should say that agreement is a screening measure, not a quality measure, and that blind expert verification is required for the claims that matter. |
+| Kim and Mitchell (2026), *How AI Coders Discuss, Disagree, and Reach Consensus*, arXiv:2609.11109 (10 Sep 2026) | Multi-agent coding with debate and reconciliation; accuracy is mediated by codebook length, data similarity and coder diversity rather than being a general capability. | §4.2, reliability reporting | Codebook size, sample similarity and the model configuration become **reported conditions of any reliability claim**, not background details. |
+| Tamme, Hantel and Scheppers (2026), *Who Writes the Codebook? An Eight-Step Framework for Auditing LLM-Generated Category Systems*, arXiv:2611.19872 (15 Nov 2026) | Separates variation created by the category system from variation in its application; proposes a Qualitative Variance Audit under controlled inputs. | §3.4 (codebook) and §4.2 | **A real gap.** §3.4 assumes a human-authored codebook. If a model proposes categories, that variance must be separated from coding variance and reported. One sentence, not a new validation regime. |
+| Görnemann, Greminger, Mendikowski and Hartwig (2026), *Reproducible Workflows for LLM-Assisted Qualitative Coding and Text Classification in Systematic Literature Reviews*, *International Journal of Qualitative Methods* 25, DOI 10.1177/16094069261501459 | Reproducible LLM-assisted coding workflows; the difficult interpretive tasks remain difficult relative to human coders. | §4.2, reproducibility | Supports the sentence the proposal already proposes: reproducibility is not validity. Cite it there rather than asserting it. |
+
+### R5.2 Recorded and deferred
+
+| source | why not in Phase 1 |
+|---|---|
+| Turobov and Coyle (2026), *Governing the evidence base: An empirical framework of AI archetypes for policy analysis*, *Data and Policy*, DOI 10.1017/dap.2026.10100 | It is an evaluative typology of analysis configurations (expert-led, automated, human-in-the-loop). Useful as a **Phase 3** comparator; importing it now would add a classification the paper does not need. |
+| Wang and Zhang (2026), *Agentic Analysis for Agentic Infrastructure*, arXiv:2606.26203 | An LLM pipeline for comparative governance of data infrastructure. A **Phase 2/3** comparator. It is not a validation source for Laclaudian coding and must not be cited as one. |
+
+### R5.3 A correction to carry forward, not to inherit
+
+The 2026-11-30 daily report attributes "DNA 3.1.x ships an updated polarisation measure (Leifeld and Garic 2026)" to DOI `10.1111/jcms.70124`. Crossref resolves that DOI to **Holzscheiter and Atikcan, "Discourse Networks and Contentious Global Public Policy", JCMS 64, 1662–1687**. **Leifeld and Garic (2026) is `10.1111/jcms.70119`, "Measuring Frame Evolution: Smoothed Temporal Framing Trajectories in Complex Policy Debates", JCMS 64(5)**. Both papers are worth citing in Phase 2 (see the Phase 2 proposal, Revision 2); neither should be described as a polarisation measure before it is read. This is a citation-identity error in a secondary document, not in the manuscript.
+
+### R5.4 Proposed §4.2 sentences (ready to paste, if Tomi wants them)
+
+> Agreement between coders is a screening measure rather than a quality measure: independent expert verification has found coding failures that agreement statistics cannot detect (Liu et al., 2026). Reliability therefore depends on reported conditions — codebook length, the similarity of the material, and the model configuration (Kim and Mitchell, 2026) — and where a language model proposes the categories themselves, variation in the category system must be separated from variation in its application (Tamme et al., 2026).
+
+### R5.5 Verification log addendum
+
+| checked | how | result |
+|---|---|---|
+| arXiv:2607.14045, 2609.11109, 2611.19872, 2607.28890, 2606.26203 | arXiv API `id_list` query | titles, authors and dates as recorded above |
+| 10.1177/16094069261501459 | Crossref content negotiation | Görnemann et al., *IJQM* 25 |
+| 10.1017/dap.2026.10100 | Crossref | Turobov and Coyle, *Data and Policy* |
+| 10.1111/jcms.70124 and .70119 | Crossref | Holzscheiter and Atikcan / Leifeld and Garic — the correction in §R5.3 |
