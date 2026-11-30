@@ -172,7 +172,7 @@ These three works are **reading candidates** identified via bibliographic/publis
 - **Publisher:** Policy Press. ISBN 9781861344397. [Publisher record](https://www.degruyterbrill.com/document/doi/10.56687/9781447342205/html).
 - **Why read:** Distinct analytical strategies for discourse and systems observation; a methodological model for triangulation without declaring ontological identity.
 
-**Phase boundary:** These are Phase 2 exploratory literature candidates. They do not amend the locked Phase 1 paper or its method.
+**Phase boundary:** These are Phase 2 exploratory literature candidates. They do not amend the paper draft or its method.
 
 ## Phase 1 editorial proposal: issues #76 and #81 (30 November 2026)
 

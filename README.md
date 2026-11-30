@@ -10,7 +10,7 @@
 **LaclauGPT** is an open social-science research framework for **LLM-assisted computational discourse analysis** of large textual and multimodal corpora. It combines computational methods with interpretive political research while keeping model outputs traceable to source evidence, uncertainty, provenance and human review.
 
 > [!NOTE]
-> **Draft.** [`PAPER_DRAFT.md`](PAPER_DRAFT.md) is Tomi Toivio's working draft. It has not been published or peer reviewed, it is being rewritten, and its arguments, methods, scope and wording may change. Agents do not edit it.
+> **The paper.** [`PAPER_DRAFT.md`](PAPER_DRAFT.md) is Tomi Toivio's **latest draft and the only current version of the paper** — read-only for agents. It has not been published or peer reviewed, it is being rewritten, and its arguments, methods, scope and wording may change.
 
 
 <!-- project-background:start -->

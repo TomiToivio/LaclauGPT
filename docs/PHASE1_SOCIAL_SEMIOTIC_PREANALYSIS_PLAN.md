@@ -9,7 +9,7 @@
 **Branch boundary:** Phase 1 development now lands directly on `main`; the historical `phase-1` branch is kept synchronized with `main`.  
 **Method contract:** `social-semiotic-preanalysis.v1`; canonical multimodal prompt resources use v2 provenance.
 
-This document records the design rationale for the implemented descriptive, evidence-preserving stage for text, images, video and audio before relational representation and Laclaudian interpretation. It does not revise the Phase 1 paper's discourse-theoretical framework. “Pre-analysis” here means the social-semiotic first pass; the paper also uses that word more broadly for provisional LLM-assisted discourse analysis.
+This document records the design rationale for the implemented descriptive, evidence-preserving stage for text, images, video and audio before relational representation and Laclaudian interpretation. It does not revise the paper draft's discourse-theoretical framework. “Pre-analysis” here means the social-semiotic first pass; the paper also uses that word more broadly for provisional LLM-assisted discourse analysis.
 
 ## 1. Decisions and current implementation gaps
 
@@ -330,6 +330,6 @@ Proposed pilot promotion gates: all structural tests pass; no unflagged fabricat
 ## 11. References and source of truth
 
 - [Issue #61](https://github.com/TomiToivio/LaclauGPT/issues/61): scope and required separation.
-- [Phase 1 paper](../PAPER_DRAFT.md), [AI26 reference](AI26_REFERENCE_CASE.md), [canonical data contract](CANONICAL_DATA_CONTRACT.md), [runtime data](RUNTIME_DATA.md), [phase branching](PHASE_BRANCHING.md).
+- [The paper draft](../PAPER_DRAFT.md), [AI26 reference](AI26_REFERENCE_CASE.md), [canonical data contract](CANONICAL_DATA_CONTRACT.md), [runtime data](RUNTIME_DATA.md), [phase branching](PHASE_BRANCHING.md).
 - Analysis [plugin contract](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/blob/phase-1/docs/PLUGIN_PIPELINE.md) and [runtime](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/blob/phase-1/docs/ANALYSIS_RUNTIME.md).
 - Wanselin, H., Danielsson, K., & Wikman, S. (2022). Analysing Multimodal Texts in Science—a Social Semiotic Perspective. *Research in Science Education*, 52, 891–907. https://doi.org/10.1007/s11165-021-10027-5. Online publication: 2021. The technical contract above is our proposed adaptation, not a schema supplied by this paper.
