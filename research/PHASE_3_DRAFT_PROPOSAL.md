@@ -15,6 +15,8 @@ If the next manuscript reports preliminary AI26 results, these are the parts tha
 5. **Some patterns are descriptive only, and usefully so.** Parliamentary material carries a recorded abstention in **96.4 %** of objects; `them` is produced **0** times because the opposed pole lives in `antagonisms.target_ref`; `anti_ai` is frequent in grassroots (325) and marginal in parliamentary (26) — confounded by genre and platform until composition is held constant.
 6. **The skeleton map (§4) and the prohibitions (§5)** tell Tomi which of his 17 planned sections the store can fill now, which are blocked on review, and what the paper must not claim (no "442 populist documents", no "grassroots is more populist", no stability or validity claim).
 
+> **Rate reconciliation.** R3 reports three different source-level summaries: latest result per source **202/4,085 = 4.9 %** (the primary one), any-true **251/4,087 = 6.1 %**, and all-true **161/4,087 = 3.9 %**. The 6.1 % and 3.9 % figures are sensitivity checks, not replacements for the 4.9 % headline. Name the summary in any sentence that quotes one.
+
 
 **Status:** agent proposal, pending Tomi's decision. **Not manuscript text.**
 **Authorized to edit the manuscript:** no. `PHASE_3_PAPER_DRAFT.md` is TOMI-LOCKED (`AGENTS.md`); it is
@@ -87,7 +89,7 @@ Issue #53's own first requirement is a versioned run manifest. What the store ca
 
 ## 2. Preliminary results, measured 2026-11-30 (candidate material, not findings)
 
-> **Read R2 and R3 before quoting any rate below.** The counts here are the 5,844-result snapshot; R2 re-measures at 5,846 and shows that the platform and language columns mix two bases (use the result side for analysed items). The counts are per **result object** (5,846 at the R3 cutoff), and R3.1 shows those objects are only **4,087 distinct sources**: 1,759 are repeat analyses of a source already counted, and 885 sources carry more than one result. At source level the formula rate is **6.1 % any-true / 3.9 % all-true**, not the object-level 7.6 %, and **92 sources (2.3 %) disagree across their own results** — the clearest instability finding in the file. Use R3.2's selection rule (latest by `created_at`, with the sensitivity counts shown) whenever the paper reports a rate per document.
+> **Read R2 and R3 before quoting any rate below.** The counts here are the 5,844-result snapshot; R2 re-measures at 5,846 and shows that the platform and language columns mix two bases (use the result side for analysed items). The counts are per **result object** (5,846 at the R3 cutoff), and R3.1 shows those objects are only **4,087 distinct sources**: 1,759 are repeat analyses of a source already counted, and 885 sources carry more than one result. At source level the primary rate is **202/4,085 = 4.9 %** using the latest result per source; the any-true and all-true sensitivity checks are **6.1 %** and **3.9 %**, not the object-level 7.6 %, and **92 sources (2.3 %) disagree across their own results** — the clearest instability finding in the file. Use R3.2's selection rule (latest by `created_at`, with the sensitivity counts shown) whenever the paper reports a rate per document.
 
 All tables below are reported by Ai as computed from the live store on Laskin, joined to `ai26__records` for arena, language
 and platform. Every one of them describes **LLM proposals**, none of which has been reviewed (§1).
@@ -246,7 +248,7 @@ report validity yet.**
 a competing outline; it should tell you which of the measurements below belongs in which of your sections,
 and which sections cannot be filled yet. That mapping is the most useful artefact this agent can produce.
 
-> The mapping below keeps the §2 snapshot numbers so the original cross-check remains visible. R2.1 and R3 supersede the counts where they differ; use the current measurement box at the top for any number that leaves this proposal.
+> The mapping below keeps the §2 snapshot numbers so the original cross-check remains visible. R2.1 and R3 supersede the counts where they differ; use the “What the mixed paper can take” list at the top and R2–R3 for any number that leaves this proposal.
 
 | your section | what this store can supply now | status |
 |---|---|---|
