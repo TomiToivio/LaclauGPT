@@ -615,3 +615,63 @@ network that gained a broker.
 | elite language distribution | `arena=elites`, `handoff.published_at >= 2026-09-01`, grouped by `source.language`, 8,377 records | 2026-11-30 |
 | theory references | Crossref `works/<doi>` for the four DOI-bearing entries; bibliographic search confirming no book DOI exists for the other six | 2026-11-30 |
 | archived media | `ai26_attachment_archive` entries: 9 `state=archived`, one verified by S3 `head_object` (58,743 bytes, `image/png`) | 2026-11-30 |
+
+---
+
+# Appendix B — Coverage-conditioned network inference and pilot decisions (ChatGPT, 30 November 2026)
+
+**Status:** pending Tomi's decision; extension of A.4–A.5 and roadmap items 4/7–9, not replacement manuscript text. Prepared with independent methodological and pipeline audit agents. Target: [Phase 2 draft](PHASE_2_PAPER_DRAFT.md), blob 00d55e31be0701546143fe3d82832020e64ed8be, §§2–5 and validation. No change to Tomi's text. Earlier agent contributions remain intact.
+
+## B.1. Current text and proposed refinement
+
+Current text (central purpose): “The layers should be **interoperable but not theoretically collapsed into one another**.”
+
+Suggested extension for Tomi to consider:
+
+> Interoperability must include the conditions under which each relation is observable. A network constructed from collected messages describes a bounded, unevenly observed field of communication, not the total network of society. We compare semantic interpretations, coded positions and observed interactions through source-linked records, keeping missing and unresolved observations distinct from negative observations. The methods are assessed on both a retrospective multimodal corpus (EP24) and a prospective text-first corpus (AI26), using separate study boundaries and paired validation designs.
+
+This narrows the empirical claim without diminishing the theoretical ambition: society-as-communication is the research orientation, while the network is a selective empirical representation. Lindgren's interpretive methodology and Luhmannian second-order observation motivate attending to how the research apparatus itself selects visible communication. Castells' inclusion/exclusion is a question about power and infrastructure, not a synonym for absent database rows.
+
+## B.2. Evidence update: AI26 observed coverage
+
+Verified by reading [daily report 2026-11-30](../docs/reports/2026-11-30.md), blob 02b221468023d4d3ef5a8de6dc676f7419e46f6e. Figures below are the report's own corpus-audit and ledger snapshots, not a new live database query. The later measurements in §14–18 remain intact and take precedence for live-store counts; attachment-only archiving is now reported in §16, distinct from media processing. They do not supersede the separately timed counts in §2. Compare only snapshots with matching study, collection, scope, timestamp and unit.
+
+| Reported observation | Proposed consequence for Phase 2 |
+|---|---|
+| 22,790 records; X 15,937 (69.9%); top three source groups 40.5% | Keep platform-specific networks and a matched-window sensitivity analysis. A pooled graph is exploratory and sample-dependent. |
+| Elites 14,510; grassroots 3,101; parliamentary 2,218; unassigned 2,961 | Do not classify the unassigned by guess, or infer arena size from collection counts. |
+| Finnish elite cell 42 records, 41 ETLA; grassroots RSS 549 of 1,020 from news-search feeds | Institutional source dominance and reporting about participants are different from observed grassroots speech. Mark mediated/reported attribution and run leave-source-group-out checks. |
+| 24 collection cycles, 902 sync events: 51 new and 851 updates; one partial cycle | Count stable utterances and revision IDs, never sync events as new communication. Record time of publication separately from capture and revision. |
+| 13 analysis cycles, 12 clean and one transient failed cycle; 283 distinct terminal failures in queue | Technical status and eligible/attempted/substantive/reviewed denominators must be shown separately. Failure is not no stance. |
+| X stale then recovered; 127 of 127 sources configured/deployed but four inaccessible in the report | Configuration success is not capture success; log observable windows, source failures, capture route and coverage. |
+| Media processing disabled during this report | Attachment archiving is not multimodal evidence extraction. Keep AI26 text-first unless a separate validation and activation decision is made. |
+
+For each approved graph snapshot, attach a machine-readable coverage manifest: study/run/cohort ID; observation window and cutoff; source/platform/arena/language; eligible collected source IDs; deduplicated/revised/failed/abstained/reviewed counts; relation observability; actor resolution state; projection and codebook versions; excluded observations and reasons. Unit of aggregation is explicitly record, post, author-day, statement, actor or typed edge. Never silently pool EP24 with AI26. No live service or private records accessed.
+
+### EP24 roster guard
+
+The [10 November audit #379](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis/issues/379#issuecomment-6800404927) reported 4,866 records in the pilot namespace, including 3,366 extra full-corpus records beyond the original 1,500-video roster (FI 2,125, PL 1,781, PT 960). This is historical evidence, not a claim that contamination persists. Before the B2 pilot, join to the immutable original IDs or declare a separate full-corpus cohort; assert unique source identities and count out-of-roster records. Report schema-valid, substantive statement-bearing, explicitly no-evidence, error and unattempted outcomes independently, following the [15 November audit #405](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis/issues/405#issuecomment-6919918302). A statement inventory cannot establish pilot membership or completion.
+
+## B.3. Extend the existing pilot, not the software architecture
+
+| Pilot addition | Evidence and decision rule |
+|---|---|
+| **B1: Network missingness stress test** | Freeze one reviewed graph and repeat with source-group holdouts, simulated random loss and observed coverage gaps as distinct scenarios. Compare rank stability, components, projection weights and qualitative interpretation; report what changes. Missing tie evidence is unknown, not absence. Kossinets (2006) distinguishes sources of network missingness; do not use a single correction for all. |
+| **B2: EP24 multimodal incremental validity** | Select a fixed authorized FI/PL/PT subset with original audio/video and transcript anchors; randomly assign independent human coders to text-only vs full evidence, counterbalance assignment without showing both versions to the same coder before adjudication. Use paired LLM conditions on the same source IDs and independent full-evidence adjudication. Report time per item and valid judgment, valid-response yield, agreement and held-out predictive validity where appropriate (Chen et al., 2026). Also classify complementary, conflicting and redundant modality evidence and compare stance, attribution and span errors. An image or sound is not automatically evidence of the speaker's position. No assumption of national representativeness or complete steps 7–9. |
+| **B3: Category system vs assignment audit** | Maintain the Phase 1 conceptual ontology; test only authorized candidate DNA concept dictionaries and actor aliases. Hold coding fixed while independently comparing alternative candidate vocabularies, then hold vocabulary fixed while changing coders/models. Compare marginalized/rare claims, code coverage, ambiguity and network consequences. Inspired by the 2026 *Who Writes the Codebook?* preprint; not a validated new LaclauGPT codebook. |
+| **B4: Independent judgment before deliberation** | Record separate initial Hermes/human proposals, evidence, disagreements, subsequent discussion and final human adjudication as distinct events. Model agreement is not human intercoder reliability, and shared context or prompts can induce correlation. Compare first-pass vs deliberated outcomes on held-out human-reviewed cases (Kim & Mitchell, 2026). Preserve unresolved disagreement; do not let a synthesis agent silently remove dissent. |
+| **B5: Qualitative tie audit** | Use an ordinary SNA graph to select anomalous or structurally interesting cases for close reading, not to infer motives from topology alone. Revisit the original source, context, interaction type and alternative accounts; document interpretation revisions. Boudourides (2026) motivates mixed-method SNA as a reading candidate, with Lindgren remaining the central methodological anchor. |
+
+**Acceptance:** report each test's preregistered population, exclusions, version manifest, independent coding, error distributions and human decision. If missingness sensitivity reverses a finding, downgrade it to an exploratory pattern, not a robust power claim. If full media does not improve validity sufficiently given effort, keep AI26 attachment processing off. If native DNA/rDNA proof is absent, describe interoperability as implemented against the schema but not independently verified; preserve §9 deliverable 1. EP24 statements in §2 are evidence of available material, not proof of entire cohort completion. Separate quantitative stability from theoretical plausibility.
+
+## B.4. References and reading decisions
+
+- Chen, H., Bisbee, J., Tucker, J. A., & Nagler, J. (2026). Labeling social media posts: does showing coders multimodal content produce better human annotation, and a better machine classifier? *Political Science Research and Methods*, 14(3), 1019–1031. https://doi.org/10.1017/psrm.2025.10010. Publisher record confirms the five cost/benefit measures; adapt, do not import its substantive results.
+- Kossinets, G. (2006). Effects of missing data in social networks. *Social Networks*, 28(3), 247–268. https://doi.org/10.1016/j.socnet.2005.07.002. Peer-reviewed source for missingness sensitivity.
+- Boudourides, M. (2026). *LLMs for Qualitative and Mixed-Methods Social Network Analysis*. Preprint, https://arxiv.org/abs/2607.14045.
+- Tamme, T., Hantel, A., & Scheppers, J. (2026). *Who Writes the Codebook? An Eight-Step Framework for Auditing LLM-Generated Category Systems*. Preprint, https://arxiv.org/abs/2611.19872.
+- Kim, J., & Mitchell, J. (2026). *How AI Coders Discuss, Disagree, and Reach Consensus: Challenges and Opportunities for LLM-Based Qualitative Coding*. Preprint, https://arxiv.org/abs/2609.11109.
+
+The last three are candidates from the daily report, corroborated by indexed arXiv abstracts; direct full-text retrieval failed in this session. Do not treat preprint claims as peer-reviewed findings or as evidence of LaclauGPT validity. Full-text reading and bibliographic confirmation remain pending. No new theoretical commitments for Phase 1.
+
+**Open decisions for Tomi:** approve bounded pilot windows and coder resources, decide whether B2 warrants later media analysis, choose whether a separate methodological paper on the Cyborg Research Collective is needed, and retain the Phase 1-only pathway if Phase 2 does not add demonstrable value.
