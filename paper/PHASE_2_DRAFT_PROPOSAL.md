@@ -738,45 +738,26 @@ The last three are candidates from the daily report, corroborated by indexed arX
 
 ---
 
-## Revision 2 — sources from the daily reports (Ai, 2026-11-30)
+## Revision 2 — sources from the daily reports (Ai, 2026-11-30; de-duplicated)
 
-**Provenance.** Mined the 76 files in `docs/reports/` for "research watch" items, verified every candidate against arXiv or Crossref, and attached only those that answer a question this proposal already poses. This is additive: no section above is rewritten, and the duplication guard in the header still applies.
+**Provenance and collaboration note.** The daily briefs in `docs/reports/` cite more work than the proposal uses. I extracted every arXiv and DOI link from the 76 files and verified each candidate. Three of them — Boudourides, Tamme et al., and Kim and Mitchell — are **already integrated elsewhere in this file**: Boudourides in the reference table and in B.5 (qualitative tie audit), Tamme and Kim in B.3–B.4. They are therefore not repeated here. What follows is only what no other section carries: two DNA-adjacent papers, one graph-building comparator, and a citation-identity correction.
 
-### R2.1 Sources that attach to §4–§5
+### R2.1 Three sources no other section carries
 
 | source | what it establishes | attaches to | what changes |
 |---|---|---|---|
-| Leifeld and Garic (2026), *Measuring Frame Evolution: Smoothed Temporal Framing Trajectories in Complex Policy Debates*, *JCMS* 64(5), DOI 10.1111/jcms.70119 | A published method for smoothed temporal framing trajectories across contested policy domains. | §5 temporal layer; §9 deliverable 4 | Gives the temporal baseline a citation instead of an invention. Phase 2 can say its temporal layer extends an existing approach rather than proposing one from scratch. |
+| Leifeld and Garic (2026), *Measuring Frame Evolution: Smoothed Temporal Framing Trajectories in Complex Policy Debates*, *JCMS* 64(5), DOI 10.1111/jcms.70119 | A published method for smoothed temporal framing trajectories across contested policy domains. | §5 temporal layer; §9 deliverable 4 | The temporal layer can cite an existing approach instead of proposing one from scratch, and it gives B1's "freeze one reviewed graph and repeat" design a sibling method for time. |
 | Holzscheiter and Atikcan (2026), *Discourse Networks and Contentious Global Public Policy*, *JCMS* 64, 1662–1687, DOI 10.1111/jcms.70124 | Discourse-network analysis carried into contested global public policy, with frames treated as relational and contingent. | §4, scope of the DNA bridge | Supports the claim that DNA is not confined to domestic policy subsystems — relevant because AI26 includes EU and transnational sources. |
-| Boudourides (2026), *LLMs for Qualitative and Mixed-Methods Social Network Analysis*, arXiv:2607.14045 (15 Jul 2026) | Argues the point of LLMs in SNA is to deepen qualitative and mixed-methods network analysis, not to replace researchers; the meaning of a tie, its narrative and its significance are the analytical object. | §5.2 and §8.2 | **Direct support for the rule that a tie's meaning is not given by its presence.** Cite it where the proposal says automated extraction must be interpreted qualitatively, and add one acceptance condition: every extracted tie needs a stated meaning and an evidence span. |
+| Fadda, Motta, Osborne and Reforgiato Recupero (2026), *Integrating Large Language Models and knowledge graphs to capture political viewpoints in news media*, *EPJ Data Science* 15:68, DOI 10.1140/epjds/s13688-026-00678-7 | A hybrid human–machine pipeline that identifies viewpoints and classifies claims against them, with an explicit knowledge-graph representation. | §7 provenance; §8 validation | A close comparator for evidence-linked graph construction. It supports the proposal's hybrid posture — human viewpoint identification, machine classification — rather than end-to-end automation. |
 
-### R2.2 Sources that attach to §7–§8 (graph and validation)
+### R2.2 A correction no other section carries
 
-| source | what it establishes | attaches to | what changes |
-|---|---|---|---|
-| Fadda, Motta, Osborne and Reforgiato Recupero (2026), *Integrating Large Language Models and knowledge graphs to capture political viewpoints in news media*, *EPJ Data Science* 15:68, DOI 10.1140/epjds/s13688-026-00678-7 | A hybrid human–machine pipeline that identifies viewpoints and classifies claims against them, with an explicit knowledge-graph representation. | §7 provenance; §8 validation | A close comparator for evidence-linked graph construction. It supports the proposal's **hybrid** posture (human identification of viewpoints, machine classification) rather than end-to-end automation. |
+The 2026-11-30 daily report attributes a "DNA 3.1.x polarisation measure (Leifeld and Garic 2026)" to DOI `10.1111/jcms.70124`. Crossref resolves that DOI to **Holzscheiter and Atikcan**; Leifeld and Garic is **`10.1111/jcms.70119`**, on temporal framing trajectories. Both are cited above under their correct identities. No claim about a polarisation measure should be repeated until that paper has been read — this is a citation-identity error in a secondary document, not in the manuscript.
 
-### R2.3 Corroboration from the September reports
-
-The 2026-09-18 report recommended: *"The next concrete step remains the minimal communication-event/DNA schema plus a human-coded benchmark before new graph machinery."* That is the same ordering as §9's deliverables 1–3. Recorded here so the roadmap is understood as a project decision with a history, not a new proposal — and so an agent adding "new graph machinery" first can see it was already argued against.
-
-### R2.4 Recorded and not used
-
-| source | why not here |
-|---|---|
-| Turobov and Coyle (2026), *Data and Policy*, DOI 10.1017/dap.2026.10100 | An evaluative typology of analysis configurations. **Phase 3** comparator for validation design, not a Phase 2 method. |
-| Wang and Zhang (2026), arXiv:2606.26203 | Agentic governance pipeline; a comparator for infrastructure analysis, not for DNA or for Laclaudian coding. |
-| Roth and Cointet (socio-semantic networks) | Worth reading before Phase 3's cross-layer work; not needed for the DNA bridge, and adding it now would duplicate the layered ontology the draft already has. |
-
-### R2.5 A correction inherited from the same report
-
-The 2026-11-30 report attributes a "DNA 3.1.x polarisation measure (Leifeld and Garic 2026)" to DOI `10.1111/jcms.70124`. That DOI resolves to **Holzscheiter and Atikcan**; Leifeld and Garic is **`10.1111/jcms.70119`**, on temporal framing trajectories. Both are cited above under their correct identities. No claim about a polarisation measure should be repeated until the paper itself has been read.
-
-### R2.6 Verification log addendum
+### R2.3 Verification log
 
 | checked | how | result |
 |---|---|---|
 | 10.1111/jcms.70119 | Crossref | Leifeld and Garic, *Measuring Frame Evolution*, JCMS 64(5) |
 | 10.1111/jcms.70124 | Crossref | Holzscheiter and Atikcan, *Discourse Networks and Contentious Global Public Policy*, JCMS 64, 1662–1687 |
 | 10.1140/epjds/s13688-026-00678-7 | Crossref + OpenAlex abstract | Fadda et al., *EPJ Data Science* 15:68 |
-| arXiv:2607.14045 | arXiv API | Boudourides, 15 Jul 2026 |
