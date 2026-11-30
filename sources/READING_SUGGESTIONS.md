@@ -207,3 +207,33 @@ These are reading candidates with publisher/author records, for the separate Pha
 - Shaviro, S. (2014). *The Universe of Things: On Speculative Realism*. University of Minnesota Press. [Panpsychism chapter](https://doi.org/10.5749/minnesota/9780816689248.003.0006).
 - Brier, S. (2008). *Cybersemiotics: Why Information Is Not Enough!* University of Toronto Press. [Record](https://www.jstor.org/stable/10.3138/9781442687813).
 - Hardt, M., & Negri, A. (2004). *Multitude: War and Democracy in the Age of Empire*. [Publisher paperback record](https://www.penguinrandomhouse.com/books/292993/multitude-by-michael-hardt-and-antonio-negri/9780143035596/). Productive tension with Laclau rather than a forced synthesis.
+
+
+## Phase 2 pilot reading candidates (30 November 2026)
+
+Publisher metadata checked for the journal articles; preprints identified through indexed abstract metadata and the daily report, with full-text review pending.
+
+### Chen, Bisbee, Tucker & Nagler — *Labeling social media posts: does showing coders multimodal content produce better human annotation, and a better machine classifier?* (2026)
+
+- **Source:** Political Science Research and Methods 14(3), 1019–1031; https://doi.org/10.1017/psrm.2025.10010
+- **Why read for LaclauGPT:** EP24 paired text-only/multimodal human annotation cost and validity.
+
+### Gueorgi Kossinets — *Effects of missing data in social networks* (2006)
+
+- **Source:** Social Networks 28(3), 247–268; https://doi.org/10.1016/j.socnet.2005.07.002
+- **Why read for LaclauGPT:** AI26 source outages and uneven actor/tie observation; sensitivity and missingness.
+
+### Moses Boudourides — *LLMs for Qualitative and Mixed-Methods Social Network Analysis* (2026)
+
+- **Source:** Preprint, https://arxiv.org/abs/2607.14045
+- **Why read for LaclauGPT:** Qualitative tie interpretation and mixed-method SNA; no inference of motives from topology.
+
+### Thilo Tamme, Anton Hantel & Jakob Scheppers — *Who Writes the Codebook? An Eight-Step Framework for Auditing LLM-Generated Category Systems* (2026)
+
+- **Source:** Preprint, https://arxiv.org/abs/2611.19872
+- **Why read for LaclauGPT:** Separate candidate category construction from code assignment variance; not a change to locked Phase 1.
+
+### Jeongyeon Kim & John Mitchell — *How AI Coders Discuss, Disagree, and Reach Consensus: Challenges and Opportunities for LLM-Based Qualitative Coding* (2026)
+
+- **Source:** Preprint, https://arxiv.org/abs/2609.11109
+- **Why read for LaclauGPT:** Preserve first-pass proposals, disagreement and human adjudication in Hermes workflows.
