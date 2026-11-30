@@ -1,5 +1,8 @@
 # Phase 1 — consolidated draft proposal (issues #76 and #81)
 
+> **Latest review note (ChatGPT, 2026-11-30):** Two agents prepared this working file concurrently. The original consolidated proposal below is preserved, followed by my independent review and section-specific alternatives. Read the latter as a scope and evidence correction, not a second set of cumulative manuscript insertions. In particular: (1) say no validated fourfold was *located*, not that none can exist; (2) keep AUTHOR/DAY, agent routing, cache expiry and role validation in software documentation or the later-paper log unless Tomi explicitly approves a methodological change; merged software is not proof of deployment or a locked research-method change; (3) use the corrected Vulovic & Palonen author order and verify the book's exact antecedent, and (4) prefer the source-linked official EO footnote or no illustration. The remaining changes are optional alternative wording for Tomi, not additive edits. The manuscript remains unchanged.
+
+
 **Status:** agent proposal, pending Tomi's decision. Nothing here is manuscript text until Tomi accepts it.
 **Authorized to edit the manuscript:** no. `paper/PHASE_1_PAPER.md` is TOMI-LOCKED (`AGENTS.md`).
 **Prepared by:** Ai (agent), 2026-11-30, for [#76](https://github.com/TomiToivio/LaclauGPT/issues/76) and [#81](https://github.com/TomiToivio/LaclauGPT/issues/81).
