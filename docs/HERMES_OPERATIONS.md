@@ -106,6 +106,17 @@ A scheduled task has narrow authority. For example:
 
 ## AI26 Laskin end-to-end health check
 
+**Dashboard migration (issue #97):** use the current
+[service-port inventory](../schemas/laskin-service-ports.json) before each
+maintenance run. The single canonical Laskin visualization is
+`ai26-dashboard.service` on port 8504. Probe its configured private bind.
+The former dashboards on ports 8501–8503 must remain stopped and disabled.
+Do not start or restart a retired service even if an outdated private
+cron prompt or installation manifest requires it. Report and correct the
+stale instruction under authorized maintenance, then verify the live unit.
+Keep historical reports intact; the port guard distinguishes pre-retirement
+measurements from new claims.
+
 Use `skills/hermes-ai26-operations/SKILL.md` for the complete live verification contract.
 
 A valid health check must inspect current repository/runtime state and answer whether the real AI26 pipeline is moving fresh data through:
