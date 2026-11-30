@@ -53,8 +53,8 @@ This proposal takes the opposite route: it presents the current AI26 analysis re
 material with a measured coverage and a measured validation state**, and it states plainly that **the observed persisted review-state count is zero**.
 
 That is not a rhetorical hedge. Phase 3's own readiness criteria (issue #53) require that "validation samples
-have been reviewed" before findings can be described as scientific. On the store today, **0 of 5,844 analysis
-results carry a review status in the queried field** (offline review is not ruled out). Everything in §2 is therefore a *candidate pattern*, and the paper's first
+have been reviewed" before findings can be described as scientific. On the store today, **0 of 5,846 analysis
+results carry a review status in the queried field** (the earlier §2 snapshot saw 0 of 5,844); offline review is not ruled out. Everything in §2 is therefore a *candidate pattern*, and the paper's first
 empirical contribution is the honest report of that state.
 
 ---
@@ -71,13 +71,13 @@ Issue #53's own first requirement is a versioned run manifest. What the store ca
 | codebook hash | `7a40f3aa…` (distinct values: 1) |
 | config hash | `a7c547d5…` (distinct values: 1) |
 | result schema | `1.2.0` |
-| **code revision** | **`public_git_sha` takes at least five distinct values** (`81d5c154`, `3c646347`, `6ee5bf76`, …) |
+| **code revision** | **64 distinct `public_git_sha` values** at the R2.1 re-measurement; the earlier §2 sample saw at least five (`81d5c154`, `3c646347`, `6ee5bf76`, …) |
 | review records | **none** |
 
 **The two gaps that block a Phase 3 baseline:**
 
 1. **The analysed corpus was produced across several code revisions.** One codebook and one config is good
-   news; five `public_git_sha` values is not a run. A Phase 3 baseline must either re-analyse a defined
+   news; 64 `public_git_sha` values is not a run. A Phase 3 baseline must either re-analyse a defined
    slice on one revision, or report the revision mix as part of the method.
 2. **No review status.** The validation results cannot be claimed until a sample is independently reviewed, and
    the review has to happen in the Phase 1 sense (a human accepts, rejects or abstains per coded object),
@@ -233,7 +233,7 @@ work that has not started, and four cannot be answered in Phase 3 at all.
 | false positive/negative rates | **no** | requires a labelled sample |
 | sensitivity to missing data | **partly** | 336 analysed records have no language; 317 no arena |
 | multimodal failure modes | **no** | media archived only (#383); nothing transcribed |
-| reproducibility of the pipeline | **partly** | one codebook/config hash, but five code revisions (§1) |
+| reproducibility of the pipeline | **partly** | one codebook/config hash, but 64 code revisions at R2.1 |
 
 The honest summary for the paper: **Phase 3 can report coverage, abstention and provenance now; it cannot
 report validity yet.**
@@ -246,12 +246,14 @@ report validity yet.**
 a competing outline; it should tell you which of the measurements below belongs in which of your sections,
 and which sections cannot be filled yet. That mapping is the most useful artefact this agent can produce.
 
+> The mapping below keeps the §2 snapshot numbers so the original cross-check remains visible. R2.1 and R3 supersede the counts where they differ; use the current measurement box at the top for any number that leaves this proposal.
+
 | your section | what this store can supply now | status |
 |---|---|---|
 | **2. Datasets** | arenas 3,090 / 1,572 / 865 / 317; platforms rss 3,060, bluesky 1,684, web 434, arxiv 317, mastodon 209, **x 139**, podcast 1; languages en 4,883, fi 541, blank 336 | **fillable** |
-| **3. Methods actually used** | model `gemma4:12b` for all; one codebook hash, one config hash, schema `1.2.0`; **five `public_git_sha` values** to declare | **fillable, with the revision mix stated** |
+| **3. Methods actually used** | model `gemma4:12b` for all; one codebook hash, one config hash, schema `1.2.0`; **64 `public_git_sha` values at R2.1** to declare | **fillable, with the revision mix stated** |
 | **4. Provenance** | `evidence[]` per result with evidence ids and source urls; `kg_nodes`/`kg_edges` 27,139 / 33,429; `handoff.status=ready` for 5,839 of 5,844 | **fillable** |
-| **5. Validation results** | **nothing** — 0 of 5,844 results carry a recorded review status | **blocked on review** |
+| **5. Validation results** | **nothing** — 0 of 5,846 results carry a recorded review status (0 of 5,844 at the §2 snapshot) | **blocked on review** |
 | **5.1 LLM extraction performance** | 2 `no_evidence`; abstention rates by arena (parliamentary 96.4 %); uncertainty on 100 % of results | **partial** |
 | **5.2 Human/LLM agreement** | nothing — no reviews, no second coder | **blocked** |
 | **6.1 Signifiers and nodal points** | signifiers present 4,285 (73.3 %), nodal points 5,423 (92.8 %) | **descriptive only** |
@@ -338,10 +340,10 @@ Laclau & Mouffe (1985/2001) *Hegemony and Socialist Strategy* (Verso); Castells 
 
 | what | how | when |
 |---|---|---|
-| analysed corpus | `ai26__analysis_results.count_documents({})` → 5,844; `status=analyzed` 5,842, `no_evidence` 2 | 2026-11-30 |
+| analysed corpus | `ai26__analysis_results.count_documents({})` → 5,846 at R3 (5,844 at §2; `status=analyzed` 5,844, `no_evidence` 2 at R3) | 2026-11-30 18:02:16 UTC |
 | model / codebook / config / schema | distinct `provenance.model`, `codebook_sha256`, `config_sha256`, `schema_version` over all results | 2026-11-30 |
-| code revision mix | distinct `provenance.public_git_sha` → at least five values | 2026-11-30 |
-| review state | `result.review.status` for all 5,844 → none recorded | 2026-11-30 |
+| code revision mix | distinct `provenance.public_git_sha` → 64 values at R2.1; §2's earlier sample saw at least five | 2026-11-30 |
+| review state | `result.review.status` for all 5,846 → none recorded (0 of 5,844 at §2) | 2026-11-30 18:02:16 UTC |
 | analysis reach (§2.1b) | join of 5,844 analysis objects to `ai26__records` by `source_url`; stored vs `handoff.status=ready` vs analysed, per platform | 2026-11-30 |
 | arena / language / platform | join on `source_url` to `ai26__records`; arena elites 3,090 / grassroots 1,572 / parliamentary 865 / unassigned 317; language en 4,883 / fi 541; platform rss 3,060 / bluesky 1,684 / web 434 / arxiv 317 / mastodon 209 / x 139 / podcast 1 | 2026-11-30 |
 | populist formula | `formula_of_populism.populist` counts, total and per arena | 2026-11-30 |
