@@ -29,7 +29,7 @@ Agent contributions from PRs [#106](https://github.com/TomiToivio/LaclauGPT/pull
 |---|---|
 | Theory | Restore Palonen's dynamics and explain the expanded form without changing the locked formula; cite Palonen's book p. 49 for notation and Vulović & Palonen (2023) for the article. The publisher confirms the byline and DOI [10.1111/nana.12920](https://onlinelibrary.wiley.com/doi/abs/10.1111/nana.12920). |
 | Formations | Open, overlapping evidence-linked formations, not an exhaustive empirical fourfold; PCM is contextual rather than a prerequisite. |
-| Reference defects | Kozlowski (2026), *Theory and Society*, 55, article 35, [publisher record](https://link.springer.com/article/10.1007/s11186-026-09685-z), confirms publication 9 April and DOI 10.1007/s11186-026-09685-z. R4's Jasanoff chapter-versus-book correction remains a recommendation, pending author approval. |
+| Reference defects | Kozlowski (2026), *Theory and Society*, 55, article 35, [publisher record](https://link.springer.com/article/10.1007/s11186-026-09685-z), confirms publication 9 April and DOI 10.1007/s11186-026-09685-z. R4's Jasanoff chapter-versus-book correction is independently confirmed by the [publisher contents](https://doi.org/10.7208/chicago/9780226276663.003.0001): Jasanoff, S. (2015). Future Imperfect: Science, Technology, and the Imaginations of Modernity. In S. Jasanoff & S.-H. Kim (Eds.), *Dreamscapes of Modernity* (pp. 1–33). University of Chicago Press. Chapter DOI 10.7208/chicago/9780226276663.003.0001. Manuscript correction requires Tomi's approval. |
 | Validation and cutoff | Keep the existing independent human review. The [Senger et al. proceedings](https://aclanthology.org/2026.findings-emnlp.88/) show October 2026 but not the exact publication day needed for the 10 October cutoff; defer pending evidence. Görnemann et al. (2026) was published [4 November](https://journals.sagepub.com/doi/10.1177/16094069261501459), and the complete byline includes Johanna Barop. R5's November sources and proposed composite passage are later-paper candidates. Preprints are provisional, even when eligible by date. |
 | Evidence and implementation | Report dated eligibility and coverage, not live counts or representativeness; keep software changes and optional Phase 2/3 extensions separate. Use the official EO or omit the illustration; no unverified quotation. |
 
@@ -51,7 +51,7 @@ later measurements supersede earlier measurements only when their scope matches;
 | **Independent editorial proposal** (unnumbered) | after A.7 | a third agent, 2026-11-30 | retained verbatim |
 | **Revision 5** (R5.1–R5.5) | end | Ai, 2026-11-30 (#113) | sources from the daily reports; adds three references and one correction |
 
-**Numbering.** `§` refers to a section of the **manuscript** unless it is written `§A.x` (appendix) or `R4.x` /
+**Numbering.** In candidate manuscript edits, `§` refers to the **manuscript**; in the proposal's document map, numbered proposal headings refer to this file. Explicit `§A.x` identifies the appendix and `R4.x` /
 `R5.x` (revision blocks). The appendix previously restarted at `§1`, which collided with this document's own
 numbering; it is now `§A.1–A.7` so a reader can tell the manuscript from the proposal.
 
@@ -101,7 +101,7 @@ This clarifies existing §4.1–4.3, does not introduce any source, case, catego
 
 - **De, Ankolika, Gabriel Lima & Yixin Zou (2026).** *What is Safety? Corporate Discourse, Power, and the Politics of Generative AI Safety.* CHI ’26, Barcelona, 13–17 April, 18 pp., [DOI](https://doi.org/10.1145/3772318.3791632), [author's proceedings PDF](https://yixinzou.github.io/publications/pdf/chi2026-de.pdf). Surfaced in the [10 Nov daily report](../docs/reports/2026-11-10.md). Now verified as a published conference contribution (not merely a preprint), before the 10 October citation cutoff. Their CDA examines how corporate documents frame safety, responsibility, authority and legitimacy. One **optional** supporting sentence in §2.3, replacing rather than enlarging redundant literature: “Recent work shows how corporate safety discourse can establish authority and distribute responsibility over AI governance (De et al., 2026), reinforcing the need to investigate safety as a contested articulation.” Do not infer speaker insincerity, import CDA as a new method, or make corporate safety a fixed formation.
 - **Batzdorfer, Veronika & Carlo Romano Marcello Alessandro Santagiustina (2026).** *Reproducibility is not construct validity: LLM measurement of institutionally situated communication.* [arXiv:2609.19866](https://arxiv.org/abs/2609.19866), 17 September, preprint, abstract verified; [18 Sep report](../docs/reports/2026-09-18.md). In the AI Act consultation, highly reproducible LLM text annotations (>0.99 ICC) converged only weakly with linked survey measures, with group-dependent differences. This is unusually close to AI26's material. It supports §4.2's existing distinction between consistent document coding and valid political interpretation; public statements are situated communicative acts, not measurements of private attitudes. Cite cautiously as **preprint**, not validated Phase 1 results. Eligible under the citation cutoff.
-- **No broad fourfold claim:** retain the existing sensible sensitising concepts, but the earlier heading “No scholarly fourfold exists” means only that the searches documented below did not identify a validated four-way scheme. Do not claim exhaustive nonexistence.
+- **No broad fourfold claim:** retain the existing sensible sensitising concepts, but the earlier wording, now corrected in §2.1, means only that the searches documented below did not identify a validated four-way scheme. Do not claim exhaustive nonexistence.
 
 The [13 Nov European Council results](https://www.consilium.europa.eu/en/meetings/european-council/2026/11/13/) and [16 Nov Commission scientific advisers' recommendations](https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/ai-requires-rigorous-safeguards-and-rules-keep-pace-technological-advances-experts-tell-european-2026-11-16_en) combine competitiveness/innovation with safeguards and independent evaluation. They are **watch/context artifacts**, not approved corpus results; distinguish recommendations from enacted law. The [26 Nov report](../docs/reports/2026-11-26.md) identifies AI common ownership, labour and governance as potentially cross-cutting articulations. These are candidates for close reading only if within the already approved frame. Do not add empirical cases or conclude coalition, frontier, hegemony or uptake from one occurrence. The corpus, not the report's political commentary, is the evidentiary source.
 
@@ -133,7 +133,7 @@ Priority order: (1) finish existing Palonen restoration and corrected reference 
 | 5 | §3.1 | "Super Intelligence" EO 14434 as an illustration — **footnote at most** | 1 footnote | optional |
 | 6 | §2.2 | Papyshev & Oldenburg (2026), *Policy Umwelt* | 3 sentences | citation |
 | 7 | §2.3 | Okolo (2025); Taillandier et al. (2025); Cugurullo (2026, optional) | 3–4 sentences | citation |
-| 8 | §2.3 | State that **no scholarly fourfold** exists — additive, since the manuscript already avoids the list (§0.2a) | 1 sentence | accuracy |
+| 8 | §2.3 | State that **no validated scholarly fourfold was located in the documented search** — additive, since the manuscript already avoids the list (§0.2a) | 1 sentence | accuracy |
 | 9 | §2.3 | EA / doom-rhetoric **analytical puzzle** (say / do / audience / date) | 1 paragraph | clarification |
 | 10 | §2.3 | Left techno-optimism: reframe as contextual, do not delete — the text already frames it as a complication (§0.2a) | 1 sentence | wording |
 | 11 | §3.4 | **AUTHOR/DAY** as an aggregate unit with post-level evidence spans | 1 paragraph | method |
@@ -329,7 +329,7 @@ A Laclaudian reading the documents support: an attempt to re-fix a nodal signifi
 | Chalkidis, Brandl & Aslanidis (2026) | **use** | §4.2, not §3.1 — it is a validation study (fine-grained populism identification, LLM validity, generalisation) |
 | Wang, Yu & Wang (2026) | **do not cite** | only relevant if a typology of variants stays; §1.1 removes the reason |
 | Marciel (2025) | **do not cite** | imports a normative programme the paper deliberately avoids; recorded here so the omission is a decision |
-| Palonen & Vulović (2023) | **bibliography entry needed** | p. 49 attributes the expanded formula to it; details must come from Tomi or a verified record |
+| Vulović & Palonen (2023) | **bibliographic metadata resolved in R4.1** | p. 49 of Palonen's book uses the reversed in-text order; use the verified article byline for the reference |
 
 ---
 
@@ -613,7 +613,7 @@ and consistent curly quotation marks — those checks are clean, and I am not pa
 
 ## 8. Open questions for Tomi
 
-1. **Palonen & Vulović (2023)** — full bibliographic details for the expanded-formula attribution on p. 49. I did not verify them.
+1. **Resolved in R4.1:** Vulović & Palonen (2023) — full bibliographic details for the expanded-formula attribution on p. 49. The original reference lookup was pending; the later audit resolved it.
 2. **"mainstream" or "mainstreaming"** populist dynamic — the book uses both; which term should the manuscript fix?
 3. **Author-day** — is a new analytical unit acceptable in Phase 1, or does it belong to Phase 2 as a methods paper? It is implemented, but that is not the same as belonging here.
 4. **Super Intelligence** — footnote, or nothing? My reading is that it is a good illustration of re-fixation and a poor one of competing populism.
