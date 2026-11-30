@@ -21,6 +21,77 @@ retained; the two places where Revision 1 stated something the record does not s
 
 ---
 
+## Shared measurement baseline — identical in all three proposals
+
+These three proposals describe one project and Tomi may combine them into a single paper. Where they quote
+project numbers they must agree, so this block is identical in `PHASE_1_`, `PHASE_2_` and
+`PHASE_3_DRAFT_PROPOSAL.md`. Any other figure in any of the three is a **dated snapshot** and is labelled as
+one at the point it is used.
+
+| object | value | scope and time |
+|---|---|---|
+| AI26 records | **22,852** | whole store, live query 2026-11-30 18:20 EET |
+| analysis results | **5,848 objects → 4,087 distinct sources** | same query; 5,846 `analyzed`, 2 `no_evidence`; 1,759 objects are repeat analyses of a source already represented (Phase 3 §R3.1) |
+| author-day documents | 195 | schema 1.2.0 |
+| research graph | 27,139 nodes / 33,429 edges | shared inventory |
+| EP24 DNA statements | **5,226** | 12 collections; the only real DNA corpus in the project |
+| elite records, declared window | 8,377 | 2026-09-01 → 2026-12-31 |
+| Finnish elite cell | 59 records, ETLA 41 (69.5 %) | after #527's three added sources |
+| codebook / config / model | `7a40f3aa…` / `a7c547d5…` / `gemma4:12b` | all analysed results |
+| code revisions behind those results | ≥5 distinct `public_git_sha` | reproducibility caveat, not a run id |
+
+**The numbers move while the proposals are being written.** Between two measurements today the store grew
+from 22,849 to 22,852 records and from 5,844 to 5,848 analysis results. That is not noise to be averaged
+away: it means any figure quoted in the eventual paper needs a timestamp and a reproducible query beside it,
+and no figure should be described as a stable property of the project.
+
+**See also:** `research/PHASE_1_DRAFT_PROPOSAL.md` (method contract) · `research/PHASE_2_DRAFT_PROPOSAL.md`
+(extended model) · `research/PHASE_3_DRAFT_PROPOSAL.md` (results and their limits). The shared block above is
+identical in all three; if you change a number there, change it in all three in the same edit.
+
+---
+
+## How these three proposals combine into one paper
+
+Tomi has said the next manuscript may merge what the earlier plan split into Phases 1–3. If it does, the
+three files above are not three chapters to concatenate; they are three *kinds of claim*, and mixing them
+carelessly is how a design paper starts sounding like a results paper.
+
+| file | what it actually supplies | what it must not become |
+|---|---|---|
+| `PHASE_1_DRAFT_PROPOSAL.md` | the **method contract**: what the paper says it does, the theory it borrows, the editorial corrections owed to the existing text | a results section — it contains no findings and should not acquire any |
+| `PHASE_2_DRAFT_PROPOSAL.md` | the **extended model**: DNA/DATS interoperability, artificial communicators, network power, and the measured boundary of what the corpus can support | evidence that those layers are validated — most are designed, one is demonstrated on EP24 only |
+| `PHASE_3_DRAFT_PROPOSAL.md` | the **results and their limits**: coverage, analysis reach, candidate patterns, and the zero-review state | proof of the theory — every pattern in it is an unreviewed model output |
+
+**A workable merge order**, if the paper combines all three:
+
+1. **Method first** (from Phase 1): questions, arenas, codebook, operations, validation design.
+2. **Model second, marked as design** (from Phase 2): the network/DNA layers as *specified and partially
+   implemented*; the only demonstrated piece is the EP24 DNA bridge (5,226 statements), and it must be
+   labelled as such.
+3. **Results last, with their limits attached** (from Phase 3): the coverage table, the analysis-reach
+   asymmetry (X 1.8 % analysed against RSS 91.1 %), the candidate patterns, and the explicit statement that
+   no human review exists yet.
+
+**Three conflations this pass removed from the three files**
+
+1. **Result objects vs distinct sources.** 5,848 analysis objects are 4,087 distinct sources; 1,759 are repeat
+   analyses, and 92 sources carry conflicting `populist` values across their repeats. A rate computed on
+   objects and a reach computed on sources are different measurements and must not be divided.
+2. **A DNA sample import vs an AI26 DNA export.** Phase 2 §R3.1 demonstrates the upstream `leifeld-lab/dna`
+   round-trip on a 40-statement sample (writer 3.0.7). That is an interoperability test. No AI26 corpus-level
+   DNA export exists, and the 5,226 EP24 statements are the only real DNA corpus in the project.
+3. **A dated snapshot vs the current count.** The store grew from 22,849 to 22,852 records and from 5,844 to
+   5,848 analysis results during this session. Every figure in the three files other than the shared baseline
+   is a snapshot with its own timestamp, and none of them is superseded by a newer one unless the scope,
+   unit and frame match.
+
+**The one sentence the merged paper must contain**, in whatever wording Tomi chooses: the results reported are
+model proposals over an unevenly analysed corpus, not validated findings, and the paper's contribution is the
+instrument and its measured behaviour rather than a settled map of AI ideology.
+
+---
+
 ## Consolidation and citation reconciliation (30 November 2026)
 
 Agent contributions from PRs [#106](https://github.com/TomiToivio/LaclauGPT/pull/106), [#107](https://github.com/TomiToivio/LaclauGPT/pull/107), [#113](https://github.com/TomiToivio/LaclauGPT/pull/113) and [#114](https://github.com/TomiToivio/LaclauGPT/pull/114) remain visible below. Read R4 for reference corrections, D1–D4 for the bounded editorial decision and R5 for later literature; earlier candidate passages are alternatives, not instructions to paste cumulatively. No manuscript edit or new empirical claim is authorized.
@@ -43,6 +114,7 @@ This file is a **working document with several authors**, extended across sessio
 later measurements supersede earlier measurements only when their scope matches; interpretations remain alternatives for Tomi, and each block keeps its author's voice.
 
 | block | lines | author, date | status |
+| **Shared measurement baseline** and merge-order guide | near top | Ai, 2026-11-30 | identical in Phases 1–3: the agreed numbers, and how a combined paper should order the three kinds of claim |
 |---|---|---|---|
 | **Consolidation and citation reconciliation** | near top | ChatGPT, 2026-11-30 (#114, #119) | citation cutoff and evidence qualifications; the D1–D4 decision sheet is the separate row below |
 | **Main proposal** (§0–§8, incl. §0.1 reference audit, §0.2–0.3 reconciliation, §2.6 empirical checks, §7.1 proofreading) | top | Ai, 2026-11-30 (Rev. 2–3) | **working document**; the sections to act on |
