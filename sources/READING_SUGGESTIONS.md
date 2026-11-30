@@ -103,7 +103,7 @@ Agents should append newly discovered LaclauGPT-related books and papers here wh
 
 ## Structuralism, embeddings and LLM theory
 
-### Adam C. Kozlowski — *Computational structuralism: Toward a formal theory of meaning in the age of digital intelligence* (2026)
+### Austin C. Kozlowski — *Computational structuralism: Toward a formal theory of meaning in the age of digital intelligence* (2026)
 
 - **Venue:** Theory and Society 55, article 35
 - **DOI:** https://doi.org/10.1007/s11186-026-09685-z
@@ -252,3 +252,12 @@ Selected from daily reports and checked against primary records where available.
 - Bogdan Mamaev, Qizhou Wang, Christopher Leckie & Matteo Vergani (2026). *Measuring Definition Sensitivity in LLM Annotation of Social Science Concepts.* Preprint. https://arxiv.org/abs/2611.13339 — Definition swaps vs paraphrase controls; later method validation, not codebook change.
 - Mandana Jafarian (2026). *Human-in-the-loop LLM-assisted thematic analysis: A validated, reproducible tutorial for large-scale qualitative research.* Behavior Research Methods, 19 October. https://doi.org/10.3758/s13428-026-03207-6 — Human-review workflow comparator, post-cutoff for Phase 1 #76.
 - Junjie Ma & Hongting Chen (2026). Corporate and regulatory AI safety discourse study, Frontiers in Communication 11:1998362, 4 November. https://doi.org/10.3389/fcomm.2026.1998362 — Post-cutoff contextual comparator; no cognitive-CDA import.
+
+
+## Recovered reading candidates from the merged proposal revisions (30 November 2026)
+
+- Holzscheiter, A., & Atikcan, E. Ö. (2026). *Discourse Networks and Contentious Global Public Policy*. JCMS 64(5), 1662–1687. https://doi.org/10.1111/jcms.70124 — Publisher-confirmed contextual taxonomy of framing trajectories, distinct from Leifeld & Garic's temporal method.
+- Görnemann, E., Greminger, L., Mendikowski, M., Hartwig, M., & Barop, J. (2026). *Reproducible Workflows for LLM-Assisted Qualitative Coding and Text Classification in Systematic Literature Reviews*. International Journal of Qualitative Methods 25, 1–18. https://doi.org/10.1177/16094069261501459 — Publisher-confirmed 4 November; later-paper comparator for task-specific reliability and evidence checking, excluded from Phase 1's current citation cutoff.
+- Liu et al. (2026). *Agreement Is Not Quality: Blind Expert Verification of Human and LLM Qualitative Coding When Human Consensus Is Not Ground Truth*. Preprint, https://arxiv.org/abs/2607.28890 — Candidate for independent quality checks; full byline and full text still need independent verification.
+- Turobov & Coyle (2026). *Governing the evidence base: An empirical framework of AI archetypes for policy analysis*. Data & Policy. https://doi.org/10.1017/dap.2026.10100 — Publisher-confirmed comparative analysis configurations, deferred Phase 3 reading rather than a Phase 1 validation source.
+- Fadda, Motta, Osborne & Reforgiato Recupero (2026). *Integrating Large Language Models and knowledge graphs to capture political viewpoints in news media*. EPJ Data Science 15:68. https://doi.org/10.1140/epjds/s13688-026-00678-7 — Prior agent's recorded metadata and abstract check; independent full-text confirmation pending. Hybrid graph construction comparator, not proof of DNA parity.

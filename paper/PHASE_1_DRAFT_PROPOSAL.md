@@ -21,13 +21,30 @@ retained; the two places where Revision 1 stated something the record does not s
 
 ---
 
+## Consolidation and citation reconciliation (30 November 2026)
+
+Agent contributions from PRs [#106](https://github.com/TomiToivio/LaclauGPT/pull/106), [#107](https://github.com/TomiToivio/LaclauGPT/pull/107), [#113](https://github.com/TomiToivio/LaclauGPT/pull/113) and [#114](https://github.com/TomiToivio/LaclauGPT/pull/114) remain visible below. Read R4 for reference corrections, D1–D4 for the bounded editorial decision and R5 for later literature; earlier candidate passages are alternatives, not instructions to paste cumulatively. No manuscript edit or new empirical claim is authorized.
+
+| Decision | Reconciled recommendation |
+|---|---|
+| Theory | Restore Palonen's dynamics and explain the expanded form without changing the locked formula; cite Palonen's book p. 49 for notation and Vulović & Palonen (2023) for the article. The publisher confirms the byline and DOI [10.1111/nana.12920](https://onlinelibrary.wiley.com/doi/abs/10.1111/nana.12920). |
+| Formations | Open, overlapping evidence-linked formations, not an exhaustive empirical fourfold; PCM is contextual rather than a prerequisite. |
+| Reference defects | Kozlowski (2026), *Theory and Society*, 55, article 35, [publisher record](https://link.springer.com/article/10.1007/s11186-026-09685-z), confirms publication 9 April and DOI 10.1007/s11186-026-09685-z. R4's Jasanoff chapter-versus-book correction remains a recommendation, pending author approval. |
+| Validation and cutoff | Keep the existing independent human review. The [Senger et al. proceedings](https://aclanthology.org/2026.findings-emnlp.88/) show October 2026 but not the exact publication day needed for the 10 October cutoff; defer pending evidence. Görnemann et al. (2026) was published [4 November](https://journals.sagepub.com/doi/10.1177/16094069261501459), and the complete byline includes Johanna Barop. R5's November sources and proposed composite passage are later-paper candidates. Preprints are provisional, even when eligible by date. |
+| Evidence and implementation | Report dated eligibility and coverage, not live counts or representativeness; keep software changes and optional Phase 2/3 extensions separate. Use the official EO or omit the illustration; no unverified quotation. |
+
+This pass checked selected primary publisher records, not every full text or live dataset. Earlier agents' verification logs retain their own provenance. See the [cumulative reading index](../sources/READING_SUGGESTIONS.md) for deferred items.
+
+---
+
 ## Document map — who wrote what, and what supersedes what
 
 This file is a **working document with several authors**, extended across sessions. Read it in this order;
-the later blocks supersede the earlier ones where they disagree, and each block keeps its author's voice.
+later measurements supersede earlier measurements only when their scope matches; interpretations remain alternatives for Tomi, and each block keeps its author's voice.
 
 | block | lines | author, date | status |
 |---|---|---|---|
+| **Consolidation and D1–D4** | near top | ChatGPT, 2026-11-30 (#114, #119) | reconciled author decision sheet; citation cutoff and evidence qualifications |
 | **Main proposal** (§0–§8, incl. §0.1 reference audit, §0.2–0.3 reconciliation, §2.6 empirical checks, §7.1 proofreading) | top | Ai, 2026-11-30 (Rev. 2–3) | **working document**; the sections to act on |
 | **Revision 4** (R4.1–R4.11) | after §8 | Ai, 2026-11-30 | correction pass: resolved the Vulović attribution, two reference defects, EO 14434 primary record, the "do not cite" decisions |
 | **Appendix A** (A.1–A.7) | middle | ChatGPT, 2026-11-30 (#107) | independent editorial proposal; retained verbatim, **alternatives not cumulative requirements** |
@@ -47,7 +64,7 @@ what it supersedes, and put any new measurement in a verification log with the c
 
 | check | result |
 |---|---|
-| DOIs cited in this file | 22 distinct |
+| DOIs cited in the audited pre-#119 snapshot | 22 distinct |
 | resolving through Crossref | **21** |
 | non-resolving | **1** — Kozlowski `10.1007/s11186-025-09585-z`; the correct record is `10.1007/s11186-026-09685-z` (§R4.2, line 229 of the manuscript) |
 | resolving but imprecise | Jasanoff chapter entry uses the book DOI `…001.0001`; the chapter is `…003.0001` (§R4.2) |
@@ -318,7 +335,7 @@ A Laclaudian reading the documents support: an attempt to re-fix a nodal signifi
 
 ## 2. Issue #81 — formations, literature and implementation
 
-### 2.1 No scholarly fourfold exists — say so
+### 2.1 No validated scholarly fourfold was located
 
 Searched for a peer-reviewed source proposing Accel / Doomer / Cyborgist / Critical. Found none. What exists:
 
@@ -929,7 +946,7 @@ Add only if useful:
 
 > The six conceptual operations describe the research method, not individual executable stage numbers. Versioned code, prompts, source coverage and run manifests document the implemented subset and its operating conditions.
 
-§4.1's source types are prospective, not proof that every collector is working. Earlier [source coverage comment](https://github.com/TomiToivio/LaclauGPT/issues/81#issuecomment-6918824148) reported gaps in the deployed manifest as of 16 November; do not reuse those counts as current or claim they remain unresolved. Before freeze, document existing observation period, inclusion criteria, access constraints and realised coverage in the study manifest. The already-present 30 November Finnish elite caveat (§4.2, 41/42 ETLA) is not independently remeasured here and should not be altered. **[Superseded by §0.3, measured: the cell is 59 records across four sources after #527, ETLA 41 — the caution against altering the manuscript stands, the 41/42 figure does not.]** Distinguish planned workflow, merged implementation, tested path, executed run, validated evidence. No new data collection or deployment is authorized by this proposal.
+§4.1's source types are prospective, not proof that every collector is working. Earlier [source coverage comment](https://github.com/TomiToivio/LaclauGPT/issues/81#issuecomment-6918824148) reported gaps in the deployed manifest as of 16 November; do not reuse those counts as current or claim they remain unresolved. Before freeze, document existing observation period, inclusion criteria, access constraints and realised coverage in the study manifest. The already-present 30 November Finnish elite caveat (§4.2, 41/42 ETLA) is not independently remeasured here and should not be altered. **[Superseded by §0.3, measured: the cell is 59 records across four sources after #527, ETLA 41 — the caution against altering the manuscript stands; 41/42 remains a historical snapshot, not a current denominator.]** Distinguish planned workflow, merged implementation, tested path, executed run, validated evidence. No new data collection or deployment is authorized by this proposal.
 
 ## A.6. Selective bibliography and evidence quality
 
@@ -1023,14 +1040,14 @@ PCM proper may develop Haraway/Hayles, Luhmann/Esposito, Brier/Peirce, Deleuze/G
 
 This revision is **literature only**. It adds no section to the manuscript, changes no recommendation, and does not reopen the methodological items that the earlier review asked to keep in software documentation.
 
-### R5.1 Sources that attach to §4.2 (validation)
+### R5.1 Candidate sources relevant to §4.2 (validation; cutoff applies)
 
 | source | what it establishes | attaches to | what changes |
 |---|---|---|---|
-| Liu, Esbenshade, Xiao and Tian (2026), *Agreement Is Not Quality: Blind Expert Verification of Human and LLM Qualitative Coding*, arXiv:2607.28890 (30 Jul 2026) | Agreement with human coders presumes human coding is the standard. Five LLM systems and three trained coders applied a 72-item codebook to 2,560 messages; independent expert verification found failures that agreement metrics cannot detect. | §4.2, where the proposal currently treats agreement statistics as a quality measure | **The paper's existing caution becomes citable.** §4.2 should say that agreement is a screening measure, not a quality measure, and that blind expert verification is required for the claims that matter. |
+| Liu et al. (2026), *Agreement Is Not Quality: Blind Expert Verification of Human and LLM Qualitative Coding When Human Consensus Is Not Ground Truth*, [arXiv:2607.28890](https://arxiv.org/abs/2607.28890) (30 Jul 2026; preprint, full byline/full text pending independent verification) | Agreement with human coders presumes human coding is the standard. Five LLM systems and three trained coders applied a 72-item codebook to 2,560 messages; independent expert verification found failures that agreement metrics cannot detect. | §4.2, where the proposal currently treats agreement statistics as a quality measure | **The paper's existing caution becomes citable.** §4.2 should say that agreement is a screening measure, not a quality measure, and that blind expert verification is required for the claims that matter. |
 | Kim and Mitchell (2026), *How AI Coders Discuss, Disagree, and Reach Consensus*, arXiv:2609.11109 (10 Sep 2026) | Multi-agent coding with debate and reconciliation; accuracy is mediated by codebook length, data similarity and coder diversity rather than being a general capability. | §4.2, reliability reporting | Codebook size, sample similarity and the model configuration become **reported conditions of any reliability claim**, not background details. |
-| Tamme, Hantel and Scheppers (2026), *Who Writes the Codebook? An Eight-Step Framework for Auditing LLM-Generated Category Systems*, arXiv:2611.19872 (15 Nov 2026) | Separates variation created by the category system from variation in its application; proposes a Qualitative Variance Audit under controlled inputs. | §3.4 (codebook) and §4.2 | **A real gap.** §3.4 assumes a human-authored codebook. If a model proposes categories, that variance must be separated from coding variance and reported. One sentence, not a new validation regime. |
-| Görnemann, Greminger, Mendikowski and Hartwig (2026), *Reproducible Workflows for LLM-Assisted Qualitative Coding and Text Classification in Systematic Literature Reviews*, *International Journal of Qualitative Methods* 25, DOI 10.1177/16094069261501459 | Reproducible LLM-assisted coding workflows; the difficult interpretive tasks remain difficult relative to human coders. | §4.2, reproducibility | Supports the sentence the proposal already proposes: reproducibility is not validity. Cite it there rather than asserting it. |
+| Tamme, Hantel and Scheppers (2026), *Who Writes the Codebook? An Eight-Step Framework for Auditing LLM-Generated Category Systems*, [arXiv:2611.19872](https://arxiv.org/abs/2611.19872) (15 Nov 2026; post-cutoff preprint) | Separates variation created by the category system from variation in its application; proposes a Qualitative Variance Audit under controlled inputs. | §3.4 (codebook) and §4.2 | **A real gap.** §3.4 assumes a human-authored codebook. If a model proposes categories, that variance must be separated from coding variance and reported. One sentence, not a new validation regime. |
+| Görnemann, Greminger, Mendikowski, Hartwig and Barop (2026; published 4 November, post-cutoff), *Reproducible Workflows for LLM-Assisted Qualitative Coding and Text Classification in Systematic Literature Reviews*, *International Journal of Qualitative Methods* 25, DOI 10.1177/16094069261501459 | Reproducible LLM-assisted coding workflows; the difficult interpretive tasks remain difficult relative to human coders. | §4.2, reproducibility | Supports the sentence the proposal already proposes: reproducibility is not validity. Cite it there rather than asserting it. |
 
 ### R5.2 Recorded and deferred
 
@@ -1043,9 +1060,11 @@ This revision is **literature only**. It adds no section to the manuscript, chan
 
 The 2026-11-30 daily report attributes "DNA 3.1.x ships an updated polarisation measure (Leifeld and Garic 2026)" to DOI `10.1111/jcms.70124`. Crossref resolves that DOI to **Holzscheiter and Atikcan, "Discourse Networks and Contentious Global Public Policy", JCMS 64, 1662–1687**. **Leifeld and Garic (2026) is `10.1111/jcms.70119`, "Measuring Frame Evolution: Smoothed Temporal Framing Trajectories in Complex Policy Debates", JCMS 64(5)**. Both papers are worth citing in Phase 2 (see the Phase 2 proposal, Revision 2); neither should be described as a polarisation measure before it is read. This is a citation-identity error in a secondary document, not in the manuscript.
 
-### R5.4 Proposed §4.2 sentences (ready to paste, if Tomi wants them)
+### R5.4 Candidate §4.2 sentences (historical proposal; not ready to paste under current cutoff)
 
 > Agreement between coders is a screening measure rather than a quality measure: independent expert verification has found coding failures that agreement statistics cannot detect (Liu et al., 2026). Reliability therefore depends on reported conditions — codebook length, the similarity of the material, and the model configuration (Kim and Mitchell, 2026) — and where a language model proposes the categories themselves, variation in the category system must be separated from variation in its application (Tamme et al., 2026).
+
+**Reconciliation:** the preceding composite wording is not eligible as a whole under #76: Tamme et al. and Görnemann et al. are post-cutoff, and Liu et al. and Kim & Mitchell are preprints, not established quality guarantees. Prefer D3's single optional clause; retain these sources as later-paper reading candidates. No requirement for a new validation regime or change to the human-authored codebook.
 
 ### R5.5 Verification log addendum
 

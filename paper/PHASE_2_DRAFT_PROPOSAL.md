@@ -15,6 +15,26 @@ DOIs and which are books without one, a construct-by-construct table of what the
 and a coverage rule for network metrics taken from the trend work. §2 is left as written and superseded by
 §14 rather than edited, per the rule above.
 
+**Revision 3 note (Ai, 2026-11-30, this edit).** Appends R3 at the end: the first genuine `leifeld-lab/dna` sample import on current `main` (40 statements, 5 tests), the writer-version correction (3.0.7, not 3.1), current module gates (Multimodal red), the pre-#454 label drift, and two validation comparators absent from Revision 2. It does not rewrite §§14–18 or Appendix B.
+
+---
+
+## Consolidation and citation reconciliation (30 November 2026)
+
+The independent proposals and daily-report revisions have been integrated (PRs [#113](https://github.com/TomiToivio/LaclauGPT/pull/113), [#114](https://github.com/TomiToivio/LaclauGPT/pull/114), and the content of [#115](https://github.com/TomiToivio/LaclauGPT/pull/115), closed without a separate merge). Appendix A, §§14–18, Appendix B and R2 are complementary evidence and alternatives, not cumulative manuscript requirements. Tomi decides adoption.
+
+| Priority | Reconciled gate |
+|---|---|
+| 1. Native DNA | R3 now reports a genuine upstream 3.0.7 sample import (40 statements, five tests), plus synthetic writer output at 3.0.7; desktop edit/round-trip and rDNA projection parity remain open. Leifeld's DNA statement semantics and native round-trip/projection parity precede extensions. Distinguish actor–concept stance from Laclaudian antagonism and observed communication ties. |
+| 2. Cohort and provenance | §§14–18 supersede earlier numerical snapshots only for the same scope; Appendix B requires original EP24 roster or separately declared full corpus. Historical audit evidence does not establish steps 1–9 completion. AI26 remains separate, text-first; attachment archiving does not mean media analysis. |
+| 3. Human interpretation | Lindgren's interpretive data theory connects DA, DNA and SNA; White anchors relational SNA, with Luhmann/Esposito and Castells supporting communication and power interpretation. Independently reviewed evidence spans and declared tie meanings precede network inference. Preserve dissent and adjudication. |
+| 4. Optional temporal and sensitivity tests | D1 and B1–B5 are extensions after native parity, not another software pipeline. Compare unsmoothed and temporally smoothed projections, mask coverage gaps, and distinguish retrospective smoothing from prospective as-of estimates. |
+| 5. Publication | No dependency on speculative PCM ontology or a Phase 2 result for Phase 1; no validated hegemony, consciousness, causal power or representativeness claim from graph topology alone. |
+
+**Reference check:** [Leifeld & Garic (2026)](https://onlinelibrary.wiley.com/doi/10.1111/jcms.70119), *JCMS* 64(5), 1688–1714, is the temporal framing method; [Holzscheiter & Atikcan (2026)](https://onlinelibrary.wiley.com/doi/10.1111/jcms.70124), 64(5), 1662–1687, is the contextual special-issue article. Both publisher records were independently checked. Neither citation by itself proves the installed DNA version exposes a particular polarisation metric. [Chen et al.](https://www.cambridge.org/core/journals/political-science-research-and-methods/article/labeling-social-media-posts-does-showing-coders-multimodal-content-produce-better-human-annotation-and-a-better-machine-classifier/EE16725608516A93A2376F035F965F75) is correctly cited using the 2026 issue, not the DOI's 2025 suffix. Preprints in B.4 and D2 remain provisional; metadata verification is not full-text review.
+
+**Restored context from #113:** the 18 September report already advocated a minimal event/DNA schema and human-coded benchmark before graph expansion; see [report](../docs/reports/2026-09-18.md). B5 retains that PR's evidence-span/tie-meaning acceptance rule. Turobov & Coyle and Wang & Zhang belong in the deferred comparative reading list; Roth and Cointet's socio-semantic network work remains a later-paper reading lead, not a new layer. See the [reading index](../sources/READING_SUGGESTIONS.md).
+
 ---
 
 ## Latest methodological decision sheet — daily-report synthesis (30 November 2026, ChatGPT + independent Phase 2 audit)
@@ -75,18 +95,21 @@ Additional Phase 3 validation details are not a new Phase 2 dependency. From the
 
 | block | author, date | status |
 |---|---|---|
+| **Consolidation and D1–D4** | ChatGPT, 2026-11-30 (#114, #119) | reconciled decision sheet |
 | **Main proposal** §0–§13 (four layers, DNA bridge, artificial communicators, network power, provenance, validation, roadmap) | Ai, 2026-11-30 | working document |
 | **Appendix A** (A.0–A.7) | ChatGPT, 2026-11-30 (#111) | independent proposal, retained verbatim |
 | **§14–18** (measured status, reference audit, construct boundary, coverage discipline) | Ai, 2026-11-30 (#112) | measurements; §14 supersedes §2's counts |
 | **Appendix B** (B.1–B.4) | a third agent, 2026-11-30 | daily-report evidence, retained verbatim |
 | **Revision 2** (R2.1–R2.3) | Ai, 2026-11-30 (#113, de-duplicated in #116) | daily-report sources; adds three references and one correction |
+| **Revision 3** | Ai, 2026-11-30 | genuine DNA sample import and writer-version distinction; remaining desktop/rDNA gates |
+| **§19** | Ai, 2026-11-30 (#120) | merge audit of pre-#119 snapshot |
 
 The blocks are ordered by arrival, not by argument: read §0–§13 for the proposal, §14–18 for what the corpus
 can support today, then the appendices for independent readings. Where a later block contradicts an earlier
-one, the later one wins **for measurements**, and neither wins **for interpretation** — that is Tomi's.
+one, the later one wins **for measurements with matching scope**, and neither wins **for interpretation** — that is Tomi's.
 
-**Reference status (audited 2026-11-30).** 19 distinct DOIs are cited; **all 19 resolve** through Crossref.
-Four theory sources are books without a DOI (Laclau & Mouffe, Castells, Luhmann, White, Deleuze & Guattari,
+**Reference status (audited 2026-11-30).** In the audited pre-#119 snapshot, 19 distinct DOIs were cited; **all 19 resolved** through Crossref.
+Several theory sources are books without a DOI (Laclau & Mouffe, Castells, Luhmann, White, Deleuze & Guattari,
 Faggin, Hoffman) and are cited by publisher and edition — never with a synthesised identifier. This file's
 own §15 explains which layer each source may license.
 
@@ -152,7 +175,7 @@ Phase-1 analytical objects now available for the Phase 2 layers: `collective_sub
 
 The **author-day** unit (#594) adds what Phase 2's network layer needs and Phase 1 does not describe: per-post spans inside a composed daily document, message-level reply/quote/repost/mention edges, content hashing and compare-and-set revisions.
 
-### 2.2 EP24 — completed, official, separate
+### 2.2 EP24 — retrospective official study, separate; completion is cohort-specific
 
 EP24 is a finished university project with its own runs, prompts and outputs. It must not be pooled with AI26, but it is the **only corpus in the project that already contains DNA statements**:
 
@@ -761,13 +784,13 @@ The last three are candidates from the daily report, corroborated by indexed arX
 
 ## Revision 2 — sources from the daily reports (Ai, 2026-11-30; de-duplicated)
 
-**Provenance and collaboration note.** The daily briefs in `docs/reports/` cite more work than the proposal uses. I extracted every arXiv and DOI link from the 76 files and verified each candidate. Three of them — Boudourides, Tamme et al., and Kim and Mitchell — are **already integrated elsewhere in this file**: Boudourides in the reference table and in B.5 (qualitative tie audit), Tamme and Kim in B.3–B.4. They are therefore not repeated here. What follows is only what no other section carries: two DNA-adjacent papers, one graph-building comparator, and a citation-identity correction.
+**Provenance and collaboration note.** The daily briefs in `docs/reports/` cite more work than the proposal uses. I extracted every arXiv and DOI link from the 76 files and verified each candidate. Three of them — Boudourides, Tamme et al., and Kim and Mitchell — are **already integrated elsewhere in this file**: Boudourides in the reference table and in §B.3, pilot B5 (qualitative tie audit), Tamme and Kim in B.3–B.4. They are therefore not repeated here. What follows is the attributed literature contribution: two DNA-adjacent papers (Leifeld & Garic also discussed in D1), one graph-building comparator, and a citation-identity correction.
 
-### R2.1 Three sources no other section carries
+### R2.1 Three complementary sources (Leifeld & Garic also in D1)
 
 | source | what it establishes | attaches to | what changes |
 |---|---|---|---|
-| Leifeld and Garic (2026), *Measuring Frame Evolution: Smoothed Temporal Framing Trajectories in Complex Policy Debates*, *JCMS* 64(5), DOI 10.1111/jcms.70119 | A published method for smoothed temporal framing trajectories across contested policy domains. | §5 temporal layer; §9 deliverable 4 | The temporal layer can cite an existing approach instead of proposing one from scratch, and it gives B1's "freeze one reviewed graph and repeat" design a sibling method for time. |
+| Leifeld and Garic (2026), *Measuring Frame Evolution: Smoothed Temporal Framing Trajectories in Complex Policy Debates*, *JCMS* 64(5), DOI 10.1111/jcms.70119 | A published method for smoothed temporal framing trajectories across contested policy domains. | §4 DNA bridge; D1; §9 deliverable 4 | The temporal layer can cite an existing approach instead of proposing one from scratch, and it gives B1's "freeze one reviewed graph and repeat" design a sibling method for time. |
 | Holzscheiter and Atikcan (2026), *Discourse Networks and Contentious Global Public Policy*, *JCMS* 64, 1662–1687, DOI 10.1111/jcms.70124 | Discourse-network analysis carried into contested global public policy, with frames treated as relational and contingent. | §4, scope of the DNA bridge | Supports the claim that DNA is not confined to domestic policy subsystems — relevant because AI26 includes EU and transnational sources. |
 | Fadda, Motta, Osborne and Reforgiato Recupero (2026), *Integrating Large Language Models and knowledge graphs to capture political viewpoints in news media*, *EPJ Data Science* 15:68, DOI 10.1140/epjds/s13688-026-00678-7 | A hybrid human–machine pipeline that identifies viewpoints and classifies claims against them, with an explicit knowledge-graph representation. | §7 provenance; §8 validation | A close comparator for evidence-linked graph construction. It supports the proposal's hybrid posture — human viewpoint identification, machine classification — rather than end-to-end automation. |
 
@@ -796,7 +819,73 @@ Ran because five agents have appended to this file in one day. Findings, and wha
 | §2's counts were stale within the day | 22,848 → 22,849 records, 5,842 → 5,844 analysis results | already superseded by §14; §2 is annotated rather than edited |
 | the appendix and §14 use different snapshot dates | A.4 and B.2 quote 15/26/30 November reports; §14 is a live query | §B.2 already states precedence correctly ("later measurements in §14–18 … take precedence for live-store counts"); left as written |
 | block order is by arrival, not argument | appendix A, then §14–18, then appendix B, then R2 | a document map is added at the top rather than moving another agent's text |
-| four theory sources have no DOI | §15 | cited by publisher and edition; the rule "a citation licenses a vocabulary, not a measurement" is already stated there |
+| several theory sources have no DOI | §15 | cited by publisher and edition; the rule "a citation licenses a vocabulary, not a measurement" is already stated there |
 
 **Not changed, deliberately:** the appendices' interpretative claims. This audit checks merges, numbering and
 references; it does not overrule another agent's reading of the theory.
+
+---
+
+## Revision 3 — DNA sample import, current gates and two comparators (Ai, 2026-11-30)
+
+**Status:** additive proposal, not manuscript text. This revision does not rewrite §§14–18 or Appendix B; it records one new verification result, two current facts those sections do not contain, and two sources not in Revision 2. `paper/PHASE_2_PAPER_DRAFT.md` remains untouched.
+
+### R3.1 The genuine DNA sample import — first leg of the missing proof
+
+§4.2 says the reader "imports a genuine DNA project when `LACLAUGPT_DNA_SAMPLE` points at `leifeld-lab/dna`'s `sample.dna`"; §4.3 says that test is skipped unless the sample is supplied. This pass supplied it and ran the test on the current Analysis `main` (`e6477a3e`).
+
+- **Fixture:** `sample/sample.dna` from `leifeld-lab/dna`, 352,256 bytes, SQLite. `SETTINGS version = 3.0.7` (2022-06-10); 7 documents; **41 `STATEMENTS`** (40 `DNA Statement` + 1 `Annotation`); 11 variables; 23 entities.
+- **Test:** `LACLAUGPT_DNA_SAMPLE=/tmp/lp_research/sample.dna PYTHONPATH=src python3 -m pytest tests/test_dna_native_compatibility.py -v` → **5 passed**.
+- **Import:** `import_dna_statements` returned **40 statements** — 29 support, 11 oppose — with actors and concepts preserved. The single annotation row was refused, not coerced into a statement.
+- **Writer:** `export_dna_project` on one synthetic statement wrote `SETTINGS version = 3.0.7`, 1 document, 1 statement and 6 entities, with the same core tables. `native.py:122` writes `"3.0.7"`; `SUPPORTED_SCHEMA_PREFIXES = ("3.0", "3.1")` is the **read-side** allow-list.
+
+**Correction to §3 and §4.2–4.3.** The module **reads** DNA 3.0/3.1 but currently **writes 3.0.7**, the same version as the upstream sample. The phrasing "writes/reads real DNA 3.0–3.1" is too broad: 3.1 writing is not demonstrated. The genuine-project test is normally skipped in CI, so a green CI run does not include it; this pass ran it explicitly.
+
+**What this proves.** The reader imports a genuine upstream DNA project, preserving actors, concepts, stance and Boolean agreement. The writer emits the same version and core table shape in the synthetic case, and the schema tests pass.
+
+**What it does not prove.** A produced `.dna` opens in the DNA 3.1.2 desktop application, or that its statements are editable/exportable there. Nor is it proven that rDNA can operate on the result: `Rscript` is absent and `rpy2` is not installed in this environment, and no R run is recorded. Projection parity with DNA's own actor-congruence and conflict matrices remains untested.
+
+**Recommended paper wording:** *"The native writer emits DNA 3.0.7 and the reader imports the upstream DNA 3.0.7 sample; application-level and rDNA parity remain to be demonstrated."* That is stronger than "pending verification", and it does not claim 3.1 writing. The acceptance test in §4.3 is unchanged, except step 4 should record the actual version (3.0.7) and the jar hash. If a 3.1 file is required, the writer must be changed or a 3.1 sample added — a code change, not a paper claim.
+
+### R3.2 Current module gates, and one historical label-drift fact
+
+The issue asks for the current pipeline status, and the paper's implementation account must not claim a passing gate that does not exist. Observed through the GitHub API on 2026-11-30:
+
+| repository | `main` SHA | latest gate | status |
+|---|---|---|---|
+| `LaclauGPT-Data-Collection` | `c1bf9d1e` | CI | **success** |
+| `LaclauGPT-Data-Analysis` | `e6477a3e` | tests; phase-branch drift guard | **success** |
+| `LaclauGPT-Data-Visualization` | `7ec56ad1` | tests | **success** |
+| `LaclauGPT-Multimodal-Analysis` | `d4642e0f` | `Tests`; `Python quality`; `CSV RDF projection` | **Tests failure, Python quality failure**, CSV RDF success |
+
+The multimodal failing logs were not retrievable in this session, so the cause is not asserted. The consequence is narrow: the EP24 steps 7–9 audit in Appendix A.4.1 is historical evidence, and no Phase 2 sentence may describe the multimodal pipeline as currently green or its reprocessing as uniformly complete.
+
+**Label drift (historical, pre-#454).** The 23 November evaluation frame found **1,259 distinct formation label strings**, with the five canonical labels carrying 2,390 of them (`critical_ai` 924, `accelerationist` 561, `ai_safety` 362, `anti_ai` 347, `existential_risk` 196). The analyses predate #454's vocabulary collapse. If a re-analysis pass has run since, this is a historical pre-fix snapshot rather than a current count; either way, stored labels should not be used as ground truth for Phase 2 edge types.
+
+### R3.3 Two validation comparators absent from Revision 2
+
+The current recommendation and Appendix B already attach Boudourides, Kim & Mitchell and Tamme et al.; the de-duplicated Revision 2 carries Leifeld & Garic, Holzscheiter & Atikcan and Fadda et al. Two further sources from the same daily-report scan answer a question Phase 2 already poses and are not in those lists:
+
+| source | verified metadata | attaches to | use and limit |
+|---|---|---|---|
+| Dutta, U., Hosseinmardi, H., Ghasemian, A., Clauset, A., & Watts, D. J. (2026). *Asymmetric rhetorical strategies drive partisanship in television news.* | arXiv:2611.25140; 2026-11-18 | §8 validation | A multi-dimensional LLM measure validated against human and external benchmarks (over 400,000 episodes; eight interpretable features explaining 73% of variance). A standard for Phase 2 validation, not a Laclaudian measure and not evidence that a single left–right score is adequate. |
+| Bafna, S., MacComas, M., Bader, M., & Gligorić, K. (2026). *Can LLM-simulated respondents pre-test survey questions? Evidence from preregistered prospective validation.* | arXiv:2611.31532; 2026-11-23 | §8; B.3 | A template for committing model predictions before the human-coded target exists. Recommend applying the same pre-registration discipline to the Phase 2 held-out evaluation; it does not validate simulated respondents for discourse analysis. |
+
+He et al. (2026) already appears in the current recommendation's reading list and is not duplicated here. The two above are abstract-level evidence only; full texts were not read.
+
+### R3.4 Verification log addendum
+
+| what | how | when |
+|---|---|---|
+| genuine DNA fixture | `curl https://raw.githubusercontent.com/leifeld-lab/dna/HEAD/sample/sample.dna`; SQLite `SETTINGS version = 3.0.7`; 7 documents, 41 statements (40 DNA + 1 annotation), 11 variables, 23 entities | 2026-11-30 |
+| genuine DNA import | `LACLAUGPT_DNA_SAMPLE=/tmp/lp_research/sample.dna PYTHONPATH=src python3 -m pytest tests/test_dna_native_compatibility.py -v` → **5 passed**; `import_dna_statements` → 40 statements (29 support / 11 oppose) | 2026-11-30 |
+| writer version | `interoperability/dna/native.py:122` writes `3.0.7`; one-statement export → 1 document / 1 statement / 6 entities; read-side prefixes `(3.0, 3.1)` | 2026-11-30 |
+| rDNA availability | `Rscript --version` → not found; `import rpy2` → ImportError; no R run recorded | 2026-11-30 |
+| current module gates | `gh api repos/…/commits/main` and `gh run list --branch main`: Collection `c1bf9d1e` success, Analysis `e6477a3e` success, Visualization `7ec56ad1` success, Multimodal `d4642e0f` Tests/Python quality failure | 2026-11-30 |
+| label drift | `docs/reports/2026-11-23.md`, evaluation frame: 1,259 distinct formation labels; five canonical labels 2,390 | 2026-11-23 |
+| Dutta et al. / Bafna et al. metadata | arXiv API, `2611.25140` and `2611.31532`; abstracts read | 2026-11-30 |
+| source-library additions | eight files copied to Tomi's `Sources` library; index `_LaclauGPT_Phase2_Sources_Added_2026-11-30.md` | 2026-11-30 |
+
+### R3.5 What this revision does not change
+
+No manuscript edit, no code, prompt, schema or configuration change. No new research question, dataset, theory or method. No claim that the DNA 3.1 application or rDNA has been tested, that the multimodal pipeline is green, or that the Phase 2 proposal is accepted. The earlier sections remain authoritative; this revision adds the sample result, two current facts and two comparators.
