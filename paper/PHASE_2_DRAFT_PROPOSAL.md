@@ -203,7 +203,7 @@ That changes the validation plan: the DNA layer does not need a synthetic first 
 | draft layer | what exists | status | what the draft should say |
 |---|---|---|---|
 | **A. Articulation / semantic graph** | Laclau stage → `collective_subjects`, `signifiers`, `equivalences`, `differences`, `antagonisms`, `affects`, `imaginaries`; graph stage; per-object evidence | **implemented** | keep; add that objects are proposals with review status, not findings |
-| **B. Discourse network** | `interoperability/dna/native.py` writes/reads real DNA 3.0–3.1 SQLite; `csv_io`, `dats_native`; `discourse_network/models.py` with `Stance`, `AgreementStatus`, `ConceptType`, `ValidationStatus`; NetworkX projections | **implemented, proof pending** | state the *proof* condition (§4.3), not the claim |
+| **B. Discourse network** | `interoperability/dna/native.py` writes DNA 3.0.7 SQLite; reader accepts 3.0/3.1 prefixes (R3.1; genuine sample import demonstrated for 3.0.7 only); `csv_io`, `dats_native`; `discourse_network/models.py` with `Stance`, `AgreementStatus`, `ConceptType`, `ValidationStatus`; NetworkX projections | **implemented; sample import passed, desktop/rDNA parity pending** | state the *proof* condition (§4.3, R3.1), not broader compatibility |
 | **C. Social / communication network** | `discourse_network/network.py`: binary actor–concept matrix, actor and concept projections, fixed windows, community detection, fragmentation and coverage summaries; message-level edges from author-day | **partial** | "conventional SNA, NetworkX-compatible" is accurate; temporal and inferential models belong to Phase 3 |
 | **D. Social-system / context** | nothing, by design | **conceptual** | keep it interpretive; do not invent a metric for it |
 
@@ -223,7 +223,7 @@ Proposed paragraphs for the draft's §4.2:
 
 `interoperability/dna/native.py` (verified):
 
-- writes and reads **DNA 3.0/3.1** `.dna` SQLite files with DNA's own tables (`DOCUMENTS`, `STATEMENTS`, `VARIABLES`, `ENTITIES`, `DATABOOLEAN`, `DATASHORTTEXT`, …);
+- writes **DNA 3.0.7** `.dna` SQLite files and accepts 3.0/3.1 read-side prefixes (R3.1; genuine 3.0.7 import tested) with DNA's own tables (`DOCUMENTS`, `STATEMENTS`, `VARIABLES`, `ENTITIES`, `DATABOOLEAN`, `DATASHORTTEXT`, …);
 - declares a single coded statement type, `"LaclauGPT Statement"`, and refuses to import annotation-type rows as statements;
 - writes `stance` (short text) **and** `agreement` (boolean: support = 1, reject = 0), leaving `agreement` absent when the stance is unknown, neutral or mixed — no coercion;
 - writes new files only, and keeps LaclauGPT semantics separate from DNA qualifiers;
@@ -346,7 +346,7 @@ Deliverables 1–2 are prerequisites for any claim of DNA compatibility. 3–5 a
 
 ## 10. What Phase 2 must not claim
 
-- **No validated typology of AI formations.** No scholarly fourfold exists (verified in the Phase 1 proposal); Phase 2 may use a sensitising vocabulary, not a classification.
+- **No validated typology of AI formations.** No validated scholarly fourfold was located in the documented Phase 1 search; Phase 2 may use a sensitising vocabulary, not a classification.
 - **No network metric as theory.** See §6.
 - **No machine consciousness or intentionality.** Esposito's point is compatible with treating generated text as *communication without a subject*; it is not evidence of a subject. The PCM/panpsychic layer may motivate reflexivity about distributed agency, and it must not enter source selection, coding, formation labels, or any empirical claim.
 - **No pooling of EP24 and AI26.** EP24 validates the bridge; it does not validate AI26.
@@ -868,8 +868,8 @@ The current recommendation and Appendix B already attach Boudourides, Kim & Mitc
 
 | source | verified metadata | attaches to | use and limit |
 |---|---|---|---|
-| Dutta, U., Hosseinmardi, H., Ghasemian, A., Clauset, A., & Watts, D. J. (2026). *Asymmetric rhetorical strategies drive partisanship in television news.* | arXiv:2611.25140; 2026-11-18 | §8 validation | A multi-dimensional LLM measure validated against human and external benchmarks (over 400,000 episodes; eight interpretable features explaining 73% of variance). A standard for Phase 2 validation, not a Laclaudian measure and not evidence that a single left–right score is adequate. |
-| Bafna, S., MacComas, M., Bader, M., & Gligorić, K. (2026). *Can LLM-simulated respondents pre-test survey questions? Evidence from preregistered prospective validation.* | arXiv:2611.31532; 2026-11-23 | §8; B.3 | A template for committing model predictions before the human-coded target exists. Recommend applying the same pre-registration discipline to the Phase 2 held-out evaluation; it does not validate simulated respondents for discourse analysis. |
+| Dutta, U., Hosseinmardi, H., Ghasemian, A., Clauset, A., & Watts, D. J. (2026). *Asymmetric rhetorical strategies drive partisanship in television news.* | [arXiv:2611.25140](https://arxiv.org/abs/2611.25140); 2026-11-18; preprint, prior agent's abstract-level check | §8 validation | A multi-dimensional LLM measure validated against human and external benchmarks (over 400,000 episodes; eight interpretable features explaining 73% of variance). A standard for Phase 2 validation, not a Laclaudian measure and not evidence that a single left–right score is adequate. |
+| Bafna, S., MacComas, M., Bader, M., & Gligorić, K. (2026). *Can LLM-simulated respondents pre-test survey questions? Evidence from preregistered prospective validation.* | [arXiv:2611.31532](https://arxiv.org/abs/2611.31532); 2026-11-23; preprint, prior agent's abstract-level check | §8; B.3 | A template for committing model predictions before the human-coded target exists. Recommend applying the same pre-registration discipline to the Phase 2 held-out evaluation; it does not validate simulated respondents for discourse analysis. |
 
 He et al. (2026) already appears in the current recommendation's reading list and is not duplicated here. The two above are abstract-level evidence only; full texts were not read.
 
@@ -888,4 +888,4 @@ He et al. (2026) already appears in the current recommendation's reading list an
 
 ### R3.5 What this revision does not change
 
-No manuscript edit, no code, prompt, schema or configuration change. No new research question, dataset, theory or method. No claim that the DNA 3.1 application or rDNA has been tested, that the multimodal pipeline is green, or that the Phase 2 proposal is accepted. The earlier sections remain authoritative; this revision adds the sample result, two current facts and two comparators.
+No manuscript edit, no code, prompt, schema or configuration change. No new research question, dataset, theory or method. No claim that the DNA 3.1 application or rDNA has been tested, that the multimodal pipeline is green, or that the Phase 2 proposal is accepted. The earlier theoretical sections remain attributed proposals; R3.1 supersedes the broader technical version claims in §§3–4, and R3.2 is a dated status snapshot rather than a permanent gate.
