@@ -183,3 +183,27 @@ Reading candidates, not adopted manuscript references. See the [independent draf
 - Cugurullo (2026), [AIdeology](https://doi.org/10.1111/anti.70065): spatial and material stakes of AI ideology; primarily a PCM follow-up.
 
 The proposal treats Wang et al. and Marciel, mentioned in #76, as unverified/deferred candidates, not manuscript-ready references.
+
+## Phase 2: relational communication, DNA/SNA and validation (30 November 2026)
+
+These are reading candidates with publisher/author records, for the separate Phase 2 agent proposal (#52). PCM companion readings do not constitute empirical premises. The existing network/cybernetics notes remain authoritative for previously reviewed books.
+
+- Laclau, E. (2005). *On Populist Reason*. Verso. [Publisher](https://www.versobooks.com/en-gb/products/1941-on-populist-reason). Alongside Laclau & Mouffe and Palonen already in Phase 1; preserve articulation and contingency, not a universal coding ontology.
+- Leifeld, P. (2017). Discourse Network Analysis: Policy Debates as Dynamic Networks. In *The Oxford Handbook of Political Networks*. https://doi.org/10.1093/oxfordhb/9780190228217.013.25.
+- Leifeld, P. (2020). Policy Debates and Discourse Network Analysis: A Research Agenda. *Politics and Governance*, 8(2), 180–183. https://doi.org/10.17645/pag.v8i2.3249. DNA links qualitative coding with networks; distinct from organizational coordination.
+- Leifeld, P., & Mastroianni, L. (2025). Discourse network analysis and its use in education. https://doi.org/10.4337/9781035312191.00019. Practical design workflow.
+- White, H. C. (2008). *Identity and Control: How Social Formations Emerge* (2nd ed.). Princeton University Press. [Publisher](https://press.princeton.edu/books/paperback/9780691137155/identity-and-control). Relational identities, ties/stories and netdom switching.
+- Lindgren, S. (2020). *Data Theory: Interpretive Sociology and Computational Methods*. Polity. [Publisher](https://www.politybooks.com/bookdetail?book_slug=data-theory-interpretive-sociology-and-computational-methods--9781509539277). Primary methodological bridge. Lindgren's *Discourse Machines* is listed as forthcoming (January 2027), not evidence from a completed book: [publisher](https://www.wiley.com/en-us/discourse-machines-power-and-knowledge-in-the-age-of-large-language-models-p-9781509575114).
+- Luhmann, N. (1992). What is Communication? *Communication Theory*, 2(3), 251–259. https://doi.org/10.1111/j.1468-2885.1992.tb00042.x.
+- Esposito, E. (2022). *Artificial Communication: How Algorithms Produce Social Intelligence*. MIT Press. https://doi.org/10.7551/mitpress/14189.001.0001.
+- Nassehi, A. (2024, English ed.). *Patterns: Theory of the Digital Society*. Polity. [Publisher](https://www.politybooks.com/bookdetail?book_slug=patterns-theory-of-the-digital-society--9781509558216).
+- Lindgren, S. (2024). *Critical Theory of AI*. Polity. [Publisher](https://www.wiley.com/en-us/critical-theory-of-ai-p-9781509555772).
+- Haraway, D. (1991). *Simians, Cyborgs, and Women: The Reinvention of Nature*. Routledge. [Publisher](https://www.routledge.com/Simians-Cyborgs-and-Women-The-Reinvention-of-Nature/Haraway/p/book/9780203873106). Situated epistemology and cyborg assemblage.
+- Hayles, N. K. (2017). *Unthought: The Power of the Cognitive Nonconscious*. University of Chicago Press. [Publisher](https://press.uchicago.edu/ucp/books/book/chicago/U/bo25861765.html). Distinguishes cognition and consciousness.
+- Walker, V., & Angst, M. (2025). Promises and pitfalls of using LLMs to identify actor stances in political discourse. *PLOS ONE*, 20(11), e0335547. https://doi.org/10.1371/journal.pone.0335547.
+- Barić, A., Padó, S., & Papay, S. (2024). Actor Identification in Discourse: A Challenge for LLMs? [ACL Anthology](https://aclanthology.org/2024.codi-1.6/). CODI 2024, pp. 64–70, https://doi.org/10.18653/v1/2024.codi-1.6 (ACL metadata checked).
+- Wendt, A. (2015). *Quantum Mind and Social Science: Unifying Physical and Social Ontology*. Cambridge University Press. [Publisher](https://www.cambridge.org/core/books/quantum-mind-and-social-science/3D5DB273B648D0A23B49C1C4ABA5CF7A). Explicit metaphysical proposal; does not validate computational indicators of consciousness.
+- Bennett, J. (2010). *Vibrant Matter*. Duke University Press. [Publisher](https://www.dukeupress.edu/vibrant-matter). Nonhuman agency and material participation.
+- Shaviro, S. (2014). *The Universe of Things: On Speculative Realism*. University of Minnesota Press. [Panpsychism chapter](https://doi.org/10.5749/minnesota/9780816689248.003.0006).
+- Brier, S. (2008). *Cybersemiotics: Why Information Is Not Enough!* University of Toronto Press. [Record](https://www.jstor.org/stable/10.3138/9781442687813).
+- Hardt, M., & Negri, A. (2004). *Multitude: War and Democracy in the Age of Empire*. [Publisher paperback record](https://www.penguinrandomhouse.com/books/292993/multitude-by-michael-hardt-and-antonio-negri/9780143035596/). Productive tension with Laclau rather than a forced synthesis.
