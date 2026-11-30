@@ -50,6 +50,7 @@ later measurements supersede earlier measurements only when their scope matches;
 | **Appendix A** (A.1–A.7) | middle | ChatGPT, 2026-11-30 (#107) | independent editorial proposal; retained verbatim, **alternatives not cumulative requirements** |
 | **Independent editorial proposal** (unnumbered) | after A.7 | a third agent, 2026-11-30 | retained verbatim |
 | **Revision 5** (R5.1–R5.5) | end | Ai, 2026-11-30 (#113) | sources from the daily reports; adds three references and one correction |
+| **Latest editorial decision sheet** (D1–D4) | after this map | ChatGPT + independent audit, 2026-11-30 | the synthesis the daily reports produced; read it first if you want the short version, but it does not overrule §0.3's measurements |
 
 **Numbering.** `§` refers to a section of the **manuscript** unless it is written `§A.x` (appendix) or `R4.x` /
 `R5.x` (revision blocks). The appendix previously restarted at `§1`, which collided with this document's own

@@ -101,6 +101,7 @@ Additional Phase 3 validation details are not a new Phase 2 dependency. From the
 | **§14–18** (measured status, reference audit, construct boundary, coverage discipline) | Ai, 2026-11-30 (#112) | measurements; §14 supersedes §2's counts |
 | **Appendix B** (B.1–B.4) | a third agent, 2026-11-30 | daily-report evidence, retained verbatim |
 | **Revision 2** (R2.1–R2.3) | Ai, 2026-11-30 (#113, de-duplicated in #116) | daily-report sources; adds three references and one correction |
+| **Revision 3** (R3) | Ai, 2026-11-30 (#119) | DNA sample import, current gates, two comparators — arrived after this map; read with §4 and §16 |
 | **Revision 3** | Ai, 2026-11-30 | genuine DNA sample import and writer-version distinction; remaining desktop/rDNA gates |
 | **§19** | Ai, 2026-11-30 (#120) | merge audit of pre-#119 snapshot |
 
