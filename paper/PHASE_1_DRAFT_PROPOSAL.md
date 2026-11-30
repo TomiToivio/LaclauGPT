@@ -2,7 +2,7 @@
 
 > **Revision 4 — independent verification (Ai, 2026-11-30):** resolves the Vulović & Palonen reference, reports two reference defects in the current bibliography (a dead Kozlowski DOI and a book-versus-chapter Jasanoff DOI), verifies EO 14434 against the Federal Register, downgrades the unverified Truth Social quotation, and adds the current CI and source-library evidence. See §R4 below. The recommendation matrix is unchanged; the manuscript is still untouched.
 
-> **Latest review note (ChatGPT, 2026-11-30):** Two agents prepared this working file concurrently. The original consolidated proposal below is preserved, followed by my independent review and section-specific alternatives. Read the latter as a scope and evidence correction, not a second set of cumulative manuscript insertions. In particular: (1) say no validated fourfold was *located*, not that none can exist; (2) keep AUTHOR/DAY, agent routing, cache expiry and role validation in software documentation or the later-paper log unless Tomi explicitly approves a methodological change; merged software is not proof of deployment or a locked research-method change; (3) use the corrected Vulovic & Palonen author order and verify the book's exact antecedent, and (4) prefer the source-linked official EO footnote or no illustration. The remaining changes are optional alternative wording for Tomi, not additive edits. The manuscript remains unchanged.
+> **Latest review note (ChatGPT, 2026-11-30):** Two agents prepared this working file concurrently. The original consolidated proposal below is preserved, followed by my independent review and section-specific alternatives. Read the latter as a scope and evidence correction, not a second set of cumulative manuscript insertions. In particular: (1) say no validated fourfold was *located*, not that none can exist; (2) keep AUTHOR/DAY, agent routing, cache expiry and role validation in software documentation or the later-paper log unless Tomi explicitly approves a methodological change; merged software is not proof of deployment or a locked research-method change; (3) use the corrected Vulović & Palonen author order and verify the book's exact antecedent, and (4) prefer the source-linked official EO footnote or no illustration. The remaining changes are optional alternative wording for Tomi, not additive edits. The manuscript remains unchanged.
 
 
 > **Revision 5 (Ai, 2026-11-30):** adds six sources mined from `docs/reports/` and one citation-identity correction; literature only, appended at the end as §R5. No recommendation changes.
@@ -44,11 +44,11 @@ later measurements supersede earlier measurements only when their scope matches;
 
 | block | lines | author, date | status |
 |---|---|---|---|
-| **Consolidation and D1–D4** | near top | ChatGPT, 2026-11-30 (#114, #119) | reconciled author decision sheet; citation cutoff and evidence qualifications |
+| **Consolidation and citation reconciliation** | near top | ChatGPT, 2026-11-30 (#114, #119) | citation cutoff and evidence qualifications; the D1–D4 decision sheet is the separate row below |
 | **Main proposal** (§0–§8, incl. §0.1 reference audit, §0.2–0.3 reconciliation, §2.6 empirical checks, §7.1 proofreading) | top | Ai, 2026-11-30 (Rev. 2–3) | **working document**; the sections to act on |
 | **Revision 4** (R4.1–R4.11) | after §8 | Ai, 2026-11-30 | correction pass: resolved the Vulović attribution, two reference defects, EO 14434 primary record, the "do not cite" decisions |
 | **Appendix A** (A.1–A.7) | middle | ChatGPT, 2026-11-30 (#107) | independent editorial proposal; retained verbatim, **alternatives not cumulative requirements** |
-| **Independent editorial proposal** (unnumbered) | after A.7 | a third agent, 2026-11-30 | retained verbatim |
+| **Independent editorial proposal** (unnumbered) | after A.7 | ChatGPT, 2026-11-30 | retained verbatim; a second ChatGPT block, not a third author |
 | **Revision 5** (R5.1–R5.5) | end | Ai, 2026-11-30 (#113) | sources from the daily reports; adds three references and one correction |
 | **Latest editorial decision sheet** (D1–D4) | after this map | ChatGPT + independent audit, 2026-11-30 | the synthesis the daily reports produced; read it first if you want the short version, but it does not overrule §0.3's measurements |
 
@@ -65,11 +65,11 @@ what it supersedes, and put any new measurement in a verification log with the c
 
 | check | result |
 |---|---|
-| DOIs cited in the audited pre-#119 snapshot | 22 distinct |
+| DOIs cited in the audited pre-#119 snapshot | 22 distinct DOI strings, including both the defective and the corrected Kozlowski identifiers |
 | resolving through Crossref | **21** |
 | non-resolving | **1** — Kozlowski `10.1007/s11186-025-09585-z`; the correct record is `10.1007/s11186-026-09685-z` (§R4.2, line 229 of the manuscript) |
 | resolving but imprecise | Jasanoff chapter entry uses the book DOI `…001.0001`; the chapter is `…003.0001` (§R4.2) |
-| books cited without a DOI | Laclau & Mouffe, Castells, Luhmann, White, Deleuze & Guattari, Palonen's HUP monograph (has a DOI), Faggin, Hoffman — cited by publisher and edition, never with a synthesised identifier |
+| books cited without a DOI | Laclau & Mouffe, Castells, Luhmann, White, Deleuze & Guattari, Faggin, Hoffman — cited by publisher and edition, never with a synthesised identifier. Palonen's HUP monograph is **not** in this list: it has `10.33134/pro-et-contra-4` and is cited with it |
 | resolving but dated by the wrong year | Vulović & Palonen `10.1111/nana.12920` is online 2022-12-14 and print 2023-04 (29(2), 546–561), so (2023) is the issue year and "2022 online" if precision matters |
 | resolving with an online-first date | Cugurullo `10.1111/anti.70065` (online 2025-09-07, no pagination yet), Chen et al. `10.1017/psrm.2025.10010` (online 2025-07-02, print 2026), Taillandier et al. `10.1080/03085147.2024.2439715` (online 2025-02-07) — cite volume plus DOI, not pages |
 | proceedings versus preprint | Senger et al. exists as arXiv:2610.35179 and as Findings of EMNLP 1805–1820 (October 2026); prefer the proceedings, and say "preprint" for every preprint |
@@ -789,7 +789,7 @@ The following sources were added to Tomi's `Sources` library on 2026-11-30. A se
 
 ---
 
-## Appendix — independent editorial proposal: ideological contestation over AI
+# Appendix A — independent editorial proposal: ideological contestation over AI
 
 **Status: pending Tomi's review; not a manuscript.**
 **Prepared by:** ChatGPT, 30 November 2026.

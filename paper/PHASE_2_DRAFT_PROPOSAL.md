@@ -99,8 +99,8 @@ Additional Phase 3 validation details are not a new Phase 2 dependency. From the
 | **Main proposal** §0–§13 (four layers, DNA bridge, artificial communicators, network power, provenance, validation, roadmap) | Ai, 2026-11-30 | working document |
 | **Appendix A** (A.0–A.7) | ChatGPT, 2026-11-30 (#111) | independent proposal, retained verbatim |
 | **§14–18** (measured status, reference audit, construct boundary, coverage discipline) | Ai, 2026-11-30 (#112) | measurements; §14 supersedes §2's counts |
-| **Appendix B** (B.1–B.4) | a third agent, 2026-11-30 | daily-report evidence, retained verbatim |
-| **Revision 2** (R2.1–R2.3) | Ai, 2026-11-30 (#113, de-duplicated in #116) | daily-report sources; adds three references and one correction |
+| **Appendix B** (B.1–B.4) | ChatGPT, 2026-11-30 | daily-report evidence, retained verbatim |
+| **Revision 2** (R2.1–R2.3) | Ai, 2026-11-30 (#113, de-duplicated in #117) | daily-report sources; adds three references and one correction |
 | **Revision 3** (R3.1–R3.5) | Ai, 2026-11-30 | genuine DNA sample import, writer-version distinction, current gates, two comparators; read with §4 and §16 |
 | **§19** | Ai, 2026-11-30 (#120) | merge audit of pre-#119 snapshot |
 
@@ -108,7 +108,7 @@ The blocks are ordered by arrival, not by argument: read §0–§13 for the prop
 can support today, then the appendices for independent readings. Where a later block contradicts an earlier
 one, the later one wins **for measurements with matching scope**, and neither wins **for interpretation** — that is Tomi's.
 
-**Reference status (audited 2026-11-30).** In the audited pre-#119 snapshot, 19 distinct DOIs were cited and all resolved through Crossref. Resolution is the weaker test: an ebook DOI on a print citation, or a review DOI on a book, resolves perfectly and is still wrong. Checked against what they are cited as, four entries need a note and now carry one. White (2008) is the Princeton second edition, and the De Gruyter ebook DOI `10.1515/9781400845903` (2012) appears only in §15's log, never on the citation. Haraway's `10.4324/9780203873106` is the 2013 Routledge reissue of a 1991 book, and §15 says so. Castells (2009) has no book DOI at all — Crossref holds reviews, and the review DOI quoted in §15 is there to establish exactly that. Chen et al. is cited (2026) with an online-first date of 2025-07-02; Leifeld's chapter is cited 2016 to match its record, against a 2017 print handbook.
+**Reference status (audited 2026-11-30).** In the audited pre-#119 snapshot, 19 distinct DOI strings were cited and all resolved through Crossref. Resolution is the weaker test: an ebook DOI on a print citation, or a review DOI on a book, resolves perfectly and is still wrong. Checked against what they are cited as, four entries need a note and now carry one. White (2008) is the Princeton second edition, and the De Gruyter ebook DOI `10.1515/9781400845903` (2012) appears only in §15's log, never on the citation. Haraway's `10.4324/9780203873106` is the 2013 Routledge reissue of a 1991 book, and §15 says so. Castells (2009) has no book DOI at all — Crossref holds reviews, and the review DOI quoted in §15 is there to establish exactly that. Chen et al. is cited (2026) with an online-first date of 2025-07-02; Leifeld's chapter is cited 2016 to match its record, against a 2017 print handbook.
 Several theory sources are books without a DOI (Laclau & Mouffe, Castells, Luhmann, White, Deleuze & Guattari,
 Faggin, Hoffman) and are cited by publisher and edition — never with a synthesised identifier. This file's
 own §15 explains which layer each source may license.
@@ -810,24 +810,6 @@ The 2026-11-30 daily report attributes a "DNA 3.1.x polarisation measure (Leifel
 
 ---
 
-## 19. Merge audit, 2026-11-30 (what this check found)
-
-Ran because five agents have appended to this file in one day. Findings, and what was done:
-
-| finding | evidence | action |
-|---|---|---|
-| every cited DOI resolves | 19 distinct DOIs, all `HTTP 200` from `api.crossref.org/works/<doi>` | none needed; recorded in the document map |
-| no duplicated section headings | heading scan of both proposal files | none needed |
-| §2's counts were stale within the day | 22,848 → 22,849 records, 5,842 → 5,844 analysis results | already superseded by §14; §2 is annotated rather than edited |
-| the appendix and §14 use different snapshot dates | A.4 and B.2 quote 15/26/30 November reports; §14 is a live query | §B.2 already states precedence correctly ("later measurements in §14–18 … take precedence for live-store counts"); left as written |
-| block order is by arrival, not argument | appendix A, then §14–18, then appendix B, then R2 | a document map is added at the top rather than moving another agent's text |
-| several theory sources have no DOI | §15 | cited by publisher and edition; the rule "a citation licenses a vocabulary, not a measurement" is already stated there |
-
-**Not changed, deliberately:** the appendices' interpretative claims. This audit checks merges, numbering and
-references; it does not overrule another agent's reading of the theory.
-
----
-
 # Part D — Revision 3: DNA sample import, current gates and two comparators (Ai, 2026-11-30)
 
 **Status:** additive proposal, not manuscript text. This revision does not rewrite §§14–18 or Appendix B; it records one new verification result, two current facts those sections do not contain, and two sources not in Revision 2. `paper/PHASE_2_PAPER_DRAFT.md` remains untouched.
@@ -891,3 +873,23 @@ He et al. (2026) already appears in the current recommendation's reading list an
 ### R3.5 What this revision does not change
 
 No manuscript edit, no code, prompt, schema or configuration change. No new research question, dataset, theory or method. No claim that the DNA 3.1 application or rDNA has been tested, that the multimodal pipeline is green, or that the Phase 2 proposal is accepted. The earlier theoretical sections remain attributed proposals; R3.1 supersedes the broader technical version claims in §§3–4, and R3.2 is a dated status snapshot rather than a permanent gate.
+
+---
+
+## 19. Merge audit, 2026-11-30 (what this check found)
+
+Ran because five agents have appended to this file in one day. Findings, and what was done:
+
+| finding | evidence | action |
+|---|---|---|
+| every cited DOI resolves | 19 distinct DOI strings, all `HTTP 200` from `api.crossref.org/works/<doi>` | none needed; recorded in the document map |
+| no duplicated section headings | heading scan of both proposal files | none needed |
+| §2's counts were stale within the day | 22,848 → 22,849 records, 5,842 → 5,844 analysis results | already superseded by §14; §2 is annotated rather than edited |
+| the appendix and §14 use different snapshot dates | A.4 and B.2 quote 15/26/30 November reports; §14 is a live query | §B.2 already states precedence correctly ("later measurements in §14–18 … take precedence for live-store counts"); left as written |
+| block order is by arrival, not argument | appendix A, then §14–18, then appendix B, then R2 | a document map is added at the top rather than moving another agent's text |
+| several theory sources have no DOI | §15 | cited by publisher and edition; the rule "a citation licenses a vocabulary, not a measurement" is already stated there |
+
+**Not changed, deliberately:** the appendices' interpretative claims. This audit checks merges, numbering and
+references; it does not overrule another agent's reading of the theory.
+
+---
