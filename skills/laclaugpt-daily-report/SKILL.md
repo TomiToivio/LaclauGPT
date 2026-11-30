@@ -30,7 +30,7 @@ When a substantial new scientific source is genuinely relevant, update publicati
 
 ## Paper review
 
-Comment on meaningful changes, tensions, omissions or implications in `paper/PHASE_1_PAPER.md`; do not rewrite the paper unless separately authorized. Check whether repo implementation/documentation is drifting from the paper's theoretical and methodological claims.
+Comment on meaningful changes, tensions, omissions or implications in `paper/PHASE_1_PAPER.md`. Tomi alone writes the manuscripts. Place substantive proposals in separate Markdown files under `paper/drafts/` and link them from the report. Report proofreading suggestions separately unless Tomi explicitly authorizes corrections to the specific file and passage in the current task. Check whether repo implementation/documentation is drifting from the paper's theoretical and methodological claims.
 
 Pay special attention to category errors the project already guards against, including treating graph centrality as a nodal point, sentiment as antagonism, embedding similarity as ideological identity, model confidence as substantive validity, or codebook/context material as source evidence.
 
@@ -57,6 +57,6 @@ If a repository problem can only be explained with private operational detail, p
 
 ## Authorization boundary
 
-A daily-report schedule authorizes the read/search/summarize operations required to create or update that day's report and any explicitly included publication-safe source-summary updates. It does **not** by itself authorize fixing arbitrary issues, restarting services, merging PRs, changing deployments, editing the paper, or modifying sibling repositories. Those actions require their own explicit user instruction or scheduled authorization.
+A daily-report schedule authorizes the read/search/summarize operations required to create or update that day's report and any explicitly included publication-safe source-summary updates. It does **not** by itself authorize fixing arbitrary issues, restarting services, merging PRs, changing deployments, or modifying sibling repositories. Those actions require their own explicit user instruction or scheduled authorization.
 
 If the schedule separately authorizes “check and work on issues”, use `skills/hermes-operations/SKILL.md` and keep that action scope distinct from the report itself.
