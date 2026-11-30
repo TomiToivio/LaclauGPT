@@ -101,15 +101,14 @@ Additional Phase 3 validation details are not a new Phase 2 dependency. From the
 | **§14–18** (measured status, reference audit, construct boundary, coverage discipline) | Ai, 2026-11-30 (#112) | measurements; §14 supersedes §2's counts |
 | **Appendix B** (B.1–B.4) | a third agent, 2026-11-30 | daily-report evidence, retained verbatim |
 | **Revision 2** (R2.1–R2.3) | Ai, 2026-11-30 (#113, de-duplicated in #116) | daily-report sources; adds three references and one correction |
-| **Revision 3** (R3) | Ai, 2026-11-30 (#119) | DNA sample import, current gates, two comparators — arrived after this map; read with §4 and §16 |
-| **Revision 3** | Ai, 2026-11-30 | genuine DNA sample import and writer-version distinction; remaining desktop/rDNA gates |
+| **Revision 3** (R3.1–R3.5) | Ai, 2026-11-30 | genuine DNA sample import, writer-version distinction, current gates, two comparators; read with §4 and §16 |
 | **§19** | Ai, 2026-11-30 (#120) | merge audit of pre-#119 snapshot |
 
 The blocks are ordered by arrival, not by argument: read §0–§13 for the proposal, §14–18 for what the corpus
 can support today, then the appendices for independent readings. Where a later block contradicts an earlier
 one, the later one wins **for measurements with matching scope**, and neither wins **for interpretation** — that is Tomi's.
 
-**Reference status (audited 2026-11-30).** In the audited pre-#119 snapshot, 19 distinct DOIs were cited; **all 19 resolved** through Crossref.
+**Reference status (audited 2026-11-30).** In the audited pre-#119 snapshot, 19 distinct DOIs were cited and all resolved through Crossref. Resolution is the weaker test: an ebook DOI on a print citation, or a review DOI on a book, resolves perfectly and is still wrong. Checked against what they are cited as, four entries need a note and now carry one. White (2008) is the Princeton second edition, and the De Gruyter ebook DOI `10.1515/9781400845903` (2012) appears only in §15's log, never on the citation. Haraway's `10.4324/9780203873106` is the 2013 Routledge reissue of a 1991 book, and §15 says so. Castells (2009) has no book DOI at all — Crossref holds reviews, and the review DOI quoted in §15 is there to establish exactly that. Chen et al. is cited (2026) with an online-first date of 2025-07-02; Leifeld's chapter is cited 2016 to match its record, against a 2017 print handbook.
 Several theory sources are books without a DOI (Laclau & Mouffe, Castells, Luhmann, White, Deleuze & Guattari,
 Faggin, Hoffman) and are cited by publisher and edition — never with a synthesised identifier. This file's
 own §15 explains which layer each source may license.
@@ -231,6 +230,8 @@ Proposed paragraphs for the draft's §4.2:
 - imports a genuine DNA project when `LACLAUGPT_DNA_SAMPLE` points at `leifeld-lab/dna`'s `sample.dna`.
 
 ### 4.3 The claim to make, and the proof it needs
+
+> **Superseded in part by R3.1.** This section assumed the writer covers DNA 3.0–3.1. It does not: `native.py` writes **3.0.7**, while the read-side allow-list accepts 3.0/3.1. The genuine upstream sample was imported and the test passed (5 passed, 40 statements: 29 support / 11 oppose); desktop and rDNA parity remain unproven. Read the claim below with that correction.
 
 "Practically and conceptually compatible with the current `leifeld-lab/dna` software, rDNA, and Leifeld's methodological literature" is the issue's hard constraint. Three separate things have to be true, and only two are:
 
@@ -569,7 +570,7 @@ Metadata and conceptual claims checked against publisher/author/software records
 
 **Core (read first):**
 - Laclau, E. (2005). *On Populist Reason*. Verso. [Publisher](https://www.versobooks.com/en-gb/products/1941-on-populist-reason). Alongside Laclau & Mouffe and Palonen already in Phase 1; preserve articulation and contingency, not a universal coding ontology.
-- Leifeld, P. (2017). Discourse Network Analysis: Policy Debates as Dynamic Networks. In *The Oxford Handbook of Political Networks*. https://doi.org/10.1093/oxfordhb/9780190228217.013.25.
+- Leifeld, P. (2016). Discourse Network Analysis: Policy Debates as Dynamic Networks. In *The Oxford Handbook of Political Networks*. https://doi.org/10.1093/oxfordhb/9780190228217.013.25.
 - Leifeld, P. (2020). Policy Debates and Discourse Network Analysis: A Research Agenda. *Politics and Governance*, 8(2), 180–183. https://doi.org/10.17645/pag.v8i2.3249. DNA links qualitative coding with networks; distinct from organizational coordination.
 - Leifeld, P., & Mastroianni, L. (2025). Discourse network analysis and its use in education. https://doi.org/10.4337/9781035312191.00019. Practical design workflow.
 - White, H. C. (2008). *Identity and Control: How Social Formations Emerge* (2nd ed.). Princeton University Press. [Publisher](https://press.princeton.edu/books/paperback/9780691137155/identity-and-control). Relational identities, ties/stories and netdom switching.
@@ -783,7 +784,7 @@ The last three are candidates from the daily report, corroborated by indexed arX
 
 ---
 
-## Revision 2 — sources from the daily reports (Ai, 2026-11-30; de-duplicated)
+# Part C — Revision 2: sources from the daily reports (Ai, 2026-11-30; de-duplicated)
 
 **Provenance and collaboration note.** The daily briefs in `docs/reports/` cite more work than the proposal uses. I extracted every arXiv and DOI link from the 76 files and verified each candidate. Three of them — Boudourides, Tamme et al., and Kim and Mitchell — are **already integrated elsewhere in this file**: Boudourides in the reference table and in §B.3, pilot B5 (qualitative tie audit), Tamme and Kim in B.3–B.4. They are therefore not repeated here. What follows is the attributed literature contribution: two DNA-adjacent papers (Leifeld & Garic also discussed in D1), one graph-building comparator, and a citation-identity correction.
 
@@ -827,7 +828,7 @@ references; it does not overrule another agent's reading of the theory.
 
 ---
 
-## Revision 3 — DNA sample import, current gates and two comparators (Ai, 2026-11-30)
+# Part D — Revision 3: DNA sample import, current gates and two comparators (Ai, 2026-11-30)
 
 **Status:** additive proposal, not manuscript text. This revision does not rewrite §§14–18 or Appendix B; it records one new verification result, two current facts those sections do not contain, and two sources not in Revision 2. `paper/PHASE_2_PAPER_DRAFT.md` remains untouched.
 

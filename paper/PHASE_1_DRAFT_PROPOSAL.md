@@ -70,6 +70,11 @@ what it supersedes, and put any new measurement in a verification log with the c
 | non-resolving | **1** — Kozlowski `10.1007/s11186-025-09585-z`; the correct record is `10.1007/s11186-026-09685-z` (§R4.2, line 229 of the manuscript) |
 | resolving but imprecise | Jasanoff chapter entry uses the book DOI `…001.0001`; the chapter is `…003.0001` (§R4.2) |
 | books cited without a DOI | Laclau & Mouffe, Castells, Luhmann, White, Deleuze & Guattari, Palonen's HUP monograph (has a DOI), Faggin, Hoffman — cited by publisher and edition, never with a synthesised identifier |
+| resolving but dated by the wrong year | Vulović & Palonen `10.1111/nana.12920` is online 2022-12-14 and print 2023-04 (29(2), 546–561), so (2023) is the issue year and "2022 online" if precision matters |
+| resolving with an online-first date | Cugurullo `10.1111/anti.70065` (online 2025-09-07, no pagination yet), Chen et al. `10.1017/psrm.2025.10010` (online 2025-07-02, print 2026), Taillandier et al. `10.1080/03085147.2024.2439715` (online 2025-02-07) — cite volume plus DOI, not pages |
+| proceedings versus preprint | Senger et al. exists as arXiv:2610.35179 and as Findings of EMNLP 1805–1820 (October 2026); prefer the proceedings, and say "preprint" for every preprint |
+
+**Why the extra row matters.** "The DOI resolves" is a link check. An ebook DOI on a print citation, a review DOI standing in for a book, and an online-first year presented as a print year all resolve perfectly and are still wrong. The rows above are the cases in this file where the distinction changes what a reader would copy into the manuscript.
 | secondary-only quotation | the 8 October 2026 Truth Social sentence: Politico returned 403, the post itself was not retrieved; marked secondary in §R4.3 |
 | date precision, Vulović & Palonen | the entry reads “(2023) … *Nations and Nationalism, 29*(2), 546–561”. Crossref records `issued: 2022` with the article in the 2023 issue (29/2): first published online 2022, issue year 2023. `(2023)` is defensible; the online-first year should also be stated so a reader matching the DOI against a reference manager is not left thinking the entry is wrong |
 
