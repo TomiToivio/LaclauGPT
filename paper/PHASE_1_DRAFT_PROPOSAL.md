@@ -1,5 +1,8 @@
 # Phase 1 — consolidated draft proposal (issues #76 and #81)
 
+> **Latest review note (ChatGPT, 2026-11-30):** Two agents prepared this working file concurrently. The original consolidated proposal below is preserved, followed by my independent review and section-specific alternatives. Read the latter as a scope and evidence correction, not a second set of cumulative manuscript insertions. In particular: (1) say no validated fourfold was *located*, not that none can exist; (2) keep AUTHOR/DAY, agent routing, cache expiry and role validation in software documentation or the later-paper log unless Tomi explicitly approves a methodological change; merged software is not proof of deployment or a locked research-method change; (3) use the corrected Vulovic & Palonen author order and verify the book's exact antecedent, and (4) prefer the source-linked official EO footnote or no illustration. The remaining changes are optional alternative wording for Tomi, not additive edits. The manuscript remains unchanged.
+
+
 **Status:** agent proposal, pending Tomi's decision. Nothing here is manuscript text until Tomi accepts it.
 **Authorized to edit the manuscript:** no. `paper/PHASE_1_PAPER.md` is TOMI-LOCKED (`AGENTS.md`).
 **Prepared by:** Ai (agent), 2026-11-30, for [#76](https://github.com/TomiToivio/LaclauGPT/issues/76) and [#81](https://github.com/TomiToivio/LaclauGPT/issues/81).
@@ -301,6 +304,214 @@ Bayne, S. (2026). Haraway's cyborg manifesto in education: After AI. AI & Societ
 3. **Author-day** — is a new analytical unit acceptable in Phase 1, or does it belong to Phase 2 as a methods paper? It is implemented, but that is not the same as belonging here.
 4. **Super Intelligence** — footnote, or nothing? My reading is that it is a good illustration of re-fixation and a poor one of competing populism.
 5. **Wang et al. (2026)** — confirm initials if it is to be cited at all.
+
+
+---
+
+# Phase 1 draft proposal — ideological contestation over AI
+
+**Status: pending Tomi's review; not a manuscript.**  
+**Prepared by:** ChatGPT, 30 November 2026.  
+**Issues:** [#76](https://github.com/TomiToivio/LaclauGPT/issues/76), [#81](https://github.com/TomiToivio/LaclauGPT/issues/81).  
+**Base:** authors' public manuscript [PHASE_1_PAPER.md](PHASE_1_PAPER.md), blob `ad6b5786a7dfb342e0d76309b6b837971c98c4b1`, retrieved 2026-11-30. Authorship is TOMI-LOCKED. This is a separate editorial working document, not authorization to change the paper or its implementation.
+
+## 1. Recommendation and relationship to prior work
+
+Phase 1 is substantively mature. Its most compelling contribution is **Laclaudian relational interpretation of AI as a contested political signifier, with an evidence-linked computational instrument**, not a newly validated ideology classifier. Preserve the four research questions, three arenas, six conceptual operations, existing validation design and all ethical boundaries.
+
+This consolidates and extends two existing proposals, rather than replacing or deleting them:
+
+- [0001 — Palonen dynamics and formula reading](drafts/0001-phase1-3.1-palonen-dynamics-and-formula-reading.md), including its history and source audit.
+- [0002 — Formations and literature](drafts/0002-phase1-2.3-formations-and-literature.md), including its literature and registry audit.
+
+Both were prepared in #104; their claims remain proposals. Earlier agents' [#76 verification](https://github.com/TomiToivio/LaclauGPT/issues/76#issuecomment-6119598909) and [#81 bibliography audit](https://github.com/TomiToivio/LaclauGPT/issues/81#issuecomment-6119471871) provide additional provenance. The present pass independently located publication records for Palonen, Vulovic & Palonen, Bayne, Chalkidis et al., Oldenburg/Papyshev and Taillandier et al., and the official executive order. Page-specific Palonen evidence and historic prompt/commit verification below derive from the prior agents' documented direct inspection; I do not claim to have rerun their full-text extraction or live deployment audit.
+
+## 2. §2.1–2.3: AI as object, ideological formations as relational results
+
+### Current text and proposed bounded edits
+
+Current abstract enumerates: “Accelerationism, existential-risk discourse, critical perspectives, opposition to AI, and left-wing techno-optimism provide starting points for inquiry rather than a fixed ideological typology.”
+
+Suggested replacement (optional, if Tomi wants a shorter abstract):
+
+> Accelerationist, existential-risk and critical narratives, alongside heterogeneous articulations of human–AI integration and opposition to particular deployments, orient inquiry without predetermining the ideological formations to be identified.
+
+This does not delete left politics; it avoids placing a stance on technological development, an economic programme and a political identity at the same taxonomic level.
+
+Current §2.3: “These perspectives are sensitising concepts rather than a closed typology.”
+
+Keep that sentence. After the Oldenburg & Papyshev paragraph, suggest:
+
+> Oldenburg and Papyshev (2025) examine three narrative groups across four analytical dimensions: desired futures, diagnoses of present social order, conceptions of science and technology, and the perceived capacity of humans to address AI risk. Human–AI integration can also become a politically salient imaginary, but is not established as a fourth group by their study. The analysis therefore allows overlapping and changing positions, as well as articulations not anticipated by these starting points.
+
+**No direct scholarly validation of Accel / Doomer / Cyborgist / Critical as a four-way classification has been located.** The already completed issue searches plus the present targeted search support that limited finding, not a proof that no such paper could exist. The three groups and four dimensions in Oldenburg & Papyshev are distinct. Do not add the quartet to prompts or schemas under this editorial issue. The six existing computational seed labels remain reproducibility anchors under AGENTS.md.
+
+For interpreting the existing codes, distinguish these analytical questions (not proposed new variables):
+
+| Lens | Question | Negative case |
+| --- | --- | --- |
+| Acceleration | Is faster development or scaling being made a political demand? | Support for a specific medical application does not establish accelerationism. |
+| Existential risk | Is human survival or catastrophic loss of control at stake? | Demanding ordinary reliability or labour protections does not establish x-risk discourse. |
+| Cyborg / integration | Is the human–machine boundary, augmentation or hybrid agency politically articulated? | Using an LLM at work is not by itself a cyborgist identity. |
+| Critical | What forms of power, hierarchy, exclusion, ownership or harm are contested? | Critical scrutiny need not imply opposition to AI. |
+
+The four lenses can coexist in one actor's discourse. Distinguish tempo, anticipated risks, human–technology relations, and ownership/governance. Retain Haraway (1991), Srnicek & Williams (2015), and Bastani (2019) as contextual resources. Accelerationism is not intrinsically right- or left-wing; FALC is not automatically e/acc; singularitarianism does not necessarily entail deregulation. Use “doomer” only when analysing an attributed actor label. Neither effective altruism nor technical safety work is reducible to existential-risk politics.
+
+Section §2.3 addition, replacing rather than enlarging the existing left-techno-optimism paragraph if preferred:
+
+> Political support for technological transformation does not determine a position on ownership or distribution. Post-work and postcapitalist imaginaries (Srnicek & Williams, 2015; Bastani, 2019) and Haraway's (1991) socialist-feminist cyborg politics illustrate different ways of contesting established social and technological arrangements. The latter concerns hybrid identities and the politics of boundaries, not simply faster AI development. Whether these articulations cohere into distinct formations remains an empirical question.
+
+Bayne (2026) revisits Haraway's utility in digital education after AI, explicitly questioning the explanatory reach of cyborg theory in this context. It is a bridge for reflexivity, not evidence of an empirical cyborgist camp.
+
+### §2.2: imaginaries and political foreclosure
+
+Insert a short sentence or two after the existing caution that a prediction is not sufficient evidence of an institutional imaginary:
+
+> Papyshev and Oldenburg (2026) argue that narrative representations of AI risk delimit the range of interventions considered politically possible. This complements the present interest in how competing articulations make some institutional arrangements appear necessary and others implausible, without assuming that every narrative is institutionally stabilised.
+
+This is a scholarly connection, not an operational import of Policy Umwelt and not evidence of actual AI26 governance outcomes. Do not translate it into a new classifier.
+
+### §2.3: EA, risk rhetoric and capability development
+
+A useful analytical puzzle, not a finding about any individual:
+
+> Statements warning of existential catastrophe can coexist with organisational commitments to developing or deploying more capable systems. The researcher distinguishes dated statements, attributed speakers, documented institutional actions and their contexts, rather than treating an apparent tension as proof of insincerity. Effective altruism's engagement with AI safety also concerns the construction of expert authority and philanthropic value (Taillandier et al., 2025); neither this connection nor a public warning establishes an actor's motives.
+
+A case requires direct sources for both statement and action, matched to actor and date; a CEO's personal statement is not automatically a company's position. Consider sincere precaution, competition, regulatory positioning and plural commitments as unresolved alternatives. A discourse concerning model epistemics or data exploitation is not the same as a catastrophe prediction. Existing Gebru & Torres (2024) is a critical interpretation of interconnected traditions, not a membership register. Avoid naming Musk, OpenAI or Anthropic as instances until paired primary evidence is available in the approved corpus. No new collection task or organisational-network analysis.
+
+## 3. §3.1 and §3.4: restore the form/dynamic distinction (#76)
+
+Current §3.1 already contains the compact notation and says it is interpretive, not arithmetic. Preserve it exactly. Proposal 0001 recovers removed text from commit `3faaa2b` and the expanded form from Palonen (2025, p. 49) and the historical [prompt](https://gist.github.com/TomiToivio/6dff64f65e4b34310dd8e4a9dec39d53). The relevant book is Chapter 1, pp. 49–52, printed pagination. For the exact requested mainstream quotation see the page-specific source audit in 0001 (p. 51). Prefer paraphrase in the manuscript and check the PDF before reproducing quotation.
+
+Suggested addition following the existing formula:
+
+> The expanded account links heterogeneous demands in the collective subject and may link heterogeneous opposed elements at the antagonistic frontier (Palonen, 2025, pp. 49–50). The formula is a logical heuristic rather than a quantitative score; the two affective investments are neither fixed positive and negative values nor interchangeable with sentiment. It concerns how a particular articulation constitutes an Us through a frontier, not the position of the actor in the political field.
+
+| Palonen's relational dynamic | Interpretation (Palonen 2025, pp. 50–52) | Evidence needed |
+| --- | --- | --- |
+| Fringe | Contestation of the prevailing field of meaning and an effort to articulate another social imaginary. | Situated rejection of the existing order and a proposed alternative; being numerically marginal is insufficient. |
+| Mainstream / mainstreaming | Exclusion of elements deemed incompatible with an established imagined community or imaginary. | Evidence of positioning and exclusion relative to an established order, not just a powerful speaker. |
+| Competing | Two sides constitute their identities through reciprocal opposition. | Cross-source evidence of mutual constitution and antagonism; two hostile posts or statistical clusters are insufficient. |
+
+Suggested continuation:
+
+> These dynamics describe relational processes rather than permanent kinds of political actor. A model's identification of an Us, a frontier and affects in one passage can inform interpretation of its populist form. Establishing a competing dynamic, however, requires evidence that opposing collective identities are mutually constituted across a wider field. Frequency and repetition support comparison, but neither establishes hegemony.
+
+Do not change the formula or implement a classifier for these dynamics. In canonical data, the proposed collective subject and opposed pole can be evidenced via collective subjects and antagonism targets, respectively; the prior code audit identified `antagonisms.target_ref`, `affects` and `formula_of_populism` (see 0001). Do not promise every key is populated, reintroduce legacy `them` or infer that a missing field means non-populism. The opposed pole and the boundary itself are conceptually distinct.
+
+**Correction to 0001 bibliography:** the identifiable 2023 journal article is *Vulovic & Palonen*, not Palonen & Vulović in that order. The University of Helsinki research record confirms Marina Vulovic as first author, 29(2), 546–561, DOI 10.1111/nana.12920. Check whether this is precisely the book's cited expanded-form antecedent before attributing the notation to it; citation to the book's verified p. 49 suffices for now.
+
+### A compact reading aid (synthetic, not an AI26 result)
+
+Issue #81 permits synthetic illustrations; issue #76 prefers authentic approved outputs. This is solely an editorial aid, not a real record or model execution, and should be omitted from the manuscript unless Tomi explicitly chooses it.
+
+Synthetic passage: “Artists and workers must stand together against companies that take away our livelihoods. We deserve democratic control of automation.”
+
+- Candidate linked demands: livelihood protection and democratic control; collective subject: artists/workers as a coalition.
+- Candidate opposed pole: companies represented as threatening livelihoods; evidence is the wording, not company identity or actual behaviour.
+- Possible affective interpretation: grievance and solidarity, uncertain; the passage does not explicitly state fear or anger, so avoid assigning them as facts.
+- Alternative: the passage could express an ordinary coalition demand rather than a constitutive populist frontier. Human review must assess the wider context and may abstain.
+- It cannot establish a fringe dynamic, mainstreaming, competing populism, a stable ideological formation or a hegemonic project.
+
+A real approved example should be taken from an existing reviewed record with source lineage, exact span, model/prompt version, alternative reading and review status. No private text, IDs or empirical counts are reproduced here. Aggregate comparisons use eligible records, denominators, missing/abstained codes and contextual checks, not summed affect values.
+
+### October 2026 terminology illustration — optional footnote only
+
+Primary record independently located: Executive Order 14434, *Inaugurating the Era of Super Intelligence*, 29 September 2026, published 2 October 2026, 91 Fed. Reg. 63129, [official document](https://www.federalregister.gov/d/2026-20321) / [public inspection PDF](https://public-inspection.federalregister.gov/2026-20321.pdf). The order presents terminological change in the context of American leadership and technological possibilities; the prior audit confirms its administrative direction and statutory-reference caveat. Ashley Ahn's 8 October [Politico report](https://www.politico.com/news/2026/10/08/trump-ai-super-intelligence-renaming-01112404) and prior agents' corroboration describe the subsequent enemy designation; I did not independently retrieve the original social post. Do not treat the report alone as proof of reciprocal antagonism.
+
+Possible footnote:
+
+> An illustration of attempted signifier fixation is US Executive Order 14434 (29 September 2026), which directs the executive branch to adopt a different term for AI. This is evidence of an attempt at institutional rearticulation, not evidence that a new technological threshold has been reached or that a rival political subject has formed.
+
+Prefer this narrower official-source-only illustration, or omit it altogether. No new case study or assertion of mainstream hegemony. The earlier unsupported Musk–Trump example should not be restored.
+
+## 4. §3.2–4.3: methodology as cyborg research without a new ontology
+
+Current §3.4: “The proposed workflow has six stages”. Current §4.3: “The researcher’s role as both developer and analyst should also be acknowledged when interpreting favourable assessments of the tool.”
+
+The strongest connection to recent PCM conversations is methodological: **human + LLM + language + internet** describes a situated research assemblage, not machine consciousness. The [PCM README](https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude/blob/main/README.md) explicitly treats its more speculative research as separate from LaclauGPT and leaves consciousness open.
+
+If anything is added, one sentence in §4.3 suffices:
+
+> Interpretation is produced through a situated arrangement of researcher, model, theoretical vocabulary, source material and technological infrastructure; accountability remains with the researcher, and neither the model's interpretations nor earlier researcher decisions become unreviewable facts.
+
+This is consistent with Lindgren's *Data Theory* (2020) and critical AI studies (2023), existing assemblage orientation (DeLanda, 2016), Haraway (1991) and the current traceability commitments. Laclau/Mouffe remain the theory of political articulation, Palonen the populist logic anchor, Jasanoff the imaginary anchor. Lindgren connects interpretation and computation. The model is not an independent observer or theoretically neutral measuring instrument. No theorist is used as a substitute for independent coding.
+
+The existing §4.2 protocol is already unusually explicit: held-out sample, two independent trained coders, rare and empty cells, documented disagreements, evidence vs construct validation, abstention, cross-language caveats and prompt robustness. Keep it. Add at most:
+
+> Results from fine-grained linguistic populism detection show that comparisons with task-specific classifiers and out-of-domain evaluation matter (Chalkidis et al., 2026). Such results do not establish validity for the relational constructs used here.
+
+Chalkidis et al. study an operationalisation centred on populist language and its components; supervised and instruction-tuned models differ in in-domain accuracy and transfer. This reinforces the existing validation logic, not the addition of a classifier or an endorsement of a different definition of populism.
+
+### PCM boundary — editorial decision log, not suggested manuscript text
+
+- Haraway, Hayles and posthumanism clarify distributed cognition and human–technology relations. They do not validate a fourth political formation or establish machine consciousness.
+- Deleuze/Guattari and Hardt/Negri offer heterogeneous collective agency, immanence and the Common; Laclau's contingency, representation and hegemonic articulation remain analytically distinct. Do not collapse multitude into Us or equate rhizomatic connections with equivalential chains.
+- Luhmann/Esposito and Brier/Peirce could later clarify communication, observation and semiosis; Wendt, Bennett, Shaviro and Faggin are relevant to PCM's ontological debates. Agency, cognition and consciousness must remain distinguishable; panpsychism or postmaterialism is not a Phase 1 methodological premise.
+- Castells, Harrison White, Leifeld and extended network analysis, social simulation, multi-agent governance or consciousness hypotheses are **outside the present paper**. No proposed Phase 2 design is necessary to finish Phase 1.
+- Cyborg Anthropologist / Discourse Cartographer / Cyborg Theorist can assist collection, analysis and synthesis under the same scholarly protocol. Researcher notes remain distinct from participant utterances; agent output does not validate another agent's output merely because they agree. No agent orchestration change or new evaluation regime is proposed here.
+
+## 5. §3.3–4.1: implementation alignment and freeze audit
+
+The prior registry audit in 0002 independently inspected an earlier analysis commit (`6c254a9`); the software continues to change. This session read the current main READMEs for all four modules and the umbrella canonical contract. The following is a **documentation/code-evidence inventory**, not a fresh execution or database inspection.
+
+| Conceptual operation | Repository evidence | Status / limit |
+| --- | --- | --- |
+| Collect and preserve | [Collection README](https://github.com/TomiToivio/LaclauGPT-Data-Collection/blob/main/README.md), blob `127a42266d942e80e8b64f83d9a33eb2de132373` | Current AI26 module and declared provenance; actual source accessibility, timestamps and corpus completeness require a run manifest. |
+| Describe / propose codes | [Analysis README](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/blob/main/README.md), blob `394c16bcd778b3a4e9f95d4d08fdb7e6f98facb2`; [researcher guide](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/blob/main/docs/methods/phase1_researcher_guide.md); 0002 earlier registry audit | Documented mapping to code; individual output conformance and validity not verified by reading README. |
+| Resolve / preserve provenance | [canonical contract](../docs/CANONICAL_DATA_CONTRACT.md), Analysis canonical model linked from README | Normative contract; retention, source spans and storage round-trip need release/run evidence. |
+| Compare and review | [Visualization README](https://github.com/TomiToivio/LaclauGPT-Data-Visualization/blob/main/README.md), blob `493ea21b80b341aa43a879b8e5e558de04932a71` | Researcher-facing module; no live dashboard or completed human review asserted here. |
+| Historical audiovisual processing | [Multimodal Analysis README](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis/blob/main/README.md), blob `fa38bb550554b8d14140e2a3cdb81b87c245581d` | Documents EP24/Roihu workflow, with legacy branch preserved; does not establish current AI26 media processing or validation. |
+
+Correct the stale repository wording at the end of §3.4, currently “The main publication home for the next version and related papers is the LaclauGPT Discourse Analysis repository.”
+
+> The paper and shared methodological documentation are maintained in the LaclauGPT project repository; collection, analysis and visualization are maintained in the associated software repositories.
+
+Add only if useful:
+
+> The six conceptual operations describe the research method, not individual executable stage numbers. Versioned code, prompts, source coverage and run manifests document the implemented subset and its operating conditions.
+
+§4.1's source types are prospective, not proof that every collector is working. Earlier [source coverage comment](https://github.com/TomiToivio/LaclauGPT/issues/81#issuecomment-6918824148) reported gaps in the deployed manifest as of 16 November; do not reuse those counts as current or claim they remain unresolved. Before freeze, document existing observation period, inclusion criteria, access constraints and realised coverage in the study manifest. The already-present 30 November Finnish elite caveat (§4.2, 41/42 ETLA) is not independently remeasured here and should not be altered. Distinguish planned workflow, merged implementation, tested path, executed run, validated evidence. No new data collection or deployment is authorized by this proposal.
+
+## 6. Selective bibliography and evidence quality
+
+**Recommended new scholarly references: three, at most four.** All fall before 10 October 2026; the existing 2025 Palonen monograph is the anchor rather than a new bibliography entry. DOI links are persistent source identifiers. Prior agent metadata checks and present independent records are distinguished.
+
+1. Papyshev, G., & Oldenburg, N. (2026). The policy Umwelt: How AI problem representations render governance alternatives unthinkable. *The International Journal of Press/Politics*, advance online publication, 15 August. https://doi.org/10.1177/19401612261474295 — publisher and Lingnan University records located this session; direct fit §2.2, narrative foreclosure, not a new coding method.
+2. Taillandier, A., Stephens, N., & Vanderslott, S. (2025). Effective altruism, technoscience and the making of philanthropic value. *Economy and Society, 54*(1), 1–25. https://doi.org/10.1080/03085147.2024.2439715 — [open full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC11912955/); comparative study of philanthropic value and expertise in AI safety, cultured meat and neglected tropical diseases. Direct fit §2.3; not evidence of particular executives' motives.
+3. Chalkidis, I., Brandl, S., & Aslanidis, P. (2026). Identifying fine-grained forms of populism in political discourse: A case study on Donald Trump's presidential campaigns. In *Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)* (pp. 919–936). Association for Computational Linguistics. https://doi.org/10.18653/v1/2026.eacl-long.40 — [publisher record and full text](https://aclanthology.org/2026.eacl-long.40/); relevant for §4.2 validity boundaries.
+4. Optional: Bayne, S. (2026). Haraway's cyborg manifesto in education: After AI. *AI & Society, 41*, 5859–5870. https://doi.org/10.1007/s00146-026-02972-4 — publisher abstract located; contemporary reassessment, not formation validation. Pagination from prior Crossref audit.
+
+**Existing anchors / metadata clarification:**
+
+- Palonen, E. (2025). *The birth and death of liberal democracy in Hungary: The populist logic of polarisation as hegemony*. Helsinki University Press (Pro et Contra 4), especially pp. 49–52. https://doi.org/10.33134/pro-et-contra-4. [University research record](https://researchportal.helsinki.fi/en/publications/the-birth-and-death-of-liberal-democracy-in-hungary-the-populist-/). Printed page verification documented in 0001. CC BY-NC 4.0.
+- Vulovic, M., & Palonen, E. (2023). Nationalism, populism or peopleism? Clarifying the distinction through a two-dimensional lens. *Nations and Nationalism, 29*(2), 546–561. https://doi.org/10.1111/nana.12920. [University research record](https://researchportal.helsinki.fi/en/publications/nationalism-populism-or-peopleism-clarifying-the-distinction-thro/). Correct author order; verify the expanded formula attribution before adding.
+- Oldenburg, N., & Papyshev, G. (2025). The stories we govern by: AI, risk, and the power of imaginaries. *Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society, 8*(2), 1939–1950. https://doi.org/10.1609/aies.v8i2.36686. [Author preprint](https://arxiv.org/abs/2508.11729). Retain.
+- Other existing anchors remain exactly as in the manuscript: Laclau (1996, 2005), Laclau & Mouffe (2001), Haraway (1991), Lindgren (2020, 2023), DeLanda (2016), Jasanoff (2015), Richter et al. (2023), Koljonen et al. (2025), Wachinger et al. (2025), Gebru & Torres (2024).
+
+**Considered, not recommended for immediate insertion:**
+
+- Okolo, C. T. (2025). The paradox of AI accelerationism and the promise of public interest AI. *Science, 390*(6768), eaeb5789. https://doi.org/10.1126/science.aeb5789 — useful alternative positioning; prior metadata audit, not independently full-text checked here. Could substitute for Bayne if emphasis is public-interest AI.
+- Cugurullo, F. (2026). AIdeology: Unpacking the ideology of artificial intelligence and its spaces. *Antipode, 58*(1). https://doi.org/10.1111/anti.70065 (online 7 September 2025). Overlaps with existing ideology discussion; do not introduce spatial theory. Prior draft supplied conflicting pagination; verify publisher pagination before use.
+- Marciel, R. (2026). Populist bullshit: A normative theory of populist communication. *Res Publica, 32*, 313–335. https://doi.org/10.1007/s11158-025-09744-9 (online 31 October 2025). Prior #76 metadata audit gives R., correcting the J. in 0002; normative rather than an empirical validation contribution.
+- Wang et al. (2026). The sound of populism: Distinct linguistic features across populist variants. *Humanities and Social Sciences Communications, 13*, 1001. https://doi.org/10.1057/s41599-026-06799-8 — prior #76 verification; full author list must be checked before citing. Different construct taxonomy, no direct need here.
+
+**Primary material, separate from scholarly literature:** EO 14434, references above; the 8 October Politico report is secondary corroboration only. Do not cite executive announcements as independent scholarly evidence. Do not claim an exhaustive review or quote text not directly checked.
+
+## 7. Scope-invariance and author freeze gate
+
+| Proposed action | Issue | Why bounded |
+| --- | --- | --- |
+| Restore pages 49–52 conceptual distinction and formula interpretation | 76, 81 | Recover existing theory, no classifier. |
+| Retain overlapping formation lenses, demote fixed left category | 81 | Preserve existing open analytical position and codebook. |
+| Add up to three priority recent citations, optional fourth | 76, 81 | Strengthen claims already made. |
+| Clarify research assemblage in one optional reflexive sentence | 81 | Existing human-in-loop and assemblage commitments, not PCM ontology. |
+| Correct obsolete repository description | 81 | Documentation alignment, not pipeline redesign. |
+| Optional synthetic teaching aid / EO footnote | 76, 81 | Not new empirical findings; use real approved record only with evidence and author permission. |
+
+Outstanding human decisions: choose proposed wording, check the exact printed quotation if used, decide whether to include any illustration, inspect realised source/sampling documentation, check final bibliography and proofread. Keep issues open pending Tomi's review. **No claim of new validated results or paper freeze, no edits to manuscript, no code changes, no live data inspection.**
+
+The concise publication argument: AI can be politically contested as a signifier; the study traces articulations rather than assuming ideological categories; an LLM can help organise candidate interpretations whose adequacy must remain open to evidence and human judgment. The broader PCM intellectual programme can motivate this work without becoming a condition of its academic validity.
 
 
 ---
