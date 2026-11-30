@@ -532,6 +532,10 @@ Verified by reading [daily report 2026-11-30](../docs/reports/2026-11-30.md), bl
 
 For each approved graph snapshot, attach a machine-readable coverage manifest: study/run/cohort ID; observation window and cutoff; source/platform/arena/language; eligible collected source IDs; deduplicated/revised/failed/abstained/reviewed counts; relation observability; actor resolution state; projection and codebook versions; excluded observations and reasons. Unit of aggregation is explicitly record, post, author-day, statement, actor or typed edge. Never silently pool EP24 with AI26. No live service or private records accessed.
 
+### EP24 roster guard
+
+The [10 November audit #379](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis/issues/379#issuecomment-6800404927) reported 4,866 records in the pilot namespace, including 3,366 extra full-corpus records beyond the original 1,500-video roster (FI 2,125, PL 1,781, PT 960). This is historical evidence, not a claim that contamination persists. Before the B2 pilot, join to the immutable original IDs or declare a separate full-corpus cohort; assert unique source identities and count out-of-roster records. Report schema-valid, substantive statement-bearing, explicitly no-evidence, error and unattempted outcomes independently, following the [15 November audit #405](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis/issues/405#issuecomment-6919918302). A statement inventory cannot establish pilot membership or completion.
+
 ## B.3. Extend the existing pilot, not the software architecture
 
 | Pilot addition | Evidence and decision rule |
@@ -549,7 +553,7 @@ For each approved graph snapshot, attach a machine-readable coverage manifest: s
 - Chen, H., Bisbee, J., Tucker, J. A., & Nagler, J. (2026). Labeling social media posts: does showing coders multimodal content produce better human annotation, and a better machine classifier? *Political Science Research and Methods*, 14(3), 1019–1031. https://doi.org/10.1017/psrm.2025.10010. Publisher record confirms the five cost/benefit measures; adapt, do not import its substantive results.
 - Kossinets, G. (2006). Effects of missing data in social networks. *Social Networks*, 28(3), 247–268. https://doi.org/10.1016/j.socnet.2005.07.002. Peer-reviewed source for missingness sensitivity.
 - Boudourides, M. (2026). *LLMs for Qualitative and Mixed-Methods Social Network Analysis*. Preprint, https://arxiv.org/abs/2607.14045.
-- *Who Writes the Codebook? An Eight-Step Framework for Auditing LLM-Generated Category Systems* (2026). Preprint, https://arxiv.org/abs/2611.19872.
+- Tamme, T., Hantel, A., & Scheppers, J. (2026). *Who Writes the Codebook? An Eight-Step Framework for Auditing LLM-Generated Category Systems*. Preprint, https://arxiv.org/abs/2611.19872.
 - Kim, J., & Mitchell, J. (2026). *How AI Coders Discuss, Disagree, and Reach Consensus: Challenges and Opportunities for LLM-Based Qualitative Coding*. Preprint, https://arxiv.org/abs/2609.11109.
 
 The last three are candidates from the daily report, corroborated by indexed arXiv abstracts; direct full-text retrieval failed in this session. Do not treat preprint claims as peer-reviewed findings or as evidence of LaclauGPT validity. Full-text reading and bibliographic confirmation remain pending. No new theoretical commitments for Phase 1.
