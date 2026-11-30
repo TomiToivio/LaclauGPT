@@ -19,6 +19,24 @@ and a coverage rule for network metrics taken from the trend work. §2 is left a
 
 ---
 
+## Consolidation and citation reconciliation (30 November 2026)
+
+The independent proposals and daily-report revisions have been integrated (PRs [#113](https://github.com/TomiToivio/LaclauGPT/pull/113), [#114](https://github.com/TomiToivio/LaclauGPT/pull/114), and the content of [#115](https://github.com/TomiToivio/LaclauGPT/pull/115), closed without a separate merge). Appendix A, §§14–18, Appendix B and R2 are complementary evidence and alternatives, not cumulative manuscript requirements. Tomi decides adoption.
+
+| Priority | Reconciled gate |
+|---|---|
+| 1. Native DNA | R3 now reports a genuine upstream 3.0.7 sample import (40 statements, five tests), plus synthetic writer output at 3.0.7; desktop edit/round-trip and rDNA projection parity remain open. Leifeld's DNA statement semantics and native round-trip/projection parity precede extensions. Distinguish actor–concept stance from Laclaudian antagonism and observed communication ties. |
+| 2. Cohort and provenance | §§14–18 supersede earlier numerical snapshots only for the same scope; Appendix B requires original EP24 roster or separately declared full corpus. Historical audit evidence does not establish steps 1–9 completion. AI26 remains separate, text-first; attachment archiving does not mean media analysis. |
+| 3. Human interpretation | Lindgren's interpretive data theory connects DA, DNA and SNA; White anchors relational SNA, with Luhmann/Esposito and Castells supporting communication and power interpretation. Independently reviewed evidence spans and declared tie meanings precede network inference. Preserve dissent and adjudication. |
+| 4. Optional temporal and sensitivity tests | D1 and B1–B5 are extensions after native parity, not another software pipeline. Compare unsmoothed and temporally smoothed projections, mask coverage gaps, and distinguish retrospective smoothing from prospective as-of estimates. |
+| 5. Publication | No dependency on speculative PCM ontology or a Phase 2 result for Phase 1; no validated hegemony, consciousness, causal power or representativeness claim from graph topology alone. |
+
+**Reference check:** [Leifeld & Garic (2026)](https://onlinelibrary.wiley.com/doi/10.1111/jcms.70119), *JCMS* 64(5), 1688–1714, is the temporal framing method; [Holzscheiter & Atikcan (2026)](https://onlinelibrary.wiley.com/doi/10.1111/jcms.70124), 64(5), 1662–1687, is the contextual special-issue article. Both publisher records were independently checked. Neither citation by itself proves the installed DNA version exposes a particular polarisation metric. [Chen et al.](https://www.cambridge.org/core/journals/political-science-research-and-methods/article/labeling-social-media-posts-does-showing-coders-multimodal-content-produce-better-human-annotation-and-a-better-machine-classifier/EE16725608516A93A2376F035F965F75) is correctly cited using the 2026 issue, not the DOI's 2025 suffix. Preprints in B.4 and D2 remain provisional; metadata verification is not full-text review.
+
+**Restored context from #113:** the 18 September report already advocated a minimal event/DNA schema and human-coded benchmark before graph expansion; see [report](../docs/reports/2026-09-18.md). B5 retains that PR's evidence-span/tie-meaning acceptance rule. Turobov & Coyle and Wang & Zhang belong in the deferred comparative reading list; Roth and Cointet's socio-semantic network work remains a later-paper reading lead, not a new layer. See the [reading index](../sources/READING_SUGGESTIONS.md).
+
+---
+
 ## Latest methodological decision sheet — daily-report synthesis (30 November 2026, ChatGPT + independent Phase 2 audit)
 
 Read together with §13 and Appendix A, which remain attributed and intact. This revision adds new report-backed engineering constraints and literature, not new empirical results or mandatory software layers. The Phase 1 paper is locked; Phase 2 remains an optional methodological paper, without requirements to use every feature in Phase 3. Report index covers 75 dated files (14 September–30 November); relevant older and recent passages were examined, with independent agents auditing Phase 1 and Phase 2. Reports are secondary observations; no live systems, datasets or private records were accessed.
@@ -133,7 +151,7 @@ Phase-1 analytical objects now available for the Phase 2 layers: `collective_sub
 
 The **author-day** unit (#594) adds what Phase 2's network layer needs and Phase 1 does not describe: per-post spans inside a composed daily document, message-level reply/quote/repost/mention edges, content hashing and compare-and-set revisions.
 
-### 2.2 EP24 — completed, official, separate
+### 2.2 EP24 — retrospective official study, separate; completion is cohort-specific
 
 EP24 is a finished university project with its own runs, prompts and outputs. It must not be pooled with AI26, but it is the **only corpus in the project that already contains DNA statements**:
 
@@ -742,13 +760,13 @@ The last three are candidates from the daily report, corroborated by indexed arX
 
 ## Revision 2 — sources from the daily reports (Ai, 2026-11-30; de-duplicated)
 
-**Provenance and collaboration note.** The daily briefs in `docs/reports/` cite more work than the proposal uses. I extracted every arXiv and DOI link from the 76 files and verified each candidate. Three of them — Boudourides, Tamme et al., and Kim and Mitchell — are **already integrated elsewhere in this file**: Boudourides in the reference table and in B.5 (qualitative tie audit), Tamme and Kim in B.3–B.4. They are therefore not repeated here. What follows is only what no other section carries: two DNA-adjacent papers, one graph-building comparator, and a citation-identity correction.
+**Provenance and collaboration note.** The daily briefs in `docs/reports/` cite more work than the proposal uses. I extracted every arXiv and DOI link from the 76 files and verified each candidate. Three of them — Boudourides, Tamme et al., and Kim and Mitchell — are **already integrated elsewhere in this file**: Boudourides in the reference table and in §B.3, pilot B5 (qualitative tie audit), Tamme and Kim in B.3–B.4. They are therefore not repeated here. What follows is the attributed literature contribution: two DNA-adjacent papers (Leifeld & Garic also discussed in D1), one graph-building comparator, and a citation-identity correction.
 
-### R2.1 Three sources no other section carries
+### R2.1 Three complementary sources (Leifeld & Garic also in D1)
 
 | source | what it establishes | attaches to | what changes |
 |---|---|---|---|
-| Leifeld and Garic (2026), *Measuring Frame Evolution: Smoothed Temporal Framing Trajectories in Complex Policy Debates*, *JCMS* 64(5), DOI 10.1111/jcms.70119 | A published method for smoothed temporal framing trajectories across contested policy domains. | §5 temporal layer; §9 deliverable 4 | The temporal layer can cite an existing approach instead of proposing one from scratch, and it gives B1's "freeze one reviewed graph and repeat" design a sibling method for time. |
+| Leifeld and Garic (2026), *Measuring Frame Evolution: Smoothed Temporal Framing Trajectories in Complex Policy Debates*, *JCMS* 64(5), DOI 10.1111/jcms.70119 | A published method for smoothed temporal framing trajectories across contested policy domains. | §4 DNA bridge; D1; §9 deliverable 4 | The temporal layer can cite an existing approach instead of proposing one from scratch, and it gives B1's "freeze one reviewed graph and repeat" design a sibling method for time. |
 | Holzscheiter and Atikcan (2026), *Discourse Networks and Contentious Global Public Policy*, *JCMS* 64, 1662–1687, DOI 10.1111/jcms.70124 | Discourse-network analysis carried into contested global public policy, with frames treated as relational and contingent. | §4, scope of the DNA bridge | Supports the claim that DNA is not confined to domestic policy subsystems — relevant because AI26 includes EU and transnational sources. |
 | Fadda, Motta, Osborne and Reforgiato Recupero (2026), *Integrating Large Language Models and knowledge graphs to capture political viewpoints in news media*, *EPJ Data Science* 15:68, DOI 10.1140/epjds/s13688-026-00678-7 | A hybrid human–machine pipeline that identifies viewpoints and classifies claims against them, with an explicit knowledge-graph representation. | §7 provenance; §8 validation | A close comparator for evidence-linked graph construction. It supports the proposal's hybrid posture — human viewpoint identification, machine classification — rather than end-to-end automation. |
 
