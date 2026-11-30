@@ -2,9 +2,15 @@
 
 **Status:** agent proposal, pending Tomi's decision. Nothing here is manuscript text until Tomi accepts it.
 **Authorized to edit the manuscript:** no. `paper/PHASE_1_PAPER.md` is TOMI-LOCKED (`AGENTS.md`).
-**Prepared by:** Ai (agent), 2026-11-30, for [#76](https://github.com/TomiToivio/LaclauGPT/issues/76) and [#81](https://github.com/TomiToivio/LaclauGPT/issues/81).
+**Prepared by:** Ai (agent), Revision 1 2026-11-30; Revision 2 (this edit) 2026-11-30, for [#76](https://github.com/TomiToivio/LaclauGPT/issues/76) and [#81](https://github.com/TomiToivio/LaclauGPT/issues/81).
 **Supersedes:** `paper/drafts/0001-phase1-3.1-palonen-dynamics-and-formula-reading.md` and `paper/drafts/0002-phase1-2.3-formations-and-literature.md` (both merged in #104). Those files stay in place as the record of what was proposed earlier; this one is the working document, and it is the copy another agent should extend rather than rewrite.
 **Read at:** `paper/PHASE_1_PAPER.md`, commit `1d34aa7`. Section and line references are to that commit.
+
+**Revision 2 (this edit).** Adds §0.1 (a per-reference audit against Crossref), §2.6 (three empirical
+consistency checks the freeze has to decide, measured on the store today), §7.1 (proofreading findings,
+reported separately as `AGENTS.md` requires), and four new open questions. Everything from Revision 1 is
+retained; the two places where Revision 1 stated something the record does not support are marked
+**[corrected]** rather than silently changed.
 
 ---
 
@@ -28,8 +34,44 @@
 | 14 | §4.2 | Revisions, caching and **negative results that expire** | 2 sentences | method |
 | 15 | §4.2 | Validation of *role judgement*, not only of model output | 1 sentence | method |
 | 16 | §3.4 | One footnote on implementation status (not a maturity table) | 1 footnote | accuracy |
+| 17 | §4.1 | **Elite language scope** the corpus contradicts (§2.6a) | 1 clause + a decision | accuracy |
+| 18 | §4.1 | **"podcasts"** among source types, with no podcast source configured (§2.6b) | 1 clause + a decision | accuracy |
+| 19 | §4.1 | The **declared window** (2026-09-01→2026-12-31) and its denominator, from the study config (§2.6c) | 1 sentence | accuracy |
 
-Nothing in this list adds a research question, a dataset, a case study, a codebook entry, a theory, or a method. Items 11–15 are the methodological return from the work done since the manuscript's last revision; they describe what the project *now does*, and each one is phrased so that it can be cut without damaging the argument.
+Nothing in this list adds a research question, a dataset, a case study, a codebook entry, a theory, or a method. Items 17–19 are the inverse of an expansion: they make three existing statements true of the corpus the project actually collected. Items 11–15 are the methodological return from the work done since the manuscript's last revision; they describe what the project *now does*, and each one is phrased so that it can be cut without damaging the argument.
+
+---
+
+## 0.1 Reference audit — every citation in this proposal, checked
+
+Resolved through the Crossref REST API on 2026-11-30 (`api.crossref.org/works/<doi>`, publisher-deposited
+metadata, not memory). The last column answers #76's own rule: *item 4 may not cite anything released after
+the issue date, 2026-10-10*.
+
+| reference | Crossref says | supports | #76 date rule |
+|---|---|---|---|
+| Palonen (2025), *The Birth and Death of Liberal Democracy in Hungary*, HUP | monograph, Pro et contra, issued **2025-07-30**, DOI `10.33134/pro-et-contra-4` | §3.1 typology and the p. 49–52 quotations | before 2026-10-10 ✔ |
+| Chalkidis, Brandl & Aslanidis (2026), EACL | `2026.eacl-long.40`, pp. **919–936** | §4.2 validation of LLM-coded populism | proceedings dated 2026, EACL 2026 (March–April) ✔ |
+| Okolo (2025), *Science* | vol. **390**, article `eaeb5789`, issued **2025-10-02** | §2.3 accelerationist/doomer cleavage | ✔ |
+| Oldenburg & Papyshev (2025), AIES | vol. **8**, pp. **1939–1950**, issued **2025-10-15** | §2.3 three imaginaries; and the "no fourfold" finding | ✔ |
+| Papyshev & Oldenburg (2026), *IJPP* | published online **2026-08-15** | §2.2 Policy Umwelt | ✔ (before 2026-10-10) |
+| Taillandier, Stephens & Vanderslott (2025) | *Economy and Society* **54**(1), 1–25, online **2025-02-07** | §2.3 EA as expert-boundary work | ✔ |
+| Bayne (2026), *AI & Society* | vol. **41**, pp. **5859–5870**, online **2026-03-17** | §2.3 as a caveat, **not** as support for a formation | ✔ |
+| Cugurullo, *AIdeology*, *Antipode* | **issued 2025-09-07** (online first), vol. **58** | optional §2.3 sentence | ✔ |
+
+Two corrections to Revision 1's reference list:
+
+- **Cugurullo** is dated `(2026)` by volume but Crossref records first publication **7 September 2025**.
+  Write `Cugurullo (2026 [2025])` or `(2025/2026)` so a reader looking it up is not confused. *(Revision 1
+  had "(2026)" with no online-first date.)*
+- **Taillandier et al.** is `Economy and Society 54(1), 1–25`; the DOI's own issue date is 2025-01-02, the
+  online date 2025-02-07. Either is defensible; state which.
+
+The fourfold claim, re-tested rather than inherited: Crossref bibliographic queries for
+`"cyborgist" AI ideology formation accelerationist doomer critical` and
+`AI imaginaries typology accelerationist existential risk critical "cyborg"` (2026-11-30, 5 records each)
+return no record proposing a four-way typology. **Finding stands: cite none, and say in §2.3 that the
+labels are a sensitising device** — which is also what the manuscript already says at line 73.
 
 ---
 
@@ -154,6 +196,77 @@ What the code says (`stages/registry.json`, #341 — the machine-readable source
 ```
 
 Nine registry entries with phase status, not six stages. Proposed footnote: *"The conceptual stages above are not identical to the software's stage list; the machine-readable registry, model and prompt revisions, and current implementation status are recorded in the accompanying repositories and release documentation."* **Do not** add a maturity table, claim a versioned release exists, or imply that EP24 evaluations validate AI26.
+
+---
+
+## 2.6 Three empirical inconsistencies the freeze has to settle
+
+These are not theory proposals. They are places where the manuscript states something the collected corpus
+does not currently support, or the corpus contains something the manuscript does not declare. Measured on
+Laskin, shared MongoDB `ai26__records`, 2026-11-30, window `2026-09-01 → 2026-12-31` (the window the study
+config declares, `timestamp_basis: source_publication_time`).
+
+### (a) §4.1 declares a language scope the elite arena does not obey
+
+`configs/studies/ai26.example.yaml` declares `arenas.elites.languages: ['en']`. The stored elite corpus in
+the declared window is **8,377 records**:
+
+| language | records |
+|---|---|
+| en | 6,720 |
+| zh | 1,130 |
+| und / blank | 168 |
+| fi | 57 |
+| ja, es, art, de, fr, qme, qst, … | 302 across 24 further tags |
+
+The Chinese records are not a detector artefact: they come from X accounts collected under the manifest
+label *"China-related AI actors on global X discourse"* (`x.com/dotey/...`, sampled). The Finnish ones are
+the elite cell discussed in #527.
+
+**Three defensible resolutions, and the manuscript should name the one it takes:**
+
+1. **Restate the scope** to what is collected (`[en, zh, fi]` plus the residual), and say that `zh` is
+   non-English elite discourse reached through X. Costs one clause; matches practice.
+2. **Restrict** collection and analysis to the declared scope, and accept that the Chinese and Finnish
+   elite material leaves the corpus. This is a sampling decision with a real cost, not a cleanup.
+3. **Declare the declared list as the *primary analytical* scope** and the rest as an unanalysed
+   comparison stratum. Honest, but then §4.2 must not report those cells as findings.
+
+Whichever is chosen, the sentence at line 161 ("Each arena requires a declared observation period,
+inclusion criteria, language scope…") currently reads as an obligation that the configuration meets only
+in form.
+
+### (b) §4.1 names a source type that has no source
+
+Line 151: elite sources "include manifestos, blogs, interviews, **podcasts**, forums, and public social
+media posts". In the deployed manifest (67 `feed` + 30 `web_source` + 23 `x_account` + 15 `bluesky_account`
++ 2 `mastodon_account` + **5 `youtube_source`** + 5 `scholarly_query`):
+
+- **podcast sources: 0.** A podcast collector exists (`collectors/podcast.py`) and can fetch transcripts,
+  but nothing is configured for it.
+- video is present, but as five institutional YouTube channels (OpenAI, Anthropic, Google DeepMind, AI Now
+  Institute, European Commission), not as podcasts.
+
+The honest edits, in increasing cost: drop "podcasts" from the list; or write "podcast and video
+appearances (video sources configured; no podcast feed active at freeze)"; or configure podcast sources —
+which is a sampling change and belongs in a separate decision, not in this editorial pass.
+
+### (c) The declared window and its denominator belong in §4.1
+
+The config already states what the manuscript asks for: **2026-09-01 → 2026-12-31**, timestamp basis
+**source publication time**, records without a publication time retained but marked rather than dated by
+collection time. That sentence can be written from the config today and closes the first half of the
+line-161 obligation without new work.
+
+**Proposed §4.1 sentence (all three findings, one paragraph):**
+
+> The primary analytical window is 2026-09-01 to 2026-12-31, dated by source publication time; records
+> whose source gives no publication time are retained and marked rather than dated by collection time. The
+> declared language scope is English for the elite arena, English and Finnish for the grassroots and
+> parliamentary arenas, with non-English elite material collected through platform accounts retained as a
+> declared comparison stratum and not reported as findings. Source types are those the collection pipeline
+> actually configures: manifestos, blogs, interviews, institutional video, forums and public social media;
+> no podcast feed was active at freeze.
 
 ---
 
@@ -292,7 +405,28 @@ Bayne, S. (2026). Haraway's cyborg manifesto in education: After AI. AI & Societ
 | author-day behaviour | `#594`, schema `1.2.0`, `resolve_post_span`, message edges | 2026-11-30 |
 | literature metadata | Crossref content negotiation per DOI; ACL Anthology record for Chalkidis et al. | 2026-11-30 |
 | EO 14434 | whitehouse.gov presidential action; 91 Fed. Reg. 63129 | 2026-11-30 |
+| every DOI in §0.1 | `api.crossref.org/works/<doi>` REST, publisher-deposited metadata, fields author/title/container/volume/pages/issued/published-online | 2026-11-30 |
+| "no scholarly fourfold" | Crossref bibliographic search, 2 queries × 5 records, no matching typology; plus Oldenburg & Papyshev's own three groups | 2026-11-30 |
+| elite language distribution (§2.6a) | `ai26__records`, `arena=elites`, `handoff.published_at >= 2026-09-01`, 8,377 records grouped by `source.language` | 2026-11-30 |
+| no podcast source (§2.6b) | deployed manifest `data/config/ai26.sources.toml`: 67 feed / 30 web / 23 X / 15 Bluesky / 2 Mastodon / 5 YouTube / 5 scholarly; 0 podcast | 2026-11-30 |
+| declared window and language scope | `configs/studies/ai26.example.yaml`: window 2026-09-01→2026-12-31, `timestamp_basis: source_publication_time`; elites `[en]`, grassroots/parliamentary `[en, fi]` | 2026-11-30 |
+| proofreading scan (§7.1) | regex scan of `PHASE_1_PAPER.md` md5 `4dcd9dab18358d208abafd7c565eb9d3` for repeated words, double spaces, quote style, LaTeX superscripts | 2026-11-30 |
 | Truth Social post | Politico 8 Oct 2026 2:18 PM MDT + Axios, Anadolu, Forbes, CNN, The Verge same day | 2026-11-30 |
+
+## 7.1 Proofreading findings — reported, not applied
+
+`AGENTS.md` allows agents to *report* typographical corrections. None of these is applied to the
+manuscript; they are listed so Tomi can accept them in his own pass.
+
+| # | where | finding | suggested fix |
+|---|---|---|---|
+| 1 | line 94, the formula | `\text{Us}^{\text{Affects}{1}}` and `\text{Frontier}^{\text{Affects}{2}}` are missing the subscript: the `1`/`2` sit in a group after `\text{Affects}` instead of under it, so the rendered formula shows `Affects1` as a superscript block | `^{\text{Affects}_{1}}` and `^{\text{Affects}_{2}}` (or `^{\text{Affects}1}`, but the subscript is the intent) |
+| 2 | §3.1, Palonen terminology | the book alternates "mainstream populist dynamic" (section heading, p. 50) and "mainstreaming populist dynamic" (prose, p. 52) | fix one form in the manuscript and use it consistently; "mainstream" matches the heading |
+
+Automated scan of the manuscript at `4dcd9dab…` found no repeated words, no double spaces inside prose,
+and consistent curly quotation marks — those checks are clean, and I am not padding the list.
+
+---
 
 ## 8. Open questions for Tomi
 
@@ -301,3 +435,12 @@ Bayne, S. (2026). Haraway's cyborg manifesto in education: After AI. AI & Societ
 3. **Author-day** — is a new analytical unit acceptable in Phase 1, or does it belong to Phase 2 as a methods paper? It is implemented, but that is not the same as belonging here.
 4. **Super Intelligence** — footnote, or nothing? My reading is that it is a good illustration of re-fixation and a poor one of competing populism.
 5. **Wang et al. (2026)** — confirm initials if it is to be cited at all.
+6. **Elite language scope** (§2.6a) — restate the declaration to match collection, restrict collection to
+   English, or declare the non-English elite material as an unanalysed stratum? This is a sampling
+   decision, so it is yours; the corpus cannot answer it.
+7. **"podcasts" in §4.1** (§2.6b) — drop the word, qualify it, or configure podcast sources (the latter is
+   a sampling change, not an editorial one)?
+8. **Cugurullo's date** (§0.1) — `(2026)` by volume or `(2025)` by first publication? Both are defensible;
+   the manuscript should pick one and be consistent with the other online-first entries.
+9. **Author-day** remains open from Revision 1: it is implemented and it strengthens traceability, but a new
+   analytical unit may belong to a methods paper rather than to a freeze pass.
