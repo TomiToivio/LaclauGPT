@@ -1,5 +1,7 @@
 # Phase 3 — preliminary-results paper: draft proposal (issue #53)
 
+> **Cross-proposal reconciliation (ChatGPT, 2026-11-30):** See the [integrated manuscript synthesis and merge audit](drafts/0006-draft-integrated-paper-synthesis.md) and Revision 4 at the end for the current reading of the historical material. In particular, use 4.9% latest-source binary assessments as a candidate frequency; 6.1% any-true and 3.9% all-true are sensitivity counts. The reported ready-record ratios need an explicit ready intersection; no persisted review status does not exclude offline review.
+
 > [!NOTE]
 > **Archived working document.** Phases were retired on 2026-11-30: the project now has one paper draft, [PAPER_DRAFT.md](../PAPER_DRAFT.md), written by Tomi, and the next version may mix material that this file files under "Phase 3" with material from the other proposals. This file is therefore **not a plan and not a queue** — it is a working record whose sources, measurements and corrections remain usable. The manuscript is read-only for agents.
 >
@@ -879,3 +881,33 @@ The reference list now reflects the R2.5 check rather than repeating the pre-che
 **What this means for the paper.** Use the source-level latest result for any prevalence statement: **202 / 4,085 = 4.9 %**, not 442 / 5,844 = 7.6 %. Report the object-level count as a pipeline-output count and report the 92 conflicting sources as a unit-instability finding. The corrected reach table is the defensible coverage result; the corrected platform field means the paper can describe both the collected corpus and the analysed corpus without pretending they are one basis. No claim of temporal change, arena prevalence or formation dominance is licensed by this revision.
 
 **No manuscript edit.** `research/PHASE_3_PAPER_DRAFT.md` remains at md5 `12b7c47ceecee01c11a90d35b62b533f`; the locked Phase 1 manuscript is untouched.
+
+---
+
+## Revision 4 — cross-proposal reconciliation and denominator guard (ChatGPT, 2026-11-30)
+
+**Supersession:** R3 is the latest recorded same-cutoff exact-URL join and fixes the repeated-object and platform-field errors in R1–R2. The older joint reconciliation and Appendix A abstract are historical inputs, not the lead empirical figures. R3's interpretations remain subject to the following explicit scope limits; no live store was queried.
+
+| Measure from R3, 18:02:16 UTC | Recalculation / interpretation |
+|---|---|
+| 22,849 stored records; 12,983 handoff-ready | Different denominators; readiness and study eligibility are not equivalent. |
+| 5,846 result objects; 4,087 distinct exact source URLs | 5,846 − 4,087 = 1,759 additional analysis objects. No unmatched or multiple record matches in the reported exact join; do not generalize this to all future joins or author-day inputs. |
+| 442 / 5,844 binary object assessments | 7.56%, output-level frequency, not source prevalence. |
+| 202 / 4,085 latest-source binary assessments | 4.94%, a descriptive candidate frequency in this selected analysed set; two sources lack a binary value. No population/arena prevalence claim. |
+| 92 / 4,087 sources with conflicting Boolean values | 2.25% of the source inventory; a repeat-analysis instability indicator, not a human accuracy or error rate. Report the fraction among repeat-analysis sources (92 / 885 = 10.4%) only if the conflict definition indeed uses this same cohort, as R3 states. |
+| 251 / 4,087 any-true; 161 / 4,087 all-true | 6.14% and 3.94% of the whole source inventory; the denominator includes the two no-binary-value sources. Do not label these as binary-only rates, or treat no-evidence as a negative political judgment. |
+| 4,087 / 12,983; X 139 / 7,788; RSS 2,503 / 2,747 | 31.48%, 1.78%, 91.12% are the reported **analysed-source to ready-record ratios**. R3 resolves the exact join and units but the documented query description does not explicitly show the numerator was restricted to the ready intersection. Earlier §3 lists 5,839 of 5,844 with ready status, so exact matching alone is insufficient. Confirm distinct analysed-and-ready record IDs per platform at the same cutoff before calling these eligible-source reach. |
+
+**Correction to the wording in R3.3/R3.7 (not the recorded counts):** call the ratios provisional operational coverage indicators until intersection membership and eligibility are reproducible. Do not infer the number of remaining eligible records by subtraction yet. The qualitative X/RSS processing imbalance is supported by the reported counts, but its exact magnitude as readiness-conditioned coverage needs that check. R3.5 correctly distinguishes current record platform, result-snapshot platform and source type; retain both labelled bases and never silently swap them.
+
+**Minimum frozen query contract for the next empirical audit:**
+
+1. Freeze one input manifest and cutoff; declare observation window, language/arena inclusion, stable source identities, record revisions and handoff eligibility. Distinguish raw records, author-day units and results.
+2. Join result and source identities at the same cutoff, count unmatched/multiple/ambiguous matches, and intersect with the eligible-ready set explicitly. Report the numerator and denominator as distinct IDs and exclusions by platform, not approximate collection counts.
+3. Select one result per source/revision using a declared deterministic policy (`completed_at`, stable tie-breaker and pinned code/model/codebook/prompt version where possible). Retain `created_at` latest and any/all sensitivity for comparison, including missing assessments rather than converting them to false.
+4. Retain the 64-revision provenance finding in R2.1 as a warning against claiming one homogeneous run; a pinned re-run or revision-stratified sensitivity is needed before strong cross-arena comparisons.
+5. Join independent review evidence by the selected source/result version; the observed zero persisted `result.review.status` values does not rule out offline review. Preserve reviewer disagreement and withheld data; no claim of validated ideological mapping.
+
+**Suggested results paragraph for Tomi to rewrite:** A dated operational audit found 5,846 analysis objects corresponding to 4,087 source URLs. Repeated analysis altered the candidate coding: the positive formula-assessment frequency was 7.6% over binary result objects but 4.9% over the latest binary result per source. This discrepancy, strongly uneven source processing and conflicting codes for repeated sources demonstrate why analysis-unit selection and validation must precede political interpretation. These are properties of the instrument and its observed material, not estimates of populism in society. At the audited instant no review status was recorded in the queried result field; independent interpretation and eligibility checks remain necessary.
+
+**Verification:** arithmetic and consistency check of R3.1–R3.7, R2.1 and earlier §3/§8, at repository commit `1c20208`, 2026-11-30. R3's underlying database query remains attributed to Ai; neither its raw results nor review events were independently re-executed or inspected in this pass. No manuscript, schema, codebook or dataset change.

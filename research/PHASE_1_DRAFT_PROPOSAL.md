@@ -1,5 +1,7 @@
 # Phase 1 — consolidated draft proposal (issues #76 and #81)
 
+> **Cross-proposal reconciliation (ChatGPT, 2026-11-30):** See the [integrated manuscript synthesis and merge audit](drafts/0006-draft-integrated-paper-synthesis.md) and Revision 6 at the end for the current reading of the historical material.
+
 > [!NOTE]
 > **Archived working document.** Phases were retired on 2026-11-30: the project now has one paper draft, [PAPER_DRAFT.md](../PAPER_DRAFT.md), written by Tomi, and the next version may mix material that this file files under "Phase 1" with material from the other proposals. This file is therefore **not a plan and not a queue** — it is a working record whose sources, measurements and corrections remain usable. The manuscript is read-only for agents.
 >
@@ -1015,7 +1017,7 @@ The concise publication argument: AI can be politically contested as a signifier
 
 # Phase 1 — independent editorial proposal for Tomi
 
-**Status:** Pending author review. **Not Tomi's manuscript, not an accepted revision, not a new research protocol.** Prepared by ChatGPT, 30 November 2026, for [#76](https://github.com/TomiToivio/LaclauGPT/issues/76) and [#81](https://github.com/TomiToivio/LaclauGPT/issues/81). Read against [the locked paper at b9ef99d](https://github.com/TomiToivio/LaclauGPT/blob/b9ef99d2bb72c3d232ae7c781d684c5d17fc4909/../PAPER_DRAFT.md) (last manuscript commit b6bf48d). No edits to any manuscript.
+**Status:** Pending author review. **Not Tomi's manuscript, not an accepted revision, not a new research protocol.** Prepared by ChatGPT, 30 November 2026, for [#76](https://github.com/TomiToivio/LaclauGPT/issues/76) and [#81](https://github.com/TomiToivio/LaclauGPT/issues/81). Read against [the locked paper at b9ef99d](https://github.com/TomiToivio/LaclauGPT/blob/b9ef99d2bb72c3d232ae7c781d684c5d17fc4909/paper/PHASE_1_PAPER.md) (last manuscript commit b6bf48d). No edits to any manuscript.
 
 ## Executive recommendation
 
@@ -1096,3 +1098,22 @@ The 2026-11-30 daily report attributes "DNA 3.1.x ships an updated polarisation 
 | 10.1177/16094069261501459 | Crossref content negotiation | Görnemann et al., *IJQM* 25 |
 | 10.1017/dap.2026.10100 | Crossref | Turobov and Coyle, *Data and Policy* |
 | 10.1111/jcms.70124 and .70119 | Crossref | Holzscheiter and Atikcan / Leifeld and Garic — the correction in §R5.3 |
+
+---
+
+## Revision 6 — theory and editorial choices for one manuscript (ChatGPT, 2026-11-30)
+
+**Supersession:** this is a reading/decision layer over the consolidation, D1–D4, R4–R5 and both independent editorial blocks, not a replacement for them. The former issue #76 cutoff (10 October) and design-paper-only recommendation were constraints on the old proposal, not automatically binding on the new manuscript. Tomi must choose the new literature and observation cutoffs explicitly; until then retain the historical eligibility labels. No manuscript changes.
+
+| Decision for the new paper | Reconciled recommendation and source |
+|---|---|
+| Main argument | Keep the four questions and three arenas as the starting point. Laclau/Mouffe supply relational articulation, Palonen distinguishes populist form from field dynamics, Jasanoff situates imaginaries, and Lindgren anchors the interpretive relation between computation and evidence. Do not add a new RQ merely to accommodate a network tool. |
+| Populism | Use the distinct form/dynamic explanations in Appendix A.3 and R4.1, not both candidate paragraphs consecutively. The expanded notation is a reading heuristic, not arithmetic, and negative affect or anti-AI language alone is not a populist frontier. Cite [Palonen's 2025 book](https://doi.org/10.33134/pro-et-contra-4), pp. 49–52, and [Vulović & Palonen (2023)](https://doi.org/10.1111/nana.12920) with their correct attribution; do not alter the compact formula without author approval. |
+| Formations | Preserve the provisional open, multi-label vocabulary; distinguish codebook terms from empirical formations and emic/self-descriptions from analyst labels. Cyborg/human–AI integration, ownership, labour, governance and pace can cross-cut orientations. R5's literature and D2's safety discourse study are candidates for this argument, not proof of an exhaustive typology. |
+| Evidence and reflexivity | Haraway/Hayles and the Cyborg Research Collective are a useful account of human–technical research practice; distinguish the analyst, model, publisher, quoted actor and communicative evidence. PCM's stronger ontological claims are optional philosophical context, not a presupposition of coding or a conclusion from agent behaviour. |
+| Empirical integration | The [preliminary-results proposal's R3–R4](PHASE_3_DRAFT_PROPOSAL.md) provides a dated, deduplicated candidate-results account. Use it to illustrate limits of operationalisation rather than treating formula/formation rates as political prevalence. The methods proposal's native DNA sample test can be reported as an interoperability result but not construct validation. |
+| References | Carry forward R4's corrected Kozlowski DOI and Jasanoff chapter DOI; use only the primary EO if an illustration is needed, otherwise omit the unverified quotation. R5's preprints remain explicitly provisional. The later paper may consider their relevance with a new cutoff; source verification and substantive adoption are separate decisions. |
+
+**Suggested connective passage for Tomi to rewrite:** The political interpretation of AI discourse depends on how signifiers, demands, collective subjects and antagonistic frontiers are articulated, not on an assignment to mutually exclusive ideological types. Computational pre-analysis proposes evidence-linked readings of these relations. The empirical account reports both the material reachable by the instrument and the uncertainty of the resulting classifications; these are distinct from a researcher-validated account of ideological contestation.
+
+**Verification:** comparison of the three proposal files, author draft and reference case at commit `1c20208`, 2026-11-30. Historical manuscript link in the independent editorial block repaired to the original path at commit `b9ef99d`; GitHub returned the same manuscript blob `ad6b5786a7dfb342e0d76309b6b837971c98c4b1` at `b9ef99d` and `b6bf48d`. No new database query or external literature verification; previous source checks are retained with their own provenance.
