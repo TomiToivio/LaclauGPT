@@ -4,6 +4,12 @@
 
 **Tomi-owned manuscript:** [PAPER_DRAFT.md](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md) is read-only for agents on every branch. Tomi alone rewrites it. Do not edit, regenerate, merge proposals into, or otherwise change the manuscript without explicit authorization for the exact edit. Put evidence-backed suggestions in [research/drafts/](https://github.com/TomiToivio/LaclauGPT/tree/main/research/drafts); proposals are not adopted merely by merging them.
 
+## Current research plan
+
+- **Evidence:** use the continuously running AI26 pipeline, with timestamped measurements and provenance in reports and research notes.
+- **Method:** develop and validate methods through human review, not stage completion.
+- **Sources and corrections:** retain earlier proposals as historical research material for Tomi to evaluate.
+
 ## Near-term operational priority
 
 The priority is the working system rather than the next architecture:

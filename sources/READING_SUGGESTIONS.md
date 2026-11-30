@@ -2,6 +2,8 @@
 
 # LaclauGPT reading suggestions
 
+> **Note on the section titles.** Some sections below are grouped under "Phase 1" / "Phase 2" headings because that is how the literature was filed when it was found. The project's four-phase paper plan was **retired on 2026-11-30**: there is one paper draft, [`PAPER_DRAFT.md`](../PAPER_DRAFT.md), being rewritten by Tomi. Treat the phase headings as archival filing labels, not as a plan or a queue.
+
 This is a cumulative list of literature that appears directly relevant to LaclauGPT but has not necessarily been added as a local PDF source yet.
 
 Use this file for **reading candidates / related work discovered during research**. When a PDF is later added to `sources/pdfs/` and actually processed, add or update the corresponding entry in `SOURCES.md` and, when useful, `SUMMARIES.md`.

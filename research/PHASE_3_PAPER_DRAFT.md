@@ -2,7 +2,7 @@
 
 > **Status:** Draft content plan for AI26 Phase 3. This file plans an intermediate-results paper and contains no invented empirical findings.
 > **Source roadmap issue:** [#53](https://github.com/TomiToivio/LaclauGPT/issues/53)
-> **Phase progression:** [Phase 1](PHASE_1_PAPER.md) · [Phase 2](PHASE_2_PAPER_DRAFT.md) · [Phase 3](PHASE_3_PAPER_DRAFT.md) · [Phase 4](PHASE_4_PAPER_DRAFT.md)
+> **Phase progression:** [Phase 1](../PAPER_DRAFT.md) · [Phase 2](PHASE_2_PAPER_DRAFT.md) · [Phase 3](PHASE_3_PAPER_DRAFT.md) · [Phase 4](PHASE_4_PAPER_DRAFT.md)
 > **Constraint:** Preliminary findings must be clearly separated from hypotheses, interpretation, and speculation.
 
 ## Abstract

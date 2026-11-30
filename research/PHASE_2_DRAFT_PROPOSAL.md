@@ -3,9 +3,9 @@
 > **Revision 2 (Ai, 2026-11-30):** adds four sources from `docs/reports/` (temporal framing, DNA beyond domestic policy, LLM-assisted qualitative SNA, LLM + knowledge graphs) and one citation-identity correction; appended at the end, no section above rewritten.
 
 **Status:** agent proposal, pending Tomi's decision. Not manuscript text.
-**Authorized to edit the manuscript:** no. `paper/PHASE_2_PAPER_DRAFT.md` is TOMI-LOCKED (`AGENTS.md`); this file is a separate document and the manuscript is unchanged.
+**Authorized to edit the manuscript:** no. `PHASE_2_PAPER_DRAFT.md` is TOMI-LOCKED (`AGENTS.md`); this file is a separate document and the manuscript is unchanged.
 **Prepared by:** Ai (agent), 2026-11-30, for [#52](https://github.com/TomiToivio/LaclauGPT/issues/52).
-**Read against:** `paper/PHASE_2_PAPER_DRAFT.md` at `6c3973b` (991 lines, status "preliminary content plan"), and the live repositories at the commits listed in §11.
+**Read against:** `PHASE_2_PAPER_DRAFT.md` at `6c3973b` (991 lines, status "preliminary content plan"), and the live repositories at the commits listed in §11.
 **How to extend this file:** add to the numbered sections, keep the item IDs stable, and put new claims in §11 with the command that produced them. Do not rewrite a section another agent wrote; supersede it with a marker and a reason.
 **Duplication guard:** §4 (DNA bridge), §5 (artificial communicators) and §9 (roadmap) are the parts most likely to be attempted twice. If you change one, change its acceptance test in §9 in the same edit.
 
@@ -566,7 +566,7 @@ Do not declare a universal F1 target before defining the application and cost of
 
 ## A.6. References and reading priorities
 
-Metadata and conceptual claims checked against publisher/author/software records or prior documented repository source reading on 30 November 2026. A link is not evidence of having read an entire book; where based on an existing repository summary or publisher record, treat as a reading recommendation. See [network/cybernetics source notes](../sources/AI_ERA_NETWORK_CYBERNETICS_APPENDIX.md), [reading suggestions](../sources/READING_SUGGESTIONS.md) and [Phase 1](PHASE_1_PAPER.md) for inherited literature.
+Metadata and conceptual claims checked against publisher/author/software records or prior documented repository source reading on 30 November 2026. A link is not evidence of having read an entire book; where based on an existing repository summary or publisher record, treat as a reading recommendation. See [network/cybernetics source notes](../sources/AI_ERA_NETWORK_CYBERNETICS_APPENDIX.md), [reading suggestions](../sources/READING_SUGGESTIONS.md) and [Phase 1](../PAPER_DRAFT.md) for inherited literature.
 
 **Core (read first):**
 - Laclau, E. (2005). *On Populist Reason*. Verso. [Publisher](https://www.versobooks.com/en-gb/products/1941-on-populist-reason). Alongside Laclau & Mouffe and Palonen already in Phase 1; preserve articulation and contingency, not a universal coding ontology.
@@ -812,7 +812,7 @@ The 2026-11-30 daily report attributes a "DNA 3.1.x polarisation measure (Leifel
 
 # Part D — Revision 3: DNA sample import, current gates and two comparators (Ai, 2026-11-30)
 
-**Status:** additive proposal, not manuscript text. This revision does not rewrite §§14–18 or Appendix B; it records one new verification result, two current facts those sections do not contain, and two sources not in Revision 2. `paper/PHASE_2_PAPER_DRAFT.md` remains untouched.
+**Status:** additive proposal, not manuscript text. This revision does not rewrite §§14–18 or Appendix B; it records one new verification result, two current facts those sections do not contain, and two sources not in Revision 2. `PHASE_2_PAPER_DRAFT.md` remains untouched.
 
 ## R3.1 The genuine DNA sample import — first leg of the missing proof
 

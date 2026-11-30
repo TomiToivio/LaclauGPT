@@ -26,7 +26,7 @@ The former root `pyproject.toml` was removed because this repository no longer p
 
 ### Kept here intentionally
 
-- `paper/`
+- `PAPER_DRAFT.md` (Tomi's paper draft) and `research/` (agent proposals and archived plans)
 - `THEORY.md`
 - scientific and project-level documentation under `docs/`
 - project history, methodology, interoperability, validation, publication/privacy and architecture material that applies across modules

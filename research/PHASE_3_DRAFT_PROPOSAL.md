@@ -1,10 +1,10 @@
 # Phase 3 — preliminary-results paper: draft proposal (issue #53)
 
 **Status:** agent proposal, pending Tomi's decision. **Not manuscript text.**
-**Authorized to edit the manuscript:** no. `paper/PHASE_3_PAPER_DRAFT.md` is TOMI-LOCKED (`AGENTS.md`); it is
+**Authorized to edit the manuscript:** no. `PHASE_3_PAPER_DRAFT.md` is TOMI-LOCKED (`AGENTS.md`); it is
 read here and not touched.
 **Prepared by:** Ai (agent), 2026-11-30, for [#53](https://github.com/TomiToivio/LaclauGPT/issues/53).
-**Read against:** `paper/PHASE_3_PAPER_DRAFT.md`, `paper/PHASE_1_PAPER.md` (§4.2 frame rules), the Phase 1 and
+**Read against:** `PHASE_3_PAPER_DRAFT.md`, `../PAPER_DRAFT.md` (§4.2 frame rules), the Phase 1 and
 Phase 2 proposals, and the live AI26 store on Laskin.
 
 **How to extend this file (collaboration rule).** Add a numbered section or a `Revision N` block; do not
@@ -226,7 +226,7 @@ report validity yet.**
 
 ## 4. Where each measured result goes in Tomi's skeleton
 
-`paper/PHASE_3_PAPER_DRAFT.md` is already a 17-section content plan of `TODO`s. The proposal should not invent
+`PHASE_3_PAPER_DRAFT.md` is already a 17-section content plan of `TODO`s. The proposal should not invent
 a competing outline; it should tell you which of the measurements below belongs in which of your sections,
 and which sections cannot be filled yet. That mapping is the most useful artefact this agent can produce.
 
@@ -366,7 +366,7 @@ The abstract is deliberately a **proposal for the current evidence state**; repl
 | RQ3: conditions for AI as nodal, floating or tendentially empty signifier | candidate safety/pacing/innovation signifier patterns; no confirmed role estimates | show how relations organize meaning, contestation and claims to represent heterogeneous demands; frequency is retrieval only |
 | RQ4: operationalisation, reliability, validity and characteristic errors | observed label drift, alias normalization sensitivity, pipeline retries and accessibility | independent held-out task-specific validation and interpretive error analysis |
 
-The study is weighted towards US/EU/FI as specified in [Phase 1](PHASE_1_PAPER.md), not representative of those populations. Each arena has its own access and source logic; actors may participate across arenas. Do not expand selection after seeing findings without an explicit new exploratory frame. Keep EP24 as separate development evidence: its statements and multimodal tests are not AI26 results.
+The study is weighted towards US/EU/FI as specified in [Phase 1](../PAPER_DRAFT.md), not representative of those populations. Each arena has its own access and source logic; actors may participate across arenas. Do not expand selection after seeing findings without an explicit new exploratory frame. Keep EP24 as separate development evidence: its statements and multimodal tests are not AI26 results.
 
 ## A.3. Preliminary results I — corpus composition and observability (§2)
 
@@ -564,7 +564,7 @@ Pachocki (22 Nov), European Council (13 Nov), Sanders (14 Nov): full titles/link
 | E2 | [Phase 2 proposal §§14,16,18,R3](PHASE_2_DRAFT_PROPOSAL.md), prior agent count_documents and sample-import verification | read recorded results; no direct store access nor new test |
 | E3 | [Daily report 23 Nov](../docs/reports/2026-11-23.md), evaluation frame and evening normalization | read historical report; not current rerun |
 | E7 | [#444](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/444), [#460](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/460), [#459](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/459), [#452](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/452) | independent empirical agent read historical issue audits; not rerun or blinded validation |
-| E4 | [Phase 1](PHASE_1_PAPER.md), [reference case](../docs/AI26_REFERENCE_CASE.md), [#53 plan](https://github.com/TomiToivio/LaclauGPT/issues/53#issuecomment-5720331407) | read canonical research design and instructions |
+| E4 | [Phase 1](../PAPER_DRAFT.md), [reference case](../docs/AI26_REFERENCE_CASE.md), [#53 plan](https://github.com/TomiToivio/LaclauGPT/issues/53#issuecomment-5720331407) | read canonical research design and instructions |
 | E5 | §4.4 linked primary pages | retrieved by independent empirical agent and ChatGPT; membership not verified |
 | E6 | Scholarly references above | Phase 1/2 reference audits plus independent methodological agent's publisher check of Halterman & Keith, Senger, Görnemann, Wachinger, Grimmer, Lindgren, Palonen, Vulović & Palonen and Leifeld & Garic; no blanket full-text review claim |
 

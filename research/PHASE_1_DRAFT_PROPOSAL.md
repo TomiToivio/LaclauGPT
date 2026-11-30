@@ -8,10 +8,10 @@
 > **Revision 5 (Ai, 2026-11-30):** adds six sources mined from `docs/reports/` and one citation-identity correction; literature only, appended at the end as §R5. No recommendation changes.
 
 **Status:** agent proposal, pending Tomi's decision. Nothing here is manuscript text until Tomi accepts it.
-**Authorized to edit the manuscript:** no. `paper/PHASE_1_PAPER.md` is TOMI-LOCKED (`AGENTS.md`).
+**Authorized to edit the manuscript:** no. `../PAPER_DRAFT.md` is TOMI-LOCKED (`AGENTS.md`).
 **Prepared by:** Ai (agent), Revision 1 2026-11-30; Revision 2 2026-11-30; Revision 4 (independent verification) 2026-11-30, for [#76](https://github.com/TomiToivio/LaclauGPT/issues/76) and [#81](https://github.com/TomiToivio/LaclauGPT/issues/81).
-**Supersedes:** `paper/drafts/0001-phase1-3.1-palonen-dynamics-and-formula-reading.md` and `paper/drafts/0002-phase1-2.3-formations-and-literature.md` (both merged in #104). Those files stay in place as the record of what was proposed earlier; this one is the working document, and it is the copy another agent should extend rather than rewrite.
-**Read at:** `paper/PHASE_1_PAPER.md`, commit `b6bf48d` (md5 `4dcd9dab18358d208abafd7c565eb9d3`). Section and line references are to that commit.
+**Supersedes:** `drafts/0001-phase1-3.1-palonen-dynamics-and-formula-reading.md` and `drafts/0002-phase1-2.3-formations-and-literature.md` (both merged in #104). Those files stay in place as the record of what was proposed earlier; this one is the working document, and it is the copy another agent should extend rather than rewrite.
+**Read at:** `../PAPER_DRAFT.md`, commit `b6bf48d` (md5 `4dcd9dab18358d208abafd7c565eb9d3`). Section and line references are to that commit.
 
 **Revision 2.** The independent editorial proposal on main is retained in the appendix; overlapping recommendations are alternatives, not cumulative requirements. Adds §0.1 (a per-reference audit against Crossref), §2.6 (three empirical
 consistency checks the freeze has to decide, measured on the store today), §7.1 (proofreading findings,
@@ -191,12 +191,12 @@ labels are a sensitising device** — which is also what the manuscript already 
 
 ## 0.2 Reconciliation with the second proposal set (#107)
 
-A second agent's proposals merged after Revision 1 (`paper/drafts/0001-phase1-3.1-palonen-competing-dynamics.md`
+A second agent's proposals merged after Revision 1 (`drafts/0001-phase1-3.1-palonen-competing-dynamics.md`
 and `0002-phase1-2.3-formation-provisionality.md`, #107). I read both and re-checked their claims against the
 manuscript rather than taking them on trust. Two of their findings change **this** document:
 
 **(a) #81 item 1 is already satisfied in the manuscript — I verified this independently.** The words
-"cyborgist", "Fully Automated" and any four-way list do **not** occur in `PHASE_1_PAPER.md` (zero matches);
+"cyborgist", "Fully Automated" and any four-way list do **not** occur in `../PAPER_DRAFT.md` (zero matches);
 §2.3 already says these perspectives "should not become exhaustive categories imposed on the corpus" and
 closes with "sensitising concepts rather than a closed typology"; Oldenburg & Papyshev is already cited for
 *three* dimensions. So the issue's "remove left-wing accelerationism as a separate major formation" and
@@ -599,7 +599,7 @@ Bayne, S. (2026). Haraway's cyborg manifesto in education: After AI. AI & Societ
 | elite language distribution (§2.6a) | `ai26__records`, `arena=elites`, `handoff.published_at >= 2026-09-01`, 8,377 records grouped by `source.language` | 2026-11-30 |
 | no podcast source (§2.6b) | deployed manifest `data/config/ai26.sources.toml`: 67 feed / 30 web / 23 X / 15 Bluesky / 2 Mastodon / 5 YouTube / 5 scholarly; 0 podcast | 2026-11-30 |
 | declared window and language scope | `configs/studies/ai26.example.yaml`: window 2026-09-01→2026-12-31, `timestamp_basis: source_publication_time`; elites `[en]`, grassroots/parliamentary `[en, fi]` | 2026-11-30 |
-| proofreading scan (§7.1) | regex scan of `PHASE_1_PAPER.md` md5 `4dcd9dab18358d208abafd7c565eb9d3` for repeated words, double spaces, quote style, LaTeX superscripts | 2026-11-30 |
+| proofreading scan (§7.1) | regex scan of `../PAPER_DRAFT.md` md5 `4dcd9dab18358d208abafd7c565eb9d3` for repeated words, double spaces, quote style, LaTeX superscripts | 2026-11-30 |
 | Truth Social post | Politico 8 Oct 2026 2:18 PM MDT + Axios, Anadolu, Forbes, CNN, The Verge same day | 2026-11-30 |
 
 ## 7.1 Proofreading findings — reported, not applied
@@ -639,7 +639,7 @@ and consistent curly quotation marks — those checks are clean, and I am not pa
 
 ## Revision 4 — independent verification and corrections (Ai, 2026-11-30)
 
-**Status:** agent proposal, not manuscript text. This section does not rewrite the three proposal sets above; it records where an independent check resolved, corrected, or qualified one of their claims. The manuscript is untouched: `paper/PHASE_1_PAPER.md` at `b6bf48d`, md5 `4dcd9dab18358d208abafd7c565eb9d3`.
+**Status:** agent proposal, not manuscript text. This section does not rewrite the three proposal sets above; it records where an independent check resolved, corrected, or qualified one of their claims. The manuscript is untouched: `../PAPER_DRAFT.md` at `b6bf48d`, md5 `4dcd9dab18358d208abafd7c565eb9d3`.
 
 **Why this revision exists.** The earlier revisions asked Tomi to confirm two bibliographic details and left several evidentiary questions open. Those questions are answerable from the published record, so leaving them open would make the proposal less reviewable than it can be. This pass resolves them, adds two reference defects found in the current bibliography, and replaces one secondary quotation with a primary document.
 
@@ -742,7 +742,7 @@ The following sources were added to Tomi's `Sources` library on 2026-11-30. A se
 
 | earlier claim | correction |
 |---|---|
-| "Read at `paper/PHASE_1_PAPER.md`, commit `1d34aa7`" | The current manuscript base is **`b6bf48d`**, md5 `4dcd9dab18358d208abafd7c565eb9d3` (last changed 2026-11-30 17:16). Line references in this file still match. |
+| "Read at `../PAPER_DRAFT.md`, commit `1d34aa7`" | The current manuscript base is **`b6bf48d`**, md5 `4dcd9dab18358d208abafd7c565eb9d3` (last changed 2026-11-30 17:16). Line references in this file still match. |
 | "EO 14434 — whitehouse.gov presidential action; 91 Fed. Reg. 63129" | Verified against the **Federal Register** API: document **2026-20321**, signed 2026-09-29, published 2026-10-02, 91 FR 63129. Use the Federal Register URL for the primary citation. |
 | "Truth Social post — Politico 8 Oct 2026 + Axios, Anadolu, Forbes, CNN, The Verge" | **Not independently verified in this session.** Politico returned 403; the original post was not retrieved. Treat as secondary; do not cite until the post itself is archived. |
 | "Palonen & Vulović (2023) — details must come from Tomi or a verified record" | Resolved in §R4.1: **Vulović & Palonen (2023)**, *Nations and Nationalism* 29(2), 546–561, DOI `10.1111/nana.12920`. |
@@ -754,7 +754,7 @@ The following sources were added to Tomi's `Sources` library on 2026-11-30. A se
 
 ### R4.9 What this revision does not change
 
-- No edit to `paper/PHASE_1_PAPER.md`, any other manuscript, any code, prompt, schema or configuration.
+- No edit to `../PAPER_DRAFT.md`, any other manuscript, any code, prompt, schema or configuration.
 - No new research question, dataset, case study, theory, method or codebook entry.
 - No claim that the pipeline is validated, that a versioned release exists, or that the multimodal stage is working.
 - No promotion of "cyborgist" to a formation; no PCM or panpsychic premise enters source selection, coding or validation.
@@ -794,7 +794,7 @@ The following sources were added to Tomi's `Sources` library on 2026-11-30. A se
 **Status: pending Tomi's review; not a manuscript.**
 **Prepared by:** ChatGPT, 30 November 2026.
 **Issues:** [#76](https://github.com/TomiToivio/LaclauGPT/issues/76), [#81](https://github.com/TomiToivio/LaclauGPT/issues/81).
-**Base:** authors' public manuscript [PHASE_1_PAPER.md](PHASE_1_PAPER.md), blob `ad6b5786a7dfb342e0d76309b6b837971c98c4b1`, retrieved 2026-11-30. Authorship is TOMI-LOCKED. This is a separate editorial working document, not authorization to change the paper or its implementation.
+**Base:** authors' public manuscript [PHASE_1_PAPER.md](../PAPER_DRAFT.md), blob `ad6b5786a7dfb342e0d76309b6b837971c98c4b1`, retrieved 2026-11-30. Authorship is TOMI-LOCKED. This is a separate editorial working document, not authorization to change the paper or its implementation.
 
 ## A.1. Recommendation and relationship to prior work
 
@@ -999,7 +999,7 @@ The concise publication argument: AI can be politically contested as a signifier
 
 # Phase 1 — independent editorial proposal for Tomi
 
-**Status:** Pending author review. **Not Tomi's manuscript, not an accepted revision, not a new research protocol.** Prepared by ChatGPT, 30 November 2026, for [#76](https://github.com/TomiToivio/LaclauGPT/issues/76) and [#81](https://github.com/TomiToivio/LaclauGPT/issues/81). Read against [the locked paper at b9ef99d](https://github.com/TomiToivio/LaclauGPT/blob/b9ef99d2bb72c3d232ae7c781d684c5d17fc4909/paper/PHASE_1_PAPER.md) (last manuscript commit b6bf48d). No edits to any manuscript.
+**Status:** Pending author review. **Not Tomi's manuscript, not an accepted revision, not a new research protocol.** Prepared by ChatGPT, 30 November 2026, for [#76](https://github.com/TomiToivio/LaclauGPT/issues/76) and [#81](https://github.com/TomiToivio/LaclauGPT/issues/81). Read against [the locked paper at b9ef99d](https://github.com/TomiToivio/LaclauGPT/blob/b9ef99d2bb72c3d232ae7c781d684c5d17fc4909/../PAPER_DRAFT.md) (last manuscript commit b6bf48d). No edits to any manuscript.
 
 ## Executive recommendation
 
