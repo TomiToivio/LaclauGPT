@@ -266,3 +266,7 @@ Selected from daily reports and checked against primary records where available.
 
 - Dutta, U., Hosseinmardi, H., Ghasemian, A., Clauset, A., & Watts, D. J. (2026). *Asymmetric rhetorical strategies drive partisanship in television news*. Preprint, https://arxiv.org/abs/2611.25140 — Multi-dimensional rhetoric benchmark; prior agent's abstract-level metadata, independent full-text verification pending.
 - Bafna, S., MacComas, M., Bader, M., & Gligorić, K. (2026). *Can LLM-simulated respondents pre-test survey questions? Evidence from preregistered prospective validation*. Preprint, https://arxiv.org/abs/2611.31532 — Prospective preregistration comparator, not evidence of LaclauGPT validity; prior agent's abstract-level metadata, independent full-text verification pending.
+
+## Phase 3 preliminary-results validation reading
+
+- Halterman, A., & Keith, K. A. (2026). *Codebook LLMs: Evaluating LLMs as measurement tools for political science concepts*. Political Analysis, 34(2), 188–204. https://doi.org/10.1017/pan.2025.10017 — Publisher metadata checked by independent methodology agent. Codebook operationalization and controlled measurement tests; not evidence of AI26 validity.
