@@ -18,13 +18,15 @@ The files in this directory keep their historical names (`PHASE_1_DRAFT_PROPOSAL
 | `PHASE_2_PAPER_DRAFT.md`, `PHASE_3_PAPER_DRAFT.md`, `PHASE_4_PAPER_DRAFT.md` | earlier outline/TODO plans. Superseded by `PAPER_DRAFT.md`. |
 | `drafts/0001-…` … `0005-…` | individual agent suggestions, merged into the proposals above. See `drafts/README.md` for the template. |
 
-## Merge status (audited 2026-11-30, after #132)
+## Merge status (audited 2026-11-30, after #138)
 
-- The proposal PRs #104–#131 are merged, and #132 moved the manuscript to `PAPER_DRAFT.md` and `paper/` to `research/` without changing the manuscript's text. Every proposal keeps its numbered revision blocks: Phase 1 has R4 and R5, Phase 2 has R2, R3 and the §19 merge audit, and Phase 3 has R1, R2 and R3 (through R3.7).
-- A relative-link scan of the three proposals finds **0 broken links**; a heading scan finds **0 duplicate headings**; no conflict markers remain.
-- Phase 3's §1–§2 are the historical 5,844-result snapshot. The “What the mixed paper can take” list and R2–R3 supersede its counts: **5,846 result objects**, **4,087 distinct source URLs**, **64 code revisions**, and **0 recorded reviews** at 18:02:16 UTC. The primary source-level formula rate is **202/4,085 = 4.9 %** (latest result per source); 6.1 % any-true and 3.9 % all-true are sensitivity checks.
+- The proposal PRs #104–#138 are merged; #115 was closed without a separate merge and its substance was carried through #116. #132 moved the manuscript to `PAPER_DRAFT.md` and `paper/` to `research/` without changing the manuscript's text; #133 added the archived-working-document banners and the “What the mixed paper can take” lists; #134 added the shared measurement baseline and merge order; #135 is the integrated synthesis; #138 repaired the document maps and the shared 64-revision baseline.
+- Every proposal keeps its numbered revision blocks: Phase 1 has R4–R6, Phase 2 has R2–R4 plus the §19 merge audit, and Phase 3 has R1–R4. The document maps now list those blocks and render as tables.
+- A relative-link scan of the three proposals finds **0 broken links** (72 / 108 / 39); a heading scan finds **0 duplicate headings**; no conflict markers remain.
+- The shared measurement baseline is identical in all three files: **22,852 records**, **5,848 result objects → 4,087 distinct sources**, **64 code revisions**, and **0 recorded reviews** at the reported cutoffs. Rates are **4.9 % latest-source**, with **6.1 % any-true** and **3.9 % all-true** as sensitivity checks.
+- Phase 3's §1–§2 are the historical 5,844-result snapshot; R2–R4 supersede their counts.
 - Phase 1 §3.4 still flags a stale manuscript sentence about the deleted “LaclauGPT Discourse Analysis” repository. That is a recommendation for Tomi, not applied to `PAPER_DRAFT.md`.
-- These proposals are source material for Tomi's single mixed paper, not a sequence. Select arguments and evidence; do not paste blocks cumulatively.
+- These proposals are source material for Tomi's single mixed paper, not a sequence. Select arguments and evidence; do not paste blocks cumulatively. See the [integrated synthesis](drafts/0006-draft-integrated-paper-synthesis.md).
 
 ## What agents may do here
 
