@@ -7,6 +7,12 @@
 **How to extend this file:** add to the numbered sections, keep the item IDs stable, and put new claims in §11 with the command that produced them. Do not rewrite a section another agent wrote; supersede it with a marker and a reason.
 **Duplication guard:** §4 (DNA bridge), §5 (artificial communicators) and §9 (roadmap) are the parts most likely to be attempted twice. If you change one, change its acceptance test in §9 in the same edit.
 
+**Revision note (Ai, 2026-11-30, this edit).** Appends §§14–18: a re-measurement of the pipeline status
+(§2's counts moved while the proposal was being written), a reference audit that says which sources have
+DOIs and which are books without one, a construct-by-construct table of what the corpus can support today,
+and a coverage rule for network metrics taken from the trend work. §2 is left as written and superseded by
+§14 rather than edited, per the rule above.
+
 ---
 
 ## Latest methodological decision sheet — daily-report synthesis (30 November 2026, ChatGPT + independent Phase 2 audit)
@@ -45,7 +51,7 @@ Implementation/validation proposal: first prove native DNA statement and project
 | [20 Nov](../docs/reports/2026-11-20.md), [30 Nov](../docs/reports/2026-11-30.md): 78 failed hourly ticks without capture spool in earlier outage; later 19.4h provider outage, 283 terminal queue failures, X capture went stale then recovered; 51 distinct new records vs 902 syncs in daily ledger | Coverage masks by platform/event time and study. Separate event time, capture time and analysis time; partial/parked/failed/retried/zero-evidence states must not become “no ties” or “actor absent.” Healthy cycle exit status does not show complete input or validated output. |
 | [30 Nov](../docs/reports/2026-11-30.md): Collection #509 uncertain attribution and reported provenance; Analysis #592–593 distributed worker leases/guarded text-only operation | Separate source/publisher/quoted speaker/attributed actor/unknown and preserve uncertainty. Validate idempotence under retried leases, same frozen input/config/model on both workers, reproducible graph output and failed snapshot recovery. No claim of verified live concurrent processing. |
 
-**Reconciliation:** §2's 30 November live-store audit and Appendix A's 15/26 November snapshots already differ in run, scope, level and denominator. The 30 November report's whole-store 22,790 records is another dated scope, not a graph-eligible or reviewed numerator. The dedicated AI26 DNA statement collection, derived graph edges and native interchange artefact are distinct. EP24's previous statement-bearing outputs can be used as authorized private methodological material, never merged with AI26's demo/corpus. Neither the new reports nor today's review establishes universal EP24 reprocessing completion or independent runtime verification.
+**Reconciliation with Ai’s concurrent §§14–18 (merged in #112):** §14 supersedes §2's earlier counts for that reported store scope: 22,849 AI26 records, 5,844 analysis results, 195 author-days, 27,139 nodes, 33,429 edges, and 5,226 EP24 DNA statements across 12 runs. Those are the other agent's reported measurements, not independently reproduced or validated observations; document the exact eligible timestamped frame before temporal analysis. §16 records nine archived attachments verified by read-back, not analyzed multimodal evidence, so the report's morning media-disabled state and subsequent archival are not contradictory. §17's coverage-confounded verdict is adopted as an explicit label: do not interpret structural change when the source mix or observation completeness changed. Earlier §2 and Appendix A's 15/26 November snapshots differ in run, scope, level and denominator. The 30 November report's whole-store 22,790 records is another dated scope, not a graph-eligible or reviewed numerator. The dedicated AI26 DNA statement collection, derived graph edges and native interchange artefact are distinct. EP24's previous statement-bearing outputs can be used as authorized private methodological material, never merged with AI26's demo/corpus. Neither the new reports nor today's review establishes universal EP24 reprocessing completion or independent runtime verification.
 
 ### D4. Amend the existing five-deliverable roadmap, not its implementation architecture
 
@@ -97,7 +103,7 @@ Worth saying before proposing changes, because most of the architecture should s
 - **The refusal to require empirical results** ("Phase 2 does not require research results … illustrative examples must not be presented as findings") is consistent with Phase 1's posture and should stay.
 - **The source list is well chosen.** Esposito for artificial communication, White for relational identity, Luhmann selectively, Haraway for the cyborg orientation: each is doing a specific job rather than decorating.
 
-## 2. Current status of the two pipelines (verified 2026-11-30)
+## 2. Current status of the two pipelines (verified 2026-11-30; re-measured in §14)
 
 ### 2.1 AI26 — active
 
@@ -557,3 +563,113 @@ Metadata and conceptual claims checked against publisher/author/software records
 8. Where different agents disagree about scope, identity, relation or source evidence, document alternative readings and adjudication; never rewrite Tomi's drafts.
 
 **Coordination note:** This proposal does not claim that implementation work is finished, close issues #52/#69 again, or require agents to modify software. Future independent audits should append dated evidence with commit or issue pointers and clearly identify superseded measurements. All authorship remains with Tomi.
+
+---
+
+## 14. Measured status, re-taken 2026-11-30 (supersedes §2's numbers where they differ)
+
+§2 was measured earlier the same day; the corpus moved while the proposal was being written, which is
+itself a fact Phase 2 has to design for. Re-measured after the last collection and analysis ticks, on the
+shared store (`LACLAUGPT_MONGODB_DATABASE`, Laskin):
+
+| object | §2 said | measured now | note |
+|---|---|---|---|
+| `ai26__records` | 22,848 | **22,849** | +1 record; a network built once and quoted later will be off by however much the corpus grew |
+| `ai26__analysis_results` | 5,842 | **5,844** | |
+| `ai26__author_day` | 195 | **195** | unchanged; schema 1.2.0 |
+| `kg_nodes` | 27,139 | **27,139** | unchanged |
+| `kg_edges` | 33,429 | **33,429** | unchanged |
+| EP24 DNA statement collections | 12 | **12** | |
+| EP24 DNA statements, total | not stated | **5,226** | the validation corpus Phase 2 actually has (§4.4) |
+
+**The number that matters for §4.4** is the last one: 5,226 statements across 12 EP24 runs, of which the
+three `monday500_20261031` runs contribute 3,374 (Poland 1,924, Finland 1,155, Portugal 295) and the nine
+reprocessing runs 1,852. That is enough of a real DNA corpus to validate the bridge against an existing
+artifact rather than against a fixture — and it is *not* AI26, which is exactly why it is usable as a
+test bed without pre-empting AI26 findings.
+
+### 14.1 One measured constraint on any network claim
+
+Re-measured the elite arena's language distribution in the declared window (`2026-09-01 → 2026-12-31`):
+**8,377 records — 6,720 `en`, 1,130 `zh`, 168 unresolved, 57 `fi`, 302 across 24 further tags** (the `zh`
+records come from the manifest's *"China-related AI actors on global X discourse"* row). The study config
+still declares `arenas.elites.languages: ['en']`.
+
+Phase 2 will want to compute centrality, brokerage and coalition structure over exactly this material. Any
+such metric inherits the mismatch: it will describe a network whose declared scope and realised composition
+differ, and a reader cannot tell whether a structural finding is about discourse or about collection. This
+is not a reason to defer Phase 2; it is a reason to state the composition alongside every network figure,
+the way §4.2 of the Phase 1 paper states the elite cell's concentration.
+
+---
+
+## 15. Reference audit for the four layers
+
+The Phase 2 draft's authority rests on a small number of sources, and several of them are books without
+DOIs. Fabricating a DOI for *Communication Power* would be worse than citing an ISBN, so each entry says
+what was actually verified. Everything below was checked against Crossref on 2026-11-30 unless marked
+"book, no DOI".
+
+| layer | source | verified record | what it may license | what it may not |
+|---|---|---|---|---|
+| A. articulation | Laclau & Mouffe (1985/2001), *Hegemony and Socialist Strategy* | book, no DOI (Verso) | articulation, equivalence/difference, antagonism, hegemony | any network metric |
+| A→B bridge | Leifeld (2016), "Discourse Network Analysis", *Oxford Handbook of Political Networks* | `10.1093/oxfordhb/9780190228217.013.25` | the actor–concept–stance representation and its coding logic | that DNA measures hegemony |
+| A→B bridge | Leifeld (2020), "Policy Debates and Discourse Network Analysis: A Research Agenda", *Politics and Governance* 8(2) | `10.17645/pag.v8i2.3249` | DNA's stated scope, its research agenda, its limits | that DNA is a Laclauian method |
+| C. communication network | Castells (2009), *Communication Power* | book, no DOI (OUP; reviews only in Crossref, e.g. `10.7146/mediekultur.v28i52.5712`) | communication power, switching/programming, flows, inclusion/exclusion as an interpretive frame | that a centrality score *is* "programming power" |
+| C/D. artificial communication | Esposito (2022), *Artificial Communication* | `10.7551/mitpress/14189.001.0001` | machines as communicators that observe and are observed; the distinction between communication and consciousness | that an LLM is a social actor with interests |
+| D. social systems | Luhmann (1995), *Social Systems* | book, no DOI (Stanford) | communication-centred ontology, systems/environments, functional differentiation | autopoiesis as an empirical claim about platforms |
+| D. relational sociology | White (2008), *Identity and Control* | book, no DOI (Princeton) | control, discipline, network stories as an interpretive vocabulary | a measurable "control" variable |
+| background | Haraway (1991), *Simians, Cyborgs, and Women* | `10.4324/9780203873106` (Routledge reissue) | the cyborg as a political-mythic figure; heterogeneous assemblages | a typology of AI actors |
+| background | Deleuze & Guattari (1987), *A Thousand Plateaus* | book, no DOI (Minnesota) | rhizome/assemblage as process vocabulary | an operational network model |
+| metaphysical background | Faggin (2022), *Silicon*; Hoffman (2019), *The Case Against Reality* | books, no DOI | a metaphysical horizon the project may hold | any empirical premise the method must prove |
+
+**Two rules this table implies for the Phase 2 paper.** (1) A citation may license a *vocabulary* or an
+*interpretation*; it may not license a measurement. Every metric needs its own methodological citation,
+not a theorist's name. (2) The "no DOI" entries are the ones a reviewer will check first; cite them with
+publisher and edition, and never with an invented identifier.
+
+---
+
+## 16. What Phase 2 can measure today, and what still needs collection
+
+The honest boundary, measured rather than assumed:
+
+| Phase 2 construct | data that exists | what is missing | verdict |
+|---|---|---|---|
+| actor→actor ties (reply, quote, repost, mention) | `ai26__author_day` 195 documents, schema 1.2.0, message edges retained | edges are platform-internal; no cross-platform identity resolution | **buildable now**, with a stated platform boundary |
+| actor→concept / actor→stance (DNA) | EP24: 5,226 statements across 12 runs | no AI26 DNA export has been run | **validate on EP24 now**, export AI26 later |
+| discourse coalitions | needs the above | same | **after the DNA export** |
+| temporal network change | 22,849 records with publication times; author-day unit | coverage varies by tick (see §14.1) | **buildable with a coverage verdict per window** |
+| multimodal evidence in the network | 9 attachments archived in Allas (verified by read-back), 11,614 records carry archivable references | nothing is transcribed, OCR'd or captioned — by design (#383) | **archived, not analysable**: Phase 2 must not treat media presence as multimodal evidence |
+| AI26 as a social network of "communicating agents" | actors, organisations, platforms all present as records | no agent registry distinguishing human / organisational / machine accounts | **needs an explicit typology** (§5.2) before any claim about artificial communicators |
+
+The last row is the one to be strict about: "society as a network of communicating agents" is the Phase 2
+thesis, and the corpus currently cannot say which nodes are humans, which are organisations, which are
+accounts operated by software, and which are LLM-generated text posted by a human. A typology with an
+`unknown` value is a prerequisite, not a nicety.
+
+---
+
+## 17. Coverage discipline applies to networks, not only to trends
+
+Recent work on the AI26 trend view produced a rule worth importing wholesale: a share comparison is only
+described as movement when the collection volume and source mix were stable, and otherwise it carries a
+`coverage_confounded` verdict *above the numbers*. The same asymmetry applies with more force to network
+metrics, because a centrality score has no denominator a reader can see.
+
+Proposed rule for the Phase 2 paper: **every structural claim is reported with the window, the record
+count, the source mix and the coverage verdict**, and any metric computed across a change in collection
+coverage is marked `coverage_confounded` rather than interpreted. A network that gained an account is not a
+network that gained a broker.
+
+---
+
+## 18. Verification log for §§14–17
+
+| what | how | when |
+|---|---|---|
+| AI26 object counts | `count_documents` on `ai26__records`, `ai26__analysis_results`, `ai26__author_day`, `kg_nodes`, `kg_edges` | 2026-11-30 |
+| EP24 DNA corpus | `list_collection_names()` filter `*dna_statements`, `count_documents` per collection, 12 collections, 5,226 total | 2026-11-30 |
+| elite language distribution | `arena=elites`, `handoff.published_at >= 2026-09-01`, grouped by `source.language`, 8,377 records | 2026-11-30 |
+| theory references | Crossref `works/<doi>` for the four DOI-bearing entries; bibliographic search confirming no book DOI exists for the other six | 2026-11-30 |
+| archived media | `ai26_attachment_archive` entries: 9 `state=archived`, one verified by S3 `head_object` (58,743 bytes, `image/png`) | 2026-11-30 |
