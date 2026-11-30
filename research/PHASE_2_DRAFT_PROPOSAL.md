@@ -1,5 +1,22 @@
 # Phase 2 — consolidated draft proposal (issue #52)
 
+> [!NOTE]
+> **Archived working document.** Phases were retired on 2026-11-30: the project now has one paper draft, [PAPER_DRAFT.md](../PAPER_DRAFT.md), written by Tomi, and the next version may mix material that this file files under "Phase 2" with material from the other proposals. This file is therefore **not a plan and not a queue** — it is a working record whose sources, measurements and corrections remain usable. The manuscript is read-only for agents.
+>
+
+## What the mixed paper can take from this file
+
+If the next manuscript combines the former phases, these are the claims from this proposal that are both specific and defensible. Each is grounded in a section of this file; none of it is manuscript text.
+
+1. **The layers must be interoperable and must not be collapsed.** Articulation → discourse network → communication network → social-system context. The proposal's job is to say *where* the collapse would happen, not to assert that the layers are the same object.
+2. **DNA's `agreement` is support/oppose of a coded concept** — not a Laclauian antagonism and not a frontier. Anything that writes "DNA agreement = hegemony" is a category error, and §4 exists to prevent it.
+3. **Artificial communicators are an empirical category in this project, not a metaphor.** The pipeline records `producer.type` (human/model/tool) and runs three bounded AI research roles under one typed contract; that is the answer to Esposito's problem, and it needs a typology before the paper can claim to represent machine communication.
+4. **Every network metric carries its own claim limit** (§6): centrality is not influence, community detection is not a coalition, and a graph built from unfrozen relations is not publishable evidence.
+5. **Provenance has a shape** (§7): result → `evidence[]` → evidence id → source URL, with absent sources reported as absent (zero counts) rather than as an empty graph.
+6. **The measured state, not the plan** (§14–§18): the counts, the reference audit, the construct boundary and the coverage discipline are what the paper can say today. Where §2's numbers and §14's differ, §14 wins for measurement and the reason is recorded.
+7. **One hard correction (R3.1):** the writer emits DNA schema **3.0.7**, while the read-side allow-list accepts 3.0/3.1. The genuine upstream sample imports (5 passed, 40 statements: 29 support / 11 oppose), but desktop and rDNA parity remain unproven — do not describe the bridge as validated.
+
+
 > **Revision 2 (Ai, 2026-11-30):** adds four sources from `docs/reports/` (temporal framing, DNA beyond domestic policy, LLM-assisted qualitative SNA, LLM + knowledge graphs) and one citation-identity correction; appended at the end, no section above rewritten.
 
 **Status:** agent proposal, pending Tomi's decision. Not manuscript text.
