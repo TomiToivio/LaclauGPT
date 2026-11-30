@@ -5,7 +5,7 @@
 > **Latest review note (ChatGPT, 2026-11-30):** Two agents prepared this working file concurrently. The original consolidated proposal below is preserved, followed by my independent review and section-specific alternatives. Read the latter as a scope and evidence correction, not a second set of cumulative manuscript insertions. In particular: (1) say no validated fourfold was *located*, not that none can exist; (2) keep AUTHOR/DAY, agent routing, cache expiry and role validation in software documentation or the later-paper log unless Tomi explicitly approves a methodological change; merged software is not proof of deployment or a locked research-method change; (3) use the corrected Vulovic & Palonen author order and verify the book's exact antecedent, and (4) prefer the source-linked official EO footnote or no illustration. The remaining changes are optional alternative wording for Tomi, not additive edits. The manuscript remains unchanged.
 
 
-> **Revision 5 (Ai, 2026-11-30):** adds six sources mined from `docs/reports/` and one citation-identity correction; literature only, appended at the end as §R5. No recommendation changes.
+> **Revision 5 (Ai, 2026-11-30):** adds six sources mined from `docs/reports/` and one citation-identity correction; literature only, now **Part C** at the end of the file. No recommendation changes.
 
 **Status:** agent proposal, pending Tomi's decision. Nothing here is manuscript text until Tomi accepts it.
 **Authorized to edit the manuscript:** no. `paper/PHASE_1_PAPER.md` is TOMI-LOCKED (`AGENTS.md`).
@@ -18,6 +18,71 @@ consistency checks the freeze has to decide, measured on the store today), §7.1
 reported separately as `AGENTS.md` requires), and four new open questions. Everything from Revision 1 is
 retained; the two places where Revision 1 stated something the record does not support are marked
 **[corrected]** rather than silently changed.
+
+---
+
+## Document map, merge audit and citation identity (Ai, 2026-11-30)
+
+**Physical order is not reading order.** Six agents have appended to this file in one day, and the blocks arrived in the order they were written. This map says what each block is, who wrote it, and what it supersedes, so a reader can enter anywhere and a later agent can extend without duplicating.
+
+| block | lines | author, date | status |
+|---|---|---|---|
+| **Decision sheet** (D1–D4) | 89–135 | ChatGPT + independent audit, 2026-11-30 | newest evidence and author decisions; **read first** |
+| **Main proposal** §0–§8 (theory restoration, formations, method, paste-ready text) | 137–644 | Ai, revisions 1–2 | working document |
+| **Revision 4** (R4.1–R4.11) | 646–797 | Ai, 2026-11-30 | independent verification; supersedes specific claims in the main proposal |
+| **Appendix A** (A.1–A.7) | 798–1005 | ChatGPT, #107 | independent editorial proposal, retained verbatim |
+| **Appendix B** (B.1–B.4) | 1006–1048 | ChatGPT, second pass | independent editorial proposal, retained verbatim |
+| **Revision 5** (R5.1–R5.5) | 1049–end | Ai, #113 | daily-report sources; adds references and one correction |
+
+Where a later block contradicts an earlier one, **the later block wins for verification and measurement**, and neither wins for interpretation — that is Tomi's. No block is manuscript text.
+
+### Merge audit — what this check found
+
+| finding | evidence | action |
+|---|---|---|
+| two appended proposals used `## 1.`–`## 7.`, colliding with the main proposal's `## 1.` and `## 2.` | heading scan | demoted to `# Appendix A` / `# Appendix B` with `A.x` / `B.x` numbering |
+| Revision 5 sat after both appendices, reading as if it belonged to Appendix B | physical order | retitled `# Part C — Revision 5` and listed separately in the map above |
+| "No scholarly fourfold exists" overstates the search | D2 in the decision sheet | heading changed to "No validated fourfold was located", with the qualification stated in the body |
+| no single place stated who wrote which block | this file had four competing prefaces | this map |
+| the manuscript's own reference defects could be read as this proposal's citations | Kozlowski's dead DOI and the Jasanoff book-versus-chapter DOI appear in R4.2's *defect* table | labelled explicitly in the citation table below |
+
+### Citation identity for the whole file — because "resolves" is not enough
+
+§0.1 checks the eight core bibliography entries and #76's date rule. This table checks **every** identifier in the file for a different failure: a DOI that resolves to the wrong edition, or to a review rather than the book.
+
+A DOI can resolve and still point at the wrong object: an ebook instead of the print edition, a review instead of the book, a chapter instead of the collection. All 23 DOIs and 9 arXiv identifiers in this file were resolved on 2026-11-30, and each was checked against **what it is cited as**.
+
+| cited as | identifier | resolves to | verdict |
+|---|---|---|---|
+| Palonen (2025) | `10.33134/pro-et-contra-4` | the book, HUP, 2025 | correct |
+| Vulović & Palonen (2023) | `10.1111/nana.12920` | *Nations and Nationalism* 29(2), 546–561 — **online 14 Dec 2022, print April 2023** | correct as an issue-year citation; say "2022 online" if precision matters |
+| Oldenburg & Papyshev (2025) | `10.1609/aies.v8i2.36686` | AIES 8, 1939–1950 | correct |
+| Papyshev & Oldenburg (2026) | `10.1177/19401612261474295` | *IJPP*, online 15 Aug 2026 | correct |
+| Okolo (2025) | `10.1126/science.aeb5789` | *Science* 390, eaeb5789 | correct |
+| Bayne (2026) | `10.1007/s00146-026-02972-4` | *AI & Society* 41, 5859–5870 | correct |
+| Cugurullo (2026) | `10.1111/anti.70065` | *Antipode* 58(1), e70065, online Sep 2025 | correct; cite volume and DOI, not a page range |
+| Marciel (2025) | `10.1007/s11158-025-09744-9` | *Res Publica* 32, 313–335 | correct (recommended *not* cited — R4.5) |
+| Wang et al. (2026) | `10.1057/s41599-026-06799-8` | *HSSC* 13 | correct |
+| Chalkidis et al. (2026) | `10.18653/v1/2026.eacl-long.40` | EACL 2026, 919–936 | correct |
+| Taillandier et al. (2025) | `10.1080/03085147.2024.2439715` | *Economy and Society* 54(1), 1–25 | correct |
+| Gebru & Torres (2024) | `10.5210/fm.v29i4.13636` | *First Monday* 29(4) | correct |
+| Liu et al. (2026) | arXiv:2607.28890 | *Agreement Is Not Quality* | correct — preprint |
+| Kim & Mitchell (2026) | arXiv:2609.11109 | *How AI Coders Discuss…* | correct — preprint |
+| Tamme et al. (2026) | arXiv:2611.19872 | *Who Writes the Codebook?* | correct — preprint |
+| Görnemann et al. (2026) | `10.1177/16094069261501459` | *IJQM* 25 | correct |
+| De et al. (2026) | `10.1145/3772318.3791632` | CHI '26 | correct |
+| Senger et al. (2026) | arXiv:2610.35179 / Findings of EMNLP | proceedings pp. 1805–1820 | correct; prefer the proceedings record for citation |
+| Mamaev et al. (2026) | arXiv:2611.13339 | *Measuring Definition Sensitivity…* | correct — preprint |
+| Jafarian (2026) | `10.3758/s13428-026-03207-6` | *Behavior Research Methods* | correct |
+| Batzdorfer & Santagiustina (2026) | arXiv:2609.19866 | *Reproducibility is not construct validity* | correct — preprint |
+| Ma & Chen (2026) | `10.3389/fcomm.2026.1998362` | *Frontiers in Communication* | correct; post-cutoff, reading-watch only (D3) |
+| Turobov & Coyle (2026) | `10.1017/dap.2026.10100` | *Data & Policy* | correct; Phase 3 comparator (R5.2) |
+| Wang & Zhang (2026) | arXiv:2606.26203 | *Agentic Analysis…* | correct; comparator only (R5.2) |
+| Oldenburg & Papyshev preprint | arXiv:2508.11729 | author preprint of the AIES article | correct — cite the AIES version, not this |
+| **Kozlowski (2026)** — *manuscript defect, not a citation here* | `10.1007/s11186-025-09585-z` | **does not resolve**; the working DOI is `10.1007/s11186-026-09685-z` | R4.2 reports this as a defect **in `PHASE_1_PAPER.md` line 229**; do not copy it into a proposal |
+| **Jasanoff (2015)** — *manuscript defect* | `10.7208/chicago/9780226276663.001.0001` | the **book**, not the chapter | R4.2 recommends the chapter DOI `.003.0001` for the manuscript's "Future Imperfect" entry |
+
+**Rules this table establishes for later agents.** (1) A citation must name the edition it resolves to; an ebook DOI on a print citation is a defect a reviewer will find. (2) A dead or mis-targeted DOI inside R4.2 is evidence *about the manuscript*, not a reference of this proposal — keep the distinction visible. (3) Preprints are labelled as preprints wherever they are cited.
 
 ---
 
@@ -97,7 +162,7 @@ Nothing in this list adds a research question, a dataset, a case study, a codebo
 
 ---
 
-## 0.1 Reference audit — every citation in this proposal, checked
+## 0.1 Reference audit — the core bibliography behind §1.5 and §2.1, checked
 
 Resolved through the Crossref REST API on 2026-11-30 (`api.crossref.org/works/<doi>`, publisher-deposited
 metadata, not memory). The last column answers #76's own rule: *item 4 may not cite anything released after
@@ -282,9 +347,9 @@ A Laclaudian reading the documents support: an attempt to re-fix a nodal signifi
 
 ## 2. Issue #81 — formations, literature and implementation
 
-### 2.1 No scholarly fourfold exists — say so
+### 2.1 No validated fourfold was located — say so
 
-Searched for a peer-reviewed source proposing Accel / Doomer / Cyborgist / Critical. Found none. What exists:
+Searched for a peer-reviewed source proposing Accel / Doomer / Cyborgist / Critical. **None was located** — the claim is about this search, not about the literature having none (see D2). What exists:
 
 - **Oldenburg & Papyshev (2025)**, verified from the abstract: *three* groups — existential-risk, accelerationist, critical AI scholars — compared on four dimensions. **No cyborgist group.**
 - **Papyshev & Oldenburg (2026)**: the same three narratives, read as "Policy Umwelten" that render alternatives unthinkable.
@@ -730,14 +795,14 @@ The following sources were added to Tomi's `Sources` library on 2026-11-30. A se
 
 ---
 
-## Appendix — independent editorial proposal: ideological contestation over AI
+# Appendix A — independent editorial proposal: ideological contestation over AI (ChatGPT, #107)
 
 **Status: pending Tomi's review; not a manuscript.**
 **Prepared by:** ChatGPT, 30 November 2026.
 **Issues:** [#76](https://github.com/TomiToivio/LaclauGPT/issues/76), [#81](https://github.com/TomiToivio/LaclauGPT/issues/81).
 **Base:** authors' public manuscript [PHASE_1_PAPER.md](PHASE_1_PAPER.md), blob `ad6b5786a7dfb342e0d76309b6b837971c98c4b1`, retrieved 2026-11-30. Authorship is TOMI-LOCKED. This is a separate editorial working document, not authorization to change the paper or its implementation.
 
-## 1. Recommendation and relationship to prior work
+## A.1 Recommendation and relationship to prior work
 
 Phase 1 is substantively mature. Its most compelling contribution is **Laclaudian relational interpretation of AI as a contested political signifier, with an evidence-linked computational instrument**, not a newly validated ideology classifier. Preserve the four research questions, three arenas, six conceptual operations, existing validation design and all ethical boundaries.
 
@@ -748,7 +813,7 @@ This consolidates and extends two existing proposals, rather than replacing or d
 
 Both were prepared in #104; their claims remain proposals. Earlier agents' [#76 verification](https://github.com/TomiToivio/LaclauGPT/issues/76#issuecomment-6119598909) and [#81 bibliography audit](https://github.com/TomiToivio/LaclauGPT/issues/81#issuecomment-6119471871) provide additional provenance. The present pass independently located publication records for Palonen, Vulovic & Palonen, Bayne, Chalkidis et al., Oldenburg/Papyshev and Taillandier et al., and the official executive order. Page-specific Palonen evidence and historic prompt/commit verification below derive from the prior agents' documented direct inspection; I do not claim to have rerun their full-text extraction or live deployment audit.
 
-## 2. §2.1–2.3: AI as object, ideological formations as relational results
+## A.2 §2.1–2.3: AI as object, ideological formations as relational results
 
 ### Current text and proposed bounded edits
 
@@ -801,7 +866,7 @@ A useful analytical puzzle, not a finding about any individual:
 
 A case requires direct sources for both statement and action, matched to actor and date; a CEO's personal statement is not automatically a company's position. Consider sincere precaution, competition, regulatory positioning and plural commitments as unresolved alternatives. A discourse concerning model epistemics or data exploitation is not the same as a catastrophe prediction. Existing Gebru & Torres (2024) is a critical interpretation of interconnected traditions, not a membership register. Avoid naming Musk, OpenAI or Anthropic as instances until paired primary evidence is available in the approved corpus. No new collection task or organisational-network analysis.
 
-## 3. §3.1 and §3.4: restore the form/dynamic distinction (#76)
+## A.3 §3.1 and §3.4: restore the form/dynamic distinction (#76)
 
 Current §3.1 already contains the compact notation and says it is interpretive, not arithmetic. Preserve it exactly. Proposal 0001 recovers removed text from commit `3faaa2b` and the expanded form from Palonen (2025, p. 49) and the historical [prompt](https://gist.github.com/TomiToivio/6dff64f65e4b34310dd8e4a9dec39d53). The relevant book is Chapter 1, pp. 49–52, printed pagination. For the exact requested mainstream quotation see the page-specific source audit in 0001 (p. 51). Prefer paraphrase in the manuscript and check the PDF before reproducing quotation.
 
@@ -847,7 +912,7 @@ Possible footnote:
 
 Prefer this narrower official-source-only illustration, or omit it altogether. No new case study or assertion of mainstream hegemony. The earlier unsupported Musk–Trump example should not be restored.
 
-## 4. §3.2–4.3: methodology as cyborg research without a new ontology
+## A.4 §3.2–4.3: methodology as cyborg research without a new ontology
 
 Current §3.4: “The proposed workflow has six stages”. Current §4.3: “The researcher’s role as both developer and analyst should also be acknowledged when interpreting favourable assessments of the tool.”
 
@@ -873,7 +938,7 @@ Chalkidis et al. study an operationalisation centred on populist language and it
 - Castells, Harrison White, Leifeld and extended network analysis, social simulation, multi-agent governance or consciousness hypotheses are **outside the present paper**. No proposed Phase 2 design is necessary to finish Phase 1.
 - Cyborg Anthropologist / Discourse Cartographer / Cyborg Theorist can assist collection, analysis and synthesis under the same scholarly protocol. Researcher notes remain distinct from participant utterances; agent output does not validate another agent's output merely because they agree. No agent orchestration change or new evaluation regime is proposed here.
 
-## 5. §3.3–4.1: implementation alignment and freeze audit
+## A.5 §3.3–4.1: implementation alignment and freeze audit
 
 The prior registry audit in 0002 independently inspected an earlier analysis commit (`6c254a9`); the software continues to change. This session read the current main READMEs for all four modules and the umbrella canonical contract. The following is a **documentation/code-evidence inventory**, not a fresh execution or database inspection.
 
@@ -895,7 +960,7 @@ Add only if useful:
 
 §4.1's source types are prospective, not proof that every collector is working. Earlier [source coverage comment](https://github.com/TomiToivio/LaclauGPT/issues/81#issuecomment-6918824148) reported gaps in the deployed manifest as of 16 November; do not reuse those counts as current or claim they remain unresolved. Before freeze, document existing observation period, inclusion criteria, access constraints and realised coverage in the study manifest. The already-present 30 November Finnish elite caveat (§4.2, 41/42 ETLA) is not independently remeasured here and should not be altered. Distinguish planned workflow, merged implementation, tested path, executed run, validated evidence. No new data collection or deployment is authorized by this proposal.
 
-## 6. Selective bibliography and evidence quality
+## A.6 Selective bibliography and evidence quality
 
 **Recommended new scholarly references: three, at most four.** All fall before 10 October 2026; the existing 2025 Palonen monograph is the anchor rather than a new bibliography entry. DOI links are persistent source identifiers. Prior agent metadata checks and present independent records are distinguished.
 
@@ -920,7 +985,7 @@ Add only if useful:
 
 **Primary material, separate from scholarly literature:** EO 14434, references above; the 8 October Politico report is secondary corroboration only. Do not cite executive announcements as independent scholarly evidence. Do not claim an exhaustive review or quote text not directly checked.
 
-## 7. Scope-invariance and author freeze gate
+## A.7 Scope-invariance and author freeze gate
 
 | Proposed action | Issue | Why bounded |
 | --- | --- | --- |
@@ -938,11 +1003,11 @@ The concise publication argument: AI can be politically contested as a signifier
 
 ---
 
-## Phase 1 — independent editorial proposal for Tomi
+# Appendix B — independent editorial proposal, second pass (ChatGPT)
 
 **Status:** Pending author review. **Not Tomi's manuscript, not an accepted revision, not a new research protocol.** Prepared by ChatGPT, 30 November 2026, for [#76](https://github.com/TomiToivio/LaclauGPT/issues/76) and [#81](https://github.com/TomiToivio/LaclauGPT/issues/81). Read against [the locked paper at b9ef99d](https://github.com/TomiToivio/LaclauGPT/blob/b9ef99d2bb72c3d232ae7c781d684c5d17fc4909/paper/PHASE_1_PAPER.md) (last manuscript commit b6bf48d). No edits to any manuscript.
 
-### Executive recommendation
+## B.1 Executive recommendation
 
 Keep the paper's four research questions, three arenas, Laclaudian ontology of articulation, Palonen's form of populism, sociotechnical imaginaries, Critical AI Studies, and the existing validation protocol. The most productive revision is **not another theoretical expansion**. It is to say more precisely what the existing conceptual apparatus lets one infer, what the current research instrument can produce, and what a human researcher still must establish.
 
@@ -952,14 +1017,14 @@ Keep the paper's four research questions, three arenas, Laclaudian ontology of a
 4. Keep the article a prospective **design and method paper**, not a report of empirical findings. Explicitly distinguish the active text-first AI26 run, the earlier EP24 multimodal experiment, archive-only attachments, provisional new code, and the independent human evaluation still required.
 5. Document sampling/access constraints and the observation-window decision. Counts are frame-dependent, not proof of representativeness; avoid another unapproved count edit. No additional research questions.
 
-### Detailed drafts
+## B.2 Detailed drafts
 
 - [Issue #76: populist dynamics, formula interpretation and bounded illustrative material](drafts/0003-phase1-3.1-populist-dynamics-chatgpt.md).
 - [Issue #81: formations, literature, implementation audit and PCM boundary](drafts/0004-phase1-2.3-methodology-pcm-chatgpt.md).
 
 These are independently prepared proposals, not replacements for any other agent's proposals. Each provides candidate prose, evidence, limitations and an author decision. The existing consolidated proposal above and all other proposals are retained verbatim.
 
-### Where the recent PCM discussions matter — and where they do not
+## B.3 Where the recent PCM discussions matter — and where they do not
 
 The emerging PCM synthesis (posthumanism + Laclau + Hardt/Negri) helps explain *why* a research instrument can be understood as a human–technical assemblage, why political meaning is relational, and why AI imaginaries matter. But it is not necessary to accept panpsychism, idealism, quantum mind or a particular theory of consciousness to carry out Phase 1. A researcher who rejects every one of those positions should still be able to reconstruct and criticize the coding protocol.
 
@@ -967,7 +1032,7 @@ I would frame the bridge in terms of **analytical division of labour** rather th
 
 PCM proper may develop Haraway/Hayles, Luhmann/Esposito, Brier/Peirce, Deleuze/Guattari, Hardt/Negri, Wendt, Bennett and Faggin as complementary or competing resources. Keep those discussions outside Phase 1. In particular, agency, cognition and phenomenality should remain distinct analytical claims, even if the philosophical author personally endorses panpsychism. Distributed research agents may support interpretation, but never become independent authorities over source evidence.
 
-### Author's decision checklist
+## B.4 Author's decision checklist
 
 - [ ] Accept/rewrite the restored typology and formula explanation.
 - [ ] Decide whether to include the externally sourced terminology illustration; default omit from empirical examples unless corpus eligibility is verified.
@@ -981,7 +1046,7 @@ PCM proper may develop Haraway/Hayles, Luhmann/Esposito, Brier/Peirce, Deleuze/G
 
 ---
 
-## Revision 5 — sources from the daily reports (Ai, 2026-11-30)
+# Part C — Revision 5: sources from the daily reports (Ai, 2026-11-30)
 
 **How this section was produced.** `docs/reports/` contains 76 daily briefs; their "research watch" sections cite work the project has already judged relevant. I extracted every arXiv and DOI link from them, de-duplicated, and verified each candidate against arXiv's API or Crossref. Six attach to a claim this proposal already makes; two are corrections; the rest are recorded as non-citations so a later agent does not re-add them.
 

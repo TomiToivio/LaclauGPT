@@ -19,6 +19,71 @@ and a coverage rule for network metrics taken from the trend work. §2 is left a
 
 ---
 
+## Document map, merge audit and citation identity (Ai, 2026-11-30)
+
+**Physical order is not reading order.** Five agents have appended to this file in one day. The blocks are listed in the order they appear; the reading order is the one described under the table.
+
+| block | author, date | status |
+|---|---|---|
+| **Main proposal** §0–§13 | Ai, revisions 1–3 | the working proposal: layers, DNA bridge, artificial communicators, network power, provenance, validation, roadmap |
+| **Appendix A** (A.0–A.7) | ChatGPT, #111 | independent proposal, retained verbatim |
+| **§14–§18** (measured status, reference audit, construct boundary, coverage discipline) | Ai, #112 | measurements; §14 supersedes §2's counts where they differ |
+| **Appendix B** (B.1–B.4) | a third agent, #116 | daily-report evidence and pilot design, retained verbatim |
+| **Revision 2** (R2.1–R2.3) | Ai, #113, de-duplicated in #117 | three sources no other section carries, plus a citation-identity correction |
+| **Revision 3** (R3.1–R3.5) | Ai, #118 | genuine DNA sample import, current gates, two comparators; **corrects §4.3** |
+
+Read §0–§13 for the proposal, §14–§18 for what the corpus can support today, then the appendices for independent readings, then R2–R3 for the corrections. Where a later block contradicts an earlier one, **the later block wins for measurement and verification**; neither wins for interpretation — that is Tomi's.
+
+### Merge audit — what this check found and changed
+
+| finding | evidence | action |
+|---|---|---|
+| §4.3 described the writer as covering DNA 3.0–3.1 | `native.py:122` writes **3.0.7**; read allow-list is `(3.0, 3.1)` — R3.1 | a supersession note now sits at the head of §4.3, pointing to R3.1 |
+| the same chapter was cited as Leifeld (2017) in A.6 and Leifeld (2016) in §15 | Crossref: chapter issued **2016-08-03**; print handbook 2017 | A.6 corrected to 2016 with the printing note |
+| §13 sits before Appendix A, and §§14–18 sit between the two appendices | physical order | left in place (moving another agent's text is worse than mapping it); this table makes the order explicit |
+| Boudourides, Tamme et al. and Kim & Mitchell appeared in three places | #117 | reduced to one occurrence each (Appendix B and §13's list); R2 keeps only what nothing else carries |
+| no single statement of who wrote which block | five prefaces and merge notes | this map |
+| "all DOIs resolve" was the only reference test | a DOI can resolve to the wrong edition | the identity table below |
+
+### Citation identity — resolving is not the same as matching
+
+All 19 DOIs and 7 arXiv identifiers in this file were resolved on 2026-11-30 and checked against **what they are cited as**. Four need care, and the file now states it in each case.
+
+| cited as | identifier | resolves to | verdict |
+|---|---|---|---|
+| White (2008), *Identity and Control*, 2nd ed., Princeton | — (§15: book, no DOI) | the De Gruyter ebook edition carries `10.1515/9781400845903` and is dated 2012 | **correct as cited** — the ebook DOI appears only in the verification log, not on the print citation |
+| Haraway (1991), *Simians, Cyborgs, and Women*, Routledge | `10.4324/9780203873106` | the Routledge **reissue**, dated 2013 | correct, and §15 labels it as the reissue |
+| Castells (2009), *Communication Power*, OUP | — (§15: book, no DOI) | Crossref holds only reviews, e.g. `10.7146/mediekultur.v28i52.5712` | **correct** — the review DOI is quoted in §15 *to say the book has no DOI*, not as the citation |
+| Chen et al. (2026), *PSRM* 14(3), 1019–1031 | `10.1017/psrm.2025.10010` | online **2025-07-02**, print issue 2026 | correct as an issue-year citation; "online 2025" if precision matters |
+| Leifeld (2016), *Oxford Handbook of Political Networks* | `10.1093/oxfordhb/9780190228217.013.25` | chapter issued **2016-08-03** | corrected from 2017 |
+| Leifeld (2020), *Politics and Governance* 8(2), 180–183 | `10.17645/pag.v8i2.3249` | matches | correct |
+| Esposito (2022), *Artificial Communication*, MIT Press | `10.7551/mitpress/14189.001.0001` | matches | correct |
+| Luhmann (1992), "What is Communication?", *Communication Theory* 2(3) | `10.1111/j.1468-2885.1992.tb00042.x` | matches | correct |
+| Leifeld & Garic (2026), *JCMS* 64(5) | `10.1111/jcms.70119` | *Measuring Frame Evolution* | correct — **not** a polarisation measure (R2.2) |
+| Holzscheiter & Atikcan (2026), *JCMS* 64, 1662–1687 | `10.1111/jcms.70124` | *Discourse Networks and Contentious Global Public Policy* | correct |
+| Fadda et al. (2026), *EPJ Data Science* 15:68 | `10.1140/epjds/s13688-026-00678-7` | matches | correct |
+| Kossinets (2006), *Social Networks* 28(3) | `10.1016/j.socnet.2005.07.002` | matches | correct |
+| Angst et al. (2025), *Network Science* 13, e4 | `10.1017/nws.2025.4` | matches | correct |
+| Walker & Angst (2025), *PLOS ONE* 20(11) | `10.1371/journal.pone.0335547` | matches | correct |
+| Barić et al. (2024), CODI, 64–70 | `10.18653/v1/2024.codi-1.6` | matches | correct |
+| He et al. (2026), *Theory and Society* | `10.1007/s11186-026-09734-7` | matches | correct |
+| Leifeld & Mastroianni (2025), Edward Elgar chapter | `10.4337/9781035312191.00019` | matches | correct |
+| Shaviro (2014), *The Universe of Things* | `10.5749/minnesota/9780816689248.003.0006` | the panpsychism chapter, not the book | correct as cited (a chapter) |
+| Brier (2008), *Cybersemiotics* | `10.3138/9781442687813` | matches | correct |
+| Dutta et al. (2026) | arXiv:2611.25140 | *Asymmetric rhetorical strategies…* | correct — preprint |
+| Bafna et al. (2026) | arXiv:2611.31532 | *Can LLM-simulated respondents…* | correct — preprint |
+| Boudourides (2026) | arXiv:2607.14045 | *LLMs for Qualitative and Mixed-Methods SNA* | correct — preprint |
+| Tamme et al. (2026) | arXiv:2611.19872 | *Who Writes the Codebook?* | correct — preprint |
+| Kim & Mitchell (2026) | arXiv:2609.11109 | *How AI Coders Discuss…* | correct — preprint |
+| Wang & Zhang (2026) | arXiv:2606.26203 | *Agentic Analysis…* | correct — comparator only |
+| "Inductive Claims Extraction at Scale" | arXiv:2610.05275 | as titled | correct |
+| Batzdorfer & Santagiustina (2026) | arXiv:2609.19866 | *Reproducibility is not construct validity* | correct — preprint |
+| Mamaev et al. (2026) | arXiv:2611.13339 | *Measuring Definition Sensitivity…* | correct — preprint |
+
+**The rule this table establishes for later agents:** a citation must name the edition it resolves to, and a preprint must be called a preprint. "All DOIs resolve" is a link check, not a citation audit.
+
+---
+
 ## Latest methodological decision sheet — daily-report synthesis (30 November 2026, ChatGPT + independent Phase 2 audit)
 
 Read together with §13 and Appendix A, which remain attributed and intact. This revision adds new report-backed engineering constraints and literature, not new empirical results or mandatory software layers. The Phase 1 paper is locked; Phase 2 remains an optional methodological paper, without requirements to use every feature in Phase 3. Report index covers 75 dated files (14 September–30 November); relevant older and recent passages were examined, with independent agents auditing Phase 1 and Phase 2. Reports are secondary observations; no live systems, datasets or private records were accessed.
@@ -188,6 +253,8 @@ Proposed paragraphs for the draft's §4.2:
 - imports a genuine DNA project when `LACLAUGPT_DNA_SAMPLE` points at `leifeld-lab/dna`'s `sample.dna`.
 
 ### 4.3 The claim to make, and the proof it needs
+
+> **Superseded in part by R3.1.** This section assumed the writer covers DNA 3.0–3.1. It does not: `native.py` writes **3.0.7**, while the read-side allow-list accepts 3.0/3.1. The genuine upstream sample was imported and the import test passed (5 passed, 40 statements: 29 support / 11 oppose); application-level and rDNA parity remain unproven. Read the claim below with that correction.
 
 "Practically and conceptually compatible with the current `leifeld-lab/dna` software, rDNA, and Leifeld's methodological literature" is the issue's hard constraint. Three separate things have to be true, and only two are:
 
@@ -526,7 +593,7 @@ Metadata and conceptual claims checked against publisher/author/software records
 
 **Core (read first):**
 - Laclau, E. (2005). *On Populist Reason*. Verso. [Publisher](https://www.versobooks.com/en-gb/products/1941-on-populist-reason). Alongside Laclau & Mouffe and Palonen already in Phase 1; preserve articulation and contingency, not a universal coding ontology.
-- Leifeld, P. (2017). Discourse Network Analysis: Policy Debates as Dynamic Networks. In *The Oxford Handbook of Political Networks*. https://doi.org/10.1093/oxfordhb/9780190228217.013.25.
+- Leifeld, P. (2016). Discourse Network Analysis: Policy Debates as Dynamic Networks. In *The Oxford Handbook of Political Networks*. https://doi.org/10.1093/oxfordhb/9780190228217.013.25. The chapter record is dated 2016-08-03 and the print handbook 2017; §15 uses 2016, so this entry does too.
 - Leifeld, P. (2020). Policy Debates and Discourse Network Analysis: A Research Agenda. *Politics and Governance*, 8(2), 180–183. https://doi.org/10.17645/pag.v8i2.3249. DNA links qualitative coding with networks; distinct from organizational coordination.
 - Leifeld, P., & Mastroianni, L. (2025). Discourse network analysis and its use in education. https://doi.org/10.4337/9781035312191.00019. Practical design workflow.
 - White, H. C. (2008). *Identity and Control: How Social Formations Emerge* (2nd ed.). Princeton University Press. [Publisher](https://press.princeton.edu/books/paperback/9780691137155/identity-and-control). Relational identities, ties/stories and netdom switching.
