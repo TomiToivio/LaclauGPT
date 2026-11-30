@@ -226,7 +226,7 @@ Publisher metadata checked for the journal articles; preprints identified throug
 ### Moses Boudourides — *LLMs for Qualitative and Mixed-Methods Social Network Analysis* (2026)
 
 - **Source:** Preprint, https://arxiv.org/abs/2607.14045
-- **Why read for LaclauGPT:** Qualitative tie interpretation and mixed-method SNA; no inference of motives from topology.
+- **Why read for LaclauGPT:** Qualitative tie interpretation, relational identities and human-led mixed-method SNA; no inference of motives from topology.
 
 ### Thilo Tamme, Anton Hantel & Jakob Scheppers — *Who Writes the Codebook? An Eight-Step Framework for Auditing LLM-Generated Category Systems* (2026)
 
@@ -236,4 +236,19 @@ Publisher metadata checked for the journal articles; preprints identified throug
 ### Jeongyeon Kim & John Mitchell — *How AI Coders Discuss, Disagree, and Reach Consensus: Challenges and Opportunities for LLM-Based Qualitative Coding* (2026)
 
 - **Source:** Preprint, https://arxiv.org/abs/2609.11109
-- **Why read for LaclauGPT:** Preserve first-pass proposals, disagreement and human adjudication in Hermes workflows.
+- **Why read for LaclauGPT:** Preserve competing first-pass proposals, disagreement and human adjudication in Hermes workflows.
+
+## Daily-report literature triage — 30 November 2026
+
+Selected from daily reports and checked against primary records where available. These are reading candidates, not adopted changes to the locked papers. Preprints and date-cutoff limits are marked in the proposal decision sheets.
+
+- Ankolika De, Gabriel Lima & Yixin Zou (2026). *What is Safety? Corporate Discourse, Power, and the Politics of Generative AI Safety.* CHI ’26, Barcelona, 18 pp. https://doi.org/10.1145/3772318.3791632 — Contested safety meanings, authority and responsibility; optional Phase 1 reference, no CDA import.
+- Veronika Batzdorfer & Carlo Romano Marcello Alessandro Santagiustina (2026). *Reproducibility is not construct validity: LLM measurement of institutionally situated communication.* Preprint. https://arxiv.org/abs/2609.19866 — Direct AI Act consultation comparator; separate repeatability, construct validity and communication context.
+- Philip Leifeld & Kristijan Garic (2026). *Measuring Frame Evolution: Smoothed Temporal Framing Trajectories in Complex Policy Debates.* JCMS 64(5), 1688–1714. https://doi.org/10.1111/jcms.70119 — Priority Phase 2 reading; temporal DNA and smoothing sensitivity, not a new mandatory method.
+- Sandrine Chausson & Björn Ross (2026). *Inductive Claims Extraction at Scale.* Preprint. https://arxiv.org/abs/2610.05275v2 — Paired claim extraction and AUTHOR/DAY comparison, with reviewed source spans.
+- Kun He, Qianru Meng, Xiangyuan Feng, Xiao Zhang & Malvina Nissim (2026). *LLM-enhanced computational grounded theory and the triadic dynamics of human-AI-society interaction.* Theory and Society 55:66. https://doi.org/10.1007/s11186-026-09734-7 — Human-led computational inquiry and recursively coupled design/use/governance; not a replacement for DA.
+- Yutian Wang & Luyao Zhang (2026). *Agentic Analysis for Agentic Infrastructure: An LLM-Powered Pipeline for Comparative Governance of DAO and Corporate AI Protocols.* Preprint. https://arxiv.org/abs/2606.26203 — Optional multilayer governance-network comparator, not DNA parity.
+- Elena Senger, Yuri Campbell, Rob Van Der Goot & Barbara Plank (2026). *High Scores, Hidden Failures: Evaluating Codebook-Based LLM Content Analysis.* Findings of EMNLP, 1805–1820. https://aclanthology.org/2026.findings-emnlp.88/ — Label-specific validity and repeat robustness; exact date relative to Phase 1 cutoff needs checking.
+- Bogdan Mamaev, Qizhou Wang, Christopher Leckie & Matteo Vergani (2026). *Measuring Definition Sensitivity in LLM Annotation of Social Science Concepts.* Preprint. https://arxiv.org/abs/2611.13339 — Definition swaps vs paraphrase controls; later method validation, not codebook change.
+- Mandana Jafarian (2026). *Human-in-the-loop LLM-assisted thematic analysis: A validated, reproducible tutorial for large-scale qualitative research.* Behavior Research Methods, 19 October. https://doi.org/10.3758/s13428-026-03207-6 — Human-review workflow comparator, post-cutoff for Phase 1 #76.
+- Junjie Ma & Hongting Chen (2026). Corporate and regulatory AI safety discourse study, Frontiers in Communication 11:1998362, 4 November. https://doi.org/10.3389/fcomm.2026.1998362 — Post-cutoff contextual comparator; no cognitive-CDA import.
