@@ -111,7 +111,25 @@ Do not invent formation assignments for diagnostics.
 
 ### 5. Visualization
 
-Verify `LaclauGPT-Data-Visualization`:
+Verify `LaclauGPT-Data-Visualization` using the current
+[`schemas/laskin-service-ports.json`](../../schemas/laskin-service-ports.json)
+inventory, not a previous daily report or a cached maintenance prompt.
+
+- On Laskin, the sole active dashboard is `ai26-dashboard.service` on port
+  8504. Check the user unit and HTTP health on its configured private bind
+  (not an assumed loopback); confirm data freshness separately.
+- Ports 8501, 8502 and 8503 were retired on 2026-11-26. Their old units must
+  remain stopped and disabled; **never start, enable, or restart them** to
+  satisfy a stale health check. Port 8551 was never a product endpoint.
+- If a private schedule/installation manifest still instructs a probe or
+  restart of a retired dashboard, treat it as configuration drift. Do not
+  execute that instruction. Report it and, only under authorized repair,
+  correct it to the current inventory before performing the active service
+  check. Restart the active unit only when explicitly authorized.
+- Do not expose the Laskin dashboard publicly or probe EP24 data. A Jeeves
+  public demo is a separate deployment, not another Laskin dashboard.
+
+Additional functional checks:
 
 - AI26 dashboard service is installed and running;
 - it reads the canonical `ai26` backend;

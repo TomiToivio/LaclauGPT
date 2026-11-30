@@ -18,10 +18,13 @@ Two declarations, two rules:
 
 * `ports` - a real service. A report may cite it freely.
 * `retracted` - a port known NOT to be a service (a phantom that was repeated).
-  A report may name it *in order to retract it*, which is why the record keeps
+  A later report may name it *in order to retract it*, which is why the record keeps
   working; but not beside a health signal. That is exactly the defect: `:8551`
   sat next to `HTTP 200`. `AFFIRMATIVE` below is the narrow set of tokens that
   turn a mention into a claim.
+
+A formerly real service can specify its last service date; dated reports through that
+day retain valid historical measurements (issue #97).
 
 Scope: `docs/reports/*.md`, the artifact class that restates health as
 measurement. Four-digit tokens preceded by `arXiv` are excluded -- an arXiv
@@ -40,6 +43,7 @@ import json
 import re
 import sys
 from collections.abc import Iterator
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -59,8 +63,8 @@ ARXIV_LOOKBACK = 6
 AFFIRMATIVE = re.compile(r"http|healthy|active|\blisten\b", re.IGNORECASE)
 
 
-def load_inventory() -> tuple[set[str], dict[str, dict], set[str]]:
-    """Return (all known ports, service-port metadata, retracted ports)."""
+def load_inventory() -> tuple[set[str], dict[str, dict], dict[str, dict]]:
+    """Return (all known ports, service-port metadata, retraction metadata)."""
     data = json.loads(INVENTORY.read_text(encoding="utf-8"))
     services = data["ports"]
     retracted = data.get("retracted", {})
@@ -78,10 +82,15 @@ def load_inventory() -> tuple[set[str], dict[str, dict], set[str]]:
     for port, meta in retracted.items():
         if not isinstance(meta, dict) or "note" not in meta:
             raise SystemExit(f"{INVENTORY}: retracted port {port} must carry a note")
+        if "last_service_date" in meta:
+            try:
+                date.fromisoformat(meta["last_service_date"])
+            except (TypeError, ValueError):
+                raise SystemExit(f"{INVENTORY}: invalid last_service_date for :{port}")
     overlap = set(services) & set(retracted)
     if overlap:
         raise SystemExit(f"{INVENTORY}: {sorted(overlap)} cannot be both a service and retracted")
-    return set(services) | set(retracted), services, set(retracted)
+    return set(services) | set(retracted), services, retracted
 
 
 def cited_ports(text: str) -> Iterator[str]:
@@ -113,7 +122,24 @@ def retracted_claims(text: str, retracted: set[str]) -> list[tuple[int, str]]:
     return found
 
 
-def self_checks(known: set[str], retracted: set[str]) -> list[str]:
+def effective_retractions(report: Path, retracted: dict[str, dict]) -> set[str]:
+    """Historical dated reports retain service claims made before retirement.
+
+    The cutover day includes both pre- and post-cutover observations. Reports
+    without a valid date get no historical exemption.
+    """
+    try:
+        report_date = date.fromisoformat(report.stem)
+    except ValueError:
+        return set(retracted)
+    return {
+        port for port, meta in retracted.items()
+        if "last_service_date" not in meta
+        or report_date > date.fromisoformat(meta["last_service_date"])
+    }
+
+
+def self_checks(known: set[str], retracted: dict[str, dict]) -> list[str]:
     """Assert the matcher and both rules still behave on fixed fixtures.
 
     Without these, a mutated matcher could make the guard report success while
@@ -128,12 +154,21 @@ def self_checks(known: set[str], retracted: set[str]) -> list[str]:
         problems.append("an undeclared port was not flagged")
     if undeclared_citations("a declared port :8501\n", known):
         problems.append("a declared port was flagged as undeclared")
-    phantom = sorted(retracted)[0] if retracted else None
+    phantom = next((p for p, meta in retracted.items() if "last_service_date" not in meta), None)
     if phantom is not None:
-        if not retracted_claims(f"dashboard :{phantom} HTTP 200\n", retracted):
+        if not retracted_claims(f"dashboard :{phantom} HTTP 200\n", set(retracted)):
             problems.append("a retracted port was not flagged beside a health signal")
-        if retracted_claims(f"retracted: :{phantom} was never a service\n", retracted):
+        if retracted_claims(f"retracted: :{phantom} was never a service\n", set(retracted)):
             problems.append("retracting a port was wrongly flagged as a claim")
+    fixture = {"8501": {"last_service_date": "2026-11-26"}, "8551": {}}
+    for name, expected in (
+        ("2026-11-25.md", {"8551"}),
+        ("2026-11-26.md", {"8551"}),
+        ("2026-11-27.md", {"8501", "8551"}),
+        ("undated.md", {"8501", "8551"}),
+    ):
+        if effective_retractions(Path(name), fixture) != expected:
+            problems.append(f"historical retirement cutoff failed for {name}")
     return problems
 
 
@@ -155,7 +190,7 @@ def main() -> int:
                 f"{rel}:{lineno} cites port :{port}, which is neither a declared "
                 f"service nor a declared retraction in {INVENTORY.relative_to(ROOT)}"
             )
-        for lineno, port in retracted_claims(text, retracted):
+        for lineno, port in retracted_claims(text, effective_retractions(report, retracted)):
             problems.append(
                 f"{rel}:{lineno} presents retracted port :{port} beside a health "
                 f"signal; a retracted port may only be named while retracting it"
@@ -165,9 +200,9 @@ def main() -> int:
     #    dashboard asserted alongside the real one; a declaration that grows a
     #    second visualization port should force a human to look.
     visualization = [p for p, meta in services.items() if meta.get("kind") == "visualization"]
-    if len(visualization) != 1:
+    if visualization != ["8504"] or services.get("8504", {}).get("service") != "ai26-dashboard.service":
         problems.append(
-            f"exactly one visualization port must be declared, found {sorted(visualization)}"
+            f"sole visualization must be ai26-dashboard.service on :8504, found {sorted(visualization)}"
         )
 
     # 3. The guard's own matcher and both rules still work.
