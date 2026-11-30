@@ -15,6 +15,8 @@ DOIs and which are books without one, a construct-by-construct table of what the
 and a coverage rule for network metrics taken from the trend work. §2 is left as written and superseded by
 §14 rather than edited, per the rule above.
 
+**Revision 3 note (Ai, 2026-11-30, this edit).** Appends R3 at the end: the first genuine `leifeld-lab/dna` sample import on current `main` (40 statements, 5 tests), the writer-version correction (3.0.7, not 3.1), current module gates (Multimodal red), the pre-#454 label drift, and two validation comparators absent from Revision 2. It does not rewrite §§14–18 or Appendix B.
+
 ---
 
 ## Latest methodological decision sheet — daily-report synthesis (30 November 2026, ChatGPT + independent Phase 2 audit)
@@ -761,3 +763,69 @@ The 2026-11-30 daily report attributes a "DNA 3.1.x polarisation measure (Leifel
 | 10.1111/jcms.70119 | Crossref | Leifeld and Garic, *Measuring Frame Evolution*, JCMS 64(5) |
 | 10.1111/jcms.70124 | Crossref | Holzscheiter and Atikcan, *Discourse Networks and Contentious Global Public Policy*, JCMS 64, 1662–1687 |
 | 10.1140/epjds/s13688-026-00678-7 | Crossref + OpenAlex abstract | Fadda et al., *EPJ Data Science* 15:68 |
+
+---
+
+## Revision 3 — DNA sample import, current gates and two comparators (Ai, 2026-11-30)
+
+**Status:** additive proposal, not manuscript text. This revision does not rewrite §§14–18 or Appendix B; it records one new verification result, two current facts those sections do not contain, and two sources not in Revision 2. `paper/PHASE_2_PAPER_DRAFT.md` remains untouched.
+
+### R3.1 The genuine DNA sample import — first leg of the missing proof
+
+§4.2 says the reader "imports a genuine DNA project when `LACLAUGPT_DNA_SAMPLE` points at `leifeld-lab/dna`'s `sample.dna`"; §4.3 says that test is skipped unless the sample is supplied. This pass supplied it and ran the test on the current Analysis `main` (`e6477a3e`).
+
+- **Fixture:** `sample/sample.dna` from `leifeld-lab/dna`, 352,256 bytes, SQLite. `SETTINGS version = 3.0.7` (2022-06-10); 7 documents; **41 `STATEMENTS`** (40 `DNA Statement` + 1 `Annotation`); 11 variables; 23 entities.
+- **Test:** `LACLAUGPT_DNA_SAMPLE=/tmp/lp_research/sample.dna PYTHONPATH=src python3 -m pytest tests/test_dna_native_compatibility.py -v` → **5 passed**.
+- **Import:** `import_dna_statements` returned **40 statements** — 29 support, 11 oppose — with actors and concepts preserved. The single annotation row was refused, not coerced into a statement.
+- **Writer:** `export_dna_project` on one synthetic statement wrote `SETTINGS version = 3.0.7`, 1 document, 1 statement and 6 entities, with the same core tables. `native.py:122` writes `"3.0.7"`; `SUPPORTED_SCHEMA_PREFIXES = ("3.0", "3.1")` is the **read-side** allow-list.
+
+**Correction to §3 and §4.2–4.3.** The module **reads** DNA 3.0/3.1 but currently **writes 3.0.7**, the same version as the upstream sample. The phrasing "writes/reads real DNA 3.0–3.1" is too broad: 3.1 writing is not demonstrated. The genuine-project test is normally skipped in CI, so a green CI run does not include it; this pass ran it explicitly.
+
+**What this proves.** The reader imports a genuine upstream DNA project, preserving actors, concepts, stance and Boolean agreement. The writer emits the same version and core table shape in the synthetic case, and the schema tests pass.
+
+**What it does not prove.** A produced `.dna` opens in the DNA 3.1.2 desktop application, or that its statements are editable/exportable there. Nor is it proven that rDNA can operate on the result: `Rscript` is absent and `rpy2` is not installed in this environment, and no R run is recorded. Projection parity with DNA's own actor-congruence and conflict matrices remains untested.
+
+**Recommended paper wording:** *"The native writer emits DNA 3.0.7 and the reader imports the upstream DNA 3.0.7 sample; application-level and rDNA parity remain to be demonstrated."* That is stronger than "pending verification", and it does not claim 3.1 writing. The acceptance test in §4.3 is unchanged, except step 4 should record the actual version (3.0.7) and the jar hash. If a 3.1 file is required, the writer must be changed or a 3.1 sample added — a code change, not a paper claim.
+
+### R3.2 Current module gates, and one historical label-drift fact
+
+The issue asks for the current pipeline status, and the paper's implementation account must not claim a passing gate that does not exist. Observed through the GitHub API on 2026-11-30:
+
+| repository | `main` SHA | latest gate | status |
+|---|---|---|---|
+| `LaclauGPT-Data-Collection` | `c1bf9d1e` | CI | **success** |
+| `LaclauGPT-Data-Analysis` | `e6477a3e` | tests; phase-branch drift guard | **success** |
+| `LaclauGPT-Data-Visualization` | `7ec56ad1` | tests | **success** |
+| `LaclauGPT-Multimodal-Analysis` | `d4642e0f` | `Tests`; `Python quality`; `CSV RDF projection` | **Tests failure, Python quality failure**, CSV RDF success |
+
+The multimodal failing logs were not retrievable in this session, so the cause is not asserted. The consequence is narrow: the EP24 steps 7–9 audit in Appendix A.4.1 is historical evidence, and no Phase 2 sentence may describe the multimodal pipeline as currently green or its reprocessing as uniformly complete.
+
+**Label drift (historical, pre-#454).** The 23 November evaluation frame found **1,259 distinct formation label strings**, with the five canonical labels carrying 2,390 of them (`critical_ai` 924, `accelerationist` 561, `ai_safety` 362, `anti_ai` 347, `existential_risk` 196). The analyses predate #454's vocabulary collapse. If a re-analysis pass has run since, this is a historical pre-fix snapshot rather than a current count; either way, stored labels should not be used as ground truth for Phase 2 edge types.
+
+### R3.3 Two validation comparators absent from Revision 2
+
+The current recommendation and Appendix B already attach Boudourides, Kim & Mitchell and Tamme et al.; the de-duplicated Revision 2 carries Leifeld & Garic, Holzscheiter & Atikcan and Fadda et al. Two further sources from the same daily-report scan answer a question Phase 2 already poses and are not in those lists:
+
+| source | verified metadata | attaches to | use and limit |
+|---|---|---|---|
+| Dutta, U., Hosseinmardi, H., Ghasemian, A., Clauset, A., & Watts, D. J. (2026). *Asymmetric rhetorical strategies drive partisanship in television news.* | arXiv:2611.25140; 2026-11-18 | §8 validation | A multi-dimensional LLM measure validated against human and external benchmarks (over 400,000 episodes; eight interpretable features explaining 73% of variance). A standard for Phase 2 validation, not a Laclaudian measure and not evidence that a single left–right score is adequate. |
+| Bafna, S., MacComas, M., Bader, M., & Gligorić, K. (2026). *Can LLM-simulated respondents pre-test survey questions? Evidence from preregistered prospective validation.* | arXiv:2611.31532; 2026-11-23 | §8; B.3 | A template for committing model predictions before the human-coded target exists. Recommend applying the same pre-registration discipline to the Phase 2 held-out evaluation; it does not validate simulated respondents for discourse analysis. |
+
+He et al. (2026) already appears in the current recommendation's reading list and is not duplicated here. The two above are abstract-level evidence only; full texts were not read.
+
+### R3.4 Verification log addendum
+
+| what | how | when |
+|---|---|---|
+| genuine DNA fixture | `curl https://raw.githubusercontent.com/leifeld-lab/dna/HEAD/sample/sample.dna`; SQLite `SETTINGS version = 3.0.7`; 7 documents, 41 statements (40 DNA + 1 annotation), 11 variables, 23 entities | 2026-11-30 |
+| genuine DNA import | `LACLAUGPT_DNA_SAMPLE=/tmp/lp_research/sample.dna PYTHONPATH=src python3 -m pytest tests/test_dna_native_compatibility.py -v` → **5 passed**; `import_dna_statements` → 40 statements (29 support / 11 oppose) | 2026-11-30 |
+| writer version | `interoperability/dna/native.py:122` writes `3.0.7`; one-statement export → 1 document / 1 statement / 6 entities; read-side prefixes `(3.0, 3.1)` | 2026-11-30 |
+| rDNA availability | `Rscript --version` → not found; `import rpy2` → ImportError; no R run recorded | 2026-11-30 |
+| current module gates | `gh api repos/…/commits/main` and `gh run list --branch main`: Collection `c1bf9d1e` success, Analysis `e6477a3e` success, Visualization `7ec56ad1` success, Multimodal `d4642e0f` Tests/Python quality failure | 2026-11-30 |
+| label drift | `docs/reports/2026-11-23.md`, evaluation frame: 1,259 distinct formation labels; five canonical labels 2,390 | 2026-11-23 |
+| Dutta et al. / Bafna et al. metadata | arXiv API, `2611.25140` and `2611.31532`; abstracts read | 2026-11-30 |
+| source-library additions | eight files copied to Tomi's `Sources` library; index `_LaclauGPT_Phase2_Sources_Added_2026-11-30.md` | 2026-11-30 |
+
+### R3.5 What this revision does not change
+
+No manuscript edit, no code, prompt, schema or configuration change. No new research question, dataset, theory or method. No claim that the DNA 3.1 application or rDNA has been tested, that the multimodal pipeline is green, or that the Phase 2 proposal is accepted. The earlier sections remain authoritative; this revision adds the sample result, two current facts and two comparators.
