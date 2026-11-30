@@ -23,7 +23,7 @@ The project has **one paper draft**; the earlier four-phase division of the pape
 
 
 - [Theory and methodology](https://github.com/TomiToivio/LaclauGPT/blob/main/THEORY.md)
-- [Paper draft](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md) — Tomi Toivio's manuscript, agent read-only
+- [The paper](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md) — Tomi Toivio's latest draft and the only current version, agent read-only
 - [Roadmap](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/ROADMAP.md)
 - [Validation protocol](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/VALIDATION_PROTOCOL.md)
 - [Confidence and uncertainty](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/CONFIDENCE_AND_UNCERTAINTY.md)

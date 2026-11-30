@@ -18,7 +18,7 @@ Collection, Analysis and Visualization remain continuously maintained modules. C
 
 ## Research status
 
-> **Draft.** `PAPER_DRAFT.md` is a working manuscript. It has not been published or peer reviewed, it is being rewritten, and its arguments, methods, scope and wording may change.
+> **The paper.** [`PAPER_DRAFT.md`](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md) is Tomi Toivio's **latest draft and the only current version of the paper** — read-only for agents. It has not been published or peer reviewed, it is being rewritten, and its arguments, methods, scope and wording may change.
 
 ## About and authorship
 

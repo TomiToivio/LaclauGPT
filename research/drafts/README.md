@@ -4,7 +4,7 @@ Tomi Toivio alone writes the research papers. This directory is where an agent p
 **proposal** instead of editing a manuscript. Full rule: `AGENTS.md` → *TOMI-LOCKED paper
 authorship*.
 
-The rule exists because of a concrete event: a direct edit to §4.2 of `PHASE_1_PAPER.md` in
+The rule exists because of a concrete event: a direct edit to §4.2 of the manuscript (now `PAPER_DRAFT.md`) in
 `b6bf48d` changed the manuscript without Tomi writing it. A count refresh, a sampling decision or
 an "align the paper with the code" request is **not** authorization to edit a paper — it is a
 request to prepare something Tomi can accept, reject or rewrite.

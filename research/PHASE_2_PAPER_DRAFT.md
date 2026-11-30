@@ -18,7 +18,7 @@
 
 Phase 2 should develop LaclauGPT from an LLM-assisted discourse-analysis method into a layered computational social-science framework connecting:
 
-1. **Laclaudian Discourse Analysis:** This remains the same as in Phase 1 paper. 
+1. **Laclaudian Discourse Analysis:** This remains the same as in the paper draft. 
 2. **Discourse Network Analysis:** This is basically a compatibility layer with https://github.com/leifeld-lab/dna and their papers like https://www.cogitatiopress.com/politicsandgovernance/article/view/3249.
 3. **Social Network Analysis:** Basic Social Network Analysis, with some background theory from Castells, Luhmann, Esposito, White etc. Basically we should not add extremely complex theory an keep it basic SNA? 
 

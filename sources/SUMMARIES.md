@@ -1092,7 +1092,7 @@ This creates a clean bridge to **LLM Structuralism**. Saussure supplies relation
 
 **Limitations / cautions:** The paper's empirical framework was designed for static multimodal educational texts, and the authors explicitly delimit their use of “multimodal texts” from animations. Applying it to TikTok, Instagram, video, audio, memes, screenshots, and other born-digital material is therefore an extension of the framework, not something directly validated by this study. LaclauGPT should retain the framework's core principles while adding temporal sequence, editing/montage, speech/prosody, music/sound, gesture, and platform-interface resources. The first pass must also avoid turning “positioning” or “implicit values” into premature political inference.
 
-**Potential follow-up:** In Phase 1, redesign `puhti_frame.py` and `puhti_summary.py` prompts as a modality-agnostic **Multimodal Social-Semiotic Pre-Analysis** stage. Document the methodology in the Phase 1 paper and general documentation once implementation is validated. Add tests ensuring that the first pass remains descriptive and does not perform Laclauian, ideological, partisan, populism, sentiment, or political classification that belongs downstream.
+**Potential follow-up:** In Phase 1, redesign `puhti_frame.py` and `puhti_summary.py` prompts as a modality-agnostic **Multimodal Social-Semiotic Pre-Analysis** stage. Document the methodology in the paper draft and general documentation once implementation is validated. Add tests ensuring that the first pass remains descriptive and does not perform Laclauian, ideological, partisan, populism, sentiment, or political classification that belongs downstream.
 
 ---
 

@@ -129,7 +129,7 @@ The independent proposals and daily-report revisions have been integrated (PRs [
 
 ## Latest methodological decision sheet — daily-report synthesis (30 November 2026, ChatGPT + independent Phase 2 audit)
 
-Read together with §13 and Appendix A, which remain attributed and intact. This revision adds new report-backed engineering constraints and literature, not new empirical results or mandatory software layers. The Phase 1 paper is locked; Phase 2 remains an optional methodological paper, without requirements to use every feature in Phase 3. Report index covers 75 dated files (14 September–30 November); relevant older and recent passages were examined, with independent agents auditing Phase 1 and Phase 2. Reports are secondary observations; no live systems, datasets or private records were accessed.
+Read together with §13 and Appendix A, which remain attributed and intact. This revision adds new report-backed engineering constraints and literature, not new empirical results or mandatory software layers. The paper draft is locked; Phase 2 remains an optional methodological paper, without requirements to use every feature in Phase 3. Report index covers 75 dated files (14 September–30 November); relevant older and recent passages were examined, with independent agents auditing Phase 1 and Phase 2. Reports are secondary observations; no live systems, datasets or private records were accessed.
 
 ### D1. Make temporal DNA the first optional methodological extension after native parity (§4, §10)
 
@@ -611,7 +611,7 @@ EP24 offers a distinctive methodological question: do frame/OCR, transcript and 
 
 ### A.4.2 AI26: prospective, text-first real-time workflow
 
-The [AI26 reference](../docs/AI26_REFERENCE_CASE.md) and locked Phase 1 paper establish three arenas; source and language coverage need registered denominators, not store-wide counts. Collection has been predominantly textual; dormant media capabilities are documented in [Analysis #586](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/586#issuecomment-7269360792), including synthetic sampling/skip tests, not active native-video/audio processing. Archiving attachments in Allas for later analysis is distinct from processing them. Laskin is the operational baseline; [#591](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/591#issuecomment-7269826831) describes a merged Roihu launch adapter with shared claims, offline tests but not verified live two-worker parity. Distribution is a compute topology, not a different scientific method.
+The [AI26 reference](../docs/AI26_REFERENCE_CASE.md) and locked paper draft establish three arenas; source and language coverage need registered denominators, not store-wide counts. Collection has been predominantly textual; dormant media capabilities are documented in [Analysis #586](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/586#issuecomment-7269360792), including synthetic sampling/skip tests, not active native-video/audio processing. Archiving attachments in Allas for later analysis is distinct from processing them. Laskin is the operational baseline; [#591](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/591#issuecomment-7269826831) describes a merged Roihu launch adapter with shared claims, offline tests but not verified live two-worker parity. Distribution is a compute topology, not a different scientific method.
 
 Early 26 November [#578](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/578#issuecomment-7195742412) and [#579](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/579#issuecomment-7195742911) recorded DA edges but no live dashboard DNA/SNA producer graph. Later the same day, the [AI26 network publication document](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/blob/main/docs/AI26_NETWORK_PUBLICATION.md) (blob 0a2b75d58943b39819c41936a1c8427fbe1e1dbc) reported a stored-result projection: 5,541 results, 11,071 coded statements, 802 duplicate IDs deduped, 27,029 nodes, 33,340 edges (33,213 DNA and 127 SNA mentions), 272 unresolved replies. This is dated operational evidence reported by the repository, not independently reproduced, not a current live dashboard claim, and not validated science. Many DNA edges are not evidence of richer real-world social relations; scarcity of SNA edges and dashboard bounded-reader bias must be disclosed. Explicitly use evidenced statements and observed mentions/resolved replies, never co-occurrence edges as SNA. Keep unresolved references rather than invent actors.
 
@@ -738,7 +738,7 @@ Phase 2 will want to compute centrality, brokerage and coalition structure over 
 such metric inherits the mismatch: it will describe a network whose declared scope and realised composition
 differ, and a reader cannot tell whether a structural finding is about discourse or about collection. This
 is not a reason to defer Phase 2; it is a reason to state the composition alongside every network figure,
-the way §4.2 of the Phase 1 paper states the elite cell's concentration.
+the way §4.2 of the paper draft states the elite cell's concentration.
 
 ---
 
