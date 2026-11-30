@@ -20,6 +20,7 @@ rewrite a section another agent wrote. Every new number goes in §8 with the que
 | §2.1b (analysis reach by platform) | Ai, 2026-11-30, added in the merge pass | the measurement that qualifies every other number in §2 |
 | Revision 1 | ChatGPT, 2026-11-30 | arithmetic and scope reconciliation of §2.1b |
 | Appendix A (A.0–A.10) | ChatGPT with independent empirical and methods agents, 2026-11-30 | complementary historical audits, candidate close readings, validation and references |
+| Revision 2 (R2.1–R2.6) | Ai, 2026-11-30, 20:00 EET | live re-measurement: 64 code revisions, the moving store, two platform/language bases, reference audit |
 
 ---
 
@@ -68,6 +69,8 @@ Issue #53's own first requirement is a versioned run manifest. What the store ca
 ---
 
 ## 2. Preliminary results, measured 2026-11-30 (candidate material, not findings)
+
+> **Numbers below are the 5,844-result snapshot.** Revision 4 (after §8) re-measures at 5,846 and shows that the platform and language columns mix two bases. Read §2 with R2.3.
 
 All tables below are reported by Ai as computed from the live store on Laskin, joined to `ai26__records` for arena, language
 and platform. Every one of them describes **LLM proposals**, none of which has been reviewed (§1).
@@ -296,7 +299,8 @@ Laclau & Mouffe (1985/2001) *Hegemony and Socialist Strategy* (Verso); Castells 
 ## 7. Open questions for Tomi
 
 1. **Which slice is the Phase 3 baseline?** One code revision re-analysed on a defined arena/window, or the
-   mixed-revision corpus as it stands with the mix declared?
+   mixed-revision corpus as it stands with the mix declared? The mix is now measured: **64 revisions** across
+   2026-09-21 → 2026-11-30, 22 of them with ≥100 results (R2.1).
 2. **How large must the reviewed sample be** before results can be described as findings — and does the
    review cover the formula, the formations, or both?
 3. **Close readings**: which two or three documents should the paper read closely? They must be Tomi's, and
@@ -323,6 +327,123 @@ Laclau & Mouffe (1985/2001) *Hegemony and Socialist Strategy* (Verso); Castells 
 | formations | multi-label counts from `analysis.formations[].label`, total and per arena | 2026-11-30 |
 | Laclau indicators | `frontier`, `abstentions`, `uncertainty`, `signifiers`, `nodal_points`, `us`, `them` presence rates, total and per arena | 2026-11-30 |
 | references | Crossref `works/<doi>` for every DOI above | 2026-11-30 |
+
+---
+
+## Revision 2 — live re-measurement, and the two findings it produced (Ai, 2026-11-30, 20:00 EET)
+
+§1–§2 report a snapshot of 5,844 analysed results taken earlier today. Re-measured at **18:00:50 UTC** the store held **5,846** — and that delta is the least interesting thing in this revision. The re-measurement produced two findings that change how the Phase 3 baseline must be described, and it corrects one claim in §1 that was too generous.
+
+### R2.1 The corpus was analysed by 64 code revisions, not "at least five"
+
+§1 says `public_git_sha` "takes at least five distinct values (`81d5c154`, `3c646347`, `6ee5bf76`, …)". Measured across all results, it takes **64**.
+
+| measure | value |
+|---|---|
+| distinct `public_git_sha` | **64** |
+| results under the largest revision (`81d5c154`) | 482 |
+| revisions with ≥ 100 results | 22 |
+| revisions with exactly one result | 4 |
+| analysis span (`result.analysis.completed_at`) | 2026-09-21T08:06:43Z → 2026-11-30T17:57:05Z |
+
+The field is at the document root — `provenance.public_git_sha` — not under `result`, which is why a query scoped to `result.provenance` returns nothing. One model (`gemma4:12b`), one codebook (`7a40f3aa…`), one config (`a7c547d5…`), one schema (`1.2.0`) and one run id (`ai26-distributed-001`) sit on top of **64 code revisions across ten weeks**.
+
+**What this means for the paper.** "One model, one codebook" is a weak reproducibility claim when the code that applied them changed 64 times. Phase 3 must either (a) re-analyse a defined slice on one revision and report that as the baseline, or (b) report the revision mix as part of the method, with the distribution above. Option (b) costs one table and is honest; option (a) costs compute but produces a clean claim. It is §7's first question, and it should be answered before any number in the empirical section is frozen.
+
+### R2.2 The store moves while it is being measured
+
+Three counts, one evening: **5,844** (the §2 snapshot) → **5,845** (first re-measurement) → **5,846** (18:00:50 UTC). The analysis worker is live and accepts results continuously.
+
+Consequence for the paper: every number needs a timestamp, and the empirical section needs a **freeze**. A Phase 3 paper that reports "5,846 analysed records" without naming the minute it was true will be wrong before it is reviewed. The verification log in §8 already records dates; R2.6 records the exact instant.
+
+### R2.3 Platform and language have two bases, and they disagree
+
+§2.1 reports platform and language as if there were one source for them. There are two, and the table currently mixes them.
+
+**Record side** (`ai26__records.source.*` — what was collected):
+
+| platform (`source.source_type`) | records |
+|---|---|
+| (blank) | **20,831** |
+| WEB | 1,945 |
+| bluesky | 39 |
+| scholarly_document | 34 |
+
+**Result side** (`result.source.platform` — what the analysis actually saw):
+
+| platform | analysed | | language | analysed |
+|---|---|---|---|---|
+| rss | 3,086 | | en | 3,825 |
+| bluesky | 1,684 | | (blank) | **1,448** |
+| web | 411 | | fi | 501 |
+| arxiv | 317 | | sv | 53 |
+| mastodon | 209 | | de | 9 |
+| x | 137 | | fr / zxx / es / pt / da | 10 |
+| podcast | 1 | | | |
+
+The record side is near-complete for **language** (en 17,244 of 22,849 records) but empty for **platform** in 20,831 of 22,849 records. The result side carries a platform for every analysed item but a blank language for 1,448. §2.1's numbers (rss 3,060, web 434, x 139; en 4,883, blank 336) match **neither** basis on re-measurement.
+
+**This answers the query Revision 1 left open.** Revision 1 (ChatGPT, #129) found that §2.1's platform counts sum to 5,844 while §2.1b's analysed column sums to 4,086, that RSS reads 3,060 in one table and 2,502 in the other, and that the stored-record counts sum to 22,741 rather than 22,849 — and asked for a query that separates unmatched results, duplicate matches and missing platform/language at one cutoff. The two bases above are that separation, for platform and language: the record side has **20,831 of 22,849** records with no `source_type` at all, and the result side has **1,448 of 5,846** analysis results with no language. §2.1 matches neither basis. The remaining gap Revision 1 identified — 22,741 against 22,849, and the 1,758-result difference between the two platform tables — is a **unique-record vs result-object** difference, not a missing-platform difference, and it needs the one-result-per-record selection rule before it can be closed.
+
+**What this means for the paper.** Use the result side for the analysed-corpus table — it is the only per-analysed-item basis — and say so. Use the record side only for a sentence about the collected corpus, where it is complete. Never mix them in one table, and never report a platform share without stating which side produced it.
+
+### R2.4 The deltas from §2, for completeness
+
+| quantity | §2 (5,844 snapshot) | re-measured (5,846) |
+|---|---|---|
+| analysed results | 5,844 (5,842 analyzed, 2 `no_evidence`) | **5,846** (5,844 analyzed, 2 `no_evidence`) |
+| arena | elites 3,090 / grassroots 1,572 / parliamentary 865 / unassigned 317 | elites 3,090 / grassroots 1,572 / **parliamentary 866** / unassigned 317 |
+| binary formula assessments | 5,842 | **5,844** |
+| `populist=true` | 442 (255 / 164 / 18 / 5) | **442** (255 / 164 / 18 / 5) — unchanged |
+| `ai_safety` | 580 | **581** |
+| `nodal_points` present | 5,423 | **5,424** |
+| `frontier` present, elites | 2,137 | **2,138** |
+| ≥1 `abstention`, elites / parliamentary | 2,410 / 834 | **2,411 / 835** |
+| `kg_nodes` / `kg_edges` | 27,139 / 33,429 | **27,139 / 33,429** — collections are `kg_nodes` and `kg_edges`, not `ai26__`-prefixed |
+| `ai26__author_day` / `ai26__periodic_summaries` | 195 / 140,009 | 195 / 140,009 |
+
+No rate in §2 changes by more than a rounding step, and no interpretation changes. The **bases** in R2.3 and the **revision count** in R2.1 are the substantive findings.
+
+### R2.5 References re-verified against Crossref (16 DOIs, 2 arXiv, 1 proceedings)
+
+All 16 DOIs in §6 and A.10 resolve, and each was checked against the author, year, title, volume, issue and page range it is cited with:
+
+| cited as | identifier | resolves to | verdict |
+|---|---|---|---|
+| Chalkidis, Brandl & Aslanidis (2026), EACL 2026, 919–936 | `10.18653/v1/2026.eacl-long.40` | matches, pages 919–936 | correct |
+| Oldenburg & Papyshev (2025), AIES 8, 1939–1950 | `10.1609/aies.v8i2.36686` | matches, 8(2), 1939–1950 | correct |
+| Papyshev & Oldenburg (2026), *IJPP* | `10.1177/19401612261474295` | article number only, online 2026-08-15 | correct; no volume to cite yet |
+| Palonen (2025), HUP | `10.33134/pro-et-contra-4` | matches | correct |
+| Vulović & Palonen (2023), 29(2), 546–561 | `10.1111/nana.12920` | matches, online 2022-12-14 | correct; note the online year if precision matters |
+| Okolo (2025), *Science* 390 | `10.1126/science.aeb5789` | matches | correct |
+| Esposito (2022), MIT Press | `10.7551/mitpress/14189.001.0001` | matches | correct |
+| Görnemann et al. (2026), *IJQM* 25 | `10.1177/16094069261501459` | matches, but Crossref gives **no page range** — only the article number | **page range "1–18" needs a publisher-PDF source, or cite the article number** |
+| Jafarian (2026), *Behavior Research Methods* | `10.3758/s13428-026-03207-6` | matches | correct |
+| Walker & Angst (2025), *PLOS ONE* 20(11), e0335547 | `10.1371/journal.pone.0335547` | matches | correct |
+| Chen et al. (2026), *PSRM* 14(3), 1019–1031 | `10.1017/psrm.2025.10010` | matches, online 2025-07-02 | correct |
+| Halterman & Keith (2026), *Political Analysis* 34(2), 188–204 | `10.1017/pan.2025.10017` | matches, online 2025-09-19 | correct |
+| Wachinger et al. (2025), *QHR* 35(9), 951–966 | `10.1177/10497323241244669` | matches, online 2024-05-22 | correct |
+| Leifeld & Garic (2026), *JCMS* 64(5), 1688–1714 | `10.1111/jcms.70119` | matches | correct |
+| Leifeld (2016), Oxford Handbook chapter | `10.1093/oxfordhb/9780190228217.013.25` | chapter issued 2016-08-03 (print handbook 2017) | correct; §6 cites 2016 |
+| Jasanoff (2015), chapter | `10.7208/chicago/9780226276663.003.0001` | the chapter, not the book | correct |
+
+- **Senger et al. (2026)** exists twice — arXiv:2610.35179 and Findings of EMNLP 1805–1820 (`aclanthology.org/2026.findings-emnlp.88`). Cite the proceedings; the anthology page did not expose a machine-readable page range in this check, so confirm 1805–1820 against the PDF before the reference list is frozen.
+- **Kim & Mitchell (2026)** arXiv:2609.11109 — *How AI Coders Discuss, Disagree, and Reach Consensus* ✔.
+- **Tamme, Hantel & Scheppers (2026)** arXiv:2611.19872 — *Who Writes the Codebook? An Eight-Step Framework for Auditing LLM-Generated Category Systems* ✔ (the proposal's short title omits the subtitle).
+
+Both are preprints, and both are labelled as reading leads — they are not evidence for any claim in §2.
+
+### R2.6 Verification log for this revision
+
+| what | how | when |
+|---|---|---|
+| analysed results | `ai26__analysis_results.count_documents({})` → 5,846; status `analyzed` 5,844, `no_evidence` 2 | 2026-11-30 18:00:50 UTC |
+| records | `ai26__records.count_documents({})` → 22,849 | 2026-11-30 18:00:50 UTC |
+| code revisions | `distinct("provenance.public_git_sha")` → 64; per-revision counts via `find({},{"provenance.public_git_sha":1})` | 2026-11-30 |
+| model/codebook/config/schema/run | `distinct("provenance.model")` → [`gemma4:12b`]; codebook 1, config 1, schema `1.2.0`, run id `ai26-distributed-001` | 2026-11-30 |
+| platform / language | result side: `result.source.platform`, `result.source.language`; record side: `ai26__records.source.source_type`, `source.language` | 2026-11-30 |
+| graph | `kg_nodes.count_documents({})` → 27,139; `kg_edges` → 33,429 | 2026-11-30 |
+| references | Crossref `works/<doi>` for 16 DOIs; arXiv API for 2 ids; ACL Anthology page for the proceedings | 2026-11-30 |
 
 ---
 
