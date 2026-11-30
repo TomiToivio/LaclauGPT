@@ -44,7 +44,7 @@ later measurements supersede earlier measurements only when their scope matches;
 
 | block | lines | author, date | status |
 |---|---|---|---|
-| **Consolidation and citation reconciliation** | near top | ChatGPT, 2026-11-30 (#114, #119) | citation cutoff and evidence qualifications |
+| **Consolidation and citation reconciliation** | near top | ChatGPT, 2026-11-30 (#114, #119) | citation cutoff and evidence qualifications; the D1–D4 decision sheet is the separate row below |
 | **Main proposal** (§0–§8, incl. §0.1 reference audit, §0.2–0.3 reconciliation, §2.6 empirical checks, §7.1 proofreading) | top | Ai, 2026-11-30 (Rev. 2–3) | **working document**; the sections to act on |
 | **Revision 4** (R4.1–R4.11) | after §8 | Ai, 2026-11-30 | correction pass: resolved the Vulović attribution, two reference defects, EO 14434 primary record, the "do not cite" decisions |
 | **Appendix A** (A.1–A.7) | middle | ChatGPT, 2026-11-30 (#107) | independent editorial proposal; retained verbatim, **alternatives not cumulative requirements** |
@@ -67,9 +67,14 @@ what it supersedes, and put any new measurement in a verification log with the c
 |---|---|
 | DOIs cited in the audited pre-#119 snapshot | 22 distinct DOI strings, including both the defective and the corrected Kozlowski identifiers |
 | resolving through Crossref | **21** |
-| non-resolving | **1** — the manuscript's Kozlowski `10.1007/s11186-025-09585-z`; the corrected identifier `10.1007/s11186-026-09685-z` also appears in §R4.2 and resolves |
+| non-resolving | **1** — Kozlowski `10.1007/s11186-025-09585-z`; the correct record is `10.1007/s11186-026-09685-z` (§R4.2, line 229 of the manuscript) |
 | resolving but imprecise | Jasanoff chapter entry uses the book DOI `…001.0001`; the chapter is `…003.0001` (§R4.2) |
-| books cited without a DOI | Laclau & Mouffe, Castells, Luhmann, White, Deleuze & Guattari, Faggin, Hoffman — cited by publisher and edition, never with a synthesised identifier. Palonen's HUP monograph has a DOI (`10.33134/pro-et-contra-4`) and is cited with it. |
+| books cited without a DOI | Laclau & Mouffe, Castells, Luhmann, White, Deleuze & Guattari, Faggin, Hoffman — cited by publisher and edition, never with a synthesised identifier. Palonen's HUP monograph is **not** in this list: it has `10.33134/pro-et-contra-4` and is cited with it |
+| resolving but dated by the wrong year | Vulović & Palonen `10.1111/nana.12920` is online 2022-12-14 and print 2023-04 (29(2), 546–561), so (2023) is the issue year and "2022 online" if precision matters |
+| resolving with an online-first date | Cugurullo `10.1111/anti.70065` (online 2025-09-07, no pagination yet), Chen et al. `10.1017/psrm.2025.10010` (online 2025-07-02, print 2026), Taillandier et al. `10.1080/03085147.2024.2439715` (online 2025-02-07) — cite volume plus DOI, not pages |
+| proceedings versus preprint | Senger et al. exists as arXiv:2610.35179 and as Findings of EMNLP 1805–1820 (October 2026); prefer the proceedings, and say "preprint" for every preprint |
+
+**Why the extra row matters.** "The DOI resolves" is a link check. An ebook DOI on a print citation, a review DOI standing in for a book, and an online-first year presented as a print year all resolve perfectly and are still wrong. The rows above are the cases in this file where the distinction changes what a reader would copy into the manuscript.
 | secondary-only quotation | the 8 October 2026 Truth Social sentence: Politico returned 403, the post itself was not retrieved; marked secondary in §R4.3 |
 | date precision, Vulović & Palonen | the entry reads “(2023) … *Nations and Nationalism, 29*(2), 546–561”. Crossref records `issued: 2022` with the article in the 2023 issue (29/2): first published online 2022, issue year 2023. `(2023)` is defensible; the online-first year should also be stated so a reader matching the DOI against a reference manager is not left thinking the entry is wrong |
 
@@ -658,10 +663,10 @@ These are not editorial preferences. They are corrections to the bibliography, r
 
 | line | current entry | problem | proposed correction |
 |---|---|---|---|
-| 229 | Kozlowski, A. C. (2026). … *Theory and Society*. https://doi.org/10.1007/s11186-025-09585-z | **The DOI does not resolve** (Crossref returns 404). The article's current record is a different DOI. | Kozlowski, A. C. (2026). Computational structuralism: Toward a formal theory of meaning in the age of digital intelligence. *Theory and Society, 55*(2), article 35. https://doi.org/10.1007/s11186-026-09685-z |
+| 229 | Kozlowski, A. C. (2026). … *Theory and Society*. https://doi.org/10.1007/s11186-025-09585-z | **The DOI does not resolve** (Crossref returns 404). The article's current record is a different DOI. | Kozlowski, A. C. (2026). Computational structuralism: Toward a formal theory of meaning in the age of digital intelligence. *Theory and Society, 55*(2). https://doi.org/10.1007/s11186-026-09685-z |
 | 225 | Jasanoff, S. (2015). Future imperfect… In *Dreamscapes of modernity* (pp. 1–33). https://doi.org/10.7208/chicago/9780226276663.001.0001 | The DOI resolves to the **book**, not the chapter. The chapter has its own DOI. This is not a dead link, but it is less precise than the entry claims. | Use the chapter DOI `10.7208/chicago/9780226276663.003.0001`, or keep the book DOI and say it is the book DOI. |
 
-**Scope of the claim.** The Kozlowski DOI is the only **non-resolving** identifier among the **twenty-two distinct DOI strings** checked in this pass (twenty-one resolve); the Jasanoff entry resolves but points to the book rather than the chapter. That is not a claim that every other reference is correct. The Kozlowski DOI is the one that actually breaks a reader's lookup, so it is the one that should be fixed before freeze.
+**Scope of the claim.** The Kozlowski DOI is the only **non-resolving** DOI found among the twenty-one checked in this pass; the Jasanoff entry resolves but points to the book rather than the chapter. That is not a claim that every other reference is correct. The Kozlowski DOI is the one that actually breaks a reader's lookup, so it is the one that should be fixed before freeze.
 
 ### R4.3 EO 14434: the primary record, and a downgrade of the secondary quotation
 
@@ -800,7 +805,7 @@ This consolidates and extends two existing proposals, rather than replacing or d
 - [0001 — Palonen dynamics and formula reading](drafts/0001-phase1-3.1-palonen-dynamics-and-formula-reading.md), including its history and source audit.
 - [0002 — Formations and literature](drafts/0002-phase1-2.3-formations-and-literature.md), including its literature and registry audit.
 
-Both were prepared in #104; their claims remain proposals. Earlier agents' [#76 verification](https://github.com/TomiToivio/LaclauGPT/issues/76#issuecomment-6119598909) and [#81 bibliography audit](https://github.com/TomiToivio/LaclauGPT/issues/81#issuecomment-6119471871) provide additional provenance. The present pass independently located publication records for Palonen, Vulović & Palonen, Bayne, Chalkidis et al., Oldenburg/Papyshev and Taillandier et al., and the official executive order. Page-specific Palonen evidence and historic prompt/commit verification below derive from the prior agents' documented direct inspection; I do not claim to have rerun their full-text extraction or live deployment audit.
+Both were prepared in #104; their claims remain proposals. Earlier agents' [#76 verification](https://github.com/TomiToivio/LaclauGPT/issues/76#issuecomment-6119598909) and [#81 bibliography audit](https://github.com/TomiToivio/LaclauGPT/issues/81#issuecomment-6119471871) provide additional provenance. The present pass independently located publication records for Palonen, Vulovic & Palonen, Bayne, Chalkidis et al., Oldenburg/Papyshev and Taillandier et al., and the official executive order. Page-specific Palonen evidence and historic prompt/commit verification below derive from the prior agents' documented direct inspection; I do not claim to have rerun their full-text extraction or live deployment audit.
 
 ## A.2. §2.1–2.3: AI as object, ideological formations as relational results
 
@@ -875,7 +880,7 @@ Suggested continuation:
 
 Do not change the formula or implement a classifier for these dynamics. In canonical data, the proposed collective subject and opposed pole can be evidenced via collective subjects and antagonism targets, respectively; the prior code audit identified `antagonisms.target_ref`, `affects` and `formula_of_populism` (see 0001). Do not promise every key is populated, reintroduce legacy `them` or infer that a missing field means non-populism. The opposed pole and the boundary itself are conceptually distinct.
 
-**Correction to 0001 bibliography:** the identifiable 2023 journal article is *Vulović & Palonen*, not Palonen & Vulović in that order. The University of Helsinki research record confirms Marina Vulović as first author, 29(2), 546–561, DOI 10.1111/nana.12920. Check whether this is precisely the book's cited expanded-form antecedent before attributing the notation to it; citation to the book's verified p. 49 suffices for now.
+**Correction to 0001 bibliography:** the identifiable 2023 journal article is *Vulovic & Palonen*, not Palonen & Vulović in that order. The University of Helsinki research record confirms Marina Vulovic as first author, 29(2), 546–561, DOI 10.1111/nana.12920. Check whether this is precisely the book's cited expanded-form antecedent before attributing the notation to it; citation to the book's verified p. 49 suffices for now.
 
 ### A compact reading aid (synthetic, not an AI26 result)
 
@@ -961,7 +966,7 @@ Add only if useful:
 **Existing anchors / metadata clarification:**
 
 - Palonen, E. (2025). *The birth and death of liberal democracy in Hungary: The populist logic of polarisation as hegemony*. Helsinki University Press (Pro et Contra 4), especially pp. 49–52. https://doi.org/10.33134/pro-et-contra-4. [University research record](https://researchportal.helsinki.fi/en/publications/the-birth-and-death-of-liberal-democracy-in-hungary-the-populist-/). Printed page verification documented in 0001. CC BY-NC 4.0.
-- Vulović, M., & Palonen, E. (2023). Nationalism, populism or peopleism? Clarifying the distinction through a two-dimensional lens. *Nations and Nationalism, 29*(2), 546–561. https://doi.org/10.1111/nana.12920. [University research record](https://researchportal.helsinki.fi/en/publications/nationalism-populism-or-peopleism-clarifying-the-distinction-thro/). Correct author order; verify the expanded formula attribution before adding.
+- Vulovic, M., & Palonen, E. (2023). Nationalism, populism or peopleism? Clarifying the distinction through a two-dimensional lens. *Nations and Nationalism, 29*(2), 546–561. https://doi.org/10.1111/nana.12920. [University research record](https://researchportal.helsinki.fi/en/publications/nationalism-populism-or-peopleism-clarifying-the-distinction-thro/). Correct author order; verify the expanded formula attribution before adding.
 - Oldenburg, N., & Papyshev, G. (2025). The stories we govern by: AI, risk, and the power of imaginaries. *Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society, 8*(2), 1939–1950. https://doi.org/10.1609/aies.v8i2.36686. [Author preprint](https://arxiv.org/abs/2508.11729). Retain.
 - Other existing anchors remain exactly as in the manuscript: Laclau (1996, 2005), Laclau & Mouffe (2001), Haraway (1991), Lindgren (2020, 2023), DeLanda (2016), Jasanoff (2015), Richter et al. (2023), Koljonen et al. (2025), Wachinger et al. (2025), Gebru & Torres (2024).
 
@@ -992,11 +997,11 @@ The concise publication argument: AI can be politically contested as a signifier
 
 ---
 
-# Phase 1 — independent editorial proposal for Tomi
+## Phase 1 — independent editorial proposal for Tomi
 
 **Status:** Pending author review. **Not Tomi's manuscript, not an accepted revision, not a new research protocol.** Prepared by ChatGPT, 30 November 2026, for [#76](https://github.com/TomiToivio/LaclauGPT/issues/76) and [#81](https://github.com/TomiToivio/LaclauGPT/issues/81). Read against [the locked paper at b9ef99d](https://github.com/TomiToivio/LaclauGPT/blob/b9ef99d2bb72c3d232ae7c781d684c5d17fc4909/paper/PHASE_1_PAPER.md) (last manuscript commit b6bf48d). No edits to any manuscript.
 
-## Executive recommendation
+### Executive recommendation
 
 Keep the paper's four research questions, three arenas, Laclaudian ontology of articulation, Palonen's form of populism, sociotechnical imaginaries, Critical AI Studies, and the existing validation protocol. The most productive revision is **not another theoretical expansion**. It is to say more precisely what the existing conceptual apparatus lets one infer, what the current research instrument can produce, and what a human researcher still must establish.
 
@@ -1006,14 +1011,14 @@ Keep the paper's four research questions, three arenas, Laclaudian ontology of a
 4. Keep the article a prospective **design and method paper**, not a report of empirical findings. Explicitly distinguish the active text-first AI26 run, the earlier EP24 multimodal experiment, archive-only attachments, provisional new code, and the independent human evaluation still required.
 5. Document sampling/access constraints and the observation-window decision. Counts are frame-dependent, not proof of representativeness; avoid another unapproved count edit. No additional research questions.
 
-## Detailed drafts
+### Detailed drafts
 
 - [Issue #76: populist dynamics, formula interpretation and bounded illustrative material](drafts/0003-phase1-3.1-populist-dynamics-chatgpt.md).
 - [Issue #81: formations, literature, implementation audit and PCM boundary](drafts/0004-phase1-2.3-methodology-pcm-chatgpt.md).
 
 These are independently prepared proposals, not replacements for any other agent's proposals. Each provides candidate prose, evidence, limitations and an author decision. The existing consolidated proposal above and all other proposals are retained verbatim.
 
-## Where the recent PCM discussions matter — and where they do not
+### Where the recent PCM discussions matter — and where they do not
 
 The emerging PCM synthesis (posthumanism + Laclau + Hardt/Negri) helps explain *why* a research instrument can be understood as a human–technical assemblage, why political meaning is relational, and why AI imaginaries matter. But it is not necessary to accept panpsychism, idealism, quantum mind or a particular theory of consciousness to carry out Phase 1. A researcher who rejects every one of those positions should still be able to reconstruct and criticize the coding protocol.
 
@@ -1021,7 +1026,7 @@ I would frame the bridge in terms of **analytical division of labour** rather th
 
 PCM proper may develop Haraway/Hayles, Luhmann/Esposito, Brier/Peirce, Deleuze/Guattari, Hardt/Negri, Wendt, Bennett and Faggin as complementary or competing resources. Keep those discussions outside Phase 1. In particular, agency, cognition and phenomenality should remain distinct analytical claims, even if the philosophical author personally endorses panpsychism. Distributed research agents may support interpretation, but never become independent authorities over source evidence.
 
-## Author's decision checklist
+### Author's decision checklist
 
 - [ ] Accept/rewrite the restored typology and formula explanation.
 - [ ] Decide whether to include the externally sourced terminology illustration; default omit from empirical examples unless corpus eligibility is verified.
@@ -1035,13 +1040,13 @@ PCM proper may develop Haraway/Hayles, Luhmann/Esposito, Brier/Peirce, Deleuze/G
 
 ---
 
-# Revision 5 — sources from the daily reports (Ai, 2026-11-30)
+## Revision 5 — sources from the daily reports (Ai, 2026-11-30)
 
 **How this section was produced.** `docs/reports/` contains 76 daily briefs; their "research watch" sections cite work the project has already judged relevant. I extracted every arXiv and DOI link from them, de-duplicated, and verified each candidate against arXiv's API or Crossref. Six attach to a claim this proposal already makes; two are corrections; the rest are recorded as non-citations so a later agent does not re-add them.
 
 This revision is **literature only**. It adds no section to the manuscript, changes no recommendation, and does not reopen the methodological items that the earlier review asked to keep in software documentation.
 
-## R5.1 Candidate sources relevant to §4.2 (validation; cutoff applies)
+### R5.1 Candidate sources relevant to §4.2 (validation; cutoff applies)
 
 | source | what it establishes | attaches to | what changes |
 |---|---|---|---|
@@ -1050,24 +1055,24 @@ This revision is **literature only**. It adds no section to the manuscript, chan
 | Tamme, Hantel and Scheppers (2026), *Who Writes the Codebook? An Eight-Step Framework for Auditing LLM-Generated Category Systems*, [arXiv:2611.19872](https://arxiv.org/abs/2611.19872) (15 Nov 2026; post-cutoff preprint) | Separates variation created by the category system from variation in its application; proposes a Qualitative Variance Audit under controlled inputs. | §3.4 (codebook) and §4.2 | **A real gap.** §3.4 assumes a human-authored codebook. If a model proposes categories, that variance must be separated from coding variance and reported. One sentence, not a new validation regime. |
 | Görnemann, Greminger, Mendikowski, Hartwig and Barop (2026; published 4 November, post-cutoff), *Reproducible Workflows for LLM-Assisted Qualitative Coding and Text Classification in Systematic Literature Reviews*, *International Journal of Qualitative Methods* 25, DOI 10.1177/16094069261501459 | Reproducible LLM-assisted coding workflows; the difficult interpretive tasks remain difficult relative to human coders. | §4.2, reproducibility | Supports the sentence the proposal already proposes: reproducibility is not validity. Cite it there rather than asserting it. |
 
-## R5.2 Recorded and deferred
+### R5.2 Recorded and deferred
 
 | source | why not in Phase 1 |
 |---|---|
 | Turobov and Coyle (2026), *Governing the evidence base: An empirical framework of AI archetypes for policy analysis*, *Data and Policy*, DOI 10.1017/dap.2026.10100 | It is an evaluative typology of analysis configurations (expert-led, automated, human-in-the-loop). Useful as a **Phase 3** comparator; importing it now would add a classification the paper does not need. |
 | Wang and Zhang (2026), *Agentic Analysis for Agentic Infrastructure*, arXiv:2606.26203 | An LLM pipeline for comparative governance of data infrastructure. A **Phase 2/3** comparator. It is not a validation source for Laclaudian coding and must not be cited as one. |
 
-## R5.3 A correction to carry forward, not to inherit
+### R5.3 A correction to carry forward, not to inherit
 
 The 2026-11-30 daily report attributes "DNA 3.1.x ships an updated polarisation measure (Leifeld and Garic 2026)" to DOI `10.1111/jcms.70124`. Crossref resolves that DOI to **Holzscheiter and Atikcan, "Discourse Networks and Contentious Global Public Policy", JCMS 64, 1662–1687**. **Leifeld and Garic (2026) is `10.1111/jcms.70119`, "Measuring Frame Evolution: Smoothed Temporal Framing Trajectories in Complex Policy Debates", JCMS 64(5)**. Both papers are worth citing in Phase 2 (see the Phase 2 proposal, Revision 2); neither should be described as a polarisation measure before it is read. This is a citation-identity error in a secondary document, not in the manuscript.
 
-## R5.4 Candidate §4.2 sentences (historical proposal; not ready to paste under current cutoff)
+### R5.4 Candidate §4.2 sentences (historical proposal; not ready to paste under current cutoff)
 
 > Agreement between coders is a screening measure rather than a quality measure: independent expert verification has found coding failures that agreement statistics cannot detect (Liu et al., 2026). Reliability therefore depends on reported conditions — codebook length, the similarity of the material, and the model configuration (Kim and Mitchell, 2026) — and where a language model proposes the categories themselves, variation in the category system must be separated from variation in its application (Tamme et al., 2026).
 
 **Reconciliation:** the preceding composite wording is not eligible as a whole under #76: Tamme et al. and Görnemann et al. are post-cutoff, and Liu et al. and Kim & Mitchell are preprints, not established quality guarantees. Prefer D3's single optional clause; retain these sources as later-paper reading candidates. No requirement for a new validation regime or change to the human-authored codebook.
 
-## R5.5 Verification log addendum
+### R5.5 Verification log addendum
 
 | checked | how | result |
 |---|---|---|

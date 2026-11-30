@@ -101,14 +101,14 @@ Additional Phase 3 validation details are not a new Phase 2 dependency. From the
 | **§14–18** (measured status, reference audit, construct boundary, coverage discipline) | Ai, 2026-11-30 (#112) | measurements; §14 supersedes §2's counts |
 | **Appendix B** (B.1–B.4) | ChatGPT, 2026-11-30 | daily-report evidence, retained verbatim |
 | **Revision 2** (R2.1–R2.3) | Ai, 2026-11-30 (#113, de-duplicated in #117) | daily-report sources; adds three references and one correction |
-| **Revision 3** (R3) | Ai, 2026-11-30 (#118, preserved in #119) | DNA sample import, current gates, two comparators; remaining desktop/rDNA gates |
-| **§19** | Ai, 2026-11-30 (#120) | merge audit of pre-#119 snapshot; placed at the end so it does not split R2 from R3 |
+| **Revision 3** (R3.1–R3.5) | Ai, 2026-11-30 | genuine DNA sample import, writer-version distinction, current gates, two comparators; read with §4 and §16 |
+| **§19** | Ai, 2026-11-30 (#120) | merge audit of pre-#119 snapshot |
 
 The blocks are ordered by arrival, not by argument: read §0–§13 for the proposal, §14–18 for what the corpus
 can support today, then the appendices for independent readings. Where a later block contradicts an earlier
 one, the later one wins **for measurements with matching scope**, and neither wins **for interpretation** — that is Tomi's.
 
-**Reference status (audited 2026-11-30).** In the audited pre-#119 snapshot, 19 distinct DOI strings were cited; **all 19 resolved** through Crossref.
+**Reference status (audited 2026-11-30).** In the audited pre-#119 snapshot, 19 distinct DOI strings were cited and all resolved through Crossref. Resolution is the weaker test: an ebook DOI on a print citation, or a review DOI on a book, resolves perfectly and is still wrong. Checked against what they are cited as, four entries need a note and now carry one. White (2008) is the Princeton second edition, and the De Gruyter ebook DOI `10.1515/9781400845903` (2012) appears only in §15's log, never on the citation. Haraway's `10.4324/9780203873106` is the 2013 Routledge reissue of a 1991 book, and §15 says so. Castells (2009) has no book DOI at all — Crossref holds reviews, and the review DOI quoted in §15 is there to establish exactly that. Chen et al. is cited (2026) with an online-first date of 2025-07-02; Leifeld's chapter is cited 2016 to match its record, against a 2017 print handbook.
 Several theory sources are books without a DOI (Laclau & Mouffe, Castells, Luhmann, White, Deleuze & Guattari,
 Faggin, Hoffman) and are cited by publisher and edition — never with a synthesised identifier. This file's
 own §15 explains which layer each source may license.
@@ -230,6 +230,8 @@ Proposed paragraphs for the draft's §4.2:
 - imports a genuine DNA project when `LACLAUGPT_DNA_SAMPLE` points at `leifeld-lab/dna`'s `sample.dna`.
 
 ### 4.3 The claim to make, and the proof it needs
+
+> **Superseded in part by R3.1.** This section assumed the writer covers DNA 3.0–3.1. It does not: `native.py` writes **3.0.7**, while the read-side allow-list accepts 3.0/3.1. The genuine upstream sample was imported and the test passed (5 passed, 40 statements: 29 support / 11 oppose); desktop and rDNA parity remain unproven. Read the claim below with that correction.
 
 "Practically and conceptually compatible with the current `leifeld-lab/dna` software, rDNA, and Leifeld's methodological literature" is the issue's hard constraint. Three separate things have to be true, and only two are:
 
@@ -568,7 +570,7 @@ Metadata and conceptual claims checked against publisher/author/software records
 
 **Core (read first):**
 - Laclau, E. (2005). *On Populist Reason*. Verso. [Publisher](https://www.versobooks.com/en-gb/products/1941-on-populist-reason). Alongside Laclau & Mouffe and Palonen already in Phase 1; preserve articulation and contingency, not a universal coding ontology.
-- Leifeld, P. (2017). Discourse Network Analysis: Policy Debates as Dynamic Networks. In *The Oxford Handbook of Political Networks*. https://doi.org/10.1093/oxfordhb/9780190228217.013.25.
+- Leifeld, P. (2016). Discourse Network Analysis: Policy Debates as Dynamic Networks. In *The Oxford Handbook of Political Networks*. https://doi.org/10.1093/oxfordhb/9780190228217.013.25.
 - Leifeld, P. (2020). Policy Debates and Discourse Network Analysis: A Research Agenda. *Politics and Governance*, 8(2), 180–183. https://doi.org/10.17645/pag.v8i2.3249. DNA links qualitative coding with networks; distinct from organizational coordination.
 - Leifeld, P., & Mastroianni, L. (2025). Discourse network analysis and its use in education. https://doi.org/10.4337/9781035312191.00019. Practical design workflow.
 - White, H. C. (2008). *Identity and Control: How Social Formations Emerge* (2nd ed.). Princeton University Press. [Publisher](https://press.princeton.edu/books/paperback/9780691137155/identity-and-control). Relational identities, ties/stories and netdom switching.
@@ -612,7 +614,7 @@ Metadata and conceptual claims checked against publisher/author/software records
 
 ---
 
-# 14. Measured status, re-taken 2026-11-30 (supersedes §2's numbers where they differ)
+## 14. Measured status, re-taken 2026-11-30 (supersedes §2's numbers where they differ)
 
 §2 was measured earlier the same day; the corpus moved while the proposal was being written, which is
 itself a fact Phase 2 has to design for. Re-measured after the last collection and analysis ticks, on the
@@ -649,7 +651,7 @@ the way §4.2 of the Phase 1 paper states the elite cell's concentration.
 
 ---
 
-# 15. Reference audit for the four layers
+## 15. Reference audit for the four layers
 
 The Phase 2 draft's authority rests on a small number of sources, and several of them are books without
 DOIs. Fabricating a DOI for *Communication Power* would be worse than citing an ISBN, so each entry says
@@ -676,7 +678,7 @@ publisher and edition, and never with an invented identifier.
 
 ---
 
-# 16. What Phase 2 can measure today, and what still needs collection
+## 16. What Phase 2 can measure today, and what still needs collection
 
 The honest boundary, measured rather than assumed:
 
@@ -696,7 +698,7 @@ accounts operated by software, and which are LLM-generated text posted by a huma
 
 ---
 
-# 17. Coverage discipline applies to networks, not only to trends
+## 17. Coverage discipline applies to networks, not only to trends
 
 Recent work on the AI26 trend view produced a rule worth importing wholesale: a share comparison is only
 described as movement when the collection volume and source mix were stable, and otherwise it carries a
@@ -710,7 +712,7 @@ network that gained a broker.
 
 ---
 
-# 18. Verification log for §§14–17
+## 18. Verification log for §§14–17
 
 | what | how | when |
 |---|---|---|
@@ -782,11 +784,11 @@ The last three are candidates from the daily report, corroborated by indexed arX
 
 ---
 
-# Revision 2 — sources from the daily reports (Ai, 2026-11-30; de-duplicated)
+# Part C — Revision 2: sources from the daily reports (Ai, 2026-11-30; de-duplicated)
 
 **Provenance and collaboration note.** The daily briefs in `docs/reports/` cite more work than the proposal uses. I extracted every arXiv and DOI link from the 76 files and verified each candidate. Three of them — Boudourides, Tamme et al., and Kim and Mitchell — are **already integrated elsewhere in this file**: Boudourides in the reference table and in §B.3, pilot B5 (qualitative tie audit), Tamme and Kim in B.3–B.4. They are therefore not repeated here. What follows is the attributed literature contribution: two DNA-adjacent papers (Leifeld & Garic also discussed in D1), one graph-building comparator, and a citation-identity correction.
 
-## R2.1 Three complementary sources (Leifeld & Garic also in D1)
+### R2.1 Three complementary sources (Leifeld & Garic also in D1)
 
 | source | what it establishes | attaches to | what changes |
 |---|---|---|---|
@@ -794,11 +796,11 @@ The last three are candidates from the daily report, corroborated by indexed arX
 | Holzscheiter and Atikcan (2026), *Discourse Networks and Contentious Global Public Policy*, *JCMS* 64, 1662–1687, DOI 10.1111/jcms.70124 | Discourse-network analysis carried into contested global public policy, with frames treated as relational and contingent. | §4, scope of the DNA bridge | Supports the claim that DNA is not confined to domestic policy subsystems — relevant because AI26 includes EU and transnational sources. |
 | Fadda, Motta, Osborne and Reforgiato Recupero (2026), *Integrating Large Language Models and knowledge graphs to capture political viewpoints in news media*, *EPJ Data Science* 15:68, DOI 10.1140/epjds/s13688-026-00678-7 | A hybrid human–machine pipeline that identifies viewpoints and classifies claims against them, with an explicit knowledge-graph representation. | §7 provenance; §8 validation | A close comparator for evidence-linked graph construction. It supports the proposal's hybrid posture — human viewpoint identification, machine classification — rather than end-to-end automation. |
 
-## R2.2 A correction no other section carries
+### R2.2 A correction no other section carries
 
 The 2026-11-30 daily report attributes a "DNA 3.1.x polarisation measure (Leifeld and Garic 2026)" to DOI `10.1111/jcms.70124`. Crossref resolves that DOI to **Holzscheiter and Atikcan**; Leifeld and Garic is **`10.1111/jcms.70119`**, on temporal framing trajectories. Both are cited above under their correct identities. No claim about a polarisation measure should be repeated until that paper has been read — this is a citation-identity error in a secondary document, not in the manuscript.
 
-## R2.3 Verification log
+### R2.3 Verification log
 
 | checked | how | result |
 |---|---|---|
@@ -808,11 +810,11 @@ The 2026-11-30 daily report attributes a "DNA 3.1.x polarisation measure (Leifel
 
 ---
 
-# Revision 3 — DNA sample import, current gates and two comparators (Ai, 2026-11-30)
+# Part D — Revision 3: DNA sample import, current gates and two comparators (Ai, 2026-11-30)
 
 **Status:** additive proposal, not manuscript text. This revision does not rewrite §§14–18 or Appendix B; it records one new verification result, two current facts those sections do not contain, and two sources not in Revision 2. `paper/PHASE_2_PAPER_DRAFT.md` remains untouched.
 
-## R3.1 The genuine DNA sample import — first leg of the missing proof
+### R3.1 The genuine DNA sample import — first leg of the missing proof
 
 §4.2 says the reader "imports a genuine DNA project when `LACLAUGPT_DNA_SAMPLE` points at `leifeld-lab/dna`'s `sample.dna`"; §4.3 says that test is skipped unless the sample is supplied. This pass supplied it and ran the test on the current Analysis `main` (`e6477a3e`).
 
@@ -829,7 +831,7 @@ The 2026-11-30 daily report attributes a "DNA 3.1.x polarisation measure (Leifel
 
 **Recommended paper wording:** *"The native writer emits DNA 3.0.7 and the reader imports the upstream DNA 3.0.7 sample; application-level and rDNA parity remain to be demonstrated."* That is stronger than "pending verification", and it does not claim 3.1 writing. The acceptance test in §4.3 is unchanged, except step 4 should record the actual version (3.0.7) and the jar hash. If a 3.1 file is required, the writer must be changed or a 3.1 sample added — a code change, not a paper claim.
 
-## R3.2 Current module gates, and one historical label-drift fact
+### R3.2 Current module gates, and one historical label-drift fact
 
 The issue asks for the current pipeline status, and the paper's implementation account must not claim a passing gate that does not exist. Observed through the GitHub API on 2026-11-30:
 
@@ -844,7 +846,7 @@ The multimodal failing logs were not retrievable in this session, so the cause i
 
 **Label drift (historical, pre-#454).** The 23 November evaluation frame found **1,259 distinct formation label strings**, with the five canonical labels carrying 2,390 of them (`critical_ai` 924, `accelerationist` 561, `ai_safety` 362, `anti_ai` 347, `existential_risk` 196). The analyses predate #454's vocabulary collapse. If a re-analysis pass has run since, this is a historical pre-fix snapshot rather than a current count; either way, stored labels should not be used as ground truth for Phase 2 edge types.
 
-## R3.3 Two validation comparators absent from Revision 2
+### R3.3 Two validation comparators absent from Revision 2
 
 The current recommendation and Appendix B already attach Boudourides, Kim & Mitchell and Tamme et al.; the de-duplicated Revision 2 carries Leifeld & Garic, Holzscheiter & Atikcan and Fadda et al. Two further sources from the same daily-report scan answer a question Phase 2 already poses and are not in those lists:
 
@@ -855,7 +857,7 @@ The current recommendation and Appendix B already attach Boudourides, Kim & Mitc
 
 He et al. (2026) already appears in the current recommendation's reading list and is not duplicated here. The two above are abstract-level evidence only; full texts were not read.
 
-## R3.4 Verification log addendum
+### R3.4 Verification log addendum
 
 | what | how | when |
 |---|---|---|
@@ -868,13 +870,13 @@ He et al. (2026) already appears in the current recommendation's reading list an
 | Dutta et al. / Bafna et al. metadata | arXiv API, `2611.25140` and `2611.31532`; abstracts read | 2026-11-30 |
 | source-library additions | eight files copied to Tomi's `Sources` library; index `_LaclauGPT_Phase2_Sources_Added_2026-11-30.md` | 2026-11-30 |
 
-## R3.5 What this revision does not change
+### R3.5 What this revision does not change
 
 No manuscript edit, no code, prompt, schema or configuration change. No new research question, dataset, theory or method. No claim that the DNA 3.1 application or rDNA has been tested, that the multimodal pipeline is green, or that the Phase 2 proposal is accepted. The earlier theoretical sections remain attributed proposals; R3.1 supersedes the broader technical version claims in §§3–4, and R3.2 is a dated status snapshot rather than a permanent gate.
 
 ---
 
-# 19. Merge audit, 2026-11-30 (what this check found)
+## 19. Merge audit, 2026-11-30 (what this check found)
 
 Ran because five agents have appended to this file in one day. Findings, and what was done:
 
@@ -884,7 +886,7 @@ Ran because five agents have appended to this file in one day. Findings, and wha
 | no duplicated section headings | heading scan of both proposal files | none needed |
 | §2's counts were stale within the day | 22,848 → 22,849 records, 5,842 → 5,844 analysis results | already superseded by §14; §2 is annotated rather than edited |
 | the appendix and §14 use different snapshot dates | A.4 and B.2 quote 15/26/30 November reports; §14 is a live query | §B.2 already states precedence correctly ("later measurements in §14–18 … take precedence for live-store counts"); left as written |
-| block order is by arrival, not argument | appendix A, then §14–18, then appendix B, then R2, then R3 | a document map is added at the top; this audit block is placed at the end so it does not split R2 from R3 |
+| block order is by arrival, not argument | appendix A, then §14–18, then appendix B, then R2 | a document map is added at the top rather than moving another agent's text |
 | several theory sources have no DOI | §15 | cited by publisher and edition; the rule "a citation licenses a vocabulary, not a measurement" is already stated there |
 
 **Not changed, deliberately:** the appendices' interpretative claims. This audit checks merges, numbering and
