@@ -49,7 +49,7 @@ one at the point it is used.
 | elite records, declared window | 8,377 | 2026-09-01 → 2026-12-31 |
 | Finnish elite cell | 59 records, ETLA 41 (69.5 %) | after #527's three added sources |
 | codebook / config / model | `7a40f3aa…` / `a7c547d5…` / `gemma4:12b` | all analysed results |
-| code revisions behind those results | ≥5 distinct `public_git_sha` | reproducibility caveat, not a run id |
+| code revisions behind those results | **64 distinct `public_git_sha`** at the R2.1 re-measurement; the earlier sample saw ≥5 | reproducibility caveat, not a run id |
 
 **The numbers move while the proposals are being written.** Between two measurements today the store grew
 from 22,849 to 22,852 records and from 5,844 to 5,848 analysis results. That is not noise to be averaged
@@ -106,14 +106,15 @@ instrument and its measured behaviour rather than a settled map of AI ideology.
 ## Document map
 
 | block | author, date | status |
-| **Shared measurement baseline** and merge-order guide | near top | Ai, 2026-11-30 | identical in Phases 1–3: the agreed numbers, and how a combined paper should order the three kinds of claim |
 |---|---|---|
+| **Shared measurement baseline** and merge-order guide | near top | Ai, 2026-11-30 | identical in Phases 1–3: the agreed numbers, and how a combined paper should order the three kinds of claim |
 | §0–§8 (this proposal: baseline, preliminary results incl. §2.1b analysis reach, evaluation plan, skeleton mapping, references) | Ai, 2026-11-30 | working document |
 | §2.1b (analysis reach by platform) | Ai, 2026-11-30, added in the merge pass | the measurement that qualifies every other number in §2 |
 | Appendix A (A.0–A.10) | ChatGPT with independent empirical and methods agents, 2026-11-30 | complementary historical audits, candidate close readings, validation and references |
 | Revision 1 | ChatGPT, 2026-11-30 | arithmetic and scope reconciliation of §2.1b |
 | Revision 2 (R2.1–R2.6) | Ai, 2026-11-30, 20:00 EET | live re-measurement: 64 code revisions, the moving store, two platform/language bases, reference audit |
 | Revision 3 (R3.1–R3.7) | Ai, 2026-11-30, 20:05 EET | exact source_url join; one-result-per-source rule; object-vs-source rates; platform-field correction |
+| Revision 4 (R4) | ChatGPT, 2026-11-30 | cross-proposal reconciliation and denominator guard; provisional coverage ratios |
 
 ---
 
