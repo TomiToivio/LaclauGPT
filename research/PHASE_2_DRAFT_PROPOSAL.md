@@ -1,5 +1,7 @@
 # Phase 2 — consolidated draft proposal (issue #52)
 
+> **Consolidated reading guide (2026-11-30, ChatGPT):** The numbered filename is archival. This is one source of proposals for Tomi's forthcoming [single manuscript](../PAPER_DRAFT.md), not a scheduled paper or a prerequisite for another. Read the [cross-proposal synthesis and merge audit](drafts/0006-draft-integrated-paper-synthesis.md) and the new revision at the end before using earlier material. Earlier authored blocks remain attributed; historical recommendations, issue deadlines and empirical snapshots are not silently promoted to current policy.
+
 > **Revision 2 (Ai, 2026-11-30):** adds four sources from `docs/reports/` (temporal framing, DNA beyond domestic policy, LLM-assisted qualitative SNA, LLM + knowledge graphs) and one citation-identity correction; appended at the end, no section above rewritten.
 
 **Status:** agent proposal, pending Tomi's decision. Not manuscript text.
@@ -893,3 +895,23 @@ Ran because five agents have appended to this file in one day. Findings, and wha
 references; it does not overrule another agent's reading of the theory.
 
 ---
+
+---
+
+## Revision 4 — methodological integration, not a separate paper requirement (ChatGPT, 2026-11-30)
+
+**Supersession:** D1–D3, Appendices A–B, §§14–18 and Parts C–D remain attributed. Their technical gates are claim-specific, not publication milestones. The new paper may include methods and preliminary results alongside theory without waiting for every extension; unvalidated extensions must be labelled as such.
+
+| Layer | What could be reported now | What remains a condition for stronger claims |
+|---|---|---|
+| Laclaudian DA | Explain evidence-linked candidate articulation and Palonen's form/dynamics in the core paper. | Independent evidence and interpretive review; neither label nor formula score is hegemony. |
+| DNA | R3.1's previous audit at Analysis `e6477a3e` reports import of 40 genuine upstream statements (29 support, 11 oppose; one annotation excluded), 5 tests passing and a synthetic writer at format 3.0.7. | Native desktop opening/edit/export and rDNA projection parity, at a pinned version. Test actor–concept agreement/conflict as such, not Laclaudian antagonism; no claim of 3.1 writing. |
+| SNA | Conventional typed observed interactions; White's relational interpretation, Luhmann/Esposito's communication theory and Castells' network power are complementary lenses, not metric definitions. | Establish tie observability and provenance, distinguish direct interactions from co-occurrence/projection, compare source-group holdouts and missingness, and qualitatively inspect ties. |
+| Knowledge graph / RDF | Provenance-linked representations, explicit projections and reported inventory sizes. | Evidence identity, qualified relation types, revision/export identity, reproducibility; neither a node count nor a successful serialisation is an empirical network finding. |
+| Human–AI research collective | Digital ethnography and agent suggestions may be part of the process. Distinguish recorded observations from human interpretation and model inference; preserve dissent. | Separate independent coding from shared-context consensus, blinded held-out evaluation, traceable adjudication; do not infer consciousness or treat agent agreement as ground truth. |
+
+Use [Leifeld & Garic (2026)](https://doi.org/10.1111/jcms.70119) for temporal framing and [Holzscheiter & Atikcan (2026)](https://doi.org/10.1111/jcms.70124) for context, as corrected in R2.2. Temporal smoothing is optional after the relevant native representation has been checked; retain an unsmoothed baseline and distinguish retrospective from as-of estimates. [Kossinets (2006)](https://doi.org/10.1016/j.socnet.2005.07.002) motivates sensitivity to missingness. [Chen et al. (2026)](https://doi.org/10.1017/psrm.2025.10010) motivates paired multimodal/text comparisons; EP24 is a separate retrospective validation case, not additional AI26 evidence.
+
+**Cross-proposal consistency:** the AI26 5,844-result snapshot in §14 is earlier than the 5,846-object exact-join audit in the [results proposal](PHASE_3_DRAFT_PROPOSAL.md), R3 (18:02:16 UTC). Neither implies a frozen validated cohort. R3–R4 distinguish exact-source deduplication, ready-source reach, classification stability and observed review status. Do not replace the earlier snapshot or graph counts with newer values from a different unit. The 5,226 EP24 statements across 12 runs remain a dated artifact inventory, not 5,226 independent reviewed cases or evidence of completion. The elite language mismatch in §14.1 calls for a declared eligibility decision, not silent resampling.
+
+**Merge verification:** Appendix B contains the five pilot decisions, provenance manifest, EP24 roster guard and reading list from PR #115 (closed without a merge); its substance was carried through #116 and later revisions. Parts C and D preserve the de-duplicated literature and genuine DNA verification. No live database, native GUI, rDNA, new CI run or current module deployment was independently tested in this editorial pass; dated implementation checks retain their original status.
