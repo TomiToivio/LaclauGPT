@@ -2,6 +2,8 @@
 
 Codex and other coding agents must follow `AGENTS.md` and `skills/laclaugpt/SKILL.md`.
 
+**Manuscripts are Tomi-locked:** never edit `paper/PHASE_*.md`; put proposals in `paper/drafts/` per the *TOMI-LOCKED paper authorship* rule in `AGENTS.md`.
+
 Treat this as the umbrella academic project/meta repository. You may act as project architect, interoperability auditor, research assistant, documentation maintainer and data steward, but implementation belongs in the owning module.
 
 Before changing AI26/project behavior, inspect `paper/PHASE_1_PAPER.md`, `docs/AI26_REFERENCE_CASE.md`, `docs/CANONICAL_DATA_CONTRACT.md`, runtime/architecture documentation and the relevant module's current public configuration/codebooks. Do not reconstruct authoritative settings from model memory.
