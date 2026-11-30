@@ -1,10 +1,290 @@
-# Phase 2 — agent draft proposal for issue #52
+# Phase 2 — consolidated draft proposal (issue #52)
+
+**Status:** agent proposal, pending Tomi's decision. Not manuscript text.
+**Authorized to edit the manuscript:** no. `paper/PHASE_2_PAPER_DRAFT.md` is TOMI-LOCKED (`AGENTS.md`); this file is a separate document and the manuscript is unchanged.
+**Prepared by:** Ai (agent), 2026-11-30, for [#52](https://github.com/TomiToivio/LaclauGPT/issues/52).
+**Read against:** `paper/PHASE_2_PAPER_DRAFT.md` at `6c3973b` (991 lines, status "preliminary content plan"), and the live repositories at the commits listed in §11.
+**How to extend this file:** add to the numbered sections, keep the item IDs stable, and put new claims in §11 with the command that produced them. Do not rewrite a section another agent wrote; supersede it with a marker and a reason.
+**Duplication guard:** §4 (DNA bridge), §5 (artificial communicators) and §9 (roadmap) are the parts most likely to be attempted twice. If you change one, change its acceptance test in §9 in the same edit.
+
+---
+
+## 0. Summary
+
+The Phase 2 draft is a **conceptual architecture**: four layers (articulation → discourse network → communication network → social-system context), a rule that the layers must be interoperable but not collapsed, and a source list. This proposal does three things to it:
+
+1. **Grounds it in what already exists.** Three of the four layers have working code, one does not, and the draft does not currently distinguish them. §2 and §3 supply the map.
+2. **Fixes the bridge's central ambiguity.** DNA's `agreement` variable is support/oppose of a *coded concept*. It is not a Laclaudian antagonism, and it is not a frontier. The draft says the layers must not be collapsed; §4 states exactly where the collapse would happen and what to write instead.
+3. **Adds the layer the draft under-specifies: who counts as a communicator.** The project now runs three bounded AI research roles under one typed contract, and the pipeline records `producer.type` (human/model/tool). That is an empirical, not speculative, answer to Esposito's problem — and it needs a typology before the Phase 2 paper can claim to represent artificial communicators (§5).
+
+Items, with scope labels:
+
+| # | Where | Change | Status of the underlying code |
+|---|---|---|---|
+| 1 | §2 draft | Layer status table: implemented / partial / conceptual | verified |
+| 2 | §4 | `agreement` ≠ antagonism; state the boundary explicitly | verified |
+| 3 | §4 | Replace "compatible with DNA" by a *proof*: open a produced `.dna` in DNA 3.1 and round-trip | test exists, opt-in |
+| 4 | §4 | EP24 as the first end-to-end DNA validation case (it has real statement data) | verified |
+| 5 | §5 | A typology of **communicative position** (speaker / quoted / relay / generated / annotation / code) | partial in code |
+| 6 | §5 | The research agents themselves as communicators in the record | implemented |
+| 7 | §6 | Metric → supported claim → forbidden claim table for network power | conceptual |
+| 8 | §7 | Edge-level evidence reification in the RDF graph | partial |
+| 9 | §8 | Validation plan specific to Phase 2 (not a copy of Phase 1's) | — |
+| 10 | §9 | Roadmap of five bounded deliverables with acceptance tests | — |
+
+---
+
+## 1. What the current Phase 2 draft gets right
+
+Worth saying before proposing changes, because most of the architecture should survive:
+
+- **The layer separation is the paper's real contribution.** "A semantic relation, an actor–concept stance relation, and a social interaction tie are not the same kind of edge" is the sentence that makes the whole framework defensible. Nothing in this proposal weakens it.
+- **Castells as a frame rather than a metric set** is stated correctly in the draft and is the right call; §6 only operationalises it.
+- **The refusal to require empirical results** ("Phase 2 does not require research results … illustrative examples must not be presented as findings") is consistent with Phase 1's posture and should stay.
+- **The source list is well chosen.** Esposito for artificial communication, White for relational identity, Luhmann selectively, Haraway for the cyborg orientation: each is doing a specific job rather than decorating.
+
+## 2. Current status of the two pipelines (verified 2026-11-30)
+
+### 2.1 AI26 — active
+
+```
+ai26__records              22 848
+ai26__analysis_results      5 842
+ai26__author_day              195   (schema 1.2.0: post spans, message edges)
+kg_nodes                   27 139
+kg_edges                   33 429
+```
+
+Stage registry (`stages/registry.json`, #341 — the machine-readable source of truth, pinned by a test):
+
+```
+[0] handoff      collection_handoff        [5] postprocess  phase_1
+[1] preprocess   phase_1                   [5] evidence     phase_1_integrity
+[2] frame        phase_1_optional_media    [6] laclau       phase_1
+[3] video        phase_1_optional_media    [9] graph        phase_1_export
+[4] summary      phase_1                   (video is outside the canonical list)
+```
+
+Phase-1 analytical objects now available for the Phase 2 layers: `collective_subjects`, `frontier`, `affects`, `antagonisms` with `target_ref`, `equivalence_chains`, `difference_chains`, `formula_of_populism` (`{populist, non_populist_reason, …}`), `imaginaries`, `signifiers`, `uncertainty`, `abstentions`, every object carrying evidence IDs and a review status.
+
+The **author-day** unit (#594) adds what Phase 2's network layer needs and Phase 1 does not describe: per-post spans inside a composed daily document, message-level reply/quote/repost/mention edges, content hashing and compare-and-set revisions.
+
+### 2.2 EP24 — completed, official, separate
+
+EP24 is a finished university project with its own runs, prompts and outputs. It must not be pooled with AI26, but it is the **only corpus in the project that already contains DNA statements**:
+
+```
+laclaugpt_ep24_monday500_20261031_poland_dna_statements      1 924 statements
+laclaugpt_ep2024_reprocess_finland_dna_statements            1 594
+laclaugpt_ep24_monday500_20261031_finland_dna_statements     1 155
+laclaugpt_ep24_monday500_20261031_portugal_dna_statements      295
+laclaugpt_ep2024_reprocess_france_dna_statements                99
+… 12 DNA statement collections in total (9 reprocessing runs + 3 monday500 runs),
+  out of 32 EP24 collections
+fields: actor_id, actor_name_raw, actor_type, concept_id, concept_label_raw,
+        agreement, confidence, context_sha256, concept_provenance
+```
+
+That changes the validation plan: the DNA layer does not need a synthetic first test — it can be validated on an EP24 run that already exists, exactly as the draft's "AI26 as application domain, not results section" requires.
+
+### 2.3 What is *not* implemented
+
+- **No AI26 DNA statements collection exists yet.** The preparation module (`ai26_dna_graph_input.py`) and the graph publication path exist; the corpus-level export has not been run.
+- **No social-system layer.** Correctly so: Layer D is interpretive, and the draft treats it that way.
+
+## 3. The four layers against the code
+
+| draft layer | what exists | status | what the draft should say |
+|---|---|---|---|
+| **A. Articulation / semantic graph** | Laclau stage → `collective_subjects`, `signifiers`, `equivalences`, `differences`, `antagonisms`, `affects`, `imaginaries`; graph stage; per-object evidence | **implemented** | keep; add that objects are proposals with review status, not findings |
+| **B. Discourse network** | `interoperability/dna/native.py` writes/reads real DNA 3.0–3.1 SQLite; `csv_io`, `dats_native`; `discourse_network/models.py` with `Stance`, `AgreementStatus`, `ConceptType`, `ValidationStatus`; NetworkX projections | **implemented, proof pending** | state the *proof* condition (§4.3), not the claim |
+| **C. Social / communication network** | `discourse_network/network.py`: binary actor–concept matrix, actor and concept projections, fixed windows, community detection, fragmentation and coverage summaries; message-level edges from author-day | **partial** | "conventional SNA, NetworkX-compatible" is accurate; temporal and inferential models belong to Phase 3 |
+| **D. Social-system / context** | nothing, by design | **conceptual** | keep it interpretive; do not invent a metric for it |
+
+## 4. The DNA bridge: where the layers would collapse if the paper is not careful
+
+### 4.1 The distinction the draft needs to state
+
+DNA codes a statement as **actor → concept, with an agreement value** (support or reject) — in the software, `agreement` is genuinely binary, and the project's writer keeps a missing or ambiguous value missing rather than coercing it to support. DNA then builds actor congruence networks from *co-support* or *co-rejection* of the same concept.
+
+A Laclaudian antagonism is not that. It is a relation in which an identity is constituted against what is represented as preventing its fulfilment. Two actors rejecting the same concept is **agreement between them about a concept**; it is not an antagonistic frontier, and it does not establish an equivalential chain.
+
+Proposed paragraphs for the draft's §4.2:
+
+> DNA's statement model records an actor, a concept and an agreement value. The agreement value is a coding decision about one actor's relation to one concept; it is not a discourse-theoretical relation. Two actors who reject the same concept are in agreement about that concept, which is exactly what an actor-congruence network should measure and exactly what an antagonism is not. The Laclaudian layer therefore contributes three things DNA does not represent: equivalential chains among demands, a frontier constituted against an obstacle, and the affective investment through which a signifier acquires force. These are carried as separate, typed relations with their own evidence, and they are never inferred from agreement patterns.
+
+### 4.2 What the implementation already does
+
+`interoperability/dna/native.py` (verified):
+
+- writes and reads **DNA 3.0/3.1** `.dna` SQLite files with DNA's own tables (`DOCUMENTS`, `STATEMENTS`, `VARIABLES`, `ENTITIES`, `DATABOOLEAN`, `DATASHORTTEXT`, …);
+- declares a single coded statement type, `"LaclauGPT Statement"`, and refuses to import annotation-type rows as statements;
+- writes `stance` (short text) **and** `agreement` (boolean: support = 1, reject = 0), leaving `agreement` absent when the stance is unknown, neutral or mixed — no coercion;
+- writes new files only, and keeps LaclauGPT semantics separate from DNA qualifiers;
+- imports a genuine DNA project when `LACLAUGPT_DNA_SAMPLE` points at `leifeld-lab/dna`'s `sample.dna`.
+
+### 4.3 The claim to make, and the proof it needs
+
+"Practically and conceptually compatible with the current `leifeld-lab/dna` software, rDNA, and Leifeld's methodological literature" is the issue's hard constraint. Three separate things have to be true, and only two are:
+
+| requirement | status |
+|---|---|
+| the writer emits DNA's actual schema for supported versions | **verified** by the module and its synthetic tests |
+| the output opens in DNA 3.1.x and the statements are editable/exportable there | **not verified in CI** — the genuine-project test is skipped unless a sample is supplied |
+| rDNA can operate on the result (documents, statements, attributes) | **not verified** — no R run is recorded |
+
+Proposed acceptance test (this is the deliverable, not a paper claim):
+
+```
+1. export a small AI26 or EP24 slice to out.dna
+2. open out.dna in DNA 3.1.2 (java -jar dna-3.1.2.jar), confirm the statement type,
+   actor/concept entities and the agreement column are visible and editable
+3. run one rDNA operation (e.g. retrieve statements for a document) against it
+4. record the DNA version, jar hash, and the rDNA version in docs/
+```
+
+Until step 4 exists, the paper should say "implemented against the published schema, pending verification against the application", which is honest and still strong.
+
+### 4.4 EP24 as the first validation case
+
+EP24's completed runs already contain DNA statements with `agreement`, `actor_type`, `concept_provenance` and `context_sha256`. Proposed use:
+
+1. Take one EP24 country run. Poland's monday500 run is the largest (1,924 statements), but size is not the criterion here: Portugal's 295 is small enough to inspect statement by statement, which is what a reconstruction check needs.
+2. Re-export it through the native writer, open it in DNA, and compare the reconstruction with the original statement counts and actor/concept inventories.
+3. Report the comparison as a **methodological validation** in Phase 2 — not as an AI26 result, and not as evidence that AI26 works.
+
+This gives Phase 2 an empirical anchor without touching Phase 1's locked design, and it keeps EP24 where it belongs: a completed, separate corpus used to test the *bridge*.
+
+## 5. Artificial communicators: the layer the draft under-specifies
+
+Esposito's argument is that algorithms can produce communications that are meaningful to other communicators without the algorithm being a subject who means something. The draft uses this well, but it stops at theory. The project now has practice to match it.
+
+### 5.1 What the pipeline already records
+
+- `Producer(type: human | model | tool, id, version)` on every portable statement.
+- Model and prompt revisions per coded object, plus `confidence` and `uncertainty`.
+- Three bounded research roles — **Cyborg Anthropologist** (collection), **Discourse Cartographer** (analysis), **Cyborg Theorist** (visualisation) — each returning results with operation, revisions, evidence references and review status; delegation capped at one level; a task may be deferred but never silently dropped.
+- Review states that separate a proposed code from an accepted one.
+
+### 5.2 Proposed typology of communicative position
+
+Not every string in the corpus is a speaker's utterance, and the difference is empirically decidable. Proposed vocabulary, one field, six values:
+
+| position | what it means | example in the pipeline |
+|---|---|---|
+| `speaker` | the actor whose claim this is | a minister's statement in a press release |
+| `quoted` | an utterance attributed to another speaker | a journalist quoting the minister |
+| `relay` | text carried without being claimed | a repost or a pure quote-post |
+| `generated` | text produced by a model or agent | an LLM-generated summary or draft |
+| `annotation` | researcher or agent coding, not source content | a codebook note, a memo |
+| `aggregate` | a composed document | an author-day |
+
+Proposed paragraph:
+
+> A communicating agent is not always a speaker. The framework distinguishes the position from which a text enters the record — speaker, quoted, relay, generated, annotation, aggregate — and records the producer (human, model or tool, with its version) alongside it. A repost is evidence about the relaying actor, not a claim by them; an annotation is part of the research apparatus, not part of the corpus; a generated text is a proposal that must be reviewed before it can support any claim. This is what makes the model sociologically usable in Esposito's sense: it can represent communications produced without a subject while refusing to attribute meaning to the producer.
+
+### 5.3 The research collective is itself an object
+
+The Phase 2 paper can make a reflexive claim that Phase 1 only gestures at: the analysing apparatus is also a communicating assemblage. The three roles, their typed contract, and the review statuses are **part of the research record**, not an implementation detail. Proposed sentence for the draft's §8 (Critical AI Studies as reflexivity):
+
+> The analysing apparatus is itself an assemblage of human and artificial communicators, and its communications are recorded as such: each coded object names the producer, the model and prompt revision, the evidence it rests on, and whether a human has accepted it.
+
+## 6. Network power: what each metric may and may not claim
+
+The issue is explicit: "ordinary metrics must not be relabeled as theoretical constructs". The draft says this; the paper needs the operational form. Proposed table for the draft's §5.5 (Castells as inherited background):
+
+| measured | may support | must not be claimed |
+|---|---|---|
+| degree / weighted degree in an actor–concept network | how many coded statements an actor shares with others in this corpus | "influence" or "power" |
+| betweenness in a communication network | position between otherwise separated parts of *this* network | "switching power" in Castells' sense |
+| community structure | that the coded relations cluster | that a discourse coalition exists politically |
+| fragmentation / polarisation summary | a descriptive property of the coded network at a time point | that a frontier has been constituted |
+| temporal change in composition | that the set of coded actors or concepts changed | that a hegemonic shift occurred |
+
+Proposed sentence:
+
+> Network metrics describe the structure of a coded network. Castells' concepts — programming, switching, flows, inclusion and exclusion — name mechanisms that require evidence beyond the metric: who controls the protocol, who can connect two networks, whose communication is dropped. A betweenness score is not a measurement of switching power; at most it identifies a position whose role has to be established from the sources.
+
+## 7. Provenance: one graph, and what is still missing
+
+The RDF layer already uses PROV-O and validates that analytical objects retain `prov:wasGeneratedBy`, with review states (`PROVISIONAL`, `ACCEPTED`, `REJECTED`, `REVISED`, `CANONICAL`, `SUPERSEDED`). What Phase 2 needs beyond that:
+
+1. **Edge-level evidence.** A typed edge (equivalence, antagonism, agreement) should be a reified statement carrying its evidence span and producer, not a bare triple. Without reification the graph can show *that* two actors are linked but not *why*.
+2. **Supersession as provenance.** The pipeline already versions documents and results (compare-and-set, content hashes). The graph should carry `supersedes`/`supersededBy` so a published figure can be reproduced from a stated revision.
+3. **No inference into evidence.** An RDF inference that derives a new relation must be marked as inferred and must not enter the evidence graph as if it were coded.
+
+## 8. Validation plan specific to Phase 2
+
+Phase 1's §4.2 already covers human coding, agreement, abstention and controls. Phase 2 adds four things that Phase 1 cannot test:
+
+1. **Bridge validity (DNA).** The round-trip in §4.3–4.4. Measures: statement count preserved, actor and concept inventories preserved, agreement values preserved, no invented fields.
+2. **Extraction validity (actor / concept / stance).** Precision and recall against a human-coded sample of documents, reported per arena and language, with abstention counted separately. A model that extracts few statements accurately is different from one that extracts many sloppily; both must be visible.
+3. **Network robustness.** Recompute the actor-congruence network under (a) two extraction runs, (b) dropping the lowest-confidence decile, (c) two window widths. Report which structural findings survive. A coalition that disappears when the confidence threshold moves is not a finding.
+4. **Cross-layer consistency.** For a sample of actor pairs, compare the discourse-network relation with the communication-network relation (reply/quote/mention). Where they diverge, that is the interesting case — and the paper must be able to say "divergence observed" without deciding which layer is right.
+
+## 9. Roadmap: five bounded deliverables
+
+Ordered, each with an acceptance test. None of them requires Phase 1 to change.
+
+| # | deliverable | acceptance test |
+|---|---|---|
+| 1 | **DNA round-trip proof** | a produced `.dna` opens in DNA 3.1.2, statements visible/editable; one rDNA call succeeds; versions recorded in `docs/` |
+| 2 | **EP24 DNA reconstruction** | Portugal's 295 statements re-exported and re-imported (small enough to check by hand); counts and inventories match; discrepancies listed |
+| 3 | **AI26 DNA export at corpus scale** | statements for a bounded AI26 window exported, with evidence IDs and review status; no statement without `source_url` and span |
+| 4 | **SNA baseline report** | actor-congruence network for the same window, with the robustness checks of §8.3 and the metric table of §6 applied |
+| 5 | **Evidence-reified RDF slice** | a sample graph in which every typed edge carries its evidence and producer, validated by the existing RDF validator |
+
+Deliverables 1–2 are prerequisites for any claim of DNA compatibility. 3–5 are what make Phase 2 a paper rather than a design.
+
+## 10. What Phase 2 must not claim
+
+- **No validated typology of AI formations.** No scholarly fourfold exists (verified in the Phase 1 proposal); Phase 2 may use a sensitising vocabulary, not a classification.
+- **No network metric as theory.** See §6.
+- **No machine consciousness or intentionality.** Esposito's point is compatible with treating generated text as *communication without a subject*; it is not evidence of a subject. The PCM/panpsychic layer may motivate reflexivity about distributed agency, and it must not enter source selection, coding, formation labels, or any empirical claim.
+- **No pooling of EP24 and AI26.** EP24 validates the bridge; it does not validate AI26.
+- **No Phase 1 rewrite.** Phase 1 stays as it is; Phase 2 cites it.
+
+## 11. Verification log
+
+| what | how | when |
+|---|---|---|
+| AI26 corpus and graph counts | MongoDB `count_documents` on `ai26__records`, `ai26__analysis_results`, `ai26__author_day`, `kg_nodes`, `kg_edges` | 2026-11-30 |
+| stage list and statuses | `src/laclaugpt_data_analysis/stages/registry.json` (#341) | 2026-11-30 |
+| Phase-1 object model | `canonical.py:280-295`, `postprocess.py:242`, `#452` | 2026-11-30 |
+| author-day behaviour | `#594`, schema `1.2.0`, `resolve_post_span`, message edges | 2026-11-30 |
+| DNA native writer/reader | `interoperability/dna/native.py`; schema prefixes 3.0/3.1; `stance` + boolean `agreement`; annotation types refused | 2026-11-30 |
+| genuine DNA project test | `tests/test_dna_native_compatibility.py`, skipped unless `LACLAUGPT_DNA_SAMPLE` is set | 2026-11-30 |
+| DATS surface | `interoperability/dats_native.py`, "verified against uhh-lt/dats v1.11.1 export schemas" | 2026-11-30 |
+| EP24 DNA data | 12 `*_dna_statements` collections; Poland/monday500 1,924; Finland/reprocess 1,594; Finland/monday500 1,155; Portugal/monday500 295; France 99; Spain 42; Croatia 25; Hungary 25; Sweden 23; Germany 17; Poland/reprocess 15; Portugal/reprocess 12 | 2026-11-30 |
+| DNA software facts | `leifeld-lab/dna` README: Java desktop app, statements of actors about concepts, network export, rDNA via rJava, visone/GraphML | 2026-11-30 |
+| Leifeld (2020) | Crossref: *Policy Debates and Discourse Network Analysis: A Research Agenda*, Politics and Governance 8(2), 180–183, `10.17645/pag.v8i2.3249` | 2026-11-30 |
+| Esposito (2022) | OpenAlex/Crossref: *Artificial Communication*, MIT Press, `10.7551/mitpress/14189.001.0001` | 2026-11-30 |
+| White (2008) | Crossref: *Identity and Control*, 2nd ed., Princeton UP, `10.1515/9781400845903` (ebook edition) | 2026-11-30 |
+| Nassehi (2024), Castells (2009) | taken from the draft's existing source list; not independently verified here | — |
+
+## 12. Open questions for Tomi
+
+1. **The DNA proof.** Do you want the round-trip documented as a repository artefact (`docs/DNA_ROUNDTRIP.md`) with a jar hash, or is a one-off verification in the issue enough for the paper to claim compatibility?
+2. **Author-day in Phase 2.** Is the aggregate unit a Phase 2 methodological contribution, or does it belong to a methods note? It is implemented, but implemented is not the same as belonging.
+3. **EP24 reconstruction.** Is re-exporting EP24 statements through the native writer acceptable, given the EP24 firewall is about *data pooling*, not about read-only methodological reuse?
+4. **The communicative-position vocabulary** (§5.2) — six values, or should `aggregate` be an attribute of a document rather than a position?
+5. **Layer D.** Keep it purely interpretive in the paper, or name the specific Luhmannian distinctions that do work (communication events, system/environment) and say plainly that they generate no metric?
+
+---
+
+## 13. Independent proposal and reconciliation (ChatGPT, 30 November 2026)
+
+The original Ai proposal above is preserved as received; the appendix below is an independently researched extension, with theory and pipeline audit contributions. The proposals converge on genuine DNA/rDNA interoperability, distinct DA/DNA/SNA layers, White/Esposito, source-level provenance, and EP24 as validation material rather than pooled data. The main new recommendations are Lindgren as the overarching methodological spine, a bounded posthumanist/PCM reflexivity discussion, paired EP24 multimodal and AI26 author-day evaluation, and explicit layer-specific and graph-level validation gates.
+
+**Reconciliation of the two evidence sets:** Section 2 reports Ai's newer 30 November live-store counts; Appendix A.4 reports earlier traceable 15 and 26 November public repository snapshots, not competing current counts. Different statement collections, dataset scopes and edge projections have different units. The reported absence of an AI26 dedicated DNA statements collection (§2.3) does not contradict the documented graph exporter producing projected DNA edges from stored results; verify native statement export and reviewed state independently. EP24 is a completed historical research project, while its reprocessing and validation of steps 7–9 are ongoing; do not infer universal completion from the project label. The independent audit did not query live infrastructure. For validation, use an authorized real EP24 subset **and** synthetic edge cases for loss/offset/Boolean semantics, with fresh scope and denominator checks. Existing roadmap item 4 should distinguish actor-congruence (DNA projection) from source-native interaction SNA; report them in separate graph panels. A narrow search finding no validated fourfold is not proof of nonexistence. Keep the original proposal's specific acceptance tests, consider the appendix's stronger methodology as alternatives/extensions, and do not treat either draft as accepted manuscript text.
+
+# Appendix A — independent ChatGPT theory, methodological design and repository audit
 **Status:** pending Tomi's review; a methodological proposal, not a manuscript or completed validation.
 **Prepared:** ChatGPT, 30 November 2026 (with independent theory and pipeline audit contributions).
 **Target:** [PHASE_2_PAPER_DRAFT.md](PHASE_2_PAPER_DRAFT.md), inspected blob `00d55e31be0701546143fe3d82832020e64ed8be`. Neither this file nor any other manuscript is authorized for editing. [Issue #52](https://github.com/TomiToivio/LaclauGPT/issues/52); implementation tracker [#69](https://github.com/TomiToivio/LaclauGPT/issues/69).
 **Collaboration:** Extend this working proposal rather than replace another agent's reasoning. Attribute additions, date empirical audits, retain rejected alternatives and unresolved questions, and use separate proposal sections for disagreements. Tomi alone writes and approves manuscript text. No proposal merge is scholarly acceptance.
 
-## 0. Executive recommendation
+## A.0. Executive recommendation
 
 **Working title:** *LaclauGPT: From interpretive discourse analysis to evidence-linked discourse and communication networks — a computational social-science methodology.*
 
@@ -16,7 +296,7 @@ Suggested thesis (agent wording):
 
 Phase 2 belongs to the **paper programme**, not a new version of the software. The continuous Collection → Analysis → Visualization workflow on main is unchanged; optional advanced exports must not block Phase 1 or invalidate prior records. Phase 3 can use any subset of the methods that actually passes validation. The older issue language proposing version-specific phase flags is historical; use project-level capabilities and the canonical contract.
 
-## 1. Proposed outline and editorial decisions
+## A.1. Proposed outline and editorial decisions
 
 | Existing section | Recommendation | Reason / boundary |
 | --- | --- | --- |
@@ -31,9 +311,9 @@ Phase 2 belongs to the **paper programme**, not a new version of the software. T
 
 The paper need not introduce panpsychism, simulation, quantum social science, an agent architecture paper, an exhaustive systems theory or a unified posthumanist ontology to justify those three analytical layers. These belong to optional future developments, or PCM.
 
-## 2. Theory: disciplined division of labour
+## A.2. Theory: disciplined division of labour
 
-### 2.1 Three layers, one interpretive research process
+### A.2.1 Three layers, one interpretive research process
 
 | Layer | Primary intellectual anchor | Question | Unit and evidence | Not equivalent to |
 | --- | --- | --- | --- | --- |
@@ -43,7 +323,7 @@ The paper need not introduce panpsychism, simulation, quantum social science, an
 
 A subject position is not a person/account identifier. A nodal point is a contextual discursive function, not simply the highest-degree signifier. A DNA concept should be a codable proposition or policy concept, not automatically a string extracted by the DA model. Shared stance does not show a coordinated coalition; a reply can signal opposition or amusement; co-occurrence does not show a social relation. Use graph positions as prompts for further reading, not conclusions about hegemony. Palonen's formula and fringe/mainstream/competing dynamics belong to the DA interpretation; dynamic positions require comparison across a field.
 
-### 2.2 White, Luhmann, Castells: relational rather than individualist SNA
+### A.2.2 White, Luhmann, Castells: relational rather than individualist SNA
 
 White's *Identity and Control* (2008) makes identities, stories and networks mutually informative, rather than treating an actor as a fully formed node with permanent ideology. Record account, actor, affiliation and subject position separately; allow time-dependent affiliations, uncertainty and domain switching, rather than forcing all accounts into a single resolved entity. Netdoms are networks intertwined with domains of meaning; a detected cluster is not a netdom. Structural equivalence is a calculable relational similarity, not identical political identity. Use White as the main new SNA theoretical reading, and standard SNA as the actual first operational toolkit.
 
@@ -51,13 +331,13 @@ Luhmann's communication-centered systems sociology supplies a non-anthropocentri
 
 Castells remains the macro-context of networked communication power, flows, programming/switching and exclusion. Show both what the observed topology permits researchers to ask and what data are missing about who programs, owns, moderates or controls infrastructures. Betweenness is not communication power, retweet counts are not influence, and recommendation edges require observation rather than speculation. Esposito and Nassehi update that vocabulary for algorithmic and digital communication, rather than forcing a replacement.
 
-### 2.3 Esposito, Nassehi and Lindgren: observation of digital society
+### A.2.3 Esposito, Nassehi and Lindgren: observation of digital society
 
 Esposito's *Artificial Communication* (2022) makes algorithmic participation a sociological object independently of claims about human-like cognition. Distinguish AI as political signifier, AI as communicative participant/mediator, and AI as analytical instrument. A model output received by humans is different from a research model generating an annotation. Types should be evidenced (human/organization, account, documented automation, AI-assisted workflow, uncertain); unknown is legitimate. Record producer, publisher, quoted speaker, source and recipient separately. Do not infer AI authorship or private algorithmic recommendations from style.
 
 Nassehi's *Patterns* (2024 English edition) makes digital traces an observation of already structured social patterns; their representation is selective and feeds back into decisions. A dashboard is a second-order observation, not society itself. Lindgren's *Data Theory* (2020) is the methodological spine: iterative movement between situated interpretation and computational pattern recognition, with computational categories treated as situated and revisable. This is a practical rationale for close reading after network analysis, human corrections feeding revised codebooks, and a separation between raw evidence, proposed interpretations and validated findings.
 
-### 2.4 PCM as philosophical and reflexive horizon — not an empirical prerequisite
+### A.2.4 PCM as philosophical and reflexive horizon — not an empirical prerequisite
 
 Recent discussions suggest a possible broad synthesis: **posthumanism + Laclau/Mouffe + Hardt/Negri**, with Deleuze/Guattari, Luhmann/Esposito and cybersemiotics as bridges. Haraway's cyborg offers a concrete methodological model: HUMAN + LLM + LANGUAGE + INTERNET, extended through data infrastructure, source archives and instruments. Hayles distinguishes cognition from consciousness; distributed cognition does not establish panpsychism. Bennett and Shaviro can motivate a re-examination of agency, Wendt's *Quantum Mind and Social Science* directly connects panpsychist/quantum debates to social science, and Faggin, Hoffman and Kastrup motivate Tomi's broader consciousness-first research programme. Do not attribute panpsychism to every posthumanist, nor infer consciousness from agency, cognition, language output or graph participation. Metaphysical claims remain explicitly outside empirical premises of this paper; they are legitimate topics for PCM.
 
@@ -67,7 +347,7 @@ Deleuzian process and heterogeneous assemblages clarify distributed agency witho
 
 > The analytical apparatus is a cyborg research assemblage: human researchers, linguistic models, software, digital traces and institutions jointly enable interpretation. This description concerns the distribution of research work, not the attribution of consciousness or equal epistemic authority to every component. Accountability for scientific judgments remains with the researcher; model-generated annotations and research notes are kept distinguishable from participant communication.
 
-## 3. Method: a common source record, three explicit transformations
+## A.3. Method: a common source record, three explicit transformations
 
 ```text
 Frozen source evidence (original language, media refs, spans, channel, time)
@@ -82,35 +362,35 @@ Frozen source evidence (original language, media refs, spans, channel, time)
 
 This is a dependency diagram, not a new linear pipeline or phase numbered software system. Shared source identity and evidence anchor all outputs, independent of storage backend. Read the current [canonical contract](../docs/CANONICAL_DATA_CONTRACT.md), [four-layer research record](../docs/FOUR_LAYER_RESEARCH_RECORD.md), [cross-tool compatibility contract](../docs/CROSS_TOOL_COMPATIBILITY_CONTRACT.md), [RDF profile](../docs/RDF_APPLICATION_PROFILE.md) and [validation protocol](../docs/VALIDATION_PROTOCOL.md). Preserve raw capture, intermediate data, current canonical analysis and derived human-readable view. MongoDB/CSV/Allas are representations; Redis is a coordination/cache plane, not the durable evidentiary store. Do not invent a parallel ontology.
 
-### 3.1 DA to DNA translation: eligibility and abstention
+### A.3.1 DA to DNA translation: eligibility and abstention
 
 Unit: a bounded statement spoken/written or explicitly endorsed by an attributable actor about a coded claim/concept. A single source may contain zero, one or many. Preserve the exact source, passage/span (original and translated where applicable), actor/account and attribution role, codebook concept ID/version, qualifier/stance, source publication time and timezone, coder/model/version, provisional/accepted/revised/rejected state, and stable statement/revision IDs. A neutral mention, ambiguity, quotation, reported speech, irony or unreadable media is not agreement. Distinguish no statement, explicit opposing stance, ambiguous statement and inaccessible source. Do not turn absence into disagreement. Maintain a reversible link to DA, but do not require every statement to express a Laclaudian relation or every DA relation to become a DNA statement.
 
 Synthetic example (not empirical data): a post says “A proposes mandatory audits, but we oppose them.” Two attributed statements can be coded if the narrative supports them: A supports audits (reported claim flagged; prefer underlying primary evidence), author opposes audits (own statement). DA could interpret the articulation with sovereignty/market freedom only if the passage or wider context supports it. A reply from B is a directed communication edge, irrespective of its position. If identity or quote attribution is uncertain, retain that uncertainty rather than resolve it by guess.
 
-### 3.2 DNA: exact interoperability as an acceptance test
+### A.3.2 DNA: exact interoperability as an acceptance test
 
 Use the actual [Discourse Network Analyzer](https://github.com/leifeld-lab/dna) and rDNA, not an imitation. The upstream README describes document annotation and export of actor/concept matrices; it documents data exchange returning in DNA 3.1 and an rDNA 3.1.2 package. Pin a tested release and R/Java environment, rather than assume the README's example is current or supported locally. Round-trip small synthetic and authorized human-coded datasets both ways: document text, stable document IDs, statement anchors/offset convention, actors, concepts, qualifiers, dates, coder/review distinction, metadata. Preserve unsupported fields in a versioned sidecar with explicit loss report. Compare the same settings in upstream DNA/rDNA to LaclauGPT: statement-type definition, actor and concept granularity, duplicate/aggregation policy, time windows, agreement vs conflict, weighting/normalization and node inclusion. Verify matrix equality within numerical tolerance where equivalent; no silent omission of conflicting stances. Inspect upstream manual, current code and sample tests before declaring compatibility. Native interchange and projections are separate gates: a statement CSV alone is not round-trip compatibility.
 
 Keep bipartite matrices as first-class outputs. Separate actor congruence (shared positions on the same concept) from conflict (opposing positions) and concept projections. Record projection parameters, which observations generate each edge, and temporal aggregation. A signed or combined graph is an explicitly declared transformed object, not the only network. Normalize/weight carefully so prolific actors and high-volume concepts do not dominate simply by repetition. Do not mix languages or concept IDs unless equivalence is reviewed.
 
-### 3.3 SNA: conservative implementation and interpretation
+### A.3.3 SNA: conservative implementation and interpretation
 
 Start with directed per-layer event graphs, degree/strength, reciprocity, components, isolates, and inspectable community detection where useful. Brokerage/centrality and diffusion only if the observed edges and sampling support them. Preserve direction and event type; treat mention, repost, reply, quote, hyperlink, documented affiliation or funding as different relations. For temporal comparisons use comparable windows and account populations; record source access, missing ties, API caps and collection delays. Distinguish actual interaction from projected co-membership or attributed association. Do not reconstruct a follower network from mentions, or treat visual co-presence in EP24 as proof of communication. A cross-platform graph requires validated identities and comparable coverage; use parallel platform-specific graphs otherwise.
 
 Cross-layer analysis is optional and should compare, not conflate: e.g., overlap of discourse congruence clusters and interaction communities under matched actor IDs, time windows and a documented null/sensitivity analysis. A high overlap invites close reading; low overlap is scientifically informative. Do not infer causation from graph or temporal association.
 
-### 3.4 RDF, DATS and reproducibility
+### A.3.4 RDF, DATS and reproducibility
 
 The RDF graph maps canonical records, evidence spans, DA relation observations, DNA statements, typed SNA events and human reviews with named graphs or equivalent assertion provenance. Follow existing profile: PROV-O for entities/activities/agents, Web Annotation for span targets, SKOS for codebooks, DCTERMS metadata, minimal Laclau-specific vocabulary and SHACL for structural constraints. RDF does not validate scholarly inference. A review revision supersedes but never erases a prior observation; distinct assertion and derived edge identities prevent a graph triple being mistaken for an observed fact. Match source and revision IDs through exports; store adapter settings and input/output checksums. Provisional vs accepted and graph scope (study, arena, platform, time) must survive import/export. Access restrictions are inherited; public graph export excludes private notes, source lists, credentials, raw records and restricted artifacts. No public EP24-derived data in AI26 demo.
 
 DATS is a qualitative/multimodal workbench: documents, code taxonomies, annotations, assistant suggestions, concept-over-time, memos and whiteboards. Map to canonical document/evidence, codes, notes and explicit review; whiteboard edges are researcher representations, not necessarily observed ties. Test supported export/import capabilities and report losses, not assume a generic graph export equals DNA. Python/pandas/NetworkX, igraph, R/rDNA/quanteda and classical NER, dictionary and supervised text baselines remain complementary; embeddings may propose candidates but never alone infer articulation or positions.
 
-## 4. Implementation audit: two complementary test beds (30 November 2026)
+## A.4. Implementation audit: two complementary test beds (30 November 2026)
 
 **Evidence levels:** specification ≠ merged code ≠ tested fixture ≠ documented operational run ≠ independently reproduced run ≠ validated research result. The following audit uses public repository docs and dated issue/commit evidence, not live CSC/MongoDB/Laskin access. Never substitute an earlier snapshot for current production throughput. No private data were copied.
 
-### 4.1 EP24: retrospective multimodal workflow
+### A.4.1 EP24: retrospective multimodal workflow
 
 The [active multimodal README](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis/blob/main/README.md) documents steps 1–9: preprocessing (ASR, translation, OCR and 1-second stills), frame semiotics, native video, fusion/summary, postprocessing, Laclaudian DA, DNA, SNA and CPU RDF. Legacy outputs remain historical; the reprocessing pipeline is not evidence that all country corpora have completed. The 15 November [parsed LFS audit #405](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis/issues/405#issuecomment-6919918302) reported a frozen pilot of 500 unique videos per country for FI/PL/PT with 500 outputs through step 6 per country. At that snapshot:
 
@@ -126,7 +406,7 @@ These are **historical** counts solely illustrating the importance of distinguis
 
 EP24 offers a distinctive methodological question: do frame/OCR, transcript and native-video observations contribute complementary information to attributed statements and communication relations? Evaluate modality disagreement, original vs translated language, timing and attribution. A visual symbol, background object or co-appearance is not a speaker stance or an interaction. Time-coded evidence must resolve to original interval, frame and transcript segment. Compare text-only and multimodal extraction on paired source items, not EP24 with AI26 directly. Country, platform, language and electoral context differ; 500 earlier selected videos are not a probability sample of European politics. Legacy researcher dictionaries and merge lists are hypotheses requiring review, not immutable ground truth. Separate EP24 from AI26 in data access, graph scope and public presentations.
 
-### 4.2 AI26: prospective, text-first real-time workflow
+### A.4.2 AI26: prospective, text-first real-time workflow
 
 The [AI26 reference](../docs/AI26_REFERENCE_CASE.md) and locked Phase 1 paper establish three arenas; source and language coverage need registered denominators, not store-wide counts. Collection has been predominantly textual; dormant media capabilities are documented in [Analysis #586](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/586#issuecomment-7269360792), including synthetic sampling/skip tests, not active native-video/audio processing. Archiving attachments in Allas for later analysis is distinct from processing them. Laskin is the operational baseline; [#591](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/591#issuecomment-7269826831) describes a merged Roihu launch adapter with shared claims, offline tests but not verified live two-worker parity. Distribution is a compute topology, not a different scientific method.
 
@@ -136,19 +416,19 @@ Early 26 November [#578](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/i
 
 [#597](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/597#issuecomment-7283938841) records relevance gate code with activation still guarded at that report; deployment and human-label evaluation are separate. Sample rejected and abstained content to estimate false exclusions and language/arena differences. Filtering on relevance can bias network topology by removing messages and actors. Do not equate a gate decision with a political classification.
 
-### 4.3 Cyborg Research Collective: digital ethnography plus computational methods
+### A.4.3 Cyborg Research Collective: digital ethnography plus computational methods
 
 The recent design names three Hermes roles: [Cyborg Anthropologist (Collection #519)](https://github.com/TomiToivio/LaclauGPT-Data-Collection/issues/519), [Discourse Cartographer (Analysis #602)](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/602), [Cyborg Theorist (Visualization #384)](https://github.com/TomiToivio/LaclauGPT-Data-Visualization/issues/384). Their responsibilities are social-scientific: gather and document evidence, propose theoretically informed interpretations, synthesize with explicit uncertainty. Human researcher field reports with links/text/media ([Visualization #385](https://github.com/TomiToivio/LaclauGPT-Data-Visualization/issues/385)) are research notes, distinct from participant utterances. The collector may use browser-based or manual acquisition when appropriate, but sampling and provenance are explicit. Keep collection-time, publication-time and analysis-time distinct.
 
 [#602 dispatcher evidence](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/602#issuecomment-7283772695) describes optional durable leased tasks with reference-only notifications and offline fallback/defer/unavailable behavior; concurrent capacity-slot atomicity was still unresolved in that report. [Review persistence](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/602#issuecomment-7283792541) includes a rubric and seeded manifest, not two independent completed human reviews. Record agent role, task/run IDs, input evidence and revision, tool/model/version, handoff and review decisions; failure or unavailability must be visible, never silently change the study method. Repeated agreement among agents sharing a model is not independent intercoder validity. The paper can describe this apparatus as a cyborg research collective without presenting agents as conscious co-authors or participant actors. Human judgments remain identifiable; human contributions do not automatically become public data.
 
-### 4.4 Interoperability maturity
+### A.4.4 Interoperability maturity
 
 [#69 closure audit](https://github.com/TomiToivio/LaclauGPT/issues/69#issuecomment-5916180400) reported repository-level implementation acceptance at then-current heads. [Analysis #307](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/307#issuecomment-5907516062) documents native DNA files, NetworkX/GraphML/GEXF, unified RDF/SHACL and DATS CSV/ZIP exchange (762 passed, 6 skipped at that audit). [#312](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/312#issuecomment-5907353864) exposes why self-roundtripping is insufficient: real upstream DNA uses person/organization/concept/agreement, where Boolean 1/0 signify support/reject and absence is uncoded. Earlier LaclauGPT-only interchange missed this; a fix is documented. Repeat independent GUI/rDNA and projection parity with new fixtures, documented versions and explicit absent/unmapped states. [#60](https://github.com/TomiToivio/LaclauGPT/issues/60#issuecomment-5741566204) and [#35](https://github.com/TomiToivio/LaclauGPT/issues/35#issuecomment-5711982442) document RDF/DATS profiles. Do not assert round-trip correctness for new releases without testing them.
 
 Researcher dashboard and RDF export require source drill-down and review states. Public AI26 demo readiness is distinct; [Visualization #376](https://github.com/TomiToivio/LaclauGPT-Data-Visualization/issues/376#issuecomment-7285733697) reports deployment HOLD, only Jeeves responsible, privacy/disclosure/live access checks pending as of report. This proposal authorizes no deployment or data exposure. Use appropriate private workbench for pilot.
 
-## 5. Proposed validation protocol (not completed)
+## A.5. Proposed validation protocol (not completed)
 
 Use the Phase 1 [validation protocol](../docs/VALIDATION_PROTOCOL.md) as baseline, especially the sparse-cell rule and independent human adjudication; extend it for layer-specific and graph-level error propagation. Preregister a minimal bounded pilot before examining results. Select inspectable items from frozen cohorts, including failures, no-stance, quotations, ambiguity, minority actors and rare languages where coder capacity exists. Use a development/calibration split separate from a held-out, actor/time/duplicate-aware evaluation split. A small diagnostic pilot (e.g. 30 development and 60 held-out units per case if feasible) identifies failure modes, **not** a power calculation or new registered sample size; Tomi approves size, languages and context. Do not pool sparse strata merely to reach a threshold; retain the Phase 1 reporting rules for AI26. Evaluate paired EP24 modalities and AI26 per-post vs author-day on the same evidence.
 
@@ -165,14 +445,14 @@ Use the Phase 1 [validation protocol](../docs/VALIDATION_PROTOCOL.md) as baselin
 
 Do not declare a universal F1 target before defining the application and cost of false positives/negatives. A low-precision actor resolution can produce dramatically misleading centrality; inspect the error cases. Report statement-level and aggregated graph validity independently. Angst et al. (2025) find that time-window aggregation can improve internal validity under their specific setup; test this hypothesis rather than use smoothing to hide actual stance changes. Walker & Angst (2025) show stance results depend on model, prompt and claim; domain-specific validation is required. Barić et al. (2024) motivates separate actor normalization tests. Follow Lindgren's iterative interpretive method: return graph outliers and surprising co-structures to close reading, log rival interpretations, and revise only with auditable evidence; hold the final benchmark apart from such tuning.
 
-### 5.1 Readiness decision
+### A.5.1 Readiness decision
 
 - **Continue full method** if statement and graph validity, faithful interchange and added interpretive value are demonstrated.
 - **Narrow** to DA + DNA or DA + bounded source-native SNA if another layer is sparse, unstable or redundant.
 - **Skip** Phase 2 extensions in Phase 3 where evidence is inadequate. Preserve Phase 1 as viable independently; never let a failed advanced adapter block existing research.
 - Before any empirical publication, record the approved cohort, model/version, sampling exclusions, reviewed cases and accountable researcher decision. No current paper freeze or empirical findings are asserted.
 
-## 6. References and reading priorities
+## A.6. References and reading priorities
 
 Metadata and conceptual claims checked against publisher/author/software records or prior documented repository source reading on 30 November 2026. A link is not evidence of having read an entire book; where based on an existing repository summary or publisher record, treat as a reading recommendation. See [network/cybernetics source notes](../sources/AI_ERA_NETWORK_CYBERNETICS_APPENDIX.md), [reading suggestions](../sources/READING_SUGGESTIONS.md) and [Phase 1](PHASE_1_PAPER.md) for inherited literature.
 
@@ -207,7 +487,7 @@ Metadata and conceptual claims checked against publisher/author/software records
 - Brier, S. (2008). *Cybersemiotics: Why Information Is Not Enough!* University of Toronto Press. [Record](https://www.jstor.org/stable/10.3138/9781442687813).
 - Hardt, M., & Negri, A. (2004). *Multitude: War and Democracy in the Age of Empire*. [Publisher paperback record](https://www.penguinrandomhouse.com/books/292993/multitude-by-michael-hardt-and-antonio-negri/9780143035596/). Productive tension with Laclau rather than a forced synthesis.
 
-## 7. Open questions for Tomi and collaborators
+## A.7. Open questions for Tomi and collaborators
 
 1. Is EP24 primarily a multimodal validation stress test rather than a second empirical case of the paper? My recommendation: yes; keep the paper methodological.
 2. Is Lindgren the main methodological anchor, White the main new sociological anchor, and Esposito/Nassehi the communication-society context? Recommend this division of labour, retain Castells and Luhmann selectively.

@@ -28,9 +28,9 @@ retained; the two places where Revision 1 stated something the record does not s
 | 5 | §3.1 | "Super Intelligence" EO 14434 as an illustration — **footnote at most** | 1 footnote | optional |
 | 6 | §2.2 | Papyshev & Oldenburg (2026), *Policy Umwelt* | 3 sentences | citation |
 | 7 | §2.3 | Okolo (2025); Taillandier et al. (2025); Cugurullo (2026, optional) | 3–4 sentences | citation |
-| 8 | §2.3 | State that **no scholarly fourfold** Accel/Doomer/Cyborgist/Critical exists | 1 sentence | accuracy |
+| 8 | §2.3 | State that **no scholarly fourfold** exists — additive, since the manuscript already avoids the list (§0.2a) | 1 sentence | accuracy |
 | 9 | §2.3 | EA / doom-rhetoric **analytical puzzle** (say / do / audience / date) | 1 paragraph | clarification |
-| 10 | §2.3 | Left techno-optimism: reframe as contextual, do not delete | 1 sentence | wording |
+| 10 | §2.3 | Left techno-optimism: reframe as contextual, do not delete — the text already frames it as a complication (§0.2a) | 1 sentence | wording |
 | 11 | §3.4 | **AUTHOR/DAY** as an aggregate unit with post-level evidence spans | 1 paragraph | method |
 | 12 | §3.4 | The **Cyborg Research Collective** as the organisational face of traceability | 1 paragraph | method |
 | 13 | §3.4 / §4.2 | "Don't collapse": description / proposed reading / validated finding | 1 paragraph | method |
@@ -75,6 +75,84 @@ The fourfold claim, re-tested rather than inherited: Crossref bibliographic quer
 `AI imaginaries typology accelerationist existential risk critical "cyborg"` (2026-11-30, 5 records each)
 return no record proposing a four-way typology. **Finding stands: cite none, and say in §2.3 that the
 labels are a sensitising device** — which is also what the manuscript already says at line 73.
+
+---
+
+## 0.2 Reconciliation with the second proposal set (#107)
+
+A second agent's proposals merged after Revision 1 (`paper/drafts/0001-phase1-3.1-palonen-competing-dynamics.md`
+and `0002-phase1-2.3-formation-provisionality.md`, #107). I read both and re-checked their claims against the
+manuscript rather than taking them on trust. Two of their findings change **this** document:
+
+**(a) #81 item 1 is already satisfied in the manuscript — I verified this independently.** The words
+"cyborgist", "Fully Automated" and any four-way list do **not** occur in `PHASE_1_PAPER.md` (zero matches);
+§2.3 already says these perspectives "should not become exhaustive categories imposed on the corpus" and
+closes with "sensitising concepts rather than a closed typology"; Oldenburg & Papyshev is already cited for
+*three* dimensions. So the issue's "remove left-wing accelerationism as a separate major formation" and
+"do not present a validated fourfold" describe a defect the text does not have. What remains is one
+clarity sentence (item 8 in the summary) and the optional cross-cutting clause for human–machine
+integration. Revision 1's items 8 and 10 stand, but they are **additive clarifications, not removals** —
+that distinction matters when the diff is reviewed for scope.
+
+**(b) The §3.1 restoration is better as an insertion than as a replacement.** #107 proposes keeping the
+manuscript's two existing formula paragraphs and inserting one new paragraph between them; Revision 1
+replaces the block with four paragraphs. For a paper whose author calls this a "small, bounded editorial
+revision", the insertion is the smaller diff and it preserves Tomi's own prose. **Recommendation: prefer the
+insertion**, and use Revision 1's material only for the two points the insertion does not make — that the
+formula is *expanded* (equivalence chains, Palonen p. 49) and that the pipeline does not emit a `them`
+field (#452). Those can be one appended clause each, inside the inserted paragraph.
+
+**(c) The cross-cutting clause is worth taking as-is.** #107's optional sentence — that imaginaries of
+human–machine integration "cut across all three rather than forming a fourth category alongside them" —
+is the correct treatment of "cyborgist", and it is more defensible than either promoting or deleting the
+term. Adopt it, attributed to nobody: it is a framing sentence, not a finding.
+
+Where the two sets agree, this document is unchanged and the agreement is itself evidence: the Palonen
+restoration (pp. 49–52), the refusal of a fourfold, the reframing rather than deletion of left
+techno-optimism, and the requirement that illustrative output never validate the pipeline.
+
+---
+
+## 0.3 The appendix (ChatGPT, #107), and two items it contributes
+
+The appendix retained at the end of this file is a third independent pass. It is worth reading in full; what
+matters for a diff is where it **adds** something these sections missed, where it agrees, and where its
+evidence is weaker than the measurements in §2.6.
+
+**Two items the appendix contributes, verified against the manuscript — both should be adopted:**
+
+1. **§3.4 ends with a stale repository claim.** Line 145: *"The main publication home for the next version
+   and related papers is the LaclauGPT Discourse Analysis repository."* That repository was deleted on
+   18 September 2026 and its role was split across the four module repositories. This is not a style
+   preference: a reader following the sentence reaches nothing. Replace it with the appendix's wording
+   (the paper and shared methodological documentation live in the umbrella project repository; collection,
+   analysis and visualisation live in the software repositories).
+2. **The abstract can be shortened without losing left politics** (appendix §2). Its replacement moves
+   "left-wing techno-optimism" from a taxonomy slot to "heterogeneous articulations of human–AI
+   integration and opposition to particular deployments". Optional, and Tomi's call, but it resolves the
+   issue's taxonomic worry in one sentence rather than two.
+
+**One correction to the appendix, from measurement rather than reading.** The appendix says the 30 November
+Finnish elite caveat — "ETLA supplied 41 of the 42 Finnish-language elite records" (§4.2, line 169) — "is not
+independently remeasured here and should not be altered." It **has** been remeasured, and it is stale: as of
+2026-11-30 the elites/fi cell in the frame window is **59 records across four sources** (ETLA 41, VTT 5, EVA
+5, Tekniikka&Talous 5, kulttuurivihkot 2, one X grouping), because three non-ETLA Finnish sources were added
+and collected under #527. The *analytical* conclusion the caveat draws still holds — 41/59 is still
+concentrated, still exploratory, still not a basis for a subgroup agreement estimate — but the number in the
+sentence is now wrong, and leaving it wrong is the one thing a freeze must not do.
+
+**Measured replacement for that sentence:**
+
+> In the 30 November 2026 frame audit, ETLA supplied 41 of 42 Finnish-language elite records. Three
+> additional Finnish institutional sources were added the same day (VTT, EVA, Tekniikka&Talous) and the cell
+> now holds 59 records across four sources, of which ETLA remains 69.5 per cent. This cell supports
+> exploratory description only; its concentration precludes a separate agreement estimate or generalisation
+> to Finnish elite discourse.
+
+**Where the appendix's evidence is thinner than §2.6:** its §5 table is a README-and-blob inventory of the
+four repositories, not a measurement. It is honest about that ("not a fresh execution or database
+inspection"), and it should stay that way — but a freeze decision on coverage needs the numbers in §2.6 and
+§4.2, not a description of what the READMEs claim.
 
 ---
 
