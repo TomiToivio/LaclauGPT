@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "LaclauGPT"
+authors:
+  - family-names: Toivio
+    given-names: Tomi
+    orcid: "https://orcid.org/0000-0002-1335-0478"
+    affiliation: "University of Helsinki"
+license: <the repo's licence>
