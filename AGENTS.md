@@ -6,6 +6,17 @@ Put substantive proposals in a separate Markdown file under **`research/drafts/`
 
 `PAPER_DRAFT.md` is being rewritten by Tomi. Until the new version lands, its section numbering and claims are provisional; do not restructure it around them.
 
+
+## Stable main and development workflow (2026-12-01)
+
+- `main` is the stable production and scientific release branch, not a routine development target. Use tested releases or pinned commits for reproducible research.
+- `develop` is the shared integration branch. Start each issue on a short-lived `feature/issue-<n>-<slug>` or `fix/issue-<n>-<slug>` branch from current `develop`. Open PRs against `develop`, not `main`.
+- Agents must not commit directly to `main`, merge their own PRs without human review, or force-push shared branches. Run the existing quality gates and relevant integration tests before requesting review.
+- Promote a validated `develop` snapshot to `main` through a reviewed release PR only with Tomi's approval. Verify cross-module compatibility, data migrations, and end-to-end operation; record the release tag or commit.
+- An urgent production hotfix may branch from `main` only with Tomi's explicit approval; review and test it, merge through a PR, and incorporate the fix back into `develop`.
+- Production Laskin, Roihu and Jeeves deployments use stable `main` or a pinned validated release. Test development builds in isolated checkouts and test datasets; never disrupt active jobs or silently change production.
+- Historical branches are archival, not development or synchronization targets. The current manuscript ownership and all privacy, provenance and TOMI-LOCKED rules remain unchanged.
+
 ## Phases are retired, and software is continuous
 
 **The project no longer divides its papers into phases.** Earlier guidance in this repository numbered four paper plans — Phase 1 research plan, Phase 2 expanded framework, Phase 3 preliminary results, Phase 4 final results. Tomi has retired that scheme: there is now **one paper draft**, `PAPER_DRAFT.md`, which is expected to combine what those plans separated.
@@ -19,7 +30,7 @@ Therefore, agents must not:
 
 The files under `research/` keep historical names such as `PHASE_1_DRAFT_PROPOSAL.md`. Those are **archival filenames**, kept so that issue links, commit references and verification logs still resolve. They are not a plan, and their content may be mined for sources, corrections and measurements that the new paper can use.
 
-**Software remains continuous.** Collection, Analysis and Visualization are continuously maintained interoperable modules on `main`. Build, fix, test and deploy incrementally in support of real data collection, analysis and visualization. A change in the paper never triggers a new pipeline, architecture, branch, dataset or migration. Prioritize operational AI26 evidence, quality, coverage and researcher review. Preserve all scientific, privacy, provenance and module-boundary constraints. Historical `phase-N` branches, directories, commands and identifiers are compatibility/archival names, **not** development instructions; do not rename or remove them solely to modernize terminology. Use short-lived branches from `main`, verify changes, and merge back to `main`.
+**Software remains continuous.** Collection, Analysis and Visualization are continuously maintained interoperable modules on `develop`, with validated releases on `main`. Build, fix, test and deploy incrementally in support of real data collection, analysis and visualization. A change in the paper never triggers a new pipeline, architecture, branch, dataset or migration. Prioritize operational AI26 evidence, quality, coverage and researcher review. Preserve all scientific, privacy, provenance and module-boundary constraints. Historical `phase-N` branches, directories, commands and identifiers are compatibility/archival names, **not** development instructions; do not rename or remove them solely to modernize terminology. Use short-lived feature branches from `develop`, verify changes, and merge into `develop` through reviewed PRs.
 
 # AGENTS.md
 
