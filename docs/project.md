@@ -1,45 +1,41 @@
 ---
 layout: default
 title: Project
-description: The current four-repository LaclauGPT architecture.
+description: Architecture and research projects.
 permalink: /project/
 ---
 
-**Publication policy (2026-11-30): The former phases 1–4 are retired and irrelevant to current planning.** Tomi will write a new manuscript soon, potentially combining theory, methodology and preliminary results formerly assigned to phases 1–3. Do not plan, prioritize or organize current research by phase. Existing phase-labelled documents and identifiers are historical or compatibility material only. Collection, Analysis and Visualization evolve continuously on `main`; preserve scientific, privacy, provenance and module-boundary constraints.
+<div class="kicker">SYSTEM / ARCHITECTURE</div>
 
-**Tomi-owned manuscript:** [PAPER_DRAFT.md](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md) is read-only for agents on every branch. Tomi alone rewrites it. Do not edit, regenerate, merge proposals into, or otherwise change the manuscript without explicit authorization for the exact edit. Put evidence-backed suggestions in [research/drafts/](https://github.com/TomiToivio/LaclauGPT/tree/main/research/drafts); proposals are not adopted merely by merging them.
+# One pipeline, many projects
 
+LaclauGPT is a generic social data science pipeline, with independent research configurations and shared canonical evidence. A record may be relevant to more than one study. Study membership is not ideology or access authorization.
 
-# Project
+| Study | Status |
+| --- | --- |
+| AI26 — ideological contestation over AI | Active |
+| FI27 — Finnish parliamentary elections | Planned, disabled |
+| EP24 — European Parliament elections | Historical methodological case |
 
-LaclauGPT has been under development by [Tomi Toivio](https://github.com/TomiToivio) since **2023**. Contact: [tomi.toivio@helsinki.fi](mailto:tomi.toivio@helsinki.fi).
+The multi-project architecture is being implemented incrementally. Existing AI26 operation and restricted data boundaries remain unchanged.
 
-It was originally created for the **EP24 research project** in connection with [HEPP](https://www.helsinki.fi/en/researchgroups/emotions-populism-and-polarisation) and [HSSH](https://www.helsinki.fi/en/helsinki-institute-social-sciences-and-humanities). The current version is guided primarily by the **AI26 research project** and is also used to support other research projects.
+## Four repositories
 
-LaclauGPT is organized as **four active repositories**. The main repository is the project and scientific-paper hub; the three peer repositories implement the executable research pipeline.
+| Repository | Role |
+| --- | --- |
+| [LaclauGPT](https://github.com/TomiToivio/LaclauGPT) | Scientific and architectural hub |
+| [Data Collection](https://github.com/TomiToivio/LaclauGPT-Data-Collection) | Acquisition and normalization |
+| [Data Analysis](https://github.com/TomiToivio/LaclauGPT-Data-Analysis) | Evidence-linked discourse analysis |
+| [Data Visualization](https://github.com/TomiToivio/LaclauGPT-Data-Visualization) | Exploration and human review |
 
-| Repository | Status | Responsibility |
-| --- | --- | --- |
-| [LaclauGPT](https://github.com/TomiToivio/LaclauGPT) | Active | Project hub, scientific paper, theory, architecture, shared contracts, roadmap, and complete-system documentation |
-| [LaclauGPT Data Collection](https://github.com/TomiToivio/LaclauGPT-Data-Collection) | Active | Acquisition, capture, normalization, provenance, scheduling, and storage adapters |
-| [LaclauGPT Data Analysis](https://github.com/TomiToivio/LaclauGPT-Data-Analysis) | Active | NLP, embeddings, LLM-assisted discourse analysis, statistics, uncertainty, and evidence-linked analytical proposals |
-| [LaclauGPT Data Visualization](https://github.com/TomiToivio/LaclauGPT-Data-Visualization) | Active | Dashboards, timelines, maps, graphs, corpus exploration, and human researcher review |
+`Collection → Analysis → Visualization`
 
-## Architecture
+## Start here
 
-```text
-Data Collection → Data Analysis → Data Visualization
-                       ↑
-                 LaclauGPT hub
-          theory · paper · contracts
-```
-
-The meta-repository is the canonical front door. It defines the scientific and interoperability contracts shared by the implementation repositories.
-
-## Start points
-
-- [Scientific paper](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md)
-- [Theory and methodology](https://github.com/TomiToivio/LaclauGPT/blob/main/THEORY.md)
-- [Roadmap](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/ROADMAP.md)
+- [Multi-project architecture](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/architecture/MULTI_PROJECT_RESEARCH.md)
 - [Canonical data contract](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/CANONICAL_DATA_CONTRACT.md)
-- [Plugin platform architecture](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/architecture/PLUGIN_PLATFORM_ARCHITECTURE.md)
+- [Full-system installation](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/installation/FULL_SYSTEM.md)
+- [Deployment profiles](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/DEPLOYMENT_PROFILES.md)
+- [Roadmap](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/ROADMAP.md)
+
+Continuous software development on `main`; no publication phases.
