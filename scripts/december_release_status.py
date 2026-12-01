@@ -194,7 +194,7 @@ def _section_order(checkboxes: list[Checkbox]) -> list[str]:
     return list(dict.fromkeys(box.section for box in checkboxes))
 
 
-def build_report(today: date | None = None) -> tuple[str, dict[str, Any]]:
+def build_report(today: date | None = None, *, include_timestamp: bool = True) -> tuple[str, dict[str, Any]]:
     today = today or date.today()
     issue, checkboxes = issue_snapshot()
     releases = [release_snapshot(name, path) for name, path in REPOS.items()]
@@ -210,37 +210,44 @@ def build_report(today: date | None = None) -> tuple[str, dict[str, Any]]:
     lines = [
         "# December 2026 release status",
         "",
-        f"> Generated {datetime.now(timezone.utc).isoformat(timespec='seconds')} from GitHub and the Laskin checkouts.",
-        "> This report measures status; it does not edit the issue, the paper or any release.",
-        "",
-        f"- Deadline: **{DEADLINE.isoformat()}**",
-        f"- Today: **{today.isoformat()}**",
-        f"- Days remaining: **{days}**",
-        f"- Issue: [#{ISSUE_NUMBER}]({issue.get('url') or f'https://github.com/{ISSUE_REPO}/issues/{ISSUE_NUMBER}'}) — **{issue.get('state') or 'unknown'}**",
-        f"- Checklist completion: **{checked}/{total}** ({checked / total:.0%})" if total else "- Checklist completion: no checkboxes found",
-        "",
-        "## Release evidence",
-        "",
-        "| Area | Evidence | Status |",
-        "| --- | --- | --- |",
-        f"| Core release tags | 0.1.0 tag in {release_ok}/{len(releases)} repositories | "
-        + ("pre-release present; not a final year-end freeze" if release_ok == len(releases) else "incomplete"),
-        f"| Paper | `PAPER_DRAFT.md` {'present' if paper['present'] else 'missing'}"
-        + (f", last changed {paper['last_commit_date']}" if paper["last_commit_date"] else "")
-        + " | draft only; no submission evidence in this report |",
-        f"| EP24 reprocessing | {ep24['cleaned_country_files']} cleaned country files; status note "
-        + ("present" if ep24["status_file_present"] else "missing")
-        + " | partial; full-country reprocessing not verified here |",
-        "| Zenodo dataset deposit | no dataset-deposit evidence is probed by this report | unverified / not started |",
-        f"| KISS trackers | {', '.join(open_kiss) if open_kiss else 'none open'} | open |",
-        "",
-        "The 0.1.0 releases are explicitly marked **pre-release**; they are not evidence that the"
-        " final core scope is frozen. The paper draft is Tomi's; this report only records its existence"
-        " and last commit date.",
-        "",
-        "## Checklist",
-        "",
     ]
+    if include_timestamp:
+        lines.append(
+            f"> Generated {datetime.now(timezone.utc).isoformat(timespec='seconds')} from GitHub and the Laskin checkouts."
+        )
+    lines.extend(
+        [
+            "> This report measures status; it does not edit the issue, the paper or any release.",
+            "",
+            f"- Deadline: **{DEADLINE.isoformat()}**",
+            f"- Today: **{today.isoformat()}**",
+            f"- Days remaining: **{days}**",
+            f"- Issue: [#{ISSUE_NUMBER}]({issue.get('url') or f'https://github.com/{ISSUE_REPO}/issues/{ISSUE_NUMBER}'}) — **{issue.get('state') or 'unknown'}**",
+            f"- Checklist completion: **{checked}/{total}** ({checked / total:.0%})" if total else "- Checklist completion: no checkboxes found",
+            "",
+            "## Release evidence",
+            "",
+            "| Area | Evidence | Status |",
+            "| --- | --- | --- |",
+            f"| Core release tags | 0.1.0 tag in {release_ok}/{len(releases)} repositories | "
+            + ("pre-release present; not a final year-end freeze" if release_ok == len(releases) else "incomplete"),
+            f"| Paper | `PAPER_DRAFT.md` {'present' if paper['present'] else 'missing'}"
+            + (f", last changed {paper['last_commit_date']}" if paper["last_commit_date"] else "")
+            + " | draft only; no submission evidence in this report |",
+            f"| EP24 reprocessing | {ep24['cleaned_country_files']} cleaned country files; status note "
+            + ("present" if ep24["status_file_present"] else "missing")
+            + " | partial; full-country reprocessing not verified here |",
+            "| Zenodo dataset deposit | no dataset-deposit evidence is probed by this report | unverified / not started |",
+            f"| KISS trackers | {', '.join(open_kiss) if open_kiss else 'none open'} | open |",
+            "",
+            "The 0.1.0 releases are explicitly marked **pre-release**; they are not evidence that the"
+            " final core scope is frozen. The paper draft is Tomi's; this report only records its existence"
+            " and last commit date.",
+            "",
+            "## Checklist",
+            "",
+        ]
+    )
     for section in _section_order(checkboxes):
         lines.extend([f"### {section}", ""])
         for box in (item for item in checkboxes if item.section == section):
@@ -311,9 +318,10 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--write", type=Path, default=None, help="write the markdown report here")
     parser.add_argument("--json", action="store_true", help="print only the machine-readable snapshot")
+    parser.add_argument("--stable", action="store_true", help="omit the generation timestamp so unchanged reports do not churn")
     parser.add_argument("--today", type=date.fromisoformat, default=None, help="test clock override")
     args = parser.parse_args(argv)
-    report, snapshot = build_report(today=args.today)
+    report, snapshot = build_report(today=args.today, include_timestamp=not args.stable)
     if args.write:
         args.write.parent.mkdir(parents=True, exist_ok=True)
         args.write.write_text(report, encoding="utf-8")
