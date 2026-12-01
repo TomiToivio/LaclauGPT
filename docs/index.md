@@ -1,32 +1,46 @@
 ---
 layout: default
 title: LaclauGPT
-description: Open research framework for LLM-assisted computational discourse analysis.
+description: Open research infrastructure for computational discourse analysis.
 ---
 
-# LaclauGPT
+<section class="hero">
+<div class="kicker">SOCIAL DATA SCIENCE / DISCOURSE THEORY / OPEN RESEARCH</div>
+<h1>LACLAU<span>GPT</span></h1>
+<p class="tagline">One pipeline. Many research projects.</p>
+<p class="lede">Computational discourse analysis of textual and multimodal corpora, grounded in Ernesto Laclau’s discourse theory. Human interpretation remains at the centre.</p>
+<div class="actions"><a class="button primary" href="{{ '/research/' | relative_url }}">Research &amp; citation</a><a class="button" href="{{ '/project/' | relative_url }}">Explore the pipeline</a><a class="button" href="https://github.com/TomiToivio/LaclauGPT">GitHub ↗</a></div>
+<div class="signal" aria-hidden="true"><span>DA</span></div>
+</section>
+<section class="section">
+<div class="kicker">01 / THE PIPELINE</div>
+<h2>Collect. Analyse. Visualize.</h2>
+<div class="cards">
+<article><span>01 / COLLECTION</span><h3>Acquire evidence</h3><p>Normalize public digital sources and retain provenance.</p><a href="https://github.com/TomiToivio/LaclauGPT-Data-Collection">Repository ↗</a></article>
+<article><span>02 / ANALYSIS</span><h3>Interpret discourse</h3><p>Evidence-linked LLM analysis of articulations, demands, signifiers and frontiers.</p><a href="https://github.com/TomiToivio/LaclauGPT-Data-Analysis">Repository ↗</a></article>
+<article><span>03 / VISUALIZATION</span><h3>Explore and review</h3><p>Research dashboards, networks and human validation.</p><a href="https://github.com/TomiToivio/LaclauGPT-Data-Visualization">Repository ↗</a></article>
+</div>
+</section>
+<section class="section">
+<div class="kicker">02 / RESEARCH STATUS</div>
+<h2>One architecture. Distinct studies.</h2>
+<div class="cards">
+<article><span class="active">ACTIVE</span><h3>AI26</h3><p>Ideological contestation over AI. The current operational research programme.</p></article>
+<article><span>PLANNED · DISABLED</span><h3>FI27</h3><p>Finnish parliamentary election discourse. Not yet activated.</p></article>
+<article><span>HISTORICAL</span><h3>EP24</h3><p>European Parliament elections and the methodological origins of LaclauGPT. Restricted data stay separate.</p></article>
+</div>
+<p>Multi-project support is an approved architecture being implemented incrementally, not a claim that every study is live. <a href="https://github.com/TomiToivio/LaclauGPT/blob/main/docs/architecture/MULTI_PROJECT_RESEARCH.md">Read the architecture ↗</a></p>
+</section>
 
-**LLM-assisted computational discourse analysis for social and political research.**
+## Published research and current draft
 
-LaclauGPT is an open social-science research framework for studying large textual and multimodal corpora with computational methods and LLM assistance. It keeps interpretation traceable to source evidence, uncertainty, provenance, and human researcher review.
+Palonen, M. E. E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarwal, V. (2026). Studying the 2024 European Elections through Short Videos: An AC/DT Approach. *Anali Hrvatskog politološkog društva*, 23(1). [DOI: 10.20901/an.23.06](https://doi.org/10.20901/an.23.06).
 
-## One paper, continuous software
+[Current unpublished manuscript](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md) · [Theory and methodology](https://github.com/TomiToivio/LaclauGPT/blob/main/THEORY.md) · [Citation metadata](https://github.com/TomiToivio/LaclauGPT/blob/main/CITATION.cff)
 
-The project has **one paper draft**, [`PAPER_DRAFT.md`](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md), written by Tomi Toivio. It is being rewritten and is expected to combine what earlier plans called Phases 1–3. **The four-phase division of the papers is retired:** there is no "next phase" to advance to.
+The draft is written and edited only by Tomi Toivio. Software evolves continuously; historical phases are archived.
 
-Collection, Analysis and Visualization remain continuously maintained modules. Current priorities are sustained empirical AI26 collection, analysis, visualization, validation and incremental improvement.
-
-## Research status
-
-> **The paper.** [`PAPER_DRAFT.md`](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md) is Tomi Toivio's **latest draft and the only current version of the paper** — read-only for agents. It has not been published or peer reviewed, it is being rewritten, and its arguments, methods, scope and wording may change.
-
-## About and authorship
-
-LaclauGPT has been under development by [Tomi Toivio](https://github.com/TomiToivio) since **2023**.
-
-Contact: [tomi.toivio@helsinki.fi](mailto:tomi.toivio@helsinki.fi) · [GitHub profile](https://github.com/TomiToivio)
-
-The project was originally created for the **EP24 research project** in connection with the [Helsinki Hub on Emotions, Populism and Polarisation (HEPP)](https://www.helsinki.fi/en/researchgroups/emotions-populism-and-polarisation) and the [Helsinki Institute for Social Sciences and Humanities (HSSH)](https://www.helsinki.fi/en/helsinki-institute-social-sciences-and-humanities). The current version is guided primarily by the **AI26 research project**, while also supporting other research projects and methodological development.
+> Model outputs are provisional evidence-linked interpretations, not final scientific findings. Human researcher validation is essential.
 
 ## Project background and funding
 
@@ -50,52 +64,4 @@ LaclauGPT grew out of research-software work at the **[Helsinki Hub on Emotions,
 
 **Funding.** CO3 and PLEDGE have been funded in the **Horizon Europe framework of the European Union (2024–27)**. ENDURE was a **Trans-Atlantic Platform funded consortium**; the work at the **University of Helsinki was funded by the Research Council of Finland (2022–25)**.
 
-## Active project
-
-The current LaclauGPT architecture consists of **four active repositories**:
-
-| Repository | Role |
-| --- | --- |
-| [LaclauGPT](https://github.com/TomiToivio/LaclauGPT) | **Project hub:** scientific paper, theory, architecture, shared contracts, roadmap, and complete-system documentation |
-| [LaclauGPT Data Collection](https://github.com/TomiToivio/LaclauGPT-Data-Collection) | **Collect:** acquisition, capture, normalization, provenance, scheduling, and storage adapters |
-| [LaclauGPT Data Analysis](https://github.com/TomiToivio/LaclauGPT-Data-Analysis) | **Analyze:** NLP, embeddings, LLM-assisted discourse analysis, statistics, uncertainty, and evidence-linked analytical proposals |
-| [LaclauGPT Data Visualization](https://github.com/TomiToivio/LaclauGPT-Data-Visualization) | **Visualize and review:** dashboards, timelines, maps, graphs, corpus exploration, and human researcher review |
-
-The research pipeline is:
-
-```text
-Data Collection → Data Analysis → Data Visualization
-                       ↑
-                 LaclauGPT hub
-          theory · paper · contracts
-```
-
-## Research
-
-The current flagship research programme is **LaclauGPT: Ideological contestation over AI**. The framework is grounded in discourse theory associated with Ernesto Laclau and Chantal Mouffe and is designed for human-in-the-loop computational social-science research.
-
-- [Paper draft]({{ '/PAPER_DRAFT.html' | relative_url }})
-- [Theory and methodology]({{ '/THEORY.html' | relative_url }})
-- [Roadmap](ROADMAP.md)
-- [Canonical data contract](CANONICAL_DATA_CONTRACT.md)
-- [AI26 execution architecture](AI26_EXECUTION_ARCHITECTURE.md)
-- [Plugin platform architecture](architecture/PLUGIN_PLATFORM_ARCHITECTURE.md)
-
-## Historical research archive
-
-Two earlier repositories are preserved as **historical research artifacts**. They document the lineage of LaclauGPT but are **not part of the current software architecture**.
-
-| Repository | Historical role |
-| --- | --- |
-| [LaclauGPT Multimodal Analysis](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis) | Legacy EP2024 multimodal analysis pipeline and research documentation |
-| [LaclauGPT TikTok Scraper](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper) | Legacy EP2024 TikTok collection tooling and research documentation |
-
-For current development, start with the four repositories in **Active project** above.
-
-## Research-use boundary
-
-> **Human-in-the-loop academic research only.** Machine-generated interpretations are preliminary analytical proposals. Source evidence and interpretations must be verified by a human researcher before they are reported or cited as research conclusions.
-
-## Source code
-
-All active public development is organized under the [LaclauGPT GitHub project](https://github.com/TomiToivio/LaclauGPT).
+Developed by [Tomi Toivio](https://orcid.org/0000-0002-1335-0478) since 2023 · [Contact](mailto:tomi.toivio@helsinki.fi).

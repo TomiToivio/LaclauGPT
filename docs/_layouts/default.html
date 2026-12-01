@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b12">
+{% seo %}
+<link rel="stylesheet" href="{{ '/assets/laclaugpt.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="nav">
+<a class="brand" href="{{ '/' | relative_url }}">LACLAU<span>GPT</span></a>
+<nav aria-label="Main navigation">
+<a href="{{ '/' | relative_url }}">Home</a>
+<a href="{{ '/project/' | relative_url }}">Project</a>
+<a href="{{ '/research/' | relative_url }}">Research &amp; citation</a>
+<a href="{{ '/archive/' | relative_url }}">Archive</a>
+<a href="https://github.com/TomiToivio/LaclauGPT">GitHub ↗</a>
+</nav>
+</header>
+<main id="content">{{ content }}</main>
+<footer><span> LaclauGPT · Open research infrastructure · University of Helsinki </span><a href="https://github.com/TomiToivio/LaclauGPT/blob/main/CITATION.cff">Cite this software</a><a href="mailto:tomi.toivio@helsinki.fi">Contact</a></footer>
+</body>
+</html>
