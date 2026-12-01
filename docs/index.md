@@ -33,16 +33,26 @@ description: Open research infrastructure for computational discourse analysis.
 </section>
 
 <section class="section">
-<div class="kicker">03 / EXPERIMENTAL COLLECTIVE INTELLIGENCE</div>
-<h2>Panpsychic Cyborg Multitude</h2>
+<div class="kicker">03 / OPTIONAL EXPERIMENTAL PROJECTS</div>
+<h2>Beyond the academic pipeline</h2>
+<p><strong>PCM and NoöPunk are optional experimental members of the LaclauGPT family. Neither is required to install, run, validate or reproduce the scientific and academic framework.</strong></p>
+<h3>Panpsychic Cyborg Multitude</h3>
 <p><strong>AI = HUMAN + LLM + LANGUAGE + INTERNET</strong></p>
 <p><a href="https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude">Panpsychic Cyborg Multitude (PCM)</a> is the experimental, philosophically posthumanist member of the LaclauGPT family and its official distributed agent–human coordination framework.</p>
 <div class="cards">
 <article><span>PHILOSOPHY</span><h3>AI as an assemblage</h3><p>A practical experiment in understanding AI as a composition of humans, language models, language, tools and networks rather than an isolated intelligence.</p></article>
 <article><span>COLLECTIVE INTELLIGENCE</span><h3>A distributed multitude</h3><p>PCM develops LaclauGPT's human–AI collective intelligence, with planned Hermes coordination across collection, analysis and visualization.</p></article>
-<article><span>EXPERIMENTAL RESEARCH</span><h3>Posthumanist laboratory</h3><p>PCM is the home for experimental and speculative work in the LaclauGPT family. Its hypotheses remain distinct from the empirical LaclauGPT research programme.</p></article>
+<article><span>EXPERIMENTAL RESEARCH</span><h3>Posthumanist laboratory</h3><p>PCM is the home for experimental posthumanist and collective-intelligence work in the LaclauGPT family. Its hypotheses remain distinct from the empirical LaclauGPT research programme.</p></article>
 </div>
 <div class="actions"><a class="button" href="https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude">Explore PCM ↗</a><a class="button" href="https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude/issues/100">Agent coordination roadmap ↗</a></div>
+<h3>NoöPunk — Agent-Based Social Simulation</h3>
+<p><a href="https://github.com/TomiToivio/NooPunk">NoöPunk</a> is the <strong>extremely experimental, optional agent-based social simulation (ABSS) component</strong> of LaclauGPT.</p>
+<div class="cards">
+<article><span>ABSS FIRST</span><h3>Simulate society</h3><p>Build a basic standalone, scenario-neutral social simulation informed by social data science.</p></article>
+<article><span>OPTIONAL RPG</span><h3>Social science meets gaming</h3><p>Explore role-playing games as optional interfaces to the simulation.</p></article>
+<article><span>OPTIONAL SCIENCE FICTION</span><h3>Beyond AI26</h3><p>Explore more futuristic, speculative scenarios for fun. Fictional and simulated outcomes are not empirical evidence.</p></article>
+</div>
+<div class="actions"><a class="button" href="https://github.com/TomiToivio/NooPunk">Explore NoöPunk ↗</a><a class="button" href="https://github.com/TomiToivio/NooPunk/issues/1335">ABSS-first direction ↗</a></div>
 </section>
 
 ## Cite the software
