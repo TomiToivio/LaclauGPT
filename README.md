@@ -28,6 +28,13 @@ LaclauGPT is a distributed research infrastructure. Its components have differen
 
 `Collection → Analysis → Visualization` · Shared [canonical data contract](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/CANONICAL_DATA_CONTRACT.md).
 
+## December 2026 release
+
+The year-end release target is **31 December 2026**: finish and freeze the simple generic
+pipeline, the first AI26 paper and the datasets. The live checklist, evidence and days
+remaining are in [December 2026 release status](docs/releases/december-2026-status.md).
+The tracker measures status; it does not edit the issue, the manuscript or a release.
+
 ## Legacy repositories — EP24
 
 The following repositories contain the original 2024 European Parliament election (EP24) implementation. They are retained for historical reference and reproducibility, rather than forming part of the current modular pipeline.
