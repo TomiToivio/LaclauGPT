@@ -12,6 +12,7 @@ authors:
 
 repository-code: "https://github.com/TomiToivio/LaclauGPT"
 url: "https://tomitoivio.github.io/LaclauGPT/"
+doi: "10.5281/zenodo.24714838"
 
 abstract: >-
   LaclauGPT is an open-source social data science framework
