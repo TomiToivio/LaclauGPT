@@ -49,7 +49,9 @@ Implementation belongs in the owning modules:
 - collection/acquisition/normalization -> `TomiToivio/LaclauGPT-Data-Collection`
 - NLP/LLM/statistics/discourse analysis -> `TomiToivio/LaclauGPT-Data-Analysis`
 - dashboards/plots/maps/network visualization -> `TomiToivio/LaclauGPT-Data-Visualization`
-- simulation/agent-society experiments -> `TomiToivio/LaclauGPT-Social-Simulation-Laboratory`
+- experimental and philosophically posthumanist work, distributed collective intelligence, Hermes agent coordination and new agent-society experiments -> [`TomiToivio/Panpsychic_Cyborg_Multitude`](https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude)
+
+PCM is the official distributed agent–human coordination framework and experimental home of the LaclauGPT family: **AI = HUMAN + LLM + LANGUAGE + INTERNET**. Keep speculative PCM philosophy and experiments separate from the empirical LaclauGPT methodology. Route new experimental work to PCM rather than the core pipeline; preserve existing research records and legacy repositories.
 
 Storage is deployment infrastructure rather than a module boundary: MongoDB, Redis and S3-compatible object storage may run wherever a deployment requires them, behind each owning module's storage abstraction and the project-wide contract in `docs/STORAGE_BACKEND_CONTRACT.md`. There is no separate storage repository.
 
