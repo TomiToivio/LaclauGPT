@@ -15,33 +15,34 @@ LaclauGPT releases are archived in Zenodo.
 
 Open-source social data science infrastructure for LLM-assisted computational discourse analysis of textual and multimodal corpora, grounded in Ernesto Laclau’s discourse theory. Developed by [Tomi Toivio](https://orcid.org/0000-0002-1335-0478) at the University of Helsinki since 2023.
 
-## The pipeline
+## Current project repositories
 
-| Repository | Responsibility |
-| --- | --- |
-| [LaclauGPT](https://github.com/TomiToivio/LaclauGPT) | Research hub, theory, manuscript and shared contracts |
-| [Data Collection](https://github.com/TomiToivio/LaclauGPT-Data-Collection) | Acquire and normalize source material and provenance |
-| [Data Analysis](https://github.com/TomiToivio/LaclauGPT-Data-Analysis) | Evidence-linked LLM-assisted discourse analysis |
-| [Data Visualization](https://github.com/TomiToivio/LaclauGPT-Data-Visualization) | Explore, visualize and review analytical results |
+LaclauGPT is a distributed research infrastructure. Its components have different deployment requirements: collection needs a desktop environment for browser-based acquisition, large-scale textual and multimodal analysis requires supercomputing or substantial GPU resources, and visualization needs a web server to make results accessible to researchers. Separate repositories allow each component to be developed and deployed on suitable infrastructure while interoperating through shared data contracts. Co-located deployments are also possible when resources permit.
+
+| Repository | Responsibility | Typical deployment |
+| --- | --- | --- |
+| [LaclauGPT](https://github.com/TomiToivio/LaclauGPT) | Scientific hub, theory, manuscript and shared contracts | Researcher workspace |
+| [LaclauGPT-Data-Collection](https://github.com/TomiToivio/LaclauGPT-Data-Collection) | Source acquisition, normalization and provenance | Desktop workstation with browser access |
+| [LaclauGPT-Data-Analysis](https://github.com/TomiToivio/LaclauGPT-Data-Analysis) | Evidence-linked LLM-assisted discourse analysis | Supercomputer or GPU-equipped compute server |
+| [LaclauGPT-Data-Visualization](https://github.com/TomiToivio/LaclauGPT-Data-Visualization) | Dashboards, exploration and human review | Web server |
 
 `Collection → Analysis → Visualization` · Shared [canonical data contract](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/CANONICAL_DATA_CONTRACT.md).
-## Optional experimental members of the LaclauGPT family
 
-**Neither PCM nor NoöPunk is required for the academic and scientific LaclauGPT framework.** The core pipeline runs independently of both.
+## Legacy repositories — EP24
 
-### Panpsychic Cyborg Multitude — experimental collective intelligence
+The following repositories contain the original 2024 European Parliament election (EP24) implementation. They are retained for historical reference and reproducibility, rather than forming part of the current modular pipeline.
 
-[Panpsychic Cyborg Multitude (PCM)](https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude) is the experimental, philosophically posthumanist member of the LaclauGPT family and its official distributed agent–human coordination framework.
+- [LaclauGPT-Multimodal-Analysis](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis) — original multimodal analysis pipeline.
+- [LaclauGPT-TikTok-Scraper](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper) — original TikTok data collection tooling.
 
-> **AI = HUMAN + LLM + LANGUAGE + INTERNET**
+## Optional experimental projects
 
-PCM is a practical experiment in this philosophy: AI is understood as a sociotechnical assemblage rather than an isolated model. Its aim is to develop LaclauGPT's distributed collective-intelligence multitude, in which humans, AI agents, tools, memory and networks collaborate. The planned Hermes integration coordinates tasks and communication across Collection, Analysis and Visualization ([implementation roadmap](https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude/issues/100)).
+These two associated projects are highly experimental, entirely optional and separate from the scientific and academic LaclauGPT framework. Neither is required to install, operate, validate or reproduce the core pipeline.
 
-**PCM is the home for experimental posthumanist and collective-intelligence work** in the LaclauGPT family, including posthumanist philosophy, cyborg collective intelligence, distributed agency and speculative research. LaclauGPT's core remains an empirical social data science programme grounded in Ernesto Laclau's discourse theory; PCM's speculative hypotheses are not assumptions or established findings of that programme.
+- [Panpsychic Cyborg Multitude (PCM)](https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude) — experimental distributed agent coordination framework.
+- [NoöPunk](https://github.com/TomiToivio/NooPunk) — experimental agent-based social simulation framework.
 
-### NoöPunk — experimental agent-based social simulation
-
-[NoöPunk](https://github.com/TomiToivio/NooPunk) is the **extremely experimental, optional agent-based social simulation (ABSS) component** of LaclauGPT. Its goals are to build a basic social simulator, combine social data science with role-playing games, and eventually explore a futuristic, speculative version of AI26 in science fiction. The basic, scenario-neutral ABSS comes first; RPG and science-fiction layers are optional later experiments, for lulz. Simulated and fictional outcomes are not empirical findings. [Development direction](https://github.com/TomiToivio/NooPunk/issues/1335).
+Experimental outputs are not empirical findings of the core research programme.
 
 ## Research projects
 

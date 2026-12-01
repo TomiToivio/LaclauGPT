@@ -19,20 +19,34 @@ LaclauGPT is a generic social data science pipeline, with independent research c
 
 The multi-project architecture is being implemented incrementally. Existing AI26 operation and restricted data boundaries remain unchanged.
 
-## Four repositories
+## Current project repositories
 
-| Repository | Role |
-| --- | --- |
-| [LaclauGPT](https://github.com/TomiToivio/LaclauGPT) | Scientific and architectural hub |
-| [Data Collection](https://github.com/TomiToivio/LaclauGPT-Data-Collection) | Acquisition and normalization |
-| [Data Analysis](https://github.com/TomiToivio/LaclauGPT-Data-Analysis) | Evidence-linked discourse analysis |
-| [Data Visualization](https://github.com/TomiToivio/LaclauGPT-Data-Visualization) | Exploration and human review |
+LaclauGPT is a distributed research infrastructure. Its components have different deployment requirements: collection needs a desktop environment for browser-based acquisition, large-scale textual and multimodal analysis requires supercomputing or substantial GPU resources, and visualization needs a web server to make results accessible to researchers. Separate repositories allow each component to be developed and deployed on suitable infrastructure while interoperating through shared data contracts. Co-located deployments are also possible when resources permit.
 
-`Collection → Analysis → Visualization`
+| Repository | Responsibility | Typical deployment |
+| --- | --- | --- |
+| [LaclauGPT](https://github.com/TomiToivio/LaclauGPT) | Scientific hub, theory, manuscript and shared contracts | Researcher workspace |
+| [LaclauGPT-Data-Collection](https://github.com/TomiToivio/LaclauGPT-Data-Collection) | Source acquisition, normalization and provenance | Desktop workstation with browser access |
+| [LaclauGPT-Data-Analysis](https://github.com/TomiToivio/LaclauGPT-Data-Analysis) | Evidence-linked LLM-assisted discourse analysis | Supercomputer or GPU-equipped compute server |
+| [LaclauGPT-Data-Visualization](https://github.com/TomiToivio/LaclauGPT-Data-Visualization) | Dashboards, exploration and human review | Web server |
+
+`Collection → Analysis → Visualization` · Shared [canonical data contract](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/CANONICAL_DATA_CONTRACT.md).
+
+## Legacy repositories — EP24
+
+The following repositories contain the original 2024 European Parliament election (EP24) implementation. They are retained for historical reference and reproducibility, rather than forming part of the current modular pipeline.
+
+- [LaclauGPT-Multimodal-Analysis](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis) — original multimodal analysis pipeline.
+- [LaclauGPT-TikTok-Scraper](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper) — original TikTok data collection tooling.
 
 ## Optional experimental projects
 
-[PCM](https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude) explores posthumanist philosophy and distributed collective intelligence. [NoöPunk](https://github.com/TomiToivio/NooPunk) is the extremely experimental agent-based social simulation component, with future optional RPG and science-fiction layers. Neither project is required by the scientific or academic LaclauGPT pipeline.
+These two associated projects are highly experimental, entirely optional and separate from the scientific and academic LaclauGPT framework. Neither is required to install, operate, validate or reproduce the core pipeline.
+
+- [Panpsychic Cyborg Multitude (PCM)](https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude) — experimental distributed agent coordination framework.
+- [NoöPunk](https://github.com/TomiToivio/NooPunk) — experimental agent-based social simulation framework.
+
+Experimental outputs are not empirical findings of the core research programme.
 
 ## Start here
 
