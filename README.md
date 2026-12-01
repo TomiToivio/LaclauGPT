@@ -70,6 +70,8 @@ Data Collection  ->  Data Analysis  ->  Data Visualization
 
 If you arrived here looking for the **paper or theory**, stay in this repository. If you want to **run or develop one pipeline stage**, use the corresponding peer repository above. If you want the **complete system**, keep the four repositories as siblings in one workspace.
 
+LaclauGPT is one generic discourse-analysis social data science pipeline for concurrent research projects. AI26 is active, FI27 is planned and disabled, and EP24 is a historical methodological case. See [the multi-project architecture](docs/architecture/MULTI_PROJECT_RESEARCH.md). Research projects are configurations and views, not software forks or publication phases.
+
 The current flagship research programme is **[LaclauGPT: Ideological contestation over AI](PAPER_DRAFT.md)**. The project's canonical theoretical and methodological contract is **[THEORY.md](THEORY.md)**. How the research programme, its methodology and the one continuously maintained system co-evolve is documented in **[docs/ROADMAP.md](docs/ROADMAP.md)**; the software is not rebuilt when the paper changes.
 
 The current AI26 deployment runs on two machines as one system — Laskin as the primary always-on Collection + Analysis + Visualization node, and NooPunk supplying continuous browser collection with on-demand analysis. Their roles, shared namespace and cross-machine deduplication rules are documented in **[docs/AI26_EXECUTION_ARCHITECTURE.md](docs/AI26_EXECUTION_ARCHITECTURE.md)**.
