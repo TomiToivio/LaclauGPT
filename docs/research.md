@@ -11,11 +11,24 @@ permalink: /research/
 
 LaclauGPT is grounded in Ernesto Laclau and Chantal Mouffe's discourse theory. Computational methods assist interpretation of large textual and multimodal corpora without replacing human judgement.
 
+## Cite the software
+
+LaclauGPT is independently citable research software. The four repositories have their own Zenodo archives; cite the exact archived release used in your research. The DOI links below follow the repositories' README badges. Where citation metadata provides a different DOI, it is listed separately.
+
+| Software | Zenodo archive | Additional DOI in citation metadata | Citation file |
+| --- | --- | --- | --- |
+| [LaclauGPT](https://github.com/TomiToivio/LaclauGPT) | [10.5281/zenodo.24714838](https://doi.org/10.5281/zenodo.24714838) | — | [CITATION.cff](https://github.com/TomiToivio/LaclauGPT/blob/main/CITATION.cff) |
+| [Data Collection](https://github.com/TomiToivio/LaclauGPT-Data-Collection) | [10.5281/zenodo.24714908](https://doi.org/10.5281/zenodo.24714908) | — | [CITATION.cff](https://github.com/TomiToivio/LaclauGPT-Data-Collection/blob/main/CITATION.cff) |
+| [Data Analysis](https://github.com/TomiToivio/LaclauGPT-Data-Analysis) | [10.5281/zenodo.24714992](https://doi.org/10.5281/zenodo.24714992) | [10.5281/zenodo.24714993](https://doi.org/10.5281/zenodo.24714993) | [CITATION.cff](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/blob/main/CITATION.cff) |
+| [Data Visualization](https://github.com/TomiToivio/LaclauGPT-Data-Visualization) | [10.5281/zenodo.24715116](https://doi.org/10.5281/zenodo.24715116) | [10.5281/zenodo.24715117](https://doi.org/10.5281/zenodo.24715117) | [CITATION.cff](https://github.com/TomiToivio/LaclauGPT-Data-Visualization/blob/main/CITATION.cff) |
+
+Software author: [Tomi Toivio · ORCID 0000-0002-1335-0478](https://orcid.org/0000-0002-1335-0478), University of Helsinki. Initial pre-release: v0.1.0.
+
 ## Published article · 2026
 
 Palonen, M. E. E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarwal, V. (2026). Studying the 2024 European Elections through Short Videos: An AC/DT Approach. *Anali Hrvatskog politološkog društva*, 23(1). [DOI: 10.20901/an.23.06](https://doi.org/10.20901/an.23.06).
 
-[Read the article](https://doi.org/10.20901/an.23.06) · [CITATION.cff](https://github.com/TomiToivio/LaclauGPT/blob/main/CITATION.cff)
+[![Paper — Open Access](https://img.shields.io/badge/Paper-Open%20Access-orange)](https://hrcak.srce.hr/352155) · [Article DOI](https://doi.org/10.20901/an.23.06) · [CITATION.cff](https://github.com/TomiToivio/LaclauGPT/blob/main/CITATION.cff)
 
 ## Current manuscript · unpublished
 
