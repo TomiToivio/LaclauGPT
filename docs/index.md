@@ -22,7 +22,13 @@ description: Open research infrastructure for computational discourse analysis.
 </div>
 </section>
 <section class="section">
-<div class="kicker">02 / RESEARCH STATUS</div>
+<div class="kicker">02 / OPTIONAL EXPERIMENTAL SIBLINGS</div>
+<h2>Adjacent explorations, not academic dependencies.</h2>
+<p><a href="https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude">Panpsychic Cyborg Multitude (PCM)</a> is an optional posthumanist philosophy and distributed human–AI collective-intelligence experiment. <a href="https://github.com/TomiToivio/NooPunk">NoöPunk</a> is an optional, extremely experimental agent-based social simulation with future fiction and RPG layers.</p>
+<p>Neither is required to install, run, validate, publish or reproduce the <code>Collection → Analysis → Visualization</code> pipeline. Their outputs are separate from observed research data and are never empirical evidence.</p>
+</section>
+<section class="section">
+<div class="kicker">03 / RESEARCH STATUS</div>
 <h2>One architecture. Distinct studies.</h2>
 <div class="cards">
 <article><span class="active">ACTIVE</span><h3>AI26</h3><p>Ideological contestation over AI. The current operational research programme.</p></article>
