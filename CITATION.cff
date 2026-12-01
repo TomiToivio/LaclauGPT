@@ -1,9 +1,38 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
-title: "LaclauGPT"
+title: LaclauGPT Discourse Analysis Framework
+message: 'Data Collection, Data Analysis and Data Visualization'
+type: software
 authors:
-  - family-names: Toivio
-    given-names: Tomi
-    orcid: "https://orcid.org/0000-0002-1335-0478"
-    affiliation: "University of Helsinki"
-license: <the repo's licence>
+  - given-names: Tomi
+    family-names: Toivio
+    email: tomi.toivio@helsinki.fi
+    affiliation: University of Helsinki
+    orcid: 'https://orcid.org/0000-0002-1335-0478'
+repository-code: 'https://github.com/TomiToivio/LaclauGPT'
+url: 'https://tomitoivio.github.io/LaclauGPT/'
+abstract: >-
+  LaclauGPT is an open source discourse analysis framework.
+
+  It uses Ollama to analyze multimodal data. 
+
+  Modules include data collection, data visualization and
+  data analysis.
+
+  Based on Ernesto Laclau's discourse theory.
+keywords:
+  - discourse analysis
+  - social data science
+  - computational social science
+  - large language model
+  - multimodal data analysis
+  - data collection
+  - data analysis
+  - data visualization
+  - natural language processing
+  - social science
+  - political science
+license: CC0-1.0
+date-released: '2026-12-01'
