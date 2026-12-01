@@ -25,6 +25,16 @@ Open-source social data science infrastructure for LLM-assisted computational di
 | [Data Visualization](https://github.com/TomiToivio/LaclauGPT-Data-Visualization) | Explore, visualize and review analytical results |
 
 `Collection → Analysis → Visualization` · Shared [canonical data contract](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/CANONICAL_DATA_CONTRACT.md).
+## Panpsychic Cyborg Multitude — experimental collective intelligence
+
+[Panpsychic Cyborg Multitude (PCM)](https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude) is the experimental, philosophically posthumanist member of the LaclauGPT family and its official distributed agent–human coordination framework.
+
+> **AI = HUMAN + LLM + LANGUAGE + INTERNET**
+
+PCM is a practical experiment in this philosophy: AI is understood as a sociotechnical assemblage rather than an isolated model. Its aim is to develop LaclauGPT's distributed collective-intelligence multitude, in which humans, AI agents, tools, memory and networks collaborate. The planned Hermes integration coordinates tasks and communication across Collection, Analysis and Visualization ([implementation roadmap](https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude/issues/100)).
+
+**PCM is the home for experimental work** in the LaclauGPT family, including posthumanist philosophy, cyborg collective intelligence, distributed agency and speculative research. LaclauGPT's core remains an empirical social data science programme grounded in Ernesto Laclau's discourse theory; PCM's speculative hypotheses are not assumptions or established findings of that programme.
+
 ## Research projects
 
 | Project | Status | Focus |
