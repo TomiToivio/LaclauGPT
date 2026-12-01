@@ -32,6 +32,19 @@ description: Open research infrastructure for computational discourse analysis.
 <p>Multi-project support is an approved architecture being implemented incrementally, not a claim that every study is live. <a href="https://github.com/TomiToivio/LaclauGPT/blob/main/docs/architecture/MULTI_PROJECT_RESEARCH.md">Read the architecture ↗</a></p>
 </section>
 
+<section class="section">
+<div class="kicker">03 / EXPERIMENTAL COLLECTIVE INTELLIGENCE</div>
+<h2>Panpsychic Cyborg Multitude</h2>
+<p><strong>AI = HUMAN + LLM + LANGUAGE + INTERNET</strong></p>
+<p><a href="https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude">Panpsychic Cyborg Multitude (PCM)</a> is the experimental, philosophically posthumanist member of the LaclauGPT family and its official distributed agent–human coordination framework.</p>
+<div class="cards">
+<article><span>PHILOSOPHY</span><h3>AI as an assemblage</h3><p>A practical experiment in understanding AI as a composition of humans, language models, language, tools and networks rather than an isolated intelligence.</p></article>
+<article><span>COLLECTIVE INTELLIGENCE</span><h3>A distributed multitude</h3><p>PCM develops LaclauGPT's human–AI collective intelligence, with planned Hermes coordination across collection, analysis and visualization.</p></article>
+<article><span>EXPERIMENTAL RESEARCH</span><h3>Posthumanist laboratory</h3><p>PCM is the home for experimental and speculative work in the LaclauGPT family. Its hypotheses remain distinct from the empirical LaclauGPT research programme.</p></article>
+</div>
+<div class="actions"><a class="button" href="https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude">Explore PCM ↗</a><a class="button" href="https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude/issues/100">Agent coordination roadmap ↗</a></div>
+</section>
+
 ## Cite the software
 
 LaclauGPT is independently citable research software. The four repositories have their own Zenodo archives; cite the exact archived release used in your research. The DOI links below follow the repositories' README badges. Where citation metadata provides a different DOI, it is listed separately.
