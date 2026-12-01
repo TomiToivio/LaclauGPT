@@ -1,6 +1,5 @@
 # December 2026 release status
 
-> Generated 2026-12-01T16:35:31+00:00 from GitHub and the Laskin checkouts.
 > This report measures status; it does not edit the issue, the paper or any release.
 
 - Deadline: **2026-12-31**
