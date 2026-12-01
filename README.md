@@ -25,7 +25,11 @@ Open-source social data science infrastructure for LLM-assisted computational di
 | [Data Visualization](https://github.com/TomiToivio/LaclauGPT-Data-Visualization) | Explore, visualize and review analytical results |
 
 `Collection → Analysis → Visualization` · Shared [canonical data contract](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/CANONICAL_DATA_CONTRACT.md).
-## Panpsychic Cyborg Multitude — experimental collective intelligence
+## Optional experimental members of the LaclauGPT family
+
+**Neither PCM nor NoöPunk is required for the academic and scientific LaclauGPT framework.** The core pipeline runs independently of both.
+
+### Panpsychic Cyborg Multitude — experimental collective intelligence
 
 [Panpsychic Cyborg Multitude (PCM)](https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude) is the experimental, philosophically posthumanist member of the LaclauGPT family and its official distributed agent–human coordination framework.
 
@@ -33,7 +37,11 @@ Open-source social data science infrastructure for LLM-assisted computational di
 
 PCM is a practical experiment in this philosophy: AI is understood as a sociotechnical assemblage rather than an isolated model. Its aim is to develop LaclauGPT's distributed collective-intelligence multitude, in which humans, AI agents, tools, memory and networks collaborate. The planned Hermes integration coordinates tasks and communication across Collection, Analysis and Visualization ([implementation roadmap](https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude/issues/100)).
 
-**PCM is the home for experimental work** in the LaclauGPT family, including posthumanist philosophy, cyborg collective intelligence, distributed agency and speculative research. LaclauGPT's core remains an empirical social data science programme grounded in Ernesto Laclau's discourse theory; PCM's speculative hypotheses are not assumptions or established findings of that programme.
+**PCM is the home for experimental posthumanist and collective-intelligence work** in the LaclauGPT family, including posthumanist philosophy, cyborg collective intelligence, distributed agency and speculative research. LaclauGPT's core remains an empirical social data science programme grounded in Ernesto Laclau's discourse theory; PCM's speculative hypotheses are not assumptions or established findings of that programme.
+
+### NoöPunk — experimental agent-based social simulation
+
+[NoöPunk](https://github.com/TomiToivio/NooPunk) is the **extremely experimental, optional agent-based social simulation (ABSS) component** of LaclauGPT. Its goals are to build a basic social simulator, combine social data science with role-playing games, and eventually explore a futuristic, speculative version of AI26 in science fiction. The basic, scenario-neutral ABSS comes first; RPG and science-fiction layers are optional later experiments, for lulz. Simulated and fictional outcomes are not empirical findings. [Development direction](https://github.com/TomiToivio/NooPunk/issues/1335).
 
 ## Research projects
 

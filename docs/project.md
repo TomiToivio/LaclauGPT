@@ -30,6 +30,10 @@ The multi-project architecture is being implemented incrementally. Existing AI26
 
 `Collection → Analysis → Visualization`
 
+## Optional experimental projects
+
+[PCM](https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude) explores posthumanist philosophy and distributed collective intelligence. [NoöPunk](https://github.com/TomiToivio/NooPunk) is the extremely experimental agent-based social simulation component, with future optional RPG and science-fiction layers. Neither project is required by the scientific or academic LaclauGPT pipeline.
+
 ## Start here
 
 - [Multi-project architecture](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/architecture/MULTI_PROJECT_RESEARCH.md)
