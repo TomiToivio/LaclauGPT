@@ -3,8 +3,8 @@
 > This report measures status; it does not edit the issue, the paper or any release.
 
 - Deadline: **2026-12-31**
-- Today: **2026-12-01**
-- Days remaining: **30**
+- Today: **2026-12-02**
+- Days remaining: **29**
 - Issue: [#149](https://github.com/TomiToivio/LaclauGPT/issues/149) — **OPEN**
 - Checklist completion: **0/20** (0%)
 
@@ -16,7 +16,7 @@
 | Paper | `PAPER_DRAFT.md` present, last changed 2026-11-30 | draft only; no submission evidence in this report |
 | EP24 reprocessing | 10 cleaned country files; status note present | partial; full-country reprocessing not verified here |
 | Zenodo dataset deposit | no dataset-deposit evidence is probed by this report | unverified / not started |
-| KISS trackers | Data Collection, Data Analysis, Data Visualization | open |
+| KISS trackers | Data Visualization | open |
 
 The 0.1.0 releases are explicitly marked **pre-release**; they are not evidence that the final core scope is frozen. The paper draft is Tomi's; this report only records its existence and last commit date.
 
@@ -69,7 +69,7 @@ The 0.1.0 releases are explicitly marked **pre-release**; they are not evidence 
     "checked": 0,
     "total": 20
   },
-  "days_remaining": 30,
+  "days_remaining": 29,
   "deadline": "2026-12-31",
   "ep24": {
     "cleaned_country_files": 10,
@@ -91,8 +91,6 @@ The 0.1.0 releases are explicitly marked **pre-release**; they are not evidence 
   },
   "issue": "OPEN",
   "kiss_open": [
-    "Data Collection",
-    "Data Analysis",
     "Data Visualization"
   ],
   "paper": {
@@ -131,6 +129,6 @@ The 0.1.0 releases are explicitly marked **pre-release**; they are not evidence 
       "url": "https://github.com/TomiToivio/LaclauGPT-Data-Visualization/releases/tag/0.1.0"
     }
   ],
-  "today": "2026-12-01"
+  "today": "2026-12-02"
 }
 ```
