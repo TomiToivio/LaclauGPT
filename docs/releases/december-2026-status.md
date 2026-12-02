@@ -16,7 +16,7 @@
 | Paper | `PAPER_DRAFT.md` present, last changed 2026-11-30 | draft only; no submission evidence in this report |
 | EP24 reprocessing | 10 cleaned country files; status note present | partial; full-country reprocessing not verified here |
 | Zenodo dataset deposit | no dataset-deposit evidence is probed by this report | unverified / not started |
-| KISS trackers | Data Visualization | open |
+| KISS trackers | none open | open |
 
 The 0.1.0 releases are explicitly marked **pre-release**; they are not evidence that the final core scope is frozen. The paper draft is Tomi's; this report only records its existence and last commit date.
 
@@ -90,9 +90,7 @@ The 0.1.0 releases are explicitly marked **pre-release**; they are not evidence 
     "status_file_present": true
   },
   "issue": "OPEN",
-  "kiss_open": [
-    "Data Visualization"
-  ],
+  "kiss_open": [],
   "paper": {
     "bytes": 44446,
     "last_commit_date": "2026-11-30",
