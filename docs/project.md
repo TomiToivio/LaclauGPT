@@ -39,15 +39,6 @@ The following repositories contain the original 2024 European Parliament electio
 - [LaclauGPT-Multimodal-Analysis](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis) — original multimodal analysis pipeline.
 - [LaclauGPT-TikTok-Scraper](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper) — original TikTok data collection tooling.
 
-## Optional experimental projects
-
-These two associated projects are highly experimental, entirely optional and separate from the scientific and academic LaclauGPT framework. Neither is required to install, operate, validate or reproduce the core pipeline.
-
-- [Panpsychic Cyborg Multitude (PCM)](https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude) — experimental distributed agent coordination framework.
-- [NoöPunk](https://github.com/TomiToivio/NooPunk) — experimental agent-based social simulation framework.
-
-Experimental outputs are not empirical findings of the core research programme.
-
 ## Start here
 
 - [Multi-project architecture](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/architecture/MULTI_PROJECT_RESEARCH.md)
