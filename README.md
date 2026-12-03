@@ -42,15 +42,6 @@ The following repositories contain the original 2024 European Parliament electio
 - [LaclauGPT-Multimodal-Analysis](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis) — original multimodal analysis pipeline.
 - [LaclauGPT-TikTok-Scraper](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper) — original TikTok data collection tooling.
 
-## Optional experimental projects
-
-These two associated projects are highly experimental, entirely optional and separate from the scientific and academic LaclauGPT framework. Neither is required to install, operate, validate or reproduce the core pipeline.
-
-- [Panpsychic Cyborg Multitude (PCM)](https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude) — experimental distributed agent coordination framework.
-- [NoöPunk](https://github.com/TomiToivio/NooPunk) — experimental agent-based social simulation framework.
-
-Experimental outputs are not empirical findings of the core research programme.
-
 ## Research projects
 
 | Project | Status | Focus |
@@ -61,16 +52,7 @@ Experimental outputs are not empirical findings of the core research programme.
 
 One generic pipeline is the approved direction: projects are versioned configurations and research views, not software forks. Multi-project support is being introduced incrementally; AI26 remains the active runtime. FI27 is not yet activated and restricted EP24 data remain separate. [Multi-project architecture](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/architecture/MULTI_PROJECT_RESEARCH.md).
 
-## Optional experimental siblings
-
-Two adjacent projects are exploratory extensions, not part of the academic pipeline and never required to install, run, validate, publish or reproduce LaclauGPT research:
-
-| Project | Relationship |
-| --- | --- |
-| [Panpsychic Cyborg Multitude (PCM)](https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude) | Optional posthumanist philosophy and distributed human–AI collective-intelligence experiment |
-| [NoöPunk](https://github.com/TomiToivio/NooPunk) | Optional, extremely experimental agent-based social simulation and future fiction/RPG layer |
-
-Neither project supplies empirical evidence, validated causal rules or a required dependency for `Collection → Analysis → Visualization`. Their outputs must remain visibly separate from observed research data.
+zation`. Their outputs must remain visibly separate from observed research data.
 
 ## Research and methodology
 
