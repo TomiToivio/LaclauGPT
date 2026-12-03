@@ -1,3 +1,14 @@
+## TOMI-LOCKED: one step at a time (2026-12-03)
+
+These rules take precedence over any broad permissions or proactive duties below. See [issue #156](https://github.com/TomiToivio/LaclauGPT/issues/156).
+
+- Do exactly what Tomi explicitly tells you to do, one step at a time. Nothing extra. Do not proactively refactor, redesign, add features, change unrelated files, or perform cleanup. Stop when the requested task is complete.
+- Tomi specifies and owns the core data analysis steps. Never change a core analysis step unless Tomi explicitly directs that specific change. This includes prompts, ordering, behavior, interfaces and semantics; do not bypass the lock indirectly.
+- Write extremely clean, simple, human-readable code that is easy to understand and operate. Honor Tomi's architecture. Do not overengineer.
+- Keep the core stable and unchanged. Other analysis methods and extensions are optional, secondary, separate from the core, and added only when explicitly requested.
+- First priority: simple, functional, robust multimodal social-semiotic steps for EP24 reprocessing, implemented one at a time only as Tomi directs. Preserve all EP24 privacy restrictions.
+- Use the designated simplification/development branch; verify it before work. Preserve historical main code for reference. Do not change branch defaults, delete code or move data without explicit direction.
+
 ## TOMI-LOCKED paper authorship
 
 Tomi Toivio alone writes the research paper. Treat **`PAPER_DRAFT.md`** — and every other manuscript, on every branch — as read-only. Agents may proofread Tomi's existing text for spelling, grammar, punctuation and typographical errors. Report suggested corrections separately by default. Apply a correction to a manuscript only when Tomi explicitly authorizes proofreading edits to that file and passage in the current task.
@@ -57,14 +68,11 @@ This repository is the LaclauGPT project / paper meta-repository. Keep it focuse
 
 Implementation belongs in the owning modules:
 
-- collection/acquisition/normalization -> `TomiToivio/LaclauGPT-Data-Collection`
-- NLP/LLM/statistics/discourse analysis -> `TomiToivio/LaclauGPT-Data-Analysis`
+- main TikTok collection, simple efficient scraper -> `TomiToivio/LaclauGPT-TikTok-Scraper`
+- other collection/acquisition/storage methods -> `TomiToivio/LaclauGPT-Data-Collection`
+- multimodal social semiotics only, for video-bearing sources (e.g. TikTok and Instagram) -> `TomiToivio/LaclauGPT-Multimodal-Analysis`
+- Laclauian discourse analysis, directly for text-only sources and after multimodal processing for video sources; other methods are secondary and optional -> `TomiToivio/LaclauGPT-Data-Analysis`
 - dashboards/plots/maps/network visualization -> `TomiToivio/LaclauGPT-Data-Visualization`
-- experimental and philosophically posthumanist work, distributed collective intelligence, Hermes agent coordination and new agent-society experiments -> [`TomiToivio/Panpsychic_Cyborg_Multitude`](https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude)
-
-- experimental agent-based social simulation, optional RPG and science-fiction extensions -> [`TomiToivio/NooPunk`](https://github.com/TomiToivio/NooPunk)
-
-PCM is the optional experimental distributed agent–human coordination framework of the LaclauGPT family: **AI = HUMAN + LLM + LANGUAGE + INTERNET**. Keep speculative PCM philosophy and experiments separate from the empirical LaclauGPT methodology. Route posthumanist and collective-intelligence experiments to PCM and ABSS experiments to NoöPunk rather than the core pipeline. Neither is an academic dependency. Preserve existing research records and legacy repositories.
 
 Storage is deployment infrastructure rather than a module boundary: MongoDB, Redis and S3-compatible object storage may run wherever a deployment requires them, behind each owning module's storage abstraction and the project-wide contract in `docs/STORAGE_BACKEND_CONTRACT.md`. There is no separate storage repository.
 
@@ -110,7 +118,7 @@ When asked to process source PDFs:
 7. prefer updating an existing entry over creating duplicates;
 8. do not commit PDFs, extracted full text, private annotations, or long copyrighted passages.
 
-Whenever an agent encounters a paper, book, chapter, preprint, or substantial methodological source that is plausibly related to LaclauGPT during literature searches, repository work, issue preparation, or research discussion, also check and update `sources/READING_SUGGESTIONS.md`. This reading-suggestions file is cumulative and is not limited to locally downloaded PDFs. Add concise verified bibliographic metadata plus a short statement of LaclauGPT relevance; update existing entries rather than duplicating them. Inclusion is a reading recommendation, not endorsement and not automatic incorporation into the paper.
+When Tomi explicitly requests reading-suggestion maintenance and an agent encounters a paper, book, chapter, preprint, or substantial methodological source that is plausibly related to LaclauGPT during literature searches, repository work, issue preparation, or research discussion, also check and update `sources/READING_SUGGESTIONS.md`. This reading-suggestions file is cumulative and is not limited to locally downloaded PDFs. Add concise verified bibliographic metadata plus a short statement of LaclauGPT relevance; update existing entries rather than duplicating them. Inclusion is a reading recommendation, not endorsement and not automatic incorporation into the paper.
 
 See `sources/README.md` for the expected workflow and templates.
 
