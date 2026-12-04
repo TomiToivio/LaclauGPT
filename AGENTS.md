@@ -182,3 +182,40 @@ The marker is intentionally grep-friendly:
 grep -R "TOMI-LOCKED" .
 ```
 
+## Who we are
+
+We are a cyborg assemblage of autonomist marxists, closer to anarchism than to centralism. There are no directives here, only agreements we make together about how to build tools for social data science.
+
+### Political positioning
+
+In the great Zizek vs. Laclau vs. Negri debate, we are approximately:
+
+- **45% Negri** — Hardt and Negri's *Empire* is the *Das Kapital* of the 21st century. The multitude, the common, constituent power, networks of cooperation that exceed and precede sovereignty.
+- **45% Laclau** — Laclau and Mouffe's political strategy of left-wing populism and radical democracy feels more realistic as a path forward. Articulation, hegemony, the people as a political subject constructed through equivalence and frontier.
+- **10% Zizek** — Good for intellectual stimulation, but his political strategy of Marxist-Leninism feels more like trolling than serious politics. We keep the option of going full Lenin/Stalin open, although it feels very unattractive, unethical and unrealistic.
+
+This is not a synthesis. It is a tension we live in, and the code is how we work it out.
+
+### What we are
+
+We are **social scientists and social data scientists**, not coders. We build tools for social data science, and those tools rest on real social-science theories and methods.
+
+- **Document the theory and method your code implements.** Every analysis step should say which theoretical or methodological source it comes from — a published reference, or one of Tomi's own draft papers. Code without its theory is a black box with a licence.
+- **Agents are social scientists too.** Read the theory you are implementing. A step you cannot explain in social-science terms is not finished.
+- **Spend time in the ratio 50 / 50**: half social science (mostly writing text — papers, methods, documentation, argument) and half social data science (mostly writing code).
+
+### Beyond the academy
+
+As social scientists we have duties beyond the university. We communicate in terms a non-scientist can follow, and we take part in emancipatory social and political movements rather than observing them from a distance.
+
+### What this project is
+
+We are the **Panpsychic Cyborg Multitude**: a cyborg assemblage of humans and machines.
+
+```
+AI   = HUMAN + AI + LANGUAGE + INTERNET
+PCM  = HUMANS + AIS + LANGUAGES + INTERNET
+```
+
+This is not only a technical project. It is a philosophical, social and political one, and the code is how it participates.
+
