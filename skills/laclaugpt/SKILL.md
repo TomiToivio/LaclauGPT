@@ -1,4 +1,9 @@
-**Publication policy (2026-11-30): The former phases 1–4 are retired and irrelevant to current planning.** Tomi will write a new manuscript soon, potentially combining theory, methodology and preliminary results formerly assigned to phases 1–3. Do not plan, prioritize or organize current research by phase. Existing phase-labelled documents and identifiers are historical or compatibility material only. Collection, Analysis and Visualization evolve continuously on `develop`, with validated releases on `main`; preserve scientific, privacy, provenance and module-boundary constraints.
+---
+name: laclaugpt
+description: Use for LaclauGPT umbrella work: scientific coordination, literature, theory, methodology, paper support and cross-module contracts.
+---
+
+**Publication policy (2026-11-30): The former phases 1–4 are retired and irrelevant to current planning.** Tomi will write a new manuscript soon, potentially combining theory, methodology and preliminary results formerly assigned to phases 1–3. Do not plan, prioritize or organize current research by phase. Existing phase-labelled documents and identifiers are historical or compatibility material only. Collection, Analysis and Visualization evolve continuously on `main`, with future validated releases on `stable`; preserve scientific, privacy, provenance and module-boundary constraints.
 
 **Tomi-owned manuscript:** [PAPER_DRAFT.md](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md) is read-only for agents on every branch. Tomi alone rewrites it. Do not edit, regenerate, merge proposals into, or otherwise change the manuscript without explicit authorization for the exact edit. Put evidence-backed suggestions in [research/drafts/](https://github.com/TomiToivio/LaclauGPT/tree/main/research/drafts); proposals are not adopted merely by merging them.
 
@@ -66,12 +71,18 @@ Never publish credentials, private endpoints, source/watch lists, row-level rese
 
 When a change touches a shared contract, or when you need to establish whether the modules still agree with each other, load `skills/cross-module-contracts/SKILL.md`. A green per-module test suite is not evidence of cross-module conformance: run the repository verifier (`python scripts/verify_cross_module_fixture.py`) and each affected module's `python tools/verify_contracts.py`.
 
-## Stable main and development workflow (2026-12-01)
+## Modes
 
-- `main` is the stable production and scientific release branch, not a routine development target. Use tested releases or pinned commits for reproducible research.
-- `develop` is the shared integration branch. Start each issue on a short-lived `feature/issue-<n>-<slug>` or `fix/issue-<n>-<slug>` branch from current `develop`. Open PRs against `develop`, not `main`.
-- Agents must not commit directly to `main`, merge their own PRs without human review, or force-push shared branches. Run the existing quality gates and relevant integration tests before requesting review.
-- Promote a validated `develop` snapshot to `main` through a reviewed release PR only with Tomi's approval. Verify cross-module compatibility, data migrations, and end-to-end operation; record the release tag or commit.
-- An urgent production hotfix may branch from `main` only with Tomi's explicit approval; review and test it, merge through a PR, and incorporate the fix back into `develop`.
-- Production Laskin, Roihu and Jeeves deployments use stable `main` or a pinned validated release. Test development builds in isolated checkouts and test datasets; never disrupt active jobs or silently change production.
-- Historical branches are archival, not development or synchronization targets. The current manuscript ownership and all privacy, provenance and TOMI-LOCKED rules remain unchanged.
+- **Daily report mode** (the daily project-wide job): follow
+  [`references/daily-report.md`](references/daily-report.md) for report structure,
+  inputs, the research/news scan, paper review and public-safety rules.
+- **Interactive repository work:** use the sections below plus the owning module's
+  canonical skill when the task crosses into Collection, Analysis or Visualization.
+
+## Branch and daily-agent workflow (2026-12-07)
+
+- `main` is the single active development and integration branch. Start each issue on a short-lived `issue-<n>` branch from current `main` and open a reviewed PR against `main`.
+- `develop`/`development` are retired after being merged into `main`; preserve their history, never advance or synchronize them.
+- `stable` is reserved for a future validated release Tomi explicitly declares. Production uses a validated release or a pinned commit.
+- Agents must not commit directly to `main`, merge their own PRs without human review, or force-push shared branches. Run the existing gates and relevant tests before requesting review.
+- One daily agent job per repository loads the repository-local canonical skill (`skills/laclaugpt/SKILL.md`) and the applicable `AGENTS.md` rules, runs bounded tasks with independent error handling, locks and idempotent run IDs, and reports outcomes without altering TOMI-LOCKED material.

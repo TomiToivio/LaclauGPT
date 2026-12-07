@@ -1,3 +1,7 @@
+## Repository skill and daily job (issue #171)
+
+Before interactive or scheduled work in this repository, read `AGENTS.md` and load [`skills/laclaugpt/SKILL.md`](skills/laclaugpt/SKILL.md) in full. That is the canonical umbrella skill; the single daily job for this repository loads the same skill. Do not create a parallel skill for the same responsibility, and do not duplicate module-level tasks here.
+
 ## TOMI-LOCKED: one step at a time (2026-12-03)
 
 These rules take precedence over any broad permissions or proactive duties below. See [issue #156](https://github.com/TomiToivio/LaclauGPT/issues/156).
