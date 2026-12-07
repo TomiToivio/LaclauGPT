@@ -31,6 +31,12 @@ sources:
     publisher: Peter Lang
     year: 2017
     doi: 10.3726/978-1-4331-3754-9
+  - id: feyerabend_1993
+    author: Paul Feyerabend
+    title: "Against Method: Outline of an Anarchistic Theory of Knowledge"
+    edition: 3
+    publisher: Verso
+    year: 1993
 interpretation_policy:
   evidence_first: true
   document_level_outputs_are_provisional: true
@@ -53,7 +59,7 @@ interpretation_policy:
 
 This file is the compact theoretical and methodological contract for LaclauGPT. It is written for both researchers and software agents. It summarises the concepts from Ernesto Laclau, Ernesto Laclau and Chantal Mouffe, and Emilia Palonen that are operationalised in this repository, and states what the code may and may not infer from textual data.
 
-It does **not** replace the books, the paper, or human interpretation. It defines the minimum conceptual discipline expected from prompts, schemas, code, tests, agents, visualisations, and documentation.
+It does **not** replace the books, the paper, or human interpretation. It defines the minimum conceptual discipline expected from prompts, schemas, code, tests, agents, visualisations, and documentation. It also cites Paul Feyerabend’s *Against Method* as a methodological classic behind AC/DT; that citation does not make “anything goes” a licence for arbitrary interpretation.
 
 The central methodological principle is relational and evidence-first: LaclauGPT should analyse how political meanings, identities, demands, frontiers and collective subjects are articulated, rather than treating theory as a keyword dictionary or texts as containers of pre-existing ideological labels.
 
@@ -514,6 +520,8 @@ Future changes should strengthen this alignment rather than weaken it.
 ## References
 
 Carpentier, N. (2017). *The Discursive-Material Knot: Cyprus in Conflict and Community Media Participation*. Peter Lang. https://doi.org/10.3726/978-1-4331-3754-9
+
+Feyerabend, P. (1993). *Against Method: Outline of an Anarchistic Theory of Knowledge* (3rd ed.). Verso. Original work published 1975.
 
 Laclau, E. (2005). *On Populist Reason*. Verso.
 
