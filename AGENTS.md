@@ -121,6 +121,8 @@ repository, following its `literature/README.md`. The rules are unchanged:
 4. prefer updating an existing entry over creating duplicates;
 5. do not commit PDFs, extracted full text, private annotations, or long copyrighted passages.
 
+Maintain the compact index at `LaclauGPT-Private/literature/archive/SOURCES.md`. Keep its per-source descriptions private.
+
 Historically those summaries lived at `sources/` here; they were moved, with their hashes, to
 `literature/archive/` in the private repository on 7 Dec 2026 (#153).
 
