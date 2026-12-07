@@ -15,6 +15,7 @@ sources:
   - id: laclau_mouffe_2001
     author: Ernesto Laclau and Chantal Mouffe
     title: Hegemony and Socialist Strategy
+    subtitle: Towards a Radical Democratic Politics
     edition: 2
     publisher: Verso
     year: 2001
@@ -525,6 +526,6 @@ Feyerabend, P. (1993). *Against Method: Outline of an Anarchistic Theory of Know
 
 Laclau, E. (2005). *On Populist Reason*. Verso.
 
-Laclau, E., & Mouffe, C. (2001). *Hegemony and Socialist Strategy: Towards a Radical Democratic Politics* (2nd ed.). Verso. Original work published 1985.
+Laclau, E., & Mouffe, C. (2001). *Hegemony and Socialist Strategy: Towards a Radical Democratic Politics* (2nd ed.). Verso. Original work published 1985. Consulted as the 2014 Verso EPUB reissue, ISBN 978-1-78168-208-1.
 
 Palonen, E. (2025). *The Birth and Death of Liberal Democracy in Hungary: The Populist Logic of Polarisation as Hegemony*. Helsinki University Press. https://doi.org/10.33134/pro-et-contra-4
