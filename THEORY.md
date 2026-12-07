@@ -43,6 +43,11 @@ sources:
     title: "Data Theory: Interpretive Sociology and Computational Methods"
     publisher: Polity
     year: 2020
+  - id: richter_2023
+    author: Hannah Richter
+    title: "The Politics of Orientation: Deleuze Meets Luhmann"
+    publisher: State University of New York Press
+    year: 2023
 interpretation_policy:
   evidence_first: true
   document_level_outputs_are_provisional: true
@@ -65,7 +70,7 @@ interpretation_policy:
 
 This file is the compact theoretical and methodological contract for LaclauGPT. It is written for both researchers and software agents. It summarises the concepts from Ernesto Laclau, Ernesto Laclau and Chantal Mouffe, and Emilia Palonen that are operationalised in this repository, and states what the code may and may not infer from textual data.
 
-It does **not** replace the books, the paper, or human interpretation. It defines the minimum conceptual discipline expected from prompts, schemas, code, tests, agents, visualisations, and documentation. It also cites Paul Feyerabend’s *Against Method* as a methodological classic behind AC/DT; that citation does not make “anything goes” a licence for arbitrary interpretation. Simon Lindgren’s *Data Theory* is cited as the computational-methodological companion to that stance; it does not make a model output into a theoretical concept.
+It does **not** replace the books, the paper, or human interpretation. It defines the minimum conceptual discipline expected from prompts, schemas, code, tests, agents, visualisations, and documentation. It also cites Paul Feyerabend’s *Against Method* as a methodological classic behind AC/DT; that citation does not make “anything goes” a licence for arbitrary interpretation. Simon Lindgren’s *Data Theory* is cited as the computational-methodological companion to that stance; it does not make a model output into a theoretical concept. Hannah Richter’s *The Politics of Orientation* is cited only as a comparative Stage 3 source; it does not add an operational concept.
 
 The central methodological principle is relational and evidence-first: LaclauGPT should analyse how political meanings, identities, demands, frontiers and collective subjects are articulated, rather than treating theory as a keyword dictionary or texts as containers of pre-existing ideological labels.
 
@@ -536,3 +541,5 @@ Laclau, E., & Mouffe, C. (2001). *Hegemony and Socialist Strategy: Towards a Rad
 Lindgren, S. (2020). *Data Theory: Interpretive Sociology and Computational Methods*. Polity.
 
 Palonen, E. (2025). *The Birth and Death of Liberal Democracy in Hungary: The Populist Logic of Polarisation as Hegemony*. Helsinki University Press. https://doi.org/10.33134/pro-et-contra-4
+
+Richter, H. (2023). *The Politics of Orientation: Deleuze Meets Luhmann*. State University of New York Press.
