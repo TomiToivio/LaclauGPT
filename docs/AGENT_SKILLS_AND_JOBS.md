@@ -2,38 +2,39 @@
 
 Umbrella inventory for [issue #171](https://github.com/TomiToivio/LaclauGPT/issues/171).
 Status: **partial, 2026-12-07** — canonical skills are registered and four daily
-jobs are installed on NooPunk; first scheduled runs and the legacy-skill audit
-are still pending.
+jobs are installed on the agent host; first scheduled runs and the legacy-skill
+audit are still pending. Host paths, job identifiers and credentials stay in
+private runtime storage, not in this repository.
 
 ## Canonical skills
 
-| Repository | Canonical skill | Daily job | Job ID | Schedule (EET) |
-|---|---|---|---|---|
-| LaclauGPT | `skills/laclaugpt/SKILL.md` | `laclaugpt-daily` | `5ea155a6b326` | 18:00 |
-| LaclauGPT-Data-Collection | `skills/laclaugpt-data-collection/SKILL.md` | `noopunk-daily-collection` | `39df64587e60` | 07:40 |
-| LaclauGPT-Data-Analysis | `skills/laclaugpt-data-analysis/SKILL.md` | `laclaugpt-analysis-daily` | `4cf3780bd2fa` | 08:10 |
-| LaclauGPT-Data-Visualization | `skills/laclaugpt-data-visualization/SKILL.md` | `laclaugpt-visualization-daily` | `84e13bb28601` | 08:20 |
+| Repository | Canonical skill | Daily job | Schedule (EET) |
+|---|---|---|---|
+| LaclauGPT | `skills/laclaugpt/SKILL.md` | `laclaugpt-daily` | 18:00 |
+| LaclauGPT-Data-Collection | `skills/laclaugpt-data-collection/SKILL.md` | `noopunk-daily-collection` | 07:40 |
+| LaclauGPT-Data-Analysis | `skills/laclaugpt-data-analysis/SKILL.md` | `laclaugpt-analysis-daily` | 08:10 |
+| LaclauGPT-Data-Visualization | `skills/laclaugpt-data-visualization/SKILL.md` | `laclaugpt-visualization-daily` | 08:20 |
 
-All four run on NooPunk (Europe/Helsinki) under the existing Hermes scheduler.
-Each job loads its repository skill, reads that repository's `AGENTS.md`, and
-works inside the repository checkout. Continuous collectors, systemd services,
-CI and script-only infrastructure monitors are separate from these jobs.
+All four run on the same NooPunk agent host (Europe/Helsinki) under the existing
+Hermes scheduler. Each job loads its repository skill, reads that repository's
+`AGENTS.md`, and works inside the repository checkout. Continuous collectors,
+systemd services, CI and script-only infrastructure monitors are separate from
+these jobs.
 
 ## Skill registration (host side)
 
 Hermes loads skills from the profile tree, so each canonical skill is registered
-under `~/.hermes/skills/research/<name>/SKILL.md`:
+in the profile's skill directory:
 
-- `laclaugpt` — pointer entry point in preparation; currently a pinned copy of
-  the fixed skill plus `references/daily-report.md`.
+- `laclaugpt` — canonical skill plus its `references/daily-report.md`.
 - `laclaugpt-data-collection` — pointer entry point that names the repository
   skill as authoritative (no duplicated guidance).
-- `laclaugpt-data-analysis` — pinned copy of the repository skill from PR #754.
-- `laclaugpt-data-visualization` — pinned copy of the repository skill from PR #426.
+- `laclaugpt-data-analysis` — registered from the repository skill in PR #754.
+- `laclaugpt-data-visualization` — registered from the repository skill in PR #426.
 
-**Follow-up:** once #172, #754 and #426 are merged, replace the three pinned
-copies with pointer entry points (same pattern as Collection) so the profiles
-cannot drift from `main`.
+**Follow-up:** once #172, #754 and #426 are merged, replace the three full copies
+with pointer entry points (same pattern as Collection) so the profile cannot
+drift from `main`.
 
 ## Legacy skills and aliases
 
@@ -52,30 +53,30 @@ the canonical skills; each needs a merge-or-alias decision before removal.
 
 ## Operational exceptions (not daily agent jobs)
 
-These are script-only (`no_agent`) monitors and stay separate, as #171 permits
-for operational reliability:
+These are script-only monitors and stay separate, as #171 permits for operational
+reliability:
 
-- `fleet-health-daily` (`ad2dee57b545`) — 07:30, `fleet_health_daily.py`.
-- `fi27-collection-health` (`eed043943cdb`) — 06:15, `fi27_collection_health.sh`.
+- `fleet-health-daily` — 07:30, infrastructure health script.
+- `fi27-collection-health` — 06:15, FI27 collection health script.
 
 Unrelated personal jobs (`paper-ledger-sync-107`, `noosfaari-writing-daily-check`,
 `paper-interlocutor-noopunk-1600`, `roihu-firecrest-ready`) are unchanged.
 
 ## Verification
 
-- `hermes skills list` shows `laclaugpt`, `laclaugpt-data-collection`,
+- The profile lists `laclaugpt`, `laclaugpt-data-collection`,
   `laclaugpt-data-analysis` and `laclaugpt-data-visualization` as enabled local skills.
-- Job IDs and next-run times above were returned by the scheduler at creation.
+- Job schedules above were confirmed from the scheduler after creation.
 - Deployment smoke runs were fired for the Analysis and Visualization jobs to
   prove skill loading; their one-line outcomes are reported on #171.
 - First scheduled runs: umbrella 2026-12-07 18:00; module jobs 2026-12-08
   07:40 / 08:10 / 08:20 EET.
 - Overlap prevention: each job has its own session and schedule; the Collection
-  job keeps its existing run-ledger lock. No two jobs share a workdir at the same time.
+  job keeps its existing run-ledger lock.
 
 ## Known limits
 
-- No host-side change was made on Laskin; these jobs run on NooPunk only.
+- No host-side change was made on Laskin; these jobs run on the NooPunk host only.
 - First scheduled runs have not happened yet, so failure handling and real
   delivery are unverified until then.
 - The legacy-skill audit is incomplete; see the table above.
