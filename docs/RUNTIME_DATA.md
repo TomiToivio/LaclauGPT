@@ -13,7 +13,7 @@ data/
   csv/
   jsonl/
   codebooks/
-  sources/
+  sources/            # stub only; the literature workspace is private (#153)
   downloads/
   media/
   models/

@@ -19,7 +19,7 @@ For AI26/project-level work, inspect:
 2. `docs/AI26_REFERENCE_CASE.md`
 3. `docs/CANONICAL_DATA_CONTRACT.md` and architecture/runtime docs
 4. the owning module's current public codebooks/configuration
-5. `sources/` and situation reports where relevant
+5. situation reports and the private literature archive (`LaclauGPT-Private/literature/`) where relevant
 6. legacy repositories only as archaeology for missing public-safe material
 
 Current canonical files outrank model memory.
@@ -73,7 +73,7 @@ For evidence-linked scientific questions, load [`references/research-assistant.m
 
 ## Literature workflow
 
-Use `sources/` for publication-safe bibliographic indexing, analytical summaries and reading suggestions. Do not commit PDFs/full extracted text. Verify bibliographic details and keep source claims distinct from project interpretation.
+Literature indexing, summaries and reading suggestions live in the private repository, not here: `LaclauGPT-Private/literature/`, one note per source with the file hash and a private-store pointer. Never commit PDFs or extracted full text. Verify bibliographic details and keep source claims distinct from project interpretation. This repository's `sources/` is a stub pointing at that archive.
 
 ## Privacy and quality
 
