@@ -109,16 +109,18 @@ Never publish credentials, cookies, browser profiles, private API/backend endpoi
 
 Use `sources/` as the publication-safe literature workspace. Researchers may place local PDFs under `sources/pdfs/`; that directory and all PDFs under `sources/` are Git-ignored.
 
+The compact bibliographic index is **private**: `TomiToivio/LaclauGPT-Private` → `literature/SOURCES.md`. It was moved out of the public repository on 2026-12-07 because its per-source “LaclauGPT relevance” descriptions created a copyright risk. Do **not** recreate `sources/SOURCES.md` here, and do not copy the private index or its per-source descriptions into this public repository.
+
 When asked to process source PDFs:
 
 1. inspect the local PDFs in `sources/pdfs/`;
 2. identify bibliographic metadata only from verifiable information in the document or a reliable external source;
-3. add/update the compact index in `sources/SOURCES.md`;
-4. add/update concise analytical summaries in `sources/SUMMARIES.md`;
+3. if you have an authorised private checkout, add/update the compact index in `LaclauGPT-Private/literature/SOURCES.md`; if you only have the public repository, report the verified metadata in the issue/PR and leave the private update to Tomi or an agent with private access;
+4. add/update concise analytical summaries in the public `sources/SUMMARIES.md`;
 5. distinguish source claims from LaclauGPT interpretation;
 6. explain relevance to `PAPER_DRAFT.md` where material;
 7. prefer updating an existing entry over creating duplicates;
-8. do not commit PDFs, extracted full text, private annotations, or long copyrighted passages.
+8. do not commit PDFs, extracted full text, private annotations, long copyrighted passages, or material copied from the private source index.
 
 When Tomi explicitly requests reading-suggestion maintenance and an agent encounters a paper, book, chapter, preprint, or substantial methodological source that is plausibly related to LaclauGPT during literature searches, repository work, issue preparation, or research discussion, also check and update `sources/READING_SUGGESTIONS.md`. This reading-suggestions file is cumulative and is not limited to locally downloaded PDFs. Add concise verified bibliographic metadata plus a short statement of LaclauGPT relevance; update existing entries rather than duplicating them. Inclusion is a reading recommendation, not endorsement and not automatic incorporation into the paper.
 
