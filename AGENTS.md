@@ -7,7 +7,7 @@ These rules take precedence over any broad permissions or proactive duties below
 - Write extremely clean, simple, human-readable code that is easy to understand and operate. Honor Tomi's architecture. Do not overengineer.
 - Keep the core stable and unchanged. Other analysis methods and extensions are optional, secondary, separate from the core, and added only when explicitly requested.
 - First priority: simple, functional, robust multimodal social-semiotic steps for EP24 reprocessing, implemented one at a time only as Tomi directs. Preserve all EP24 privacy restrictions.
-- Use the designated simplification/development branch; verify it before work. Preserve historical main code for reference. Do not change branch defaults, delete code or move data without explicit direction.
+- Use current main as the integration base; work on the issue branch and preserve historical branches for reference. Do not change branch defaults, delete code or move data without explicit direction.
 
 ## TOMI-LOCKED paper authorship
 
@@ -18,15 +18,13 @@ Put substantive proposals in a separate Markdown file under **`research/drafts/`
 `PAPER_DRAFT.md` is being rewritten by Tomi. Until the new version lands, its section numbering and claims are provisional; do not restructure it around them.
 
 
-## Stable main and development workflow (2026-12-01)
+## Main-first branch policy (2026-12-07; owner directive)
 
-- `main` is the stable production and scientific release branch, not a routine development target. Use tested releases or pinned commits for reproducible research.
-- `develop` is the shared integration branch. Start each issue on a branch named `issue-<n>` from current `develop`; everyone working that issue commits to it. Open PRs against `develop`, not `main`.
-- Agents must not commit directly to `main`, merge their own PRs without human review, or force-push shared branches. Run the existing quality gates and relevant integration tests before requesting review.
-- Promote a validated `develop` snapshot to `main` through a reviewed release PR only with Tomi's approval. Verify cross-module compatibility, data migrations, and end-to-end operation; record the release tag or commit.
-- An urgent production hotfix may branch from `main` only with Tomi's explicit approval; review and test it, merge through a PR, and incorporate the fix back into `develop`.
-- Production Laskin, Roihu and Jeeves deployments use stable `main` or a pinned validated release. Test development builds in isolated checkouts and test datasets; never disrupt active jobs or silently change production.
-- Historical branches are archival, not development or synchronization targets. The current manuscript ownership and all privacy, provenance and TOMI-LOCKED rules remain unchanged.
+- `main` is the active development/integration branch. Start each tracked task from current `main` on the shared repository-local branch `issue-<n>`; push and open a reviewed PR targeting `main`. Retarget existing active issue PRs from former development branches when appropriate; preserve their history and review requirements.
+- `develop` and `development` are retired integration branches; preserve history, do not advance or synchronize them. Historical phase/legacy branches remain untouched.
+- Reserve `stable` for a future tested release explicitly approved by Tomi. Until then use pinned validated commits/releases for production; do not treat current `main` as a stable release or automatically deploy it. No stable branch creation until validation and approval.
+- Preserve privacy, scientific methodology, TOMI-LOCKED, manuscript ownership, module boundaries, CI and review gates. No force pushes, automatic unreviewed issue merges or branch deletions. This policy supersedes earlier conflicting branch instructions only.
+
 
 ## Phases are retired, and software is continuous
 
@@ -41,7 +39,7 @@ Therefore, agents must not:
 
 The files under `research/` keep historical names such as `PHASE_1_DRAFT_PROPOSAL.md`. Those are **archival filenames**, kept so that issue links, commit references and verification logs still resolve. They are not a plan, and their content may be mined for sources, corrections and measurements that the new paper can use.
 
-**Software remains continuous.** Collection, Analysis and Visualization are continuously maintained interoperable modules on `develop`, with validated releases on `main`. Build, fix, test and deploy incrementally in support of real data collection, analysis and visualization. A change in the paper never triggers a new pipeline, architecture, branch, dataset or migration. Prioritize operational AI26 evidence, quality, coverage and researcher review. Preserve all scientific, privacy, provenance and module-boundary constraints. Historical `phase-N` branches, directories, commands and identifiers are compatibility/archival names, **not** development instructions; do not rename or remove them solely to modernize terminology. Use short-lived `issue-<n>` branches from `develop`, verify changes, and merge into `develop` through reviewed PRs.
+**Software remains continuous.** Collection, Analysis and Visualization are continuously maintained interoperable modules on `main`, with future validated releases on `stable`. Build, fix, test and deploy incrementally in support of real data collection, analysis and visualization. A change in the paper never triggers a new pipeline, architecture, branch, dataset or migration. Prioritize operational AI26 evidence, quality, coverage and researcher review. Preserve all scientific, privacy, provenance and module-boundary constraints. Historical `phase-N` branches, directories, commands and identifiers are compatibility/archival names, **not** development instructions; do not rename or remove them solely to modernize terminology. Use short-lived `issue-<n>` branches from `main`, verify changes, and merge into `main` through reviewed PRs.
 
 # AGENTS.md
 
