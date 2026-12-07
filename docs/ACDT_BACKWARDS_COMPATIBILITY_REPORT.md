@@ -4,7 +4,7 @@
 
 This report audits the current LaclauGPT theory/methodology surface against the Helsinki AC/DT research lineage and closely related work by Simon Lindgren. Its purpose is **backwards compatibility**, not expansion for expansion's sake: older AC/DT-compatible studies and datasets should remain intelligible, reproducible, importable, analysable and visualisable even as LaclauGPT develops newer LLM-assisted methods.
 
-The audit is based on the current `THEORY.md`, the source summaries in `sources/SUMMARIES.md`, the uploaded AC/DT-team publications, and publicly available work by Juha Koljonen, Kleber Carrilho, Emilia Palonen and Simon Lindgren.
+The audit is based on the current `THEORY.md`, the source summaries in the private literature archive (moved out of the public tree, #153), the uploaded AC/DT-team publications, and publicly available work by Juha Koljonen, Kleber Carrilho, Emilia Palonen and Simon Lindgren.
 
 ## Executive summary
 
