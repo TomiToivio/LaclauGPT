@@ -25,6 +25,12 @@ sources:
     publisher: Helsinki University Press
     year: 2025
     doi: 10.33134/pro-et-contra-4
+  - id: carpentier_2017
+    author: Nico Carpentier
+    title: "The Discursive-Material Knot: Cyprus in Conflict and Community Media Participation"
+    publisher: Peter Lang
+    year: 2017
+    doi: 10.3726/978-1-4331-3754-9
 interpretation_policy:
   evidence_first: true
   document_level_outputs_are_provisional: true
@@ -512,3 +518,5 @@ Laclau, E. (2005). *On Populist Reason*. Verso.
 Laclau, E., & Mouffe, C. (2001). *Hegemony and Socialist Strategy: Towards a Radical Democratic Politics* (2nd ed.). Verso. Original work published 1985.
 
 Palonen, E. (2025). *The Birth and Death of Liberal Democracy in Hungary: The Populist Logic of Polarisation as Hegemony*. Helsinki University Press. https://doi.org/10.33134/pro-et-contra-4
+
+Carpentier, N. (2017). *The Discursive-Material Knot: Cyprus in Conflict and Community Media Participation*. Peter Lang. https://doi.org/10.3726/978-1-4331-3754-9
