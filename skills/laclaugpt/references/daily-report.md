@@ -54,7 +54,7 @@ Search current public sources for:
 
 Prefer primary scientific sources, official documents and high-quality journalism. Record publication/event dates. Distinguish source facts from interpretation. Do not predict electoral outcomes, endorse political actors, or turn external ideological labels into automatic classifications.
 
-When a substantial new scientific source is genuinely relevant, update publication-safe literature files according to `sources/README.md`: normally `sources/SOURCES.md`, `sources/SUMMARIES.md`, and/or `sources/READING_SUGGESTIONS.md`. Summaries must be concise, source-grounded, and copyright-safe.
+When a substantial new scientific source is genuinely relevant, update the literature files: the compact index entry goes in the **private** repository `TomiToivio/LaclauGPT-Private` (`literature/SOURCES.md`); the public repository keeps `sources/SUMMARIES.md` and/or `sources/READING_SUGGESTIONS.md` short and copyright-safe (see `sources/README.md`). Summaries must be concise, source-grounded, and copyright-safe; never recreate `sources/SOURCES.md` in a public repository.
 
 ## Paper review
 

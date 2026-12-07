@@ -6,7 +6,7 @@
 
 This is a cumulative list of literature that appears directly relevant to LaclauGPT but has not necessarily been added as a local PDF source yet.
 
-Use this file for **reading candidates / related work discovered during research**. When a PDF is later added to `sources/pdfs/` and actually processed, add or update the corresponding entry in `SOURCES.md` and, when useful, `SUMMARIES.md`.
+Use this file for **reading candidates / related work discovered during research**. When a PDF is later added to `sources/pdfs/` and actually processed, add or update the corresponding entry in the private `TomiToivio/LaclauGPT-Private` repository (`literature/SOURCES.md`) and, when useful, `SUMMARIES.md` here. The compact source index is not in this public repository; see `README.md`.
 
 Agents should append newly discovered LaclauGPT-related books and papers here whenever they encounter them during repository work, literature searches, issue preparation, or research discussions. Prefer verified bibliographic metadata, update existing entries rather than duplicating them, and keep the list curated rather than exhaustive.
 
@@ -125,7 +125,7 @@ Agents should append newly discovered LaclauGPT-related books and papers here wh
 
 ### Gleb Papyshev & Ninell Oldenburg — *The Policy Umwelt: How AI Problem Representations Render Governance Alternatives Unthinkable* (2026)
 
-- Already tracked in `SOURCES.md` / `SUMMARIES.md`.
+- Already tracked in the private `literature/SOURCES.md` and in `SUMMARIES.md`.
 - **Why keep in this reading map:** Closely parallels AI26's comparison of competing AI narratives/imaginaries and adds a useful focus on structured absences and governance alternatives made unthinkable by particular problem representations.
 
 ## Curation rule
