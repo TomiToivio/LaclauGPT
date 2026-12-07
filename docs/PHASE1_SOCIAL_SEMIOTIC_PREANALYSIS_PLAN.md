@@ -42,7 +42,7 @@ Concrete gaps to address:
 
 ## 2. Methodological boundary
 
-The issue and the existing [source summary](../sources/SUMMARIES.md) nominate Kress/van Leeuwen, Halliday/SFL, image–text relations, a light Saussurean relational vocabulary and a cautious denotation/connotation distinction.
+The issue and the existing source summary (private archive, #153) nominate Kress/van Leeuwen, Halliday/SFL, image–text relations, a light Saussurean relational vocabulary and a cautious denotation/connotation distinction.
 
 Wanselin, Danielsson and Wikman (2022) combine SFL and multimodal tools to examine content, resources and positioning in two educational texts containing writing, drawings and symbols. That study provides an applied reference for resource inventory and textual/ideational/interpersonal organization; it does not validate automated analysis of social video or audio. Temporal, acoustic and interface handling below is a **LaclauGPT design adaptation requiring validation**, not a claim made by that study.
 

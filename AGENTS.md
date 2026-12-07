@@ -59,7 +59,7 @@ Before guessing project semantics, read current canonical material. For AI26 use
 2. `docs/AI26_REFERENCE_CASE.md`
 3. `docs/CANONICAL_DATA_CONTRACT.md` and architecture/runtime docs
 4. current public module codebooks/configuration in the owning repository
-5. situation reports and `sources/` literature workspace
+5. situation reports and the private literature archive (`LaclauGPT-Private/literature/`)
 6. legacy repositories only as archaeology when current public-safe material is genuinely missing
 
 Canonical current files outrank model memory. Never reconstruct authoritative project/codebook/deployment settings from recollection when a source of truth exists.
@@ -107,22 +107,22 @@ Never publish credentials, cookies, browser profiles, private API/backend endpoi
 
 ## Source-reading workspace
 
-Use `sources/` as the publication-safe literature workspace. Researchers may place local PDFs under `sources/pdfs/`; that directory and all PDFs under `sources/` are Git-ignored.
+The literature workspace lives in the private repository, `TomiToivio/LaclauGPT-Private`, under
+`literature/`: one note per source, with the file's sha256 and a pointer to the private store. It is not
+maintained here. **This repository publishes no literature summaries**, and `sources/` is kept only as a
+stub that says so.
 
-When asked to process source PDFs:
+When asked to process source PDFs or maintain reading suggestions, do that work in the private
+repository, following its `literature/README.md`. The rules are unchanged:
 
-1. inspect the local PDFs in `sources/pdfs/`;
-2. identify bibliographic metadata only from verifiable information in the document or a reliable external source;
-3. add/update the compact index in `sources/SOURCES.md`;
-4. add/update concise analytical summaries in `sources/SUMMARIES.md`;
-5. distinguish source claims from LaclauGPT interpretation;
-6. explain relevance to `PAPER_DRAFT.md` where material;
-7. prefer updating an existing entry over creating duplicates;
-8. do not commit PDFs, extracted full text, private annotations, or long copyrighted passages.
+1. identify bibliographic metadata only from verifiable information in the document or a reliable external source;
+2. distinguish source claims from LaclauGPT interpretation;
+3. explain relevance to `PAPER_DRAFT.md` where material;
+4. prefer updating an existing entry over creating duplicates;
+5. do not commit PDFs, extracted full text, private annotations, or long copyrighted passages.
 
-When Tomi explicitly requests reading-suggestion maintenance and an agent encounters a paper, book, chapter, preprint, or substantial methodological source that is plausibly related to LaclauGPT during literature searches, repository work, issue preparation, or research discussion, also check and update `sources/READING_SUGGESTIONS.md`. This reading-suggestions file is cumulative and is not limited to locally downloaded PDFs. Add concise verified bibliographic metadata plus a short statement of LaclauGPT relevance; update existing entries rather than duplicating them. Inclusion is a reading recommendation, not endorsement and not automatic incorporation into the paper.
-
-See `sources/README.md` for the expected workflow and templates.
+Historically those summaries lived at `sources/` here; they were moved, with their hashes, to
+`literature/archive/` in the private repository on 7 Dec 2026 (#153).
 
 ## Submodules
 
