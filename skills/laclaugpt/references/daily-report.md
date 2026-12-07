@@ -6,6 +6,30 @@ ownership and branch rules; this file supplies the report-specific method.
 
 Use this skill for the user-approved daily public LaclauGPT research and development report. The report is written to `docs/reports/YYYY-MM-DD.md` in the main public repository.
 
+## Umbrella standing assignment (#177)
+
+This is the one umbrella daily job, at 18:00 Europe/Helsinki on NooPunk. On every run:
+
+1. Read issue #177 (the standing assignment and acceptance checklist) and issue #149
+   (the December deadline and release tracker). Calculate days remaining in
+   Europe/Helsinki; do not invent a deadline.
+2. Check #171 before changing any job or skill. One umbrella job, one report, no
+   duplicate schedules. The three component daily jobs remain separate.
+3. Write the public report to `docs/reports/YYYY-MM-DD.md` in `TomiToivio/LaclauGPT`.
+   Preserve every module-written section already in that file; add or refresh one
+   clearly labelled umbrella coordination section. Never overwrite a sibling's work.
+4. Keep private diagnostics under the private root, not in the public report: access
+   limits, host paths, retry details and sensitive operational evidence.
+5. Deliver the public-safe summary to Tomi on Telegram and to
+   `tomi.toivio@helsinki.fi`. A run with only one channel is incomplete; report a
+   channel failure honestly and retry once without duplicating a successful send.
+6. Verify the pushed report commit, the report content and both delivery outcomes
+   before the final response. Leave the job and the live host as found.
+
+The umbrella agent coordinates; it does not take over module implementations. Route
+concrete fixes to the owning repository and check for an existing issue, branch or PR
+first.
+
 ## Inputs to inspect each run
 
 Review the current public state of:
