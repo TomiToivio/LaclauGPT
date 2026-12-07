@@ -71,7 +71,7 @@ Scope C includes study, source, arena and time; evidence IDs carried in each der
 
 The machine-readable companion is [`2026-12-07-faggin-qip-graph-schema.yaml`](2026-12-07-faggin-qip-graph-schema.yaml): node labels, edge types, cardinalities, provenance fields, forbidden consciousness/quantum edges, constraints and read-only query examples. This section states the design rationale; the YAML is the concrete format.
 
-Separate three namespaces: `empirical` (source units, observable symbols, public actors and artifacts), `interpretive` (attributed claims and candidate readings), `qip` (theory concepts and hypotheses). MongoDB is authoritative; graph is a reversible derived sidecar in the AI26-only private graph, subject to #173. No EP24 exports. No reliance on graph infrastructure for Stage 1/2.
+Separate four namespaces: `empirical` (source units, observable symbols, public actors and artifacts), `interpretive` (attributed claims and candidate readings), `theory` (QIP/CIP concepts and hypotheses), and `governance` (review decisions and pinned releases). MongoDB is authoritative; graph is a reversible derived sidecar in the AI26-only private graph, subject to #173. No EP24 exports. No reliance on graph infrastructure for Stage 1/2.
 
 | Label | Required properties / meaning |
 |---|---|
