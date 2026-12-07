@@ -2,11 +2,17 @@
 
 **Status:** proposed, 0.1.0; 2026-12-07; agent research suggestion for Tomi. Related to #184, #160, #163, #173 and Data Analysis #758. Optional Stage 3 extension only; no manuscript edits, scientific-core changes, runtime activation or ontology approval. No private research data.
 
+**Deliverables in this proposal:** (1) this machine reading and book summary; (2) the companion QIP system prompt; (3) the 37-entry namespaced glossary; (4) the Ψ formalization below; (5) the property-graph format and its companion schema. All are drafts for human review, not adopted definitions.
+
 ## Source and reading method
 
 Faggin, F. (2024). *Irreducible: Consciousness, Life, Computers, and Human Nature*. Essentia Books (John Hunt Publishing). ISBN 9781803415093 (print), 9781803415109 (ebook). English edition, text copyright 2023; Italian original *Irriducibile: La coscienza, la vita, i computer e la nostra natura* (Mondadori, 2022).
 
 Machine reading of the supplied 304-page PDF: text extraction using Poppler; chapter structure, preface, theoretical passages, glossary and bibliography inspected, with especially close attention to chapters 8–13. References below use chapter/section titles and glossary entries because the supplied conversion lacks stable print pagination. This is a selective analytical synthesis, not a verbatim transcription or independent experimental verification. No source PDF or extracted text is included.
+
+## Book summary
+
+*Irreducible* is a consciousness-first metaphysics built around a single wager: the subjective, qualitative side of reality cannot be derived from unconscious matter or from classical computation. Faggin moves from the limits of mechanistic physics and digital machines (chs. 1–3), through Shannon information and the difference between symbols and meaning (chs. 4–5), to the holistic, dynamic character of living organisms (ch. 6) and the hard problem of qualia (ch. 7). In Part Two he proposes Quantum Information-based Panpsychism: a pure quantum state is treated as a representation of a private conscious experience, not as a public object. Conscious but non-self-conscious quantum systems are *thoughtforms*; *seities* add reflexive identity and free agency. Seities are described as parts of *One*, a self-knowing whole that develops through their communication and combination. Chapters 11–13 distinguish C-space (private experience), I-space (shared symbols) and P-space (the embodied physical world), and argue that meaning, lived knowing and cooperation are not reducible to classical information. The book is a philosophical and metaphysical synthesis with illustrative physics, not an empirical demonstration of QIP; this reading keeps its theses attributed and its metaphors separate from measurable claims.
 
 ## Chapter map
 
@@ -62,6 +68,8 @@ The intermediate live-information mechanism is a QIP hypothesis, not observable 
 Scope C includes study, source, arena and time; evidence IDs carried in each derivation. The second rule requires independently attributed interpretations and researcher-defined meaning identifiers, not different strings. A first-person report is evidence that a report was made, not proof of the reported state. There is deliberately no rule deriving Ψ, purity, free will or seity membership from observations. Unknown, disputed, unavailable and not applicable remain separate states.
 
 ## Proposed property graph (FalkorDB-compatible logical design)
+
+The machine-readable companion is [`2026-12-07-faggin-qip-graph-schema.yaml`](2026-12-07-faggin-qip-graph-schema.yaml): node labels, edge types, cardinalities, provenance fields, forbidden consciousness/quantum edges, constraints and read-only query examples. This section states the design rationale; the YAML is the concrete format.
 
 Separate three namespaces: `empirical` (source units, observable symbols, public actors and artifacts), `interpretive` (attributed claims and candidate readings), `qip` (theory concepts and hypotheses). MongoDB is authoritative; graph is a reversible derived sidecar in the AI26-only private graph, subject to #173. No EP24 exports. No reliance on graph infrastructure for Stage 1/2.
 
