@@ -105,6 +105,33 @@ def test_schema_paths():
     assert not watchdog.is_schema_affecting("README.md")
 
 
+def test_checkout_schema_drift(tmp_path: Path):
+    import subprocess
+
+    repo = tmp_path / "checkout"
+    repo.mkdir()
+
+    def run(*args):
+        subprocess.run(
+            ["git", "-C", str(repo), *args], check=True, capture_output=True, text=True
+        )
+
+    run("init", "-q", "-b", "main")
+    run("config", "user.email", "test@example.invalid")
+    run("config", "user.name", "Test")
+    (repo / "README.md").write_text("base\n", encoding="utf-8")
+    run("add", "README.md")
+    run("commit", "-q", "-m", "base")
+    run("update-ref", "refs/remotes/origin/main", "HEAD")
+    (repo / "schemas").mkdir()
+    (repo / "schemas" / "new.schema.json").write_text("{}\n", encoding="utf-8")
+    run("add", "schemas/new.schema.json")
+    run("commit", "-q", "-m", "schema")
+    run("update-ref", "refs/remotes/origin/main", "HEAD")
+    run("reset", "-q", "--hard", "HEAD~1")
+    assert watchdog.checkout_problem(repo) == "schema_drift"
+
+
 def test_main_healthy_without_notification(tmp_path: Path, monkeypatch, capsys):
     health = tmp_path / "health.json"
     log = tmp_path / "analysis.log"
