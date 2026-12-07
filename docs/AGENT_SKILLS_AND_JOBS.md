@@ -96,21 +96,28 @@ profile.
 | Host | Entry | State | Disposition |
 |---|---|---|---|
 | NooPunk | `LaclauGPT Data Analysis Daily` (22:00) | disabled | Legacy duplicate of `laclaugpt-analysis-daily`, and it carried the wrong skill binding (collection, not analysis). Retired; kept disabled as a rollback reference. |
-| Laskin | `laclaugpt-data-analysis-2x` (13:00, 21:00) | enabled in config, inert | Processing worker that runs the AI-edition pipeline, not an agent report job. Inert today (see below); migrate the pipeline work before removing. |
-| Laskin | `LaclauGPT AI26 Daily R&D Agent` (22:00) | enabled in config, inert | Duplicate of the umbrella job's scientific/news scope. |
-| Laskin | `LaclauGPT AI26 collection + research daily report` (16:00) | enabled in config, inert, last status `error` (streak 2) | Duplicate of Collection + umbrella scope; superseded. |
+| Laskin | `laclaugpt-data-analysis-2x` (13:00, 21:00) | enabled in config, inert | Processing worker that runs the AI-edition pipeline, not an agent report job. Kept: the pipeline work has to be migrated before this entry can go. |
+| Laskin | `LaclauGPT AI26 Daily R&D Agent` (22:00) | **removed 2026-12-08** | Duplicate of the umbrella job's scientific/news scope. Deleted from the profile after a backup; it cannot be resurrected by a scheduler start. |
+| Laskin | `LaclauGPT AI26 collection + research daily report` (16:00) | **removed 2026-12-08** (last status `error`, streak 2) | Duplicate of Collection + umbrella scope; superseded. Deleted after the same backup. |
 | Laskin | `LaclauGPT daily technical maintenance` (06:00) | enabled in config, inert | Justified operational exception: host maintenance and report index, not a per-repository scientific job. |
 | Laskin | `laclaugpt-pipeline-healthcheck` (every 6 h) | enabled in config, inert | Justified operational exception: script-only monitoring, which #171 keeps distinct from daily agent work. |
+| Laskin | `LaclauGPT media pass` (every 10 min) | enabled in config, inert | Continuous worker that archives video and thumbnails. Distinct from daily agent jobs — that is the category #171 says not to disturb. |
+| Laskin | `laclaugpt-deep-research`, `laclaugpt-scientific-literature`, `laclaugpt-data-collection` | disabled, inert | Retired before this pass. The Collection entry must stay disabled: `noopunk-daily-collection` is the single Collection job, and re-enabling this one would create the second job #629 exists to prevent. |
 
-**Why the Laskin entries are inert, and what happens to them.** They live in the `tomi`
+**Why the Laskin entries are inert, and what was retired.** They live in the `tomi`
 profile on Laskin, which has no `hermes` binary on `PATH` and no Hermes scheduler process
-running for that user — the Hermes processes on the host belong to a different profile.
-Their last recorded runs are 2026-12-06. They therefore cannot execute, cannot deliver a
-second report and cannot collide with a NooPunk run, so no host-side deletion was taken
-on an unscheduled profile. Removal plan for whenever that profile is next used: delete
-the two duplicate AI26 report entries, delete `laclaugpt-data-analysis-2x` only after its
-pipeline work is migrated, and keep the two operational exceptions. Until then they are
-configuration debris, not executions.
+running for that user — the Hermes processes on the host belong to a different profile —
+and their last recorded runs are 2026-12-06. They therefore cannot execute, cannot deliver
+a second report and cannot collide with a NooPunk run.
+
+On 2026-12-08 the two duplicate AI26 report entries were removed from that profile after
+writing `~/.hermes/cron/jobs.json.bak-20261208T0037`; the profile went from 16 jobs to 14
+and the remaining file parses. Everything else was left alone deliberately: the pipeline
+worker is capability that has to be migrated before it can go, the two operational
+exceptions are what #171 permits, the media-pass worker is a continuous archiver, and the
+three disabled entries are inert pointers to decisions already made. Removing the two
+duplicates is the part that prevents a duplicated report if that scheduler is ever started;
+deleting dormant capability on an untested profile would not have.
 
 ## Verification (measured 2026-12-07, ~22:20 EET)
 
@@ -152,8 +159,9 @@ Job side, read from the scheduler's own job and execution records on the agent h
   *scheduled* fires (02:00 Visualization, 07:40 Collection, 08:10 Analysis EET) fall
   after this pass. The umbrella job reads #171 and reports anything that fails to fire,
   so the check does not depend on someone remembering.
-- Laskin's legacy LaclauGPT entries remain in an unscheduled profile; see *Legacy job
-  disposition* for the removal plan and the evidence that they cannot execute.
+- Laskin's remaining LaclauGPT entries are inert and stay in place by design (pipeline worker,
+  two operational exceptions, one continuous archiver, three disabled pointers); the two
+  duplicate report entries were removed on 2026-12-08. See *Legacy job disposition*.
 - After both research-assistant migration PRs merge, confirm that remaining alias
   callers resolve the umbrella reference and that no duplicate job exists.
 - Keep the Collection #629 independent scientific/technical execution guarantees until an
