@@ -276,7 +276,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--analysis", type=Path, required=True)
     parser.add_argument("--collection-health", type=Path, required=True)
     parser.add_argument("--analysis-log", type=Path, required=True)
-    parser.add_argument("--max-age-hours", type=float, default=3.0)
+    parser.add_argument("--collection-max-age-hours", type=float, default=3.0)
+    parser.add_argument("--analysis-max-age-hours", type=float, default=4.5)
     parser.add_argument("--state", type=Path, default=None)
     parser.add_argument(
         "--notify-to", default=None, help="Hermes target, e.g. telegram:123"
@@ -296,8 +297,10 @@ def main(argv: list[str] | None = None) -> int:
         print("invalid --now", file=sys.stderr)
         return 2
 
-    collection = collection_status(args.collection_health, now, args.max_age_hours)
-    analysis = analysis_status(args.analysis_log, now, args.max_age_hours)
+    collection = collection_status(
+        args.collection_health, now, args.collection_max_age_hours
+    )
+    analysis = analysis_status(args.analysis_log, now, args.analysis_max_age_hours)
     checkout = {
         "collection": checkout_problem(args.collection),
         "analysis": checkout_problem(args.analysis),

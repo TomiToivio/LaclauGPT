@@ -82,6 +82,17 @@ def test_analysis_stale(tmp_path: Path):
     assert "analysis_stale_14.5h" in result["reasons"]
 
 
+def test_analysis_long_cycle_is_not_stale(tmp_path: Path):
+    log = tmp_path / "analysis.log"
+    write_log(
+        log,
+        "[2026-12-07T16:00:00+00:00] AI26 Laskin analysis start run=x",
+        "[2026-12-07T16:30:00+00:00] AI26 Laskin analysis end worker_status=0",
+    )
+    result = watchdog.analysis_status(log, NOW, 4.5)
+    assert result["reasons"] == []
+
+
 def test_analysis_stalled_running_cycle(tmp_path: Path):
     log = tmp_path / "analysis.log"
     write_log(

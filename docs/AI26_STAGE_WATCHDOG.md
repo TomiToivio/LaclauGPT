@@ -7,7 +7,9 @@ Independent, read-only watchdog for the two AI26 production stages on Laskin. It
 - collection and analysis are on `main`, clean, and not ahead/diverged;
 - a collection checkout that is behind `origin/main` is accepted for non-schema changes, but `schema_drift` is reported immediately because the next runtime check will fail closed;
 - the collection health file exists, is readable, has no active alert, and has a recent `last_success_at`;
-- the analysis log exists and contains a recent completed cycle; a still-running cycle is allowed up to `--max-age-hours` (default 3 h).
+- the analysis log exists and contains a recent completed cycle; a still-running cycle is allowed up to `--analysis-max-age-hours` (default 4.5 h, above the observed 110-minute healthy maximum).
+
+The collection default is `--collection-max-age-hours 3.0`. A collection stage is hourly and should usually finish in under a minute; the larger analysis allowance prevents a healthy long cycle from being reported as stale.
 
 It emits fixed reason codes and never prints checkout paths or log contents. Exit 0 is healthy; exit 1 is unhealthy. It does not fetch, checkout, reset, deploy, invoke a stage or write canonical data.
 
