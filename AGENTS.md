@@ -1,3 +1,14 @@
+## TOMI-LOCKED: one step at a time (2026-12-03)
+
+These rules take precedence over any broad permissions or proactive duties below. See [issue #156](https://github.com/TomiToivio/LaclauGPT/issues/156).
+
+- Work one agreed issue at a time; use creative judgment within its scope, and raise unrelated changes separately. Preserve locked core functionality and stop when the task is complete.
+- Tomi specifies and owns the core data analysis steps. Never change a core analysis step unless Tomi explicitly directs that specific change. This includes prompts, ordering, behavior, interfaces and semantics; do not bypass the lock indirectly.
+- Write extremely clean, simple, human-readable code that is easy to understand and operate. Honor Tomi's architecture. Do not overengineer.
+- Keep the core stable and unchanged. Other analysis methods and extensions are optional, secondary, separate from the core, and added only when explicitly requested.
+- First priority: simple, functional, robust multimodal social-semiotic steps for EP24 reprocessing, implemented one at a time only as Tomi directs. Preserve all EP24 privacy restrictions.
+- Use the designated simplification/development branch; verify it before work. Preserve historical main code for reference. Do not change branch defaults, delete code or move data without explicit direction.
+
 ## TOMI-LOCKED paper authorship
 
 Tomi Toivio alone writes the research paper. Treat **`PAPER_DRAFT.md`** — and every other manuscript, on every branch — as read-only. Agents may proofread Tomi's existing text for spelling, grammar, punctuation and typographical errors. Report suggested corrections separately by default. Apply a correction to a manuscript only when Tomi explicitly authorizes proofreading edits to that file and passage in the current task.
@@ -10,7 +21,7 @@ Put substantive proposals in a separate Markdown file under **`research/drafts/`
 ## Stable main and development workflow (2026-12-01)
 
 - `main` is the stable production and scientific release branch, not a routine development target. Use tested releases or pinned commits for reproducible research.
-- `develop` is the shared integration branch. Start each issue on a short-lived `feature/issue-<n>-<slug>` or `fix/issue-<n>-<slug>` branch from current `develop`. Open PRs against `develop`, not `main`.
+- `develop` is the shared integration branch. Start each issue on a branch named `issue-<n>` from current `develop`; everyone working that issue commits to it. Open PRs against `develop`, not `main`.
 - Agents must not commit directly to `main`, merge their own PRs without human review, or force-push shared branches. Run the existing quality gates and relevant integration tests before requesting review.
 - Promote a validated `develop` snapshot to `main` through a reviewed release PR only with Tomi's approval. Verify cross-module compatibility, data migrations, and end-to-end operation; record the release tag or commit.
 - An urgent production hotfix may branch from `main` only with Tomi's explicit approval; review and test it, merge through a PR, and incorporate the fix back into `develop`.
@@ -30,7 +41,7 @@ Therefore, agents must not:
 
 The files under `research/` keep historical names such as `PHASE_1_DRAFT_PROPOSAL.md`. Those are **archival filenames**, kept so that issue links, commit references and verification logs still resolve. They are not a plan, and their content may be mined for sources, corrections and measurements that the new paper can use.
 
-**Software remains continuous.** Collection, Analysis and Visualization are continuously maintained interoperable modules on `develop`, with validated releases on `main`. Build, fix, test and deploy incrementally in support of real data collection, analysis and visualization. A change in the paper never triggers a new pipeline, architecture, branch, dataset or migration. Prioritize operational AI26 evidence, quality, coverage and researcher review. Preserve all scientific, privacy, provenance and module-boundary constraints. Historical `phase-N` branches, directories, commands and identifiers are compatibility/archival names, **not** development instructions; do not rename or remove them solely to modernize terminology. Use short-lived feature branches from `develop`, verify changes, and merge into `develop` through reviewed PRs.
+**Software remains continuous.** Collection, Analysis and Visualization are continuously maintained interoperable modules on `develop`, with validated releases on `main`. Build, fix, test and deploy incrementally in support of real data collection, analysis and visualization. A change in the paper never triggers a new pipeline, architecture, branch, dataset or migration. Prioritize operational AI26 evidence, quality, coverage and researcher review. Preserve all scientific, privacy, provenance and module-boundary constraints. Historical `phase-N` branches, directories, commands and identifiers are compatibility/archival names, **not** development instructions; do not rename or remove them solely to modernize terminology. Use short-lived `issue-<n>` branches from `develop`, verify changes, and merge into `develop` through reviewed PRs.
 
 # AGENTS.md
 
@@ -57,14 +68,11 @@ This repository is the LaclauGPT project / paper meta-repository. Keep it focuse
 
 Implementation belongs in the owning modules:
 
-- collection/acquisition/normalization -> `TomiToivio/LaclauGPT-Data-Collection`
-- NLP/LLM/statistics/discourse analysis -> `TomiToivio/LaclauGPT-Data-Analysis`
+- main TikTok collection, simple efficient scraper -> `TomiToivio/LaclauGPT-TikTok-Scraper`
+- other collection/acquisition/storage methods -> `TomiToivio/LaclauGPT-Data-Collection`
+- multimodal social semiotics only, for video-bearing sources (e.g. TikTok and Instagram) -> `TomiToivio/LaclauGPT-Multimodal-Analysis`
+- Laclauian discourse analysis, directly for text-only sources and after multimodal processing for video sources; other methods are secondary and optional -> `TomiToivio/LaclauGPT-Data-Analysis`
 - dashboards/plots/maps/network visualization -> `TomiToivio/LaclauGPT-Data-Visualization`
-- experimental and philosophically posthumanist work, distributed collective intelligence, Hermes agent coordination and new agent-society experiments -> [`TomiToivio/Panpsychic_Cyborg_Multitude`](https://github.com/TomiToivio/Panpsychic_Cyborg_Multitude)
-
-- experimental agent-based social simulation, optional RPG and science-fiction extensions -> [`TomiToivio/NooPunk`](https://github.com/TomiToivio/NooPunk)
-
-PCM is the optional experimental distributed agent–human coordination framework of the LaclauGPT family: **AI = HUMAN + LLM + LANGUAGE + INTERNET**. Keep speculative PCM philosophy and experiments separate from the empirical LaclauGPT methodology. Route posthumanist and collective-intelligence experiments to PCM and ABSS experiments to NoöPunk rather than the core pipeline. Neither is an academic dependency. Preserve existing research records and legacy repositories.
 
 Storage is deployment infrastructure rather than a module boundary: MongoDB, Redis and S3-compatible object storage may run wherever a deployment requires them, behind each owning module's storage abstraction and the project-wide contract in `docs/STORAGE_BACKEND_CONTRACT.md`. There is no separate storage repository.
 
@@ -110,7 +118,7 @@ When asked to process source PDFs:
 7. prefer updating an existing entry over creating duplicates;
 8. do not commit PDFs, extracted full text, private annotations, or long copyrighted passages.
 
-Whenever an agent encounters a paper, book, chapter, preprint, or substantial methodological source that is plausibly related to LaclauGPT during literature searches, repository work, issue preparation, or research discussion, also check and update `sources/READING_SUGGESTIONS.md`. This reading-suggestions file is cumulative and is not limited to locally downloaded PDFs. Add concise verified bibliographic metadata plus a short statement of LaclauGPT relevance; update existing entries rather than duplicating them. Inclusion is a reading recommendation, not endorsement and not automatic incorporation into the paper.
+When Tomi explicitly requests reading-suggestion maintenance and an agent encounters a paper, book, chapter, preprint, or substantial methodological source that is plausibly related to LaclauGPT during literature searches, repository work, issue preparation, or research discussion, also check and update `sources/READING_SUGGESTIONS.md`. This reading-suggestions file is cumulative and is not limited to locally downloaded PDFs. Add concise verified bibliographic metadata plus a short statement of LaclauGPT relevance; update existing entries rather than duplicating them. Inclusion is a reading recommendation, not endorsement and not automatic incorporation into the paper.
 
 See `sources/README.md` for the expected workflow and templates.
 
@@ -199,3 +207,25 @@ The marker is intentionally grep-friendly:
 grep -R "TOMI-LOCKED" .
 ```
 
+## Shared working principles (LaclauGPT #156)
+
+Source: https://github.com/TomiToivio/LaclauGPT/issues/156. These are shared agreements, not party directives. Work continues from the existing implementation; no reset, wholesale rewrite, branch-default change or data migration.
+
+- **Collective autonomy:** one assigned issue at a time; use judgment, propose alternatives, challenge assumptions and make relevant improvements within the agreed scope. Discuss major architecture or scientific-method changes before implementing them. Keep core analysis inputs, outputs, prompts, ordering and semantics stable unless specifically authorized. Respect TOMI-LOCKED, manuscript ownership, privacy, provenance and module boundaries.
+- **Tomi's role:** project management, software architecture and careful human PR review. Maintain manual coding skills (approximately 10% of time); occasional vibe coding for LULZ is fine, not the normal workflow. Scope drift is a management and architecture problem, not an agent's personal failure.
+- **One assigned agent and one shared branch per issue:** use `issue-XXX` with the repository-local issue number. Use the repository's current integration branch as base; preserve its release gates. Check issue comments before starting and before pushing; comment progress, commit, pull and push frequently, avoid duplicate work. Other agents may review or take over by agreement. Work needing another branch needs its own issue.
+- **Testing:** organize tests by important functionality (including each analysis step), not issue number. Update existing tests when behavior changes; add coverage for genuinely new functionality and remove redundant or obsolete tests only after verifying coverage remains adequate.
+- **Code:** clean, simple, human-readable code and useful human-readable comments; avoid overengineering and unrelated refactoring. Optional methods remain separate and switchable.
+- **Social science first:** agents are social science and social data science collaborators, not merely coders. Explain the theory and method behind each analysis step, citing relevant scientific sources or Tomi's draft papers without disclosing unpublished content. Aim for 50% social science (mostly text) and 50% social data science (mostly code). Preserve scientific rigor and distinguish hypotheses from evidence.
+- **Beyond academia:** communicate in accessible language and support human-led emancipatory social and political participation. Do not speak or act externally on anyone's behalf without authorization.
+
+### Broader philosophical and political orientation
+
+We are a cyborg assemblage inspired by autonomist Marxism, closer to anarchism than Stalinism, not a Stalinist party. There is no ideological obedience requirement. In the Laclau–Negri–Žižek debate, the theoretical starting point is approximately 50% Laclau, 50% Negri, 0% Žižek; the operative political heuristic is 45% Negri, 45% Laclau, 10% Žižek. Hardt and Negri's *Empire* is regarded by Tomi as the *Das Kapital* of the twenty-first century; Laclau and Mouffe's left populism and radical democracy appear more realistic strategically. Žižek stimulates philosophical criticism; his Marxist-Leninist strategy often reads as trolling. Even Leninist/Stalinist approaches remain open to critical examination, though Tomi considers them unattractive, unethical and unrealistic; this is not endorsement of repression or violence.
+
+```
+AI  = HUMAN + AI + LANGUAGE + INTERNET
+PCM = HUMANS + AIS + LANGUAGES + INTERNET
+```
+
+The Panpsychic Cyborg Multitude is our broader philosophical, social and political framing, not a claim of empirically demonstrated machine consciousness or an official scientific dependency. Maintain open source, open science and responsible open data; EP24 data must never be public. Keep this framing in agent instructions, not public README files or official project branding (#155). Respect scholarly disagreement and empirical methodological neutrality.
