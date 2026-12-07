@@ -13,7 +13,8 @@ copy is the one that came across.
 
 ## For agents
 
-Maintain the compact source index in `TomiToivio/LaclauGPT-Private` at `literature/SOURCES.md`. Never recreate the index in a public repository.
+Maintain the compact source index in `TomiToivio/LaclauGPT-Private` at `literature/archive/SOURCES.md`,
+where the public workspace landed. Never recreate the index in a public repository.
 
 If you are asked to summarise a source, index a PDF, or maintain reading suggestions, do that work in
 `LaclauGPT-Private/literature/` and follow its `README.md`. The enduring rules, unchanged by the move:
