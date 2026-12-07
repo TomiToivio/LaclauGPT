@@ -6,7 +6,7 @@ daily jobs are installed on the agent host, the umbrella skill tree is consolida
 (one canonical skill, one justified verifier skill, one alias, four reference
 documents) and the three module clones the jobs execute were fast-forwarded to
 `main` so they can no longer load retired wording. First scheduled runs and the two
-remaining skill-audit items are still pending.
+remaining runtime acceptance checks are still pending.
 Host paths, job identifiers and credentials stay in private runtime storage, not in
 this repository.
 
@@ -65,7 +65,7 @@ Audit completed 2026-12-07 against each repository's `main`. Three categories, a
 | Data-Analysis | `laclaugpt-data-analysis` | **Canonical** |
 | Data-Analysis | `ai26-agent-transport`, `ai26-discourse-analyst`, `discourse-analyst`, `multimodal-social-semiotics` | **Already thin aliases** (9–13 lines each): frontmatter, one pointer to the canonical skill plus the mode to follow, and "do not execute an additional daily job for this alias". No duplicated guidance — nothing to merge. |
 | Data-Visualization | `laclaugpt-data-visualization` | **Canonical** |
-| Data-Visualization | `ai26-research-assistant` | **Retained, flagged.** 47 lines of Laclau/Mouffe reading guidance and bounded `collection.discover` delegation; no file or job references it by name, and the canonical Visualization skill does not cover research assistance, so it is not duplication. It is theory guidance living in a visualization repository, which makes the umbrella the better owner. Recommendation: move to `skills/laclaugpt/references/research-assistant.md` in the next pass rather than deleting it here. |
+| Data-Visualization | `ai26-research-assistant` | Thin compatibility pointer to the umbrella `references/research-assistant.md`; merge the umbrella change before the Visualization pointer. No separate job. |
 
 Nothing was deleted. The three folded documents are byte-identical below a provenance
 header that says where they came from and why they are not skills.
@@ -107,5 +107,6 @@ Unrelated personal jobs (`paper-ledger-sync-107`, `noosfaari-writing-daily-check
   reports Laskin-side state as "unverifiable from here" is under-claiming.
 - First scheduled runs have not happened yet, so failure handling and real
   delivery are unverified until then.
-- `ai26-research-assistant` in Data-Visualization is retained with a stated reason and a
-  recommended destination; it is the one audit item left deliberately open.
+- After both research-assistant migration PRs merge, confirm remaining alias callers resolve the umbrella reference and no duplicate job exists.
+- Operator: remove stale blanket SSH-denied assumptions from the umbrella job prompt. Attempt authorized, bounded, noninteractive read-only Laskin checks; report the actual observation or the specific current failure, rather than assuming permanent inaccessibility. Verify this in the next scheduled report.
+- Keep the Collection #629 independent scientific/technical execution guarantees until an operator verifies equivalent failure isolation or Tomi approves the split explicitly.
