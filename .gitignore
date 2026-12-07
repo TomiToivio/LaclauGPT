@@ -141,7 +141,7 @@ site/
 *.rar
 
 # Local source PDFs: PDFs stay local; the public sources/ files stay short and copyright-safe.
-# The compact source index (SOURCES.md) is private: TomiToivio/LaclauGPT-Private literature/SOURCES.md.
+# The compact source index (SOURCES.md) is private: TomiToivio/LaclauGPT-Private literature/archive/SOURCES.md.
 /sources/pdfs/
 /sources/**/*.pdf
 
