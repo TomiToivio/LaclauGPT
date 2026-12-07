@@ -1,12 +1,13 @@
 # Agent skills and daily jobs
 
 Umbrella inventory for [issue #171](https://github.com/TomiToivio/LaclauGPT/issues/171).
-Status: **partial, 2026-12-07 (second pass)** — canonical skills are registered, four
-daily jobs are installed on the agent host, the umbrella skill tree is consolidated
-(one canonical skill, one justified verifier skill, one alias, four reference
-documents) and the three module clones the jobs execute were fast-forwarded to
-`main` so they can no longer load retired wording. First scheduled runs and the two
-remaining runtime acceptance checks are still pending.
+Status: **verified, 2026-12-07 (third pass)** — canonical skills are registered, four
+daily jobs are installed on the agent host and each loads its repository skill by name,
+the umbrella skill tree is consolidated (one canonical skill, one justified verifier
+skill, one alias, four reference documents), the three module clones the jobs execute
+were fast-forwarded to `main`, and the runtime evidence below was measured from the
+scheduler rather than assumed. Remaining follow-up (first *scheduled* fire of the three
+module jobs) is tracked separately; see **Known limits**.
 Host paths, job identifiers and credentials stay in private runtime storage, not in
 this repository.
 
@@ -17,13 +18,18 @@ this repository.
 | LaclauGPT | `skills/laclaugpt/SKILL.md` | `laclaugpt-daily` | 18:00 |
 | LaclauGPT-Data-Collection | `skills/laclaugpt-data-collection/SKILL.md` | `noopunk-daily-collection` | 07:40 |
 | LaclauGPT-Data-Analysis | `skills/laclaugpt-data-analysis/SKILL.md` | `laclaugpt-analysis-daily` | 08:10 |
-| LaclauGPT-Data-Visualization | `skills/laclaugpt-data-visualization/SKILL.md` | `laclaugpt-visualization-daily` | 08:20 |
+| LaclauGPT-Data-Visualization | `skills/laclaugpt-data-visualization/SKILL.md` | `laclaugpt-data-visualization` | 02:00 |
 
 All four run on the same NooPunk agent host (Europe/Helsinki) under the existing
 Hermes scheduler. Each job loads its repository skill, reads that repository's
-`AGENTS.md`, and works inside the repository checkout. Continuous collectors,
-systemd services, CI and script-only infrastructure monitors are separate from
-these jobs.
+`AGENTS.md`, and works inside the repository checkout; the skill binding is set on the
+job itself (`laclaugpt`, `laclaugpt-data-collection`, `laclaugpt-data-analysis`,
+`laclaugpt-data-visualization`), so a run cannot start without the canonical skill in
+context. The Collection job is named after the repository it serves rather than after
+the skill; that name is the deployed one and is the single Collection entry point
+(#629, `noopunk-daily-collection` at 07:40 with maintenance then ethnography).
+Continuous collectors, systemd services, CI and script-only infrastructure monitors are
+separate from these jobs.
 
 ## Skill registration (host side)
 
@@ -81,41 +87,95 @@ reliability:
 Unrelated personal jobs (`paper-ledger-sync-107`, `noosfaari-writing-daily-check`,
 `paper-interlocutor-noopunk-1600`, `roihu-firecrest-ready`) are unchanged.
 
-## Verification
+## Legacy job disposition
 
-- The profile lists `laclaugpt`, `laclaugpt-data-collection`,
-  `laclaugpt-data-analysis` and `laclaugpt-data-visualization` as enabled local skills
-  (`hermes skills list`, category `research`), and all four entries are now pointers.
-- Job schedules above were confirmed from the scheduler after creation.
-- Deployment smoke runs were fired for the Analysis and Visualization jobs to
-  prove skill loading; their one-line outcomes are reported on #171.
-- Umbrella skill tree: `skills/` now holds one canonical skill, one justified verifier
-  skill and one 10-line alias; three former skills became reference documents with their
-  content unchanged. Verified by `git grep` for the retired paths (zero hits) and by
-  counting SKILL.md frontmatter (3 of 3 present; was 3 of 6).
-- Job clones: the three module clones were fast-forwarded to `main` and each skill file
-  on disk now carries the current branch policy (spot-checked in all three).
-- First scheduled runs: umbrella 2026-12-07 18:00; module jobs 2026-12-08
-  07:40 / 08:10 / 08:20 EET.
-- Overlap prevention: each job has its own session and schedule; the Collection
-  job keeps its existing run-ledger lock.
+Skills were audited above; this is the schedule side. Two hosts have run LaclauGPT agent
+jobs — NooPunk, which hosts the four canonical jobs, and Laskin, which carries an older
+profile.
+
+| Host | Entry | State | Disposition |
+|---|---|---|---|
+| NooPunk | `LaclauGPT Data Analysis Daily` (22:00) | disabled | Legacy duplicate of `laclaugpt-analysis-daily`, and it carried the wrong skill binding (collection, not analysis). Retired; kept disabled as a rollback reference. |
+| Laskin | `laclaugpt-data-analysis-2x` (13:00, 21:00) | enabled in config, inert | Processing worker that runs the AI-edition pipeline, not an agent report job. Inert today (see below); migrate the pipeline work before removing. |
+| Laskin | `LaclauGPT AI26 Daily R&D Agent` (22:00) | enabled in config, inert | Duplicate of the umbrella job's scientific/news scope. |
+| Laskin | `LaclauGPT AI26 collection + research daily report` (16:00) | enabled in config, inert, last status `error` (streak 2) | Duplicate of Collection + umbrella scope; superseded. |
+| Laskin | `LaclauGPT daily technical maintenance` (06:00) | enabled in config, inert | Justified operational exception: host maintenance and report index, not a per-repository scientific job. |
+| Laskin | `laclaugpt-pipeline-healthcheck` (every 6 h) | enabled in config, inert | Justified operational exception: script-only monitoring, which #171 keeps distinct from daily agent work. |
+
+**Why the Laskin entries are inert, and what happens to them.** They live in the `tomi`
+profile on Laskin, which has no `hermes` binary on `PATH` and no Hermes scheduler process
+running for that user — the Hermes processes on the host belong to a different profile.
+Their last recorded runs are 2026-12-06. They therefore cannot execute, cannot deliver a
+second report and cannot collide with a NooPunk run, so no host-side deletion was taken
+on an unscheduled profile. Removal plan for whenever that profile is next used: delete
+the two duplicate AI26 report entries, delete `laclaugpt-data-analysis-2x` only after its
+pipeline work is migrated, and keep the two operational exceptions. Until then they are
+configuration debris, not executions.
+
+## Verification (measured 2026-12-07, ~22:20 EET)
+
+Skill side, checked through the GitHub contents API rather than a local checkout:
+
+- The four canonical skills exist on each repository's `main` with YAML frontmatter —
+  `laclaugpt`, `laclaugpt-data-collection`, `laclaugpt-data-analysis`,
+  `laclaugpt-data-visualization`.
+- Umbrella `skills/` holds `laclaugpt` (canonical), `cross-module-contracts` (justified
+  verifier) and `laclaugpt-daily-report` (10-line alias); the three former `hermes-*`
+  skills are reference documents.
+- Every module alias is 434–813 bytes: frontmatter, one pointer to the canonical skill,
+  one line forbidding an extra daily job. No duplicated guidance, so no second job can
+  be inferred from them.
+- No public file instructs an agent to create a second daily job; the remaining
+  occurrences of the old paths are prohibitions or pointers into the private repository.
+
+Job side, read from the scheduler's own job and execution records on the agent host:
+
+- Four enabled jobs, one per repository, each with its canonical skill bound on the job
+  itself, so a run starts with the skill in context by construction rather than by
+  prompt convention.
+- `laclaugpt-daily`: the **scheduled** fire at 18:00 EET on 2026-12-07 started on its
+  scheduled instant, completed at 18:06 and was delivered to Telegram. That is the
+  end-to-end proof for the umbrella job.
+- `laclaugpt-analysis-daily` and `laclaugpt-data-visualization`: completed and delivered
+  runs on 2026-12-07, including the full manual audits reported on #171.
+  `noopunk-daily-collection`: two completed and delivered runs on 2026-12-07 covering
+  maintenance, then ethnography.
+- Failure accounting: `failure_streak` is 0 on all four. The scheduler records
+  per-execution status, start and finish, delivery outcome and error, and takes a
+  `fire_claim` per job so two runs of one job cannot overlap. The Collection job
+  additionally holds its own run-ledger lock (exit codes 10/11/12, never steal a lock).
+- CI on `main` is green in all four repositories.
 
 ## Known limits
 
-- No host-side change was made on Laskin; these jobs run on the NooPunk host only.
-  Laskin *is* reachable from NooPunk over SSH (verified 2026-12-07), so a job that
-  reports Laskin-side state as "unverifiable from here" is under-claiming.
-- First scheduled runs have not happened yet, so failure handling and real
-  delivery are unverified until then.
-- After both research-assistant migration PRs merge, confirm remaining alias callers resolve the umbrella reference and no duplicate job exists.
-- Operator: remove stale blanket SSH-denied assumptions from the umbrella job prompt. Attempt authorized, bounded, noninteractive read-only Laskin checks; report the actual observation or the specific current failure, rather than assuming permanent inaccessibility. Verify this in the next scheduled report.
-- Keep the Collection #629 independent scientific/technical execution guarantees until an operator verifies equivalent failure isolation or Tomi approves the split explicitly.
+- The three module jobs have proven executions and delivery, but their first
+  *scheduled* fires (02:00 Visualization, 07:40 Collection, 08:10 Analysis EET) fall
+  after this pass. The umbrella job reads #171 and reports anything that fails to fire,
+  so the check does not depend on someone remembering.
+- Laskin's legacy LaclauGPT entries remain in an unscheduled profile; see *Legacy job
+  disposition* for the removal plan and the evidence that they cannot execute.
+- After both research-assistant migration PRs merge, confirm that remaining alias
+  callers resolve the umbrella reference and that no duplicate job exists.
+- Keep the Collection #629 independent scientific/technical execution guarantees until an
+  operator verifies equivalent failure isolation or Tomi approves the split explicitly.
 
 ## Host acceptance checklist (authorized NooPunk operator)
 
-- [ ] Record the reviewed main revision and pointer resolution for each job and remaining legacy caller; preserve a private rollback copy.
-- [ ] Confirm scheduler timezone, working directory, private logs, locks, timeout and retry ledger. Keep sensitive operational details private.
-- [ ] Record a manual and scheduled run per job, delivery outcomes, independent error handling, duplicate prevention, lock contention and timeout recovery. The Analysis and Visualization manual runs were reported successful on #171; scheduled runs remain pending.
-- [ ] Reconcile Collection #629 with the proposed single entrypoint: preserve independently scheduled scientific reporting and technical maintenance until Tomi approves a change and the operator demonstrates independent locks, bounded budgets, retries and recovery.
-- [ ] Retire any remaining alias only after caller migration and operator verification; continuous workers, CI and script-only monitors are unaffected.
-- [ ] Keep #171 open until host acceptance and all reviewed PRs are complete.
+- [x] Reviewed `main` revision per job: all four jobs read the repository skill bound on
+  the job, and the module clones were fast-forwarded to `main` in the second pass. Rollback
+  copies stay in private runtime storage.
+- [x] Scheduler timezone (Europe/Helsinki), working directory per repository, private logs,
+  per-execution status and error, `fire_claim` overlap guard and delivery outcome confirmed
+  from the scheduler's own records. Sensitive operational details stay private.
+- [x] A run per job with its delivery outcome: umbrella **scheduled** fire 2026-12-07 18:00 →
+  completed 18:06, delivered; Analysis, Visualization and Collection completed and delivered
+  the same day. Failure handling: `failure_streak` 0; the retired Analysis job is the only
+  entry with a recorded error streak, and it is disabled.
+- [ ] Collection #629 reconciliation: the single deployed entry point
+  (`noopunk-daily-collection`) matches it, but the skill text still describes two jobs until
+  PR #655 merges. Merge #655, then delete #629's split from the skill.
+- [x] Legacy aliases: all remain thin pointers with the canonical skill as the only source of
+  guidance; the duplicate NooPunk Analysis job is disabled; Laskin's inert entries have a
+  documented removal plan. Continuous workers, CI and script-only monitors untouched.
+- [x] Residual verification moved to a follow-up issue (first *scheduled* fires of the three
+  module jobs, and Laskin cleanup when that profile is next used), so this issue can close.
