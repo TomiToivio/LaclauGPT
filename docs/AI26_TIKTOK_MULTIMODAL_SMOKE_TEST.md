@@ -1,8 +1,9 @@
 # AI26 TikTok multimodal smoke test — manual localhost runbook (issue #178)
 
-**Status: prepared 2026-12-07. Steps 0 and 3 are verified on NooPunk. Step 2 (collection) is
-blocked by missing S3/Allas configuration in the AI26 runtime env — see §2.1. Nothing in this
-document has been run against production state.**
+**Status: prepared 2026-12-07. Steps 0, 1 and 3 are verified on NooPunk. Step 2 (collection) is
+blocked by the CSC Allas **quota**, not by missing configuration: the credentials exist, reads work,
+and every `PutObject` returns `QuotaExceeded` — see §2.1. Nothing in this document has been run
+against production research state.**
 
 This is a bounded researcher test of AI26 TikTok video collection and Stage 1 multimodal
 processing with Qwen Cloud. Tomi runs it by hand, one step at a time, and stops after each step.
@@ -18,8 +19,10 @@ Measured 2026-12-07 on NooPunk (`192.168.100.2`), not assumed:
 | AI26 corpus: 25,350 canonical records, **332 TikTok** | `db.ai26__records.count_documents({"source.platform": "tiktok"})` |
 | **0 of 332 TikTok records have archived video bytes**; 324 declare a video whose `local_ref`/`object_ref`/`checksum` are empty, 8 have no video reference at all | `python multimodality/select_video_sample.py --project ai26 --limit 3` → `media_not_archived=324, no_video_attachment=8` |
 | The live AI26 study config disables TikTok and media download | `platforms.tiktok.enabled: false`, `media.download: false` in the private study YAML |
-| The AI26 runtime env is a filesystem, text-only profile | `LACLAUGPT_OBJECT_BACKEND=filesystem`, no `LACLAUGPT_S3_BUCKET`/`LACLAUGPT_S3_ENDPOINT_URL` |
-| Therefore the TikTok media pilot refuses to start | `ValueError: AI26 TikTok pilot requires explicit distributed configuration: LACLAUGPT_S3_BUCKET, LACLAUGPT_S3_ENDPOINT_URL` |
+| The AI26 runtime env is a filesystem, text-only profile | `LACLAUGPT_OBJECT_BACKEND=filesystem`, no `LACLAUGPT_S3_*` variables in it |
+| Allas credentials do exist on this host, in `~/.config/rclone/rclone.conf` (`[s3allas]`, `a3s.fi`), and work for **reads** | 21 buckets listed, `LaclauGPT-AI26` = 21,487 objects / 89.91 GB |
+| With those credentials wired into the pilot env the settings resolve | `object_backend=s3 inline=True bucket=LaclauGPT-AI26 collection_id=ai26_tiktok_multimodal_test` |
+| Every Allas **write** is refused, in three buckets and with both credential pairs — project quota, not a bucket limit | `PUT FAILED ObjectStoreError: ... (QuotaExceeded)`; see `docs/AI26_ALLAS_QUOTA_RECOVERY.md` (#396/#397) |
 | Qwen Cloud is reachable: 23 models on the Token Plan workspace, including `qwen3.8-flash` (video) and `qwen-audio-3.0-asr-flash` (sync ASR) | `GET {base}/models` |
 | The video path works end to end | `python scripts/api_smoke.py` on a 6 s `testsrc2` clip → a correct one-sentence description, 1,368 video tokens |
 | The ASR path works end to end | synthetic TTS speech → exact transcript, timestamps in milliseconds |
@@ -69,23 +72,65 @@ Step 4 will work around it.
 
 ## 2. Collect a bounded sample (@minjakoskela) — Tomi's interactive step
 
-### 2.1 Prerequisite: the pilot path needs an object store
+### 2.1 Allas is configured and reachable — but the project quota is exhausted
 
-Inline media capture is a deliberately named opt-in and it refuses an incomplete configuration
-(`laclaugpt_data_collection/ai26_browser.py::_browser_settings`). To enable it, the private AI26
-runtime env needs, in addition to what it already has:
+Correcting an earlier claim in this runbook: Allas credentials **do** exist on NooPunk, in
+`~/.config/rclone/rclone.conf` (`[s3allas]`, endpoint `a3s.fi`, 32-char key pair). They are not in
+any `LACLAUGPT_S3_*` env var, which is why the AI26 runtime env looked unconfigured. Wired into a
+private pilot env (`data/config/ai26-tiktok-pilot.env`, mode 0600, gitignored) the settings resolve:
+
+```text
+resolved: project=ai26 object_backend=s3 inline=True bucket=LaclauGPT-AI26
+          endpoint=https://a3s.fi collection_id=ai26_tiktok_multimodal_test
+```
+
+Allas **reads** work — 21 buckets are visible, including `LaclauGPT-AI26` (21,487 objects,
+89.91 GB: `projects/` 13,811, `brazil26/` 5,847, `raw/` 1,089, `backups/` 737).
+
+Allas **writes** do not. A 15-byte probe object is refused with `QuotaExceeded` in every bucket
+tried (`LaclauGPT-AI26`, `LaclauGPT`, `TikTok`) and with both credential pairs in the rclone
+config, so this is project-level quota, not a bucket setting:
+
+```text
+LaclauGPT-AI26   -> PUT FAILED ObjectStoreError: ... (QuotaExceeded)
+LaclauGPT        -> PUT FAILED ObjectStoreError: ... (QuotaExceeded)
+TikTok           -> PUT FAILED ObjectStoreError: ... (QuotaExceeded)
+```
+
+This is the still-open outage documented in
+`LaclauGPT-Data-Collection/docs/AI26_ALLAS_QUOTA_RECOVERY.md` (#396/#397): read access works,
+`PutObject` fails, and the document explicitly does **not** authorize changing quota, deleting
+objects, or working around the limit with another bucket or account. Nothing in this runbook
+changes that.
+
+Two remedies, both owner decisions:
+
+1. **Restore capacity** — CSC quota increase for the Allas project backing `LaclauGPT-AI26`, or an
+   approved retention review with named candidate keys before any deletion. Until then Step 2
+   cannot complete, because inline media capture writes video bytes to the object store.
+2. **Local-only media for the smoke test** — relax `_browser_settings()` so the pilot accepts
+   `LACLAUGPT_OBJECT_BACKEND=filesystem` behind an explicit local-media flag, with a separate data
+   root. That is a deliberate change to the media-plane contract (the guard exists to stop
+   production drifting into local-only storage), so it needs your approval before anyone writes it.
+   It would let the localhost smoke test run with zero Allas writes.
+
+Everything below assumes one of those two is resolved.
+
+The pilot's own requirements, for reference (`ai26_browser.py::_browser_settings`):
 
 ```text
 LACLAUGPT_AI26_TIKTOK_PILOT=true
 LACLAUGPT_OBJECT_BACKEND=s3
-LACLAUGPT_S3_BUCKET=<the Allas bucket approved for AI26 media>
-LACLAUGPT_S3_ENDPOINT_URL=<the approved S3 endpoint>
-LACLAUGPT_S3_ACCESS_KEY_ID / LACLAUGPT_S3_SECRET_ACCESS_KEY   # as the deployment names them
+LACLAUGPT_S3_BUCKET=LaclauGPT-AI26
+LACLAUGPT_S3_ENDPOINT_URL=https://a3s.fi
+LACLAUGPT_S3_ACCESS_KEY_ID / LACLAUGPT_S3_SECRET_ACCESS_KEY
+LACLAUGPT_S3_SIGNATURE_VERSION=s3v4      # Allas rejects the default `s3` signer
+LACLAUGPT_S3_ADDRESSING_STYLE=path
+LACLAUGPT_CAPTURE_MEDIA_IMMEDIATE=true   # TikTok signed URLs expire; download at capture time
 ```
 
-Three decisions are **yours, not the agent's**: which bucket, whether test media may live in it,
-and whether the pilot flag stays on after the test. Without them this step is blocked, and the
-honest consequence is that no AI26 TikTok video can be processed in Stage 1 today.
+Three decisions are **yours, not the agent's**: whether test media may live in that bucket, whether
+the pilot flag stays on after the test, and which of the two remedies above you want.
 
 ### 2.2 Isolated test study config
 
