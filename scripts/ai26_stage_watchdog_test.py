@@ -7,7 +7,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
-MODULE_PATH = Path(__file__).resolve().parents[1] / "scripts" / "ai26_stage_watchdog.py"
+MODULE_PATH = Path(__file__).resolve().with_name("ai26_stage_watchdog.py")
 spec = importlib.util.spec_from_file_location("ai26_stage_watchdog", MODULE_PATH)
 watchdog = importlib.util.module_from_spec(spec)
 assert spec.loader is not None
