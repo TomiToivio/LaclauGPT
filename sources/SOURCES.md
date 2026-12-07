@@ -53,6 +53,15 @@ Agents should add one compact entry per source and update existing entries rathe
 - **Status:** summarized
 - **LaclauGPT relevance:** High as a deliberately light sociological contextual layer before full discourse analysis. Castells supplies a compact vocabulary for actors, organisations, networks, nodes, communication channels, flows, local places and mediated/translocal spaces. Used conservatively, this helps contextualise a source item without prematurely imposing Laclauian, Bourdieusian, Luhmannian or other stronger theoretical interpretations. It should not be mistaken for a formal SNA method or used to infer network structure from unsupported evidence.
 
+### Paul Feyerabend — *Against Method: Outline of an Anarchistic Theory of Knowledge* (3rd ed., 1993; originally 1975)
+
+- **Venue / publisher:** Verso, London
+- **DOI / URL:** ISBN 0-86091-481-X (hbk); 0-86091-646-4 (pbk); no DOI
+- **Local PDF filename:** `Feyerabend Against Method.pdf`
+- **Topics:** epistemological anarchism; theoretical anarchism; methodological pluralism; counterinduction; proliferation of theories; incommensurability; theory-laden observation; context of discovery/justification; science as one tradition among others; separation of state and science; free society; lay participation
+- **Status:** summarized
+- **LaclauGPT relevance:** High as the **anarcho** leg of AC/DT — a methodological classic rather than a concept source. Feyerabend supplies the case against a single sovereign method, against treating one computational pipeline or metric as the neutral measure of knowledge, and for keeping rival interpretations, counter-evidence and alternative operationalisations alive. His epistemological anarchism is not political anarchism and not a licence for arbitrary claims: it is a demand to justify methods locally, expose their limits and keep them contestable. Use with Lindgren's computational-interpretive method-making and Laclau–Mouffe's discourse ontology; do not import “anything goes” into prompts, coding rules or validation.
+
 ### Nico Carpentier — *The Discursive-Material Knot: Cyprus in Conflict and Community Media Participation* (2017)
 
 - **Venue / publisher:** Peter Lang, New York
