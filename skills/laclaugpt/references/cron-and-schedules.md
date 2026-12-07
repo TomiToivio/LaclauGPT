@@ -63,7 +63,7 @@ Run `python tools/hermes/private_root.py check`, then use `tools/hermes/installa
 
 ### Daily report
 
-Follow `skills/laclaugpt-daily-report/SKILL.md`. The schedule authorizes updating the day's public report and explicitly allowed public source-summary files, nothing broader.
+Load `skills/laclaugpt/SKILL.md` and follow `skills/laclaugpt/references/daily-report.md` directly. `skills/laclaugpt-daily-report/SKILL.md` is a compatibility alias only and must not be used to register another job. The schedule authorizes updating the day's public report and explicitly allowed public source-summary files, nothing broader.
 
 ## Concurrency and failure
 
