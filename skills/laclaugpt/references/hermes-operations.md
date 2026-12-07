@@ -1,3 +1,8 @@
+<!-- Reference document for the canonical `laclaugpt` skill (issue #171).
+     Read it when the task needs repository health, issue triage, installation checks, restart/repair boundaries, private state.
+     It was `skills/hermes-operations/SKILL.md`, which carried no YAML frontmatter and therefore
+     could not be registered as a skill: nothing could load it. The content is unchanged. -->
+
 **Publication policy (2026-11-30): The former phases 1–4 are retired and irrelevant to current planning.** Tomi will write a new manuscript soon, potentially combining theory, methodology and preliminary results formerly assigned to phases 1–3. Do not plan, prioritize or organize current research by phase. Existing phase-labelled documents and identifiers are historical or compatibility material only. Collection, Analysis and Visualization evolve continuously on `main`; preserve scientific, privacy, provenance and module-boundary constraints.
 
 **Tomi-owned manuscript:** [PAPER_DRAFT.md](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md) is read-only for agents on every branch. Tomi alone rewrites it. Do not edit, regenerate, merge proposals into, or otherwise change the manuscript without explicit authorization for the exact edit. Put evidence-backed suggestions in [research/drafts/](https://github.com/TomiToivio/LaclauGPT/tree/main/research/drafts); proposals are not adopted merely by merging them.
@@ -29,7 +34,7 @@ Storage is deployment infrastructure rather than a separate module. MongoDB, Red
 
 For each repository, prefer current `AGENTS.md`, `HERMES.md`, `CLAUDE.md`, `CODEX.md`, README/docs, open issues/PRs, recent commits, and CI state over memory.
 
-For live AI26 verification, additionally load `skills/hermes-ai26-operations/SKILL.md`.
+For live AI26 verification, additionally load `skills/laclaugpt/references/ai26-operations.md`.
 
 ## Publication-safety gate
 
@@ -117,7 +122,7 @@ Health workflow:
 9. rerun health and validation checks;
 10. never discard uncommitted researcher work, rewrite history, rotate credentials, delete data, or change infrastructure topology unless explicitly instructed.
 
-For AI26, process existence alone is insufficient. Use `skills/hermes-ai26-operations/SKILL.md` to require recent Collection -> storage infrastructure -> Analysis -> Visualization evidence and dashboard freshness before reporting `HEALTHY`.
+For AI26, process existence alone is insufficient. Use `skills/laclaugpt/references/ai26-operations.md` to require recent Collection -> storage infrastructure -> Analysis -> Visualization evidence and dashboard freshness before reporting `HEALTHY`.
 
 ## Cron discipline
 

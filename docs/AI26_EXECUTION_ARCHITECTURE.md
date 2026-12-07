@@ -225,7 +225,7 @@ should be replaced merely to standardise style.
 A valid check answers whether **one record** moves through
 Collection → storage → Analysis → Visualization with its identity intact. The
 public, secret-free procedure is in the module runbooks; the bounded verification
-contract is `skills/hermes-ai26-operations/SKILL.md`.
+contract is `skills/laclaugpt/references/ai26-operations.md`.
 
 At minimum, a trace should show for a single item:
 

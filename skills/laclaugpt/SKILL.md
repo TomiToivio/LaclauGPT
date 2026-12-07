@@ -51,11 +51,17 @@ For the current public four-repository operational surface, Hermes must know and
 
 ## Hermes operations and schedules
 
-When Hermes is asked to perform repository operations, installation health checks, scheduled maintenance, or the daily public report, also load the specialized skills:
+When Hermes is asked to perform repository operations, installation health checks, scheduled maintenance, or the daily public report, read the matching reference document instead of a separate skill:
 
-- `skills/hermes-operations/SKILL.md`
-- `skills/hermes-cron/SKILL.md`
-- `skills/laclaugpt-daily-report/SKILL.md`
+| Task | Reference |
+|---|---|
+| Repository health, issue triage, installation checks, restart/repair boundaries, private state | [`references/hermes-operations.md`](references/hermes-operations.md) |
+| User-approved recurring cron/systemd/Slurm/agent jobs and their narrow standing authority | [`references/cron-and-schedules.md`](references/cron-and-schedules.md) |
+| Live AI26 Collection -> storage -> Analysis -> Visualization verification | [`references/ai26-operations.md`](references/ai26-operations.md) |
+| Daily report structure, inputs and public-safety rules | [`references/daily-report.md`](references/daily-report.md) |
+
+`skills/cross-module-contracts/SKILL.md` stays a separate skill: it is the only umbrella guidance that two sibling repositories and a private conformance note point at by name, and it verifies contracts rather than describing operation.
+`skills/laclaugpt-daily-report/SKILL.md` is a thin compatibility alias for the daily-report reference; do not schedule a second job for it.
 
 Hermes may mutate state only when explicitly instructed by the user or when the exact mutation is authorized by a user-approved schedule. A scheduled check is not blanket autonomy.
 
