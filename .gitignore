@@ -140,7 +140,8 @@ site/
 *.7z
 *.rar
 
-# Local source PDFs: keep bibliographic indexes/summaries public, PDFs local only.
+# Local source PDFs: PDFs stay local; the public sources/ files stay short and copyright-safe.
+# The compact source index and all summaries are private: TomiToivio/LaclauGPT-Private literature/.
 /sources/pdfs/
 /sources/**/*.pdf
 

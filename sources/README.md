@@ -14,7 +14,10 @@ copy is the one that came across.
 ## For agents
 
 If you are asked to summarise a source, index a PDF, or maintain reading suggestions, do that work in
-`LaclauGPT-Private/literature/` and follow its `README.md`. The enduring rules, unchanged by the move:
+`LaclauGPT-Private/literature/` and follow its `README.md`. The compact bibliographic index is
+`literature/archive/SOURCES.md` there; the reading notes sit beside it.
+
+The enduring rules, unchanged by the move:
 
 - bibliographic metadata only from verifiable information in the document or a reliable external source;
 - a source's claims stay distinct from LaclauGPT's interpretation;
