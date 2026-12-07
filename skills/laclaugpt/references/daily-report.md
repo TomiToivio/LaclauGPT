@@ -54,7 +54,7 @@ Search current public sources for:
 
 Prefer primary scientific sources, official documents and high-quality journalism. Record publication/event dates. Distinguish source facts from interpretation. Do not predict electoral outcomes, endorse political actors, or turn external ideological labels into automatic classifications.
 
-When a substantial new scientific source is genuinely relevant, write or update a note in the private repository under `LaclauGPT-Private/literature/`, following its README: citation, file hash, summary, relevance. Public repositories publish no literature summaries — do not add one here. Notes must be concise, source-grounded, and copyright-safe.
+When a substantial new scientific source is genuinely relevant, write or update a note in the private repository under `LaclauGPT-Private/literature/`, following its README: citation, file hash, summary, relevance. Public repositories publish no literature summaries — do not add one here. Maintain the compact source index in `TomiToivio/LaclauGPT-Private` at `literature/SOURCES.md`. Never recreate the index in a public repository. Notes must be concise, source-grounded, and copyright-safe.
 
 ## Paper review
 
