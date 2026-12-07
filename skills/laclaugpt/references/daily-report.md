@@ -63,4 +63,4 @@ If a repository problem can only be explained with private operational detail, p
 
 A daily-report schedule authorizes the read/search/summarize operations required to create or update that day's report and any explicitly included publication-safe source-summary updates. It does **not** by itself authorize fixing arbitrary issues, restarting services, merging PRs, changing deployments, or modifying sibling repositories. Those actions require their own explicit user instruction or scheduled authorization.
 
-If the schedule separately authorizes “check and work on issues”, use `skills/hermes-operations/SKILL.md` and keep that action scope distinct from the report itself.
+If the schedule separately authorizes “check and work on issues”, use `skills/laclaugpt/references/hermes-operations.md` and keep that action scope distinct from the report itself.
