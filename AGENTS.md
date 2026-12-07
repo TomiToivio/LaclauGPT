@@ -121,6 +121,16 @@ repository, following its `literature/README.md`. The rules are unchanged:
 4. prefer updating an existing entry over creating duplicates;
 5. do not commit PDFs, extracted full text, private annotations, or long copyrighted passages.
 
+**Why the index is private, not merely moved.** The per-source *LaclauGPT relevance* paragraphs characterise
+the argument and chapter structure of individually copyrighted works, and a public repository is a
+distribution channel that keeps every historical version reachable. Consequences:
+
+- agents with private-repository access add and update index entries **there**, never here;
+- never create or restore `sources/SOURCES.md` in this repository, in a module repository, or in `Noosfaari`;
+- agents without private access record the verified metadata and a short summary in the issue or PR, and an
+  agent with access adds the index entry;
+- `sources/` here carries only a pointer stub. It publishes no index, no summaries and no reading list.
+
 Historically those summaries lived at `sources/` here; they were moved, with their hashes, to
 `literature/archive/` in the private repository on 7 Dec 2026 (#153).
 
