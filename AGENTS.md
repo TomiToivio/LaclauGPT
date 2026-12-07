@@ -109,11 +109,18 @@ Never publish credentials, cookies, browser profiles, private API/backend endpoi
 
 Use `sources/` as the publication-safe literature workspace. Researchers may place local PDFs under `sources/pdfs/`; that directory and all PDFs under `sources/` are Git-ignored.
 
+**The compact source index is private.** `sources/SOURCES.md` lived here until 2026-12-07; it now lives in the private repository [TomiToivio/LaclauGPT-Private](https://github.com/TomiToivio/LaclauGPT-Private) as `literature/SOURCES.md` (moved under issue #193). Its per-source *LaclauGPT relevance* paragraphs characterise the argument and chapter structure of individually copyrighted works, and a public repository is a distribution channel that keeps every historical version reachable. Consequences:
+
+- agents with private-repository access add and update index entries **there**, never here;
+- never create or restore `sources/SOURCES.md` in this repository, in a module repository, or in `Noosfaari`;
+- agents without private access record the verified metadata and a short summary in the issue or PR and let an agent with access add the index entry;
+- the public `sources/` files stay short and copyright-safe: DOI/publisher metadata, topics, and one or two sentences of relevance. No long paraphrase of a book's chapter structure.
+
 When asked to process source PDFs:
 
 1. inspect the local PDFs in `sources/pdfs/`;
 2. identify bibliographic metadata only from verifiable information in the document or a reliable external source;
-3. add/update the compact index in `sources/SOURCES.md`;
+3. record the index entry in the private repository's `literature/SOURCES.md` (see above), or report it for that file if you have no private access;
 4. add/update concise analytical summaries in `sources/SUMMARIES.md`;
 5. distinguish source claims from LaclauGPT interpretation;
 6. explain relevance to `PAPER_DRAFT.md` where material;
