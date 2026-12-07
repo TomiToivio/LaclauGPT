@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PROTOCOL = ROOT / "docs" / "VALIDATION_PROTOCOL.md"
-PAPER = ROOT / "PAPER_DRAFT.md"
+PAPER = ROOT / "LaclauGPT_Ideological_Contestation_Over_AI.md"
 RECORD = ROOT / "docs" / "AI26_STRATIFICATION_88.md"
 
 #: The merged guardrail. Changing the number is a research decision, not a refactor.

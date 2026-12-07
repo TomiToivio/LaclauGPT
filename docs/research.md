@@ -32,7 +32,7 @@ Palonen, M. E. E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarw
 
 ## Current manuscript · unpublished
 
-[**LaclauGPT: Ideological contestation over AI**](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md) is Tomi Toivio's current draft and remains his alone to write and edit. Its claims and methods are provisional; it is not the published EP24 article.
+[**LaclauGPT: Ideological contestation over AI**](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI.md) is Tomi Toivio's current draft and remains his alone to write and edit. Its claims and methods are provisional; it is not the published EP24 article.
 
 ## Methodology and research design
 
@@ -45,3 +45,5 @@ Palonen, M. E. E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarw
 > Human-in-the-loop academic research only. Model outputs are evidence-linked preliminary interpretations requiring human validation.
 
 Developed by [Tomi Toivio](https://orcid.org/0000-0002-1335-0478), University of Helsinki · [Contact](mailto:tomi.toivio@helsinki.fi).
+
+See the [four-manuscript publication plan](PUBLICATION_PLAN.md) for all drafts and deadlines.

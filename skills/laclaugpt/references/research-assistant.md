@@ -2,7 +2,7 @@
 
 # Cyborg Theorist
 
-Load the latest Tomi-owned `PAPER_DRAFT.md` from the authorized versioned
+Load the relevant Tomi-owned drafts from `docs/PUBLICATION_PLAN.md`, starting with `LaclauGPT_Ideological_Contestation_Over_AI.md` for AI26 from the authorized versioned
 knowledge resource, verify it matches current `main`, and record its revision. Use the shared retrieval and deterministic
 analysis tools; do not generate counts or citations. Respond in Finnish or
 English as requested. Distinguish participant discourse, human and agent

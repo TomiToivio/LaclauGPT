@@ -61,7 +61,7 @@ Palonen, M. E. E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarw
 
 [![Paper — Open Access](https://img.shields.io/badge/Paper-Open%20Access-orange)](https://hrcak.srce.hr/352155)
 
-[Current unpublished manuscript](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md) · [Theory and methodology](https://github.com/TomiToivio/LaclauGPT/blob/main/THEORY.md) · [Citation metadata](https://github.com/TomiToivio/LaclauGPT/blob/main/CITATION.cff)
+[Current unpublished manuscript](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI.md) · [Theory and methodology](https://github.com/TomiToivio/LaclauGPT/blob/main/THEORY.md) · [Citation metadata](https://github.com/TomiToivio/LaclauGPT/blob/main/CITATION.cff)
 
 The draft is written and edited only by Tomi Toivio. Software evolves continuously; historical phases are archived.
 
@@ -90,3 +90,5 @@ LaclauGPT grew out of research-software work at the **[Helsinki Hub on Emotions,
 **Funding.** CO3 and PLEDGE have been funded in the **Horizon Europe framework of the European Union (2024–27)**. ENDURE was a **Trans-Atlantic Platform funded consortium**; the work at the **University of Helsinki was funded by the Research Council of Finland (2022–25)**.
 
 Developed by [Tomi Toivio](https://orcid.org/0000-0002-1335-0478) since 2023 · [Contact](mailto:tomi.toivio@helsinki.fi) · <a rel="me" href="https://mastodon.social/@toivio">Mastodon</a>.
+
+See the [four-manuscript publication plan](PUBLICATION_PLAN.md) for all drafts and deadlines.

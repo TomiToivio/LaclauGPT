@@ -1,6 +1,6 @@
 # AI26 public reference case
 
-AI26, **Ideological contestation over AI**, is the canonical public example study for the current LaclauGPT architecture. The study is directly tied to `PAPER_DRAFT.md`, so it provides a realistic, inspectable path from theory to Collection, Analysis and Visualization without making the software itself AI26-specific.
+AI26, **Ideological contestation over AI**, is the canonical public example study for the current LaclauGPT architecture. The study is directly tied to `LaclauGPT_Ideological_Contestation_Over_AI.md`, so it provides a realistic, inspectable path from theory to Collection, Analysis and Visualization without making the software itself AI26-specific.
 
 ## Research design
 

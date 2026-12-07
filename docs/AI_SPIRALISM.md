@@ -113,7 +113,7 @@ See `docs/DATA_COLLECTION_CONFIGURATION.md` for the public/private boundary.
 ## Literature anchors
 
 Verified 2026-09-11 against Crossref/arXiv; full entries are also retained in
-`PAPER_DRAFT.md`.
+`LaclauGPT_Ideological_Contestation_Over_AI.md`.
 
 Human-LLM feedback and belief amplification:
 

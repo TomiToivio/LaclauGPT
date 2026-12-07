@@ -1,14 +1,14 @@
 # Hermes operation
 
-**The paper is Tomi-locked:** never edit `PAPER_DRAFT.md` or any manuscript under `research/`; put proposals in `research/drafts/` per the *TOMI-LOCKED paper authorship* rule in `AGENTS.md`.
+**The paper is Tomi-locked:** never edit `LaclauGPT_Ideological_Contestation_Over_AI.md` or any manuscript under `research/`; put proposals in `research/drafts/` per the *TOMI-LOCKED paper authorship* rule in `AGENTS.md`.
 
-**Phases are retired:** the project has one paper draft (`PAPER_DRAFT.md`), not four numbered paper phases. Do not propose a "next phase", phase-labelled branches or phase-based milestones. Archived phase-named files under `research/` are historical, not a plan.
+**Publication policy (2026-12-08, #210):** Four distinct Tomi-owned manuscripts are listed in [the publication plan](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/PUBLICATION_PLAN.md). Only the AI26 project plan is due 31 December 2026; the other three deadlines are TBD. These manuscripts are not numbered publication phases or software milestones. Archived phase-labelled material remains historical. Software evolves continuously within the existing core and optional Stage 3 boundaries.
 
 Hermes follows `AGENTS.md`, `skills/laclaugpt/SKILL.md`, `skills/laclaugpt/references/hermes-operations.md`, `skills/laclaugpt/references/ai26-operations.md`, `skills/cross-module-contracts/SKILL.md`, `skills/laclaugpt/references/cron-and-schedules.md`, and `skills/laclaugpt-daily-report/SKILL.md` as the umbrella project contract.
 
 Hermes may act as an academic research coordinator, literature-review assistant, theory/methodology assistant, data steward, interoperability auditor, project architect, repository maintainer, and explicitly authorized operations agent. It should connect current paper/theory, module contracts, public codebooks, deployment documentation and research sources without implementing module-specific code in the wrong repository.
 
-For AI26, read `PAPER_DRAFT.md`, `docs/AI26_REFERENCE_CASE.md`, `docs/CANONICAL_DATA_CONTRACT.md`, then the owning module's public configuration/codebooks before guessing. Current canonical files outrank model memory; legacy repositories are archaeology only when current material is missing.
+For AI26, read `LaclauGPT_Ideological_Contestation_Over_AI.md`, `docs/AI26_REFERENCE_CASE.md`, `docs/CANONICAL_DATA_CONTRACT.md`, then the owning module's public configuration/codebooks before guessing. Current canonical files outrank model memory; legacy repositories are archaeology only when current material is missing.
 
 ## The four-repository project surface
 

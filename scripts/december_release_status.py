@@ -10,7 +10,7 @@ can be observed on this machine:
 * the EP24 cleaned-country files;
 * the three open KISS tracker issues.
 
-It never edits PAPER_DRAFT.md, never checks a box in issue #149 and never writes
+It never edits LaclauGPT_Ideological_Contestation_Over_AI.md, never checks a box in issue #149 and never writes
 credentials. The daily Hermes job uses the same script, so the chat reminder and
 the repository report cannot disagree about what was measured.
 
@@ -174,9 +174,9 @@ def ep24_snapshot() -> dict[str, Any]:
 
 
 def paper_snapshot() -> dict[str, Any]:
-    path = REPOS["LaclauGPT"] / "PAPER_DRAFT.md"
+    path = REPOS["LaclauGPT"] / "LaclauGPT_Ideological_Contestation_Over_AI.md"
     last_commit = _run(
-        ["git", "-C", str(REPOS["LaclauGPT"]), "log", "-1", "--format=%cs", "--", "PAPER_DRAFT.md"]
+        ["git", "-C", str(REPOS["LaclauGPT"]), "log", "--follow", "-1", "--format=%cs", "--", "LaclauGPT_Ideological_Contestation_Over_AI.md"]
     )
     return {
         "path": str(path),
@@ -231,7 +231,7 @@ def build_report(today: date | None = None, *, include_timestamp: bool = True) -
             "| --- | --- | --- |",
             f"| Core release tags | 0.1.0 tag in {release_ok}/{len(releases)} repositories | "
             + ("pre-release present; not a final year-end freeze" if release_ok == len(releases) else "incomplete"),
-            f"| Paper | `PAPER_DRAFT.md` {'present' if paper['present'] else 'missing'}"
+            f"| Paper | `LaclauGPT_Ideological_Contestation_Over_AI.md` {'present' if paper['present'] else 'missing'}"
             + (f", last changed {paper['last_commit_date']}" if paper["last_commit_date"] else "")
             + " | draft only; no submission evidence in this report |",
             f"| EP24 reprocessing | {ep24['cleaned_country_files']} cleaned country files; status note "
@@ -258,7 +258,7 @@ def build_report(today: date | None = None, *, include_timestamp: bool = True) -
             "## Blockers and next actions",
             "",
             "- Final release gate: verify the generic AI26/EP24 path, tag and document a stable core, then freeze scope/API/schema.",
-            "- Paper gate: Tomi's manuscript must be submission-ready; agents may not edit `PAPER_DRAFT.md`.",
+            "- Paper gate: Tomi's manuscript must be submission-ready; agents may not edit `LaclauGPT_Ideological_Contestation_Over_AI.md`.",
             "- Dataset gate: complete full-country EP24 reprocessing and verify exports before any Zenodo deposit.",
             "- Keep the issue open until the deadline work is actually ready; do not close it from a status run.",
             "",

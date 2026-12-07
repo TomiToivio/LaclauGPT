@@ -6,7 +6,10 @@ on:
     paths:
       - "docs/**"
       - "research/**"
-      - "PAPER_DRAFT.md"
+      - "LaclauGPT_Ideological_Contestation_Over_AI.md"
+      - "LaclauGPT_AC_DT_Discourse_Engine.md"
+      - "LaclauGPT_AC_DT_Assemblages_and_Graphs.md"
+      - "LaclauGPT_Ideological_Contestation_Over_AI_Preliminary_Results.md"
       - "THEORY.md"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
@@ -34,7 +37,7 @@ jobs:
         run: |
           mkdir -p docs/research
           cp research/*.md docs/research/
-          cp PAPER_DRAFT.md docs/PAPER_DRAFT.md
+          cp LaclauGPT_Ideological_Contestation_Over_AI.md LaclauGPT_AC_DT_Discourse_Engine.md LaclauGPT_AC_DT_Assemblages_and_Graphs.md LaclauGPT_Ideological_Contestation_Over_AI_Preliminary_Results.md docs/
           cp THEORY.md docs/THEORY.md
 
       - name: Build with Jekyll
