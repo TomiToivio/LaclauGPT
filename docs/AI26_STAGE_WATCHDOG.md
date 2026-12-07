@@ -48,6 +48,12 @@ The recipient is configured in the cron line, not committed. Do not redirect std
 
 ## Verification required
 
+Run the self-test directly; it is kept under `scripts/` because the meta-repository has no root `tests/` directory by contract:
+
+```sh
+python -m pytest -q scripts/ai26_stage_watchdog_test.py
+```
+
 - Healthy case: no notification, exit 0, state `ok`.
 - Wrong branch: `not_main` and exit 1.
 - Behind with a schema-affecting path: `schema_drift` and exit 1, before the stage burns a tick.

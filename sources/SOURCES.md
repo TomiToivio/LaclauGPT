@@ -52,3 +52,12 @@ Agents should add one compact entry per source and update existing entries rathe
 - **Topics:** network society; informationalism; communication networks; flows; nodes; space of flows; space of places; media; power; institutions; globalization; network enterprise
 - **Status:** summarized
 - **LaclauGPT relevance:** High as a deliberately light sociological contextual layer before full discourse analysis. Castells supplies a compact vocabulary for actors, organisations, networks, nodes, communication channels, flows, local places and mediated/translocal spaces. Used conservatively, this helps contextualise a source item without prematurely imposing Laclauian, Bourdieusian, Luhmannian or other stronger theoretical interpretations. It should not be mistaken for a formal SNA method or used to infer network structure from unsupported evidence.
+
+### Nico Carpentier — *The Discursive-Material Knot: Cyprus in Conflict and Community Media Participation* (2017)
+
+- **Venue / publisher:** Peter Lang, New York
+- **DOI / URL:** https://doi.org/10.3726/978-1-4331-3754-9
+- **Local PDF filename:** `The Discursive-Material Knot.pdf`
+- **Topics:** discourse theory; discursive-material knot; assemblage; new materialism; ANT; Deleuze and Guattari; rhizome; participation; community media; conflict transformation; antagonism; agonism; Cyprus; CCMC/MYCYradio; discourse-material analysis (DMA); sensitizing concepts
+- **Status:** summarized
+- **LaclauGPT relevance:** Very high as the bridge source between Laclau–Mouffe discourse theory and assemblage/materialist theory. Carpentier begins inside discourse theory and adds a non-hierarchical material dimension plus structure/agency, producing a four-component model and an ontic notion of assemblage. The book connects to the Spinoza → Deleuze & Guattari → Hardt & Negri → DeLanda continuum through rhizome, assemblage, material agency, invitation, investment, dislocation and territorialisation, and it speaks directly to AC/DT and HEPP through discourse-theoretical analysis, participation and agonism. It does not itself complete the Hardt & Negri or posthumanist/new-materialist synthesis; its anthropocentric definition of discourse is a deliberate compatibility limit rather than a defect.
