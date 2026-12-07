@@ -33,6 +33,24 @@ Keep real schedules and host details outside public repositories, preferably und
 
 Do not infer a permission that is absent or false.
 
+### LaclauGPT umbrella daily job (#177)
+
+The single umbrella job `laclaugpt-daily` runs daily at 18:00 Europe/Helsinki on
+NooPunk. It loads `laclaugpt`, reads #177 and #149, writes the public
+`docs/reports/YYYY-MM-DD.md` without overwriting module sections, keeps private
+diagnostics under the private root, and sends the public-safe summary to Telegram and
+`tomi.toivio@helsinki.fi`.
+
+- One umbrella job only. The component Collection, Analysis and Visualization jobs
+  are separate and remain.
+- Use a run ID and a non-overlapping execution window; a second umbrella report for the
+  same date is a failure, not redundancy.
+- A manual run and the first scheduled run must both be verified, including report
+  commit, Telegram delivery and email delivery.
+- If a channel is unavailable, report the exact failed channel and leave the other
+  channel working; never claim both succeeded. Do not create a replacement job as a
+  workaround.
+
 ## Standard jobs
 
 ### Repository watch
