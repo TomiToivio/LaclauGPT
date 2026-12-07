@@ -110,3 +110,12 @@ Unrelated personal jobs (`paper-ledger-sync-107`, `noosfaari-writing-daily-check
 - After both research-assistant migration PRs merge, confirm remaining alias callers resolve the umbrella reference and no duplicate job exists.
 - Operator: remove stale blanket SSH-denied assumptions from the umbrella job prompt. Attempt authorized, bounded, noninteractive read-only Laskin checks; report the actual observation or the specific current failure, rather than assuming permanent inaccessibility. Verify this in the next scheduled report.
 - Keep the Collection #629 independent scientific/technical execution guarantees until an operator verifies equivalent failure isolation or Tomi approves the split explicitly.
+
+## Host acceptance checklist (authorized NooPunk operator)
+
+- [ ] Record the reviewed main revision and pointer resolution for each job and remaining legacy caller; preserve a private rollback copy.
+- [ ] Confirm scheduler timezone, working directory, private logs, locks, timeout and retry ledger. Keep sensitive operational details private.
+- [ ] Record a manual and scheduled run per job, delivery outcomes, independent error handling, duplicate prevention, lock contention and timeout recovery. The Analysis and Visualization manual runs were reported successful on #171; scheduled runs remain pending.
+- [ ] Reconcile Collection #629 with the proposed single entrypoint: preserve independently scheduled scientific reporting and technical maintenance until Tomi approves a change and the operator demonstrates independent locks, bounded budgets, retries and recovery.
+- [ ] Retire any remaining alias only after caller migration and operator verification; continuous workers, CI and script-only monitors are unaffected.
+- [ ] Keep #171 open until host acceptance and all reviewed PRs are complete.
