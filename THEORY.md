@@ -7,6 +7,13 @@ human_readable: true
 machine_readable: true
 normative_for_agents: true
 sources:
+  - id: baraldi_2021
+    author: Claudio Baraldi, Giancarlo Corsi and Elena Esposito
+    title: "Unlocking Luhmann: A Keyword Introduction to Systems Theory"
+    translator: Katherine Walker
+    publisher: Bielefeld University Press
+    year: 2021
+    doi: 10.14361/9783839456743
   - id: laclau_2005
     author: Ernesto Laclau
     title: On Populist Reason
@@ -70,7 +77,7 @@ interpretation_policy:
 
 This file is the compact theoretical and methodological contract for LaclauGPT. It is written for both researchers and software agents. It summarises the concepts from Ernesto Laclau, Ernesto Laclau and Chantal Mouffe, and Emilia Palonen that are operationalised in this repository, and states what the code may and may not infer from textual data.
 
-It does **not** replace the books, the paper, or human interpretation. It defines the minimum conceptual discipline expected from prompts, schemas, code, tests, agents, visualisations, and documentation. It also cites Paul Feyerabend’s *Against Method* as a methodological classic behind AC/DT; that citation does not make “anything goes” a licence for arbitrary interpretation. Simon Lindgren’s *Data Theory* is cited as the computational-methodological companion to that stance; it does not make a model output into a theoretical concept. Hannah Richter’s *The Politics of Orientation* is cited only as a comparative Stage 3 source; it does not add an operational concept.
+It does **not** replace the books, the paper, or human interpretation. It defines the minimum conceptual discipline expected from prompts, schemas, code, tests, agents, visualisations, and documentation. It also cites Paul Feyerabend’s *Against Method* as a methodological classic behind AC/DT; that citation does not make “anything goes” a licence for arbitrary interpretation. Simon Lindgren’s *Data Theory* is cited as the computational-methodological companion to that stance; it does not make a model output into a theoretical concept. Hannah Richter’s *The Politics of Orientation* is cited only as a comparative Stage 3 source; it does not add an operational concept. The Baraldi–Corsi–Esposito keyword introduction to Luhmann is cited as a Stage 3 concept map; it supplies vocabulary for the comparison, not an operational method.
 
 The central methodological principle is relational and evidence-first: LaclauGPT should analyse how political meanings, identities, demands, frontiers and collective subjects are articulated, rather than treating theory as a keyword dictionary or texts as containers of pre-existing ideological labels.
 
@@ -529,6 +536,8 @@ At the time this file was introduced, the repository already reflects several of
 Future changes should strengthen this alignment rather than weaken it.
 
 ## References
+
+Baraldi, C., Corsi, G., & Esposito, E. (2021). *Unlocking Luhmann: A Keyword Introduction to Systems Theory* (K. Walker, Trans.). Bielefeld University Press. https://doi.org/10.14361/9783839456743
 
 Carpentier, N. (2017). *The Discursive-Material Knot: Cyprus in Conflict and Community Media Participation*. Peter Lang. https://doi.org/10.3726/978-1-4331-3754-9
 
