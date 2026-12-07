@@ -8,7 +8,7 @@ The active development branch is `main`. Create short-lived branches from `main`
 
 This file used to say that "the scientific programme is currently in Phase 1", that "Phase 2 is optional", and that Phases 3 and 4 concerned interpretation and results. **That is no longer the project's model.**
 
-There is **one paper draft**, [`PAPER_DRAFT.md`](../PAPER_DRAFT.md), written by Tomi Toivio and currently being rewritten. It is expected to combine what the earlier plans called Phases 1–3 into a single argument. Archived phase-named documents under `research/` are working notes and historical plans, not stages to complete.
+There are **four separate manuscripts**, listed in [`MANUSCRIPTS.md`](../MANUSCRIPTS.md), all written by Tomi Toivio. The AI26 project plan is the only one with a dated deadline (31 December 2026); the AC/DT discourse engine, AC/DT assemblages-and-graphs extension and AI26 preliminary-results paper are TBD. Archived phase-named documents under `research/` are working notes and historical plans, not stages to complete.
 
 Do not:
 

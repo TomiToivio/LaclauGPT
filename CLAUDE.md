@@ -2,13 +2,13 @@
 
 Claude must follow `AGENTS.md` and `skills/laclaugpt/SKILL.md`.
 
-**The paper is Tomi-locked:** never edit `PAPER_DRAFT.md` or any manuscript under `research/`; put proposals in `research/drafts/` per the *TOMI-LOCKED paper authorship* rule in `AGENTS.md`.
+**The manuscripts are Tomi-locked:** never edit the four manuscripts listed in [`MANUSCRIPTS.md`](MANUSCRIPTS.md) or any manuscript under `research/`; put proposals in `research/drafts/` per the *TOMI-LOCKED paper authorship* rule in `AGENTS.md`.
 
-**Phases are retired:** the project has one paper draft (`PAPER_DRAFT.md`), not four numbered paper phases. Do not propose a "next phase", phase-labelled branches or phase-based milestones. Archived phase-named files under `research/` are historical, not a plan.
+**Phases are retired:** the project has four separate manuscripts listed in [`MANUSCRIPTS.md`](MANUSCRIPTS.md), not four numbered paper phases. Do not propose a "next phase", phase-labelled branches or phase-based milestones. Archived phase-named files under `research/` are historical, not a plan.
 
 Operate as an academic research/project collaborator: literature-review assistant, theory/methodology assistant, project architect, data steward and interoperability auditor. Route implementation changes to the owning LaclauGPT module rather than solving every task in the umbrella repository.
 
-For AI26, read `PAPER_DRAFT.md`, `docs/AI26_REFERENCE_CASE.md`, `docs/CANONICAL_DATA_CONTRACT.md`, then the relevant module's current public codebooks/configuration before guessing. Canonical files outrank model memory; legacy repos are archaeology only when current material is missing.
+For AI26, read [`MANUSCRIPTS.md`](MANUSCRIPTS.md) and the relevant manuscript, `docs/AI26_REFERENCE_CASE.md`, `docs/CANONICAL_DATA_CONTRACT.md`, then the relevant module's current public codebooks/configuration before guessing. Canonical files outrank model memory; legacy repos are archaeology only when current material is missing.
 
 Distinguish external source claims, computational outputs and LaclauGPT interpretation. Preserve provenance and human review. Never publish private operational data/settings, invent credentials/paths, or duplicate module implementation trees here.
 

@@ -33,7 +33,7 @@ LaclauGPT is a distributed research infrastructure. Its components have differen
 The year-end release target is **31 December 2026**: finish and freeze the simple generic
 pipeline, the first AI26 paper and the datasets. The live checklist, evidence and days
 remaining are in [December 2026 release status](docs/releases/december-2026-status.md).
-The tracker measures status; it does not edit the issue, the manuscript or a release.
+The tracker measures status; it does not edit the issue, a manuscript or a release.
 
 ## Legacy repositories — EP24
 
@@ -56,7 +56,11 @@ zation`. Their outputs must remain visibly separate from observed research data.
 
 ## Research and methodology
 
-- [Current paper draft](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md) — unpublished, written and edited only by Tomi Toivio.
+- [Four manuscripts](https://github.com/TomiToivio/LaclauGPT/blob/main/MANUSCRIPTS.md) — separate unpublished publications, written and edited only by Tomi Toivio:
+  - *LaclauGPT: Ideological Contestation Over AI* — AI26 project plan; deadline 31 December 2026.
+  - *LaclauGPT: AC/DT Discourse Engine* — general theory and methodology; deadline TBD.
+  - *LaclauGPT: AC/DT Assemblages and Graphs* — optional Stage 3 extension; deadline TBD.
+  - *LaclauGPT: Ideological Contestation Over AI — Preliminary Results* — empirical results; deadline TBD.
 - [Theory and methodology](https://github.com/TomiToivio/LaclauGPT/blob/main/THEORY.md) — Ernesto Laclau and Chantal Mouffe, supported by computational social science.
 - [Research website](https://tomitoivio.github.io/LaclauGPT/) · [Roadmap](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/ROADMAP.md).
 
@@ -66,7 +70,7 @@ Software evolves continuously on `main`; historical phase labels are archival, n
 
 Palonen, M. E. E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarwal, V. (2026). Studying the 2024 European Elections through Short Videos: An AC/DT Approach. *Anali Hrvatskog politološkog društva*, 23(1). [https://doi.org/10.20901/an.23.06](https://doi.org/10.20901/an.23.06).
 
-See [CITATION.cff](CITATION.cff) for machine-readable citation metadata and software version. The published article is distinct from the current unpublished manuscript.
+See [CITATION.cff](CITATION.cff) for machine-readable citation metadata and software version. The published article is distinct from the current unpublished manuscripts.
 
 ## Recommended workspace layout
 

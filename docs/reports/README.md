@@ -4,7 +4,7 @@ This directory stores concise daily research-and-development briefs for the **La
 
 ## Source of truth
 
-- [`PAPER_DRAFT.md`](../../PAPER_DRAFT.md) is the latest working manuscript, edited only by Tomi. Agents submit separate proposals under `research/drafts/`.
+- [`MANUSCRIPTS.md`](../../MANUSCRIPTS.md) lists the four separate, Tomi-owned manuscripts and their deadlines. Agents read them but never edit them; proposals go under `research/drafts/`.
 - The numbered publication phases are retired. Organize new reports by research questions, evidence, methods, validation and continuous software development. Older daily reports retain their historical terminology.
 - Reports are secondary working notes and recommendations. They do not override the paper, theory documentation, validation protocol, issues, or code.
 - There is no implied paper deadline or countdown unless one is explicitly established in the repository.

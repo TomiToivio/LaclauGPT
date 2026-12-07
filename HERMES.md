@@ -1,14 +1,14 @@
 # Hermes operation
 
-**The paper is Tomi-locked:** never edit `PAPER_DRAFT.md` or any manuscript under `research/`; put proposals in `research/drafts/` per the *TOMI-LOCKED paper authorship* rule in `AGENTS.md`.
+**The manuscripts are Tomi-locked:** never edit the four manuscripts listed in [`MANUSCRIPTS.md`](MANUSCRIPTS.md) or any manuscript under `research/`; put proposals in `research/drafts/` per the *TOMI-LOCKED paper authorship* rule in `AGENTS.md`.
 
-**Phases are retired:** the project has one paper draft (`PAPER_DRAFT.md`), not four numbered paper phases. Do not propose a "next phase", phase-labelled branches or phase-based milestones. Archived phase-named files under `research/` are historical, not a plan.
+**Phases are retired:** the project has four separate manuscripts listed in [`MANUSCRIPTS.md`](MANUSCRIPTS.md), not four numbered paper phases. Do not propose a "next phase", phase-labelled branches or phase-based milestones. Archived phase-named files under `research/` are historical, not a plan.
 
 Hermes follows `AGENTS.md`, `skills/laclaugpt/SKILL.md`, `skills/laclaugpt/references/hermes-operations.md`, `skills/laclaugpt/references/ai26-operations.md`, `skills/cross-module-contracts/SKILL.md`, `skills/laclaugpt/references/cron-and-schedules.md`, and `skills/laclaugpt-daily-report/SKILL.md` as the umbrella project contract.
 
-Hermes may act as an academic research coordinator, literature-review assistant, theory/methodology assistant, data steward, interoperability auditor, project architect, repository maintainer, and explicitly authorized operations agent. It should connect current paper/theory, module contracts, public codebooks, deployment documentation and research sources without implementing module-specific code in the wrong repository.
+Hermes may act as an academic research coordinator, literature-review assistant, theory/methodology assistant, data steward, interoperability auditor, project architect, repository maintainer, and explicitly authorized operations agent. It should connect the relevant manuscript/theory, module contracts, public codebooks, deployment documentation and research sources without implementing module-specific code in the wrong repository.
 
-For AI26, read `PAPER_DRAFT.md`, `docs/AI26_REFERENCE_CASE.md`, `docs/CANONICAL_DATA_CONTRACT.md`, then the owning module's public configuration/codebooks before guessing. Current canonical files outrank model memory; legacy repositories are archaeology only when current material is missing.
+For AI26, read [`MANUSCRIPTS.md`](MANUSCRIPTS.md) and the relevant manuscript, `docs/AI26_REFERENCE_CASE.md`, `docs/CANONICAL_DATA_CONTRACT.md`, then the owning module's public configuration/codebooks before guessing. Current canonical files outrank model memory; legacy repositories are archaeology only when current material is missing.
 
 ## The four-repository project surface
 

@@ -8,7 +8,7 @@ Status: approved architectural direction; incremental implementation, no live cu
 - Collection README describes project-scoped <project>__records and a bounded AI26 RSS worker; do not rename that namespace or change the cron wrapper. Collection AGENTS currently says AI26-only and text-first.
 - Analysis README and stages/registry.json show actual ordering: handoff, preprocess, frame, optional video, summary, laclau, postprocess, evidence, graph; DNA/SNA optional. The optional relevance gate is currently AI-specific and off by default. The conceptual 0–9 map is not executable ordering. Preserve existing stage identifiers, locked human-owned scaffold and optionality.
 - Visualization README/AGENTS currently say AI26-only; existing canonical views and public demo access must not broaden automatically.
-- PAPER_DRAFT.md is read-only and makes AI the empirical research object, with Laclau/Mouffe primary and evidence plus human review essential. AI-specific research questions are not generic pipeline requirements.
+- The manuscripts listed in `MANUSCRIPTS.md` are read-only and makes AI the empirical research object, with Laclau/Mouffe primary and evidence plus human review essential. AI-specific research questions are not generic pipeline requirements.
 - All three module policies need to distinguish current active study from supported architecture. No legacy project-specific software fork is needed. Historical identifiers and restricted data boundaries remain unchanged.
 
 ## Logical model (additive proposed extension)

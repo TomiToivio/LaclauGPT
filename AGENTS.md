@@ -15,11 +15,11 @@ These rules take precedence over any broad permissions or proactive duties below
 
 ## TOMI-LOCKED paper authorship
 
-Tomi Toivio alone writes the research paper. Treat **`PAPER_DRAFT.md`** — and every other manuscript, on every branch — as read-only. Agents may proofread Tomi's existing text for spelling, grammar, punctuation and typographical errors. Report suggested corrections separately by default. Apply a correction to a manuscript only when Tomi explicitly authorizes proofreading edits to that file and passage in the current task.
+Tomi Toivio alone writes the four manuscripts listed in **`MANUSCRIPTS.md`**. Treat every one of them — and every other manuscript, on every branch — as read-only. Agents may proofread Tomi's existing text for spelling, grammar, punctuation and typographical errors. Report suggested corrections separately by default. Apply a correction to a manuscript only when Tomi explicitly authorizes proofreading edits to that file and passage in the current task.
 
-Put substantive proposals in a separate Markdown file under **`research/drafts/`** (see `research/README.md`, `research/drafts/README.md` and `research/drafts/TEMPLATE.md` for the shape), labelled as agent suggestions for Tomi. Identify the paper section, explain the proposed change and cite relevant evidence. Tomi decides whether to incorporate a proposal and writes the manuscript text himself. An issue requesting a new count, a sampling decision, a documentation refresh or alignment with code does not authorize editing the paper. This rule also applies to pull requests and automated updates.
+Put substantive proposals in a separate Markdown file under **`research/drafts/`** (see `research/README.md`, `research/drafts/README.md` and `research/drafts/TEMPLATE.md` for the shape), labelled as agent suggestions for Tomi. Identify the target manuscript and section, explain the proposed change and cite relevant evidence. Tomi decides whether to incorporate a proposal and writes the manuscript text himself. An issue requesting a new count, a sampling decision, a documentation refresh or alignment with code does not authorize editing a manuscript. This rule also applies to pull requests and automated updates.
 
-`PAPER_DRAFT.md` is being rewritten by Tomi. Until the new version lands, its section numbering and claims are provisional; do not restructure it around them.
+The AI26 project plan (`LaclauGPT_Ideological_Contestation_Over_AI.md`) is being rewritten by Tomi and has the only dated deadline, 31 December 2026. The other three manuscripts are separate drafts with TBD deadlines. Until a new version lands, a manuscript's section numbering and claims are provisional; do not restructure it around them or treat the four as sequential phases.
 
 
 ## Main-first branch policy (2026-12-07; owner directive)
@@ -32,7 +32,7 @@ Put substantive proposals in a separate Markdown file under **`research/drafts/`
 
 ## Phases are retired, and software is continuous
 
-**The project no longer divides its papers into phases.** Earlier guidance in this repository numbered four paper plans — Phase 1 research plan, Phase 2 expanded framework, Phase 3 preliminary results, Phase 4 final results. Tomi has retired that scheme: there is now **one paper draft**, `PAPER_DRAFT.md`, which is expected to combine what those plans separated.
+**The project no longer divides its papers into phases.** Earlier guidance in this repository numbered four paper plans — Phase 1 research plan, Phase 2 expanded framework, Phase 3 preliminary results, Phase 4 final results. Tomi has retired that scheme. There are now **four separate manuscripts**, listed in [`MANUSCRIPTS.md`](MANUSCRIPTS.md): the AI26 project plan, the AC/DT discourse-engine description, the AC/DT assemblages-and-graphs extension, and the AI26 preliminary-results paper. They are separate publications, not sequential development stages.
 
 Therefore, agents must not:
 
@@ -55,7 +55,7 @@ This is the umbrella/meta repository. Implementation remains in the owning modul
 
 Before guessing project semantics, read current canonical material. For AI26 use this order:
 
-1. `PAPER_DRAFT.md` (Tomi's draft — read, never edit)
+1. [`MANUSCRIPTS.md`](MANUSCRIPTS.md) and the relevant Tomi-owned manuscript (read, never edit)
 2. `docs/AI26_REFERENCE_CASE.md`
 3. `docs/CANONICAL_DATA_CONTRACT.md` and architecture/runtime docs
 4. current public module codebooks/configuration in the owning repository
@@ -95,7 +95,7 @@ Agents must not present provisional computational outputs as validated political
 
 ## AI26 public reference case
 
-AI26 (`Ideological contestation over AI`) is the canonical public reference study for the current LaclauGPT architecture because the modular system is being developed primarily alongside the public paper draft in `PAPER_DRAFT.md`. Agents should use AI26 when they need a realistic cross-module example, while keeping implementations study-agnostic.
+AI26 (`Ideological contestation over AI`) is the canonical public reference study for the current LaclauGPT architecture because the modular system is being developed primarily alongside the public AI26 project plan, `LaclauGPT_Ideological_Contestation_Over_AI.md`. Agents should use AI26 when they need a realistic cross-module example, while keeping implementations study-agnostic.
 
 Public repositories MAY contain publication-safe AI26 methodology: project/arena definitions, conceptual codebooks, sensitising formation labels, analytic hints, public source-family examples, synthetic fixtures, example prompts and secret-free runtime profiles. This material should track the paper and documented situation reports.
 
@@ -117,7 +117,7 @@ repository, following its `literature/README.md`. The rules are unchanged:
 
 1. identify bibliographic metadata only from verifiable information in the document or a reliable external source;
 2. distinguish source claims from LaclauGPT interpretation;
-3. explain relevance to `PAPER_DRAFT.md` where material;
+3. explain relevance to the relevant manuscript in `MANUSCRIPTS.md` where material;
 4. prefer updating an existing entry over creating duplicates;
 5. do not commit PDFs, extracted full text, private annotations, or long copyrighted passages.
 

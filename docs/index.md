@@ -55,15 +55,15 @@ LaclauGPT is independently citable research software. The four repositories have
 
 Software author: [Tomi Toivio · ORCID 0000-0002-1335-0478](https://orcid.org/0000-0002-1335-0478), University of Helsinki. Initial pre-release: v0.1.0.
 
-## Published research and current draft
+## Published research and current manuscripts
 
 Palonen, M. E. E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarwal, V. (2026). Studying the 2024 European Elections through Short Videos: An AC/DT Approach. *Anali Hrvatskog politološkog društva*, 23(1). [DOI: 10.20901/an.23.06](https://doi.org/10.20901/an.23.06).
 
 [![Paper — Open Access](https://img.shields.io/badge/Paper-Open%20Access-orange)](https://hrcak.srce.hr/352155)
 
-[Current unpublished manuscript](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md) · [Theory and methodology](https://github.com/TomiToivio/LaclauGPT/blob/main/THEORY.md) · [Citation metadata](https://github.com/TomiToivio/LaclauGPT/blob/main/CITATION.cff)
+[Four unpublished manuscripts](https://github.com/TomiToivio/LaclauGPT/blob/main/MANUSCRIPTS.md) · [Theory and methodology](https://github.com/TomiToivio/LaclauGPT/blob/main/THEORY.md) · [Citation metadata](https://github.com/TomiToivio/LaclauGPT/blob/main/CITATION.cff)
 
-The draft is written and edited only by Tomi Toivio. Software evolves continuously; historical phases are archived.
+The manuscripts are written and edited only by Tomi Toivio. Software evolves continuously; historical phases are archived.
 
 > Model outputs are provisional evidence-linked interpretations, not final scientific findings. Human researcher validation is essential.
 
