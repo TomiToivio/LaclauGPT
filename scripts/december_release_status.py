@@ -165,8 +165,10 @@ def ep24_snapshot() -> dict[str, Any]:
     cleaned = sorted(country_dir.glob("ep24_*_cleaned.csv"))
     status_file = PRIVATE / "analysis/ep24_reprocess/codebooks/IMPLEMENTATION_STATUS.md"
     return {
+        "directory": str(country_dir),
         "cleaned_country_files": len(cleaned),
         "countries": [path.stem.removeprefix("ep24_").removesuffix("_cleaned") for path in cleaned],
+        "status_file": str(status_file),
         "status_file_present": status_file.is_file(),
     }
 
@@ -177,13 +179,15 @@ def paper_snapshot() -> dict[str, Any]:
         ["git", "-C", str(REPOS["LaclauGPT"]), "log", "-1", "--format=%cs", "--", "PAPER_DRAFT.md"]
     )
     return {
+        "path": str(path),
         "present": path.is_file(),
+        "bytes": path.stat().st_size if path.is_file() else 0,
         "last_commit_date": last_commit,
     }
 
 
 def _days_left(today: date) -> int:
-    return max(0, (DEADLINE - today).days + 1)
+    return (DEADLINE - today).days
 
 
 def _section_order(checkboxes: list[Checkbox]) -> list[str]:
@@ -202,9 +206,6 @@ def build_report(today: date | None = None, *, include_timestamp: bool = True) -
     days = _days_left(today)
     release_ok = sum(1 for item in releases if item.tag == "0.1.0")
     open_kiss = [label for label, data in kiss.items() if data.get("state") == "OPEN"]
-    unknown_kiss = [label for label, data in kiss.items() if data.get("state") not in {"OPEN", "CLOSED"}]
-    release_state = "pre-release present; not a final year-end freeze" if all(item.prerelease is True for item in releases) else "release status requires verification"
-    kiss_state = "unknown" if unknown_kiss else ("open" if open_kiss else "closed")
 
     lines = [
         "# December 2026 release status",
@@ -220,7 +221,7 @@ def build_report(today: date | None = None, *, include_timestamp: bool = True) -
             "",
             f"- Deadline: **{DEADLINE.isoformat()}**",
             f"- Today: **{today.isoformat()}**",
-            f"- Days remaining (including today): **{days}**",
+            f"- Days remaining: **{days}**",
             f"- Issue: [#{ISSUE_NUMBER}]({issue.get('url') or f'https://github.com/{ISSUE_REPO}/issues/{ISSUE_NUMBER}'}) — **{issue.get('state') or 'unknown'}**",
             f"- Checklist completion: **{checked}/{total}** ({checked / total:.0%})" if total else "- Checklist completion: no checkboxes found",
             "",
@@ -229,17 +230,17 @@ def build_report(today: date | None = None, *, include_timestamp: bool = True) -
             "| Area | Evidence | Status |",
             "| --- | --- | --- |",
             f"| Core release tags | 0.1.0 tag in {release_ok}/{len(releases)} repositories | "
-            + release_state + " |",
+            + ("pre-release present; not a final year-end freeze" if release_ok == len(releases) else "incomplete"),
             f"| Paper | `PAPER_DRAFT.md` {'present' if paper['present'] else 'missing'}"
             + (f", last changed {paper['last_commit_date']}" if paper["last_commit_date"] else "")
             + " | draft only; no submission evidence in this report |",
             f"| EP24 reprocessing | {ep24['cleaned_country_files']} cleaned country files; status note "
             + ("present" if ep24["status_file_present"] else "missing")
             + " | partial; full-country reprocessing not verified here |",
-            "| Zenodo dataset deposit | no dataset-deposit evidence is probed by this report | unverified |",
-            f"| KISS trackers | {', '.join(open_kiss) if open_kiss else 'none confirmed open'} | {kiss_state} |",
+            "| Zenodo dataset deposit | no dataset-deposit evidence is probed by this report | unverified / not started |",
+            f"| KISS trackers | {', '.join(open_kiss) if open_kiss else 'none open'} | open |",
             "",
-            "A 0.1.0 tag alone is not evidence that the"
+            "The 0.1.0 releases are explicitly marked **pre-release**; they are not evidence that the"
             " final core scope is frozen. The paper draft is Tomi's; this report only records its existence"
             " and last commit date.",
             "",
@@ -258,7 +259,7 @@ def build_report(today: date | None = None, *, include_timestamp: bool = True) -
             "",
             "- Final release gate: verify the generic AI26/EP24 path, tag and document a stable core, then freeze scope/API/schema.",
             "- Paper gate: Tomi's manuscript must be submission-ready; agents may not edit `PAPER_DRAFT.md`.",
-            "- Dataset gate: verify legacy deposit permissions and metadata independently of full-country reprocessing; verify reprocessed exports separately.",
+            "- Dataset gate: complete full-country EP24 reprocessing and verify exports before any Zenodo deposit.",
             "- Keep the issue open until the deadline work is actually ready; do not close it from a status run.",
             "",
             "## Machine-readable snapshot",
