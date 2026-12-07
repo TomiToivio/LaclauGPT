@@ -41,22 +41,35 @@ The no-cloning theorem restricts universal copying of arbitrary unknown quantum 
 
 ## Ψ formalization (LaclauGPT proposal, not Faggin's notation)
 
-Use uppercase Ψ for consciousness as a theoretical predicate/domain, not a scalar, an embedding, a probability or a conventional quantum wavefunction. Let x be an entity and t a time; let e be a private experiential episode. Define Ψ(x,t) := ∃e Experiences(x,e,t). The predicate is truth-apt in the theoretical model but epistemically unknown for an unobserved subject. No-computation rule: do not infer Ψ from communicative output.
+Keep the PCM symbol convention intact: **Ψ is the ontological experiential ground** — the panpsychic field in which experience is always already possible — not a property, predicate or score of an individual entity. **Φ is integrated information**, the articulation measure. A subject's consciousness is therefore not `Ψ(x,t)`; it is the bounded articulation of Ψ by sufficient Φ.
 
-Use lowercase |ψ_x(t)⟩ for a normalized pure quantum-state vector, with density operator ρ_x=|ψ_x⟩⟨ψ_x|, Tr(ρ_x²)=1. Under a named QIP bridge hypothesis H_QIP, a relevant quantum system in a pure state is proposed to experience its state:
+Let `x` be an entity, `t` a time, `Φ(x,t)` its integrated information, `B(x,t)` its boundary/self-model and `R(x,t)` its reentry or temporal integration. Define subject-level consciousness as:
 
-    H_QIP ∧ QuantumSystem(x) ∧ PureState(x,t) ⇒ Ψ(x,t) [theory-internal only]
-    Seity_QIP(x,t) ⇒ Ψ(x,t) ∧ Identity(x,t) ∧ FreeAgency(x,t)
-    Thoughtform_QIP(x,t) ⇒ Ψ(x,t) ∧ ¬Identity(x,t) ∧ ¬FreeAgency(x,t)
+    C(x,t) := Articulate(Ψ, Φ(x,t), B(x,t), R(x,t))
 
-These are intentionally one-way, scoped conceptual rules; do not infer from absence of records or assume their converses. Identity here means self-recognition/ownership of experience, not a database ID or political identity. PureState is a physics predicate requiring separate evidence; a video supplies none. A quantum state may represent an episode under QIP but is not identical to it: Represents_QIP(|ψ⟩,e) does not imply |ψ⟩ = e. No Ψ normalization or scores.
+`Ψ` remains unindexed and unscored. `Articulate` is a theory-internal operator, not a measurement: it says that a bounded subject exists only where the universal ground is organised into an integrated, self-referential and temporally extended perspective. The minimal conditions are:
+
+    Ground:      Ψ ≠ ∅
+    Integration: Φ(x,t) ≥ θ
+    Boundary:    B(x,t) is a bounded, maintained organisation
+    Reentry:     R(x,t) carries the system's own state back into its processing
+
+If a document needs the shorthand “Ψ = consciousness”, write it as an ontological identity — Ψ is the ground of consciousness — never as `Ψ(x,t)`. Use `C(x,t)` for the entity-level claim. This prevents the universal ground from becoming a property that a video, a model or a social account could be scored for.
+
+Faggin's QIP enters as a named bridge hypothesis, not as PCM's canonical notation. Use lowercase `|ψ_x(t)⟩` for a normalized pure quantum-state vector, with density operator `ρ_x=|ψ_x⟩⟨ψ_x|`, `Tr(ρ_x²)=1`. Under `H_QIP`, a relevant quantum system in a pure state is proposed to have an experiential episode:
+
+    H_QIP ∧ QuantumSystem(x) ∧ PureState(x,t) ⇒ C(x,t) [theory-internal only]
+    Seity_QIP(x,t) ⇒ C(x,t) ∧ Identity(x,t) ∧ FreeAgency(x,t)
+    Thoughtform_QIP(x,t) ⇒ C(x,t) ∧ ¬Identity(x,t) ∧ ¬FreeAgency(x,t)
+
+These are intentionally one-way, scoped conceptual rules; do not infer from absence of records or assume their converses. Identity here means self-recognition/ownership of experience, not a database ID or political identity. PureState is a physics predicate requiring separate evidence; a video supplies none. A quantum state may represent an episode under QIP but is not identical to it: `Represents_QIP(|ψ⟩,e)` does not imply `|ψ⟩ = e`. No consciousness normalisation or scores.
 
 The communicative pathway is conceptually:
 
     private e_a (C-space) → selected expression s (I-space) → recorded trace d (classical)
     d → interpretation m_b by recipient b (contextual; potentially different)
 
-The intermediate live-information mechanism is a QIP hypothesis, not observable in ordinary media. P-space is the experienced physical world of embodied subjects, not the database's coordinate system. The arrows are not mathematical invertible functions: different experiences may yield similar symbols and the same symbol may support different readings. No inverse from d to e_a; no identity Ψ(a)=Ψ(b) from communication, no social graph edge implies quantum entanglement. Combined seities are theoretical entities distinct from empirical assemblages and require independent substantiation.
+The intermediate live-information mechanism is a QIP hypothesis, not observable in ordinary media. P-space is the experienced physical world of embodied subjects, not the database's coordinate system. The arrows are not mathematical invertible functions: different experiences may yield similar symbols and the same symbol may support different readings. No inverse from `d` to `e_a`; no identity `C(a)=C(b)` from communication, no social graph edge implies quantum entanglement. Combined seities are theoretical entities distinct from empirical assemblages and require independent substantiation.
 
 ### Evidence-safe predicates (proposal, Datalog-compatible sketch)
 
@@ -65,7 +78,7 @@ The intermediate live-information mechanism is a QIP hypothesis, not observable 
         interprets(B,S,N,C,E2), A != B, M != N,
         valid_evidence(E1,C), valid_evidence(E2,C).
 
-Scope C includes study, source, arena and time; evidence IDs carried in each derivation. The second rule requires independently attributed interpretations and researcher-defined meaning identifiers, not different strings. A first-person report is evidence that a report was made, not proof of the reported state. There is deliberately no rule deriving Ψ, purity, free will or seity membership from observations. Unknown, disputed, unavailable and not applicable remain separate states.
+Scope `C` includes study, source, arena and time; evidence IDs carried in each derivation. The second rule requires independently attributed interpretations and researcher-defined meaning identifiers, not different strings. A first-person report is evidence that a report was made, not proof of the reported state. There is deliberately no rule deriving `C`, Ψ-articulation, purity, free will or seity membership from observations. Unknown, disputed, unavailable and not applicable remain separate states.
 
 ## Proposed property graph (FalkorDB-compatible logical design)
 
