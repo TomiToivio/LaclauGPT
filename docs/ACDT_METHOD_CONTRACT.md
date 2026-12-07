@@ -124,4 +124,59 @@ The compatibility layer is grounded in the following sources, summarized in the 
 - Liminga, A. & Lindgren, S. (2024). *Mapping the Discursive Landscape of Data Activism*.
 - Lindgren, S. & Kaun, A. (2025). *Programmable Politics in the Aftermaths of the Pandemic*.
 
+### The AC/DT canonical reading list
+
+AC/DT is a **method triad**, not a three-name pedigree. Each leg answers a different question, and
+the list below is the canonical one; anything else is a companion source.
+
+- **Anarcho — Feyerabend, P. (1993 [1975]). *Against Method: Outline of an Anarchistic Theory of
+  Knowledge* (3rd ed.).** Verso. Answers *why this method and not another?* Epistemological
+  anarchism, counterinduction, proliferation, theory-laden observation and incommensurability are
+  the tools; they are methodological commitments, not categories.
+- **Computational — Lindgren, S. (2020). *Data Theory: Interpretive Sociology and Computational
+  Methods*.** Polity. Answers *how can computation be interpretive and accountable?* Data
+  selection, theoretical I/O, close reading and provenance are the commitments; the embedding is a
+  proxy, not a measurement of discourse.
+- **Discourse-theoretical — Laclau, E. & Mouffe, C. (2001 [1985]). *Hegemony and Socialist Strategy*
+  (2nd ed.).** Verso. Answers *what is the object of analysis?* Articulation, elements/moments,
+  nodal points, floating signifiers, equivalence/difference, antagonism and hegemony are the
+  semantic contract, not a coding manual.
+- **Optional Stage 3 bridge — Carpentier, N. (2017). *The Discursive-Material Knot*. Peter Lang.**
+  Answers *how is the discursive materially knotted?* It is a material/assemblage extension of the
+  discourse-theoretical leg, not a fourth founder and not a completed synthesis of the
+  Spinoza → Deleuze & Guattari → Hardt & Negri → DeLanda continuum.
+
 See `schemas/acdt_method_registry.v1.yaml` for stable machine-readable method identifiers and `schemas/acdt_result.v1.schema.json` for the shared result envelope.
+
+## 12. Method-monism check
+
+Every reusable workflow, and every analysis step that is revised, should be able to answer one
+review question: **why this method and not another?**
+
+The check is a short written answer, not a score and not a field in a result:
+
+1. What alternatives were available at this step (another model, another aggregation, another
+   sampling rule, close reading instead of aggregation)?
+2. Why was this one chosen, for *this* research question and material?
+3. What would the output look like under the strongest alternative, and would the claim survive it?
+4. Which alternative readings and counter-evidence were preserved rather than resolved away?
+5. Is any metric or pipeline being presented as neutral because it is computational?
+
+A workflow that cannot answer (1) and (4) has drifted into method-monism, whatever its results look
+like. The check is deliberately qualitative: it produces an argument, not a diagnostic number.
+
+## 13. "Anything goes" is not a licence
+
+Feyerabend's phrase is a **reductio of rationalist method-worship**, not a research recipe. It never
+enters a prompt, a coding rule, a validation step or an acceptance criterion. What it licenses here
+is narrower and stricter:
+
+- methodological pluralism, when the research question warrants more than one method;
+- counterinduction: actively seeking the evidence that contradicts the emerging reading;
+- proliferation of rival interpretations, kept until the material decides between them;
+- declared theory-laden observation, instead of a claim to raw data.
+
+What it forbids is the opposite of what the slogan suggests: arbitrary interpretation, an
+unaccountable pipeline, a single metric presented as neutral, and the abandonment of provenance,
+sensitivity analysis or human review. Pluralism without accountability is the failure mode the
+check in §12 exists to catch.
