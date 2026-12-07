@@ -123,7 +123,7 @@ The independent proposals and daily-report revisions have been integrated (PRs [
 
 **Reference check:** [Leifeld & Garic (2026)](https://onlinelibrary.wiley.com/doi/10.1111/jcms.70119), *JCMS* 64(5), 1688–1714, is the temporal framing method; [Holzscheiter & Atikcan (2026)](https://onlinelibrary.wiley.com/doi/10.1111/jcms.70124), 64(5), 1662–1687, is the contextual special-issue article. Both publisher records were independently checked. Neither citation by itself proves the installed DNA version exposes a particular polarisation metric. [Chen et al.](https://www.cambridge.org/core/journals/political-science-research-and-methods/article/labeling-social-media-posts-does-showing-coders-multimodal-content-produce-better-human-annotation-and-a-better-machine-classifier/EE16725608516A93A2376F035F965F75) is correctly cited using the 2026 issue, not the DOI's 2025 suffix. Preprints in B.4 and D2 remain provisional; metadata verification is not full-text review.
 
-**Restored context from #113:** the 18 September report already advocated a minimal event/DNA schema and human-coded benchmark before graph expansion; see [report](../docs/reports/2026-09-18.md). B5 retains that PR's evidence-span/tie-meaning acceptance rule. Turobov & Coyle and Wang & Zhang belong in the deferred comparative reading list; Roth and Cointet's socio-semantic network work remains a later-paper reading lead, not a new layer. See the [reading index](../sources/READING_SUGGESTIONS.md).
+**Restored context from #113:** the 18 September report already advocated a minimal event/DNA schema and human-coded benchmark before graph expansion; see [report](../docs/reports/2026-09-18.md). B5 retains that PR's evidence-span/tie-meaning acceptance rule. Turobov & Coyle and Wang & Zhang belong in the deferred comparative reading list; Roth and Cointet's socio-semantic network work remains a later-paper reading lead, not a new layer. See the reading index (private archive, #153).
 
 ---
 
@@ -658,7 +658,7 @@ Do not declare a universal F1 target before defining the application and cost of
 
 ## A.6. References and reading priorities
 
-Metadata and conceptual claims checked against publisher/author/software records or prior documented repository source reading on 30 November 2026. A link is not evidence of having read an entire book; where based on an existing repository summary or publisher record, treat as a reading recommendation. See [network/cybernetics source notes](../sources/AI_ERA_NETWORK_CYBERNETICS_APPENDIX.md), [reading suggestions](../sources/READING_SUGGESTIONS.md) and [Phase 1](../PAPER_DRAFT.md) for inherited literature.
+Metadata and conceptual claims checked against publisher/author/software records or prior documented repository source reading on 30 November 2026. A link is not evidence of having read an entire book; where based on an existing repository summary or publisher record, treat as a reading recommendation. See network/cybernetics source notes (private archive, #153), reading suggestions (private archive, #153) and [Phase 1](../PAPER_DRAFT.md) for inherited literature.
 
 **Core (read first):**
 - Laclau, E. (2005). *On Populist Reason*. Verso. [Publisher](https://www.versobooks.com/en-gb/products/1941-on-populist-reason). Alongside Laclau & Mouffe and Palonen already in Phase 1; preserve articulation and contingency, not a universal coding ontology.

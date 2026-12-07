@@ -122,7 +122,7 @@ Agent contributions from PRs [#106](https://github.com/TomiToivio/LaclauGPT/pull
 | Validation and cutoff | Keep the existing independent human review. The [Senger et al. proceedings](https://aclanthology.org/2026.findings-emnlp.88/) show October 2026 but not the exact publication day needed for the 10 October cutoff; defer pending evidence. Görnemann et al. (2026) was published [4 November](https://journals.sagepub.com/doi/10.1177/16094069261501459), and the complete byline includes Johanna Barop. R5's November sources and proposed composite passage are later-paper candidates. Preprints are provisional, even when eligible by date. |
 | Evidence and implementation | Report dated eligibility and coverage, not live counts or representativeness; keep software changes and optional Phase 2/3 extensions separate. Use the official EO or omit the illustration; no unverified quotation. |
 
-This pass checked selected primary publisher records, not every full text or live dataset. Earlier agents' verification logs retain their own provenance. See the [cumulative reading index](../sources/READING_SUGGESTIONS.md) for deferred items.
+This pass checked selected primary publisher records, not every full text or live dataset. Earlier agents' verification logs retain their own provenance. See the cumulative reading index (private archive, #153) for deferred items.
 
 ---
 

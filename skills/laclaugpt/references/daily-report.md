@@ -41,7 +41,7 @@ Review the current public state of:
 
 For all four, inspect relevant recent commits, open issues/PRs, CI/test status, unresolved review discussion and important documentation changes. Search before creating duplicate work.
 
-Also read the current `PAPER_DRAFT.md`, `THEORY.md`, AI26 reference material, the previous daily report when available, and new entries in `sources/`.
+Also read the current `PAPER_DRAFT.md`, `THEORY.md`, AI26 reference material, the previous daily report when available, and new entries in the private literature archive (`LaclauGPT-Private/literature/`).
 
 ## Research/news scan
 
@@ -54,7 +54,7 @@ Search current public sources for:
 
 Prefer primary scientific sources, official documents and high-quality journalism. Record publication/event dates. Distinguish source facts from interpretation. Do not predict electoral outcomes, endorse political actors, or turn external ideological labels into automatic classifications.
 
-When a substantial new scientific source is genuinely relevant, update the literature files: the compact index entry goes in the **private** repository `TomiToivio/LaclauGPT-Private` (`literature/SOURCES.md`); the public repository keeps `sources/SUMMARIES.md` and/or `sources/READING_SUGGESTIONS.md` short and copyright-safe (see `sources/README.md`). Summaries must be concise, source-grounded, and copyright-safe; never recreate `sources/SOURCES.md` in a public repository.
+When a substantial new scientific source is genuinely relevant, write or update a note in the private repository under `LaclauGPT-Private/literature/`, following its README: citation, file hash, summary, relevance. Public repositories publish no literature summaries — do not add one here. Maintain the compact source index in `TomiToivio/LaclauGPT-Private` at `literature/SOURCES.md`. Never recreate the index in a public repository. Notes must be concise, source-grounded, and copyright-safe.
 
 ## Paper review
 

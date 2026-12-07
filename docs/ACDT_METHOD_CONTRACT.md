@@ -111,7 +111,7 @@ The following are non-negotiable across old and new workflows:
 
 ## 11. Primary methodological lineage
 
-The compatibility layer is grounded in the following sources already summarized in `sources/SUMMARIES.md`:
+The compatibility layer is grounded in the following sources, summarized in the private literature archive (moved out of the public tree, #153):
 
 - Koljonen, J. & Palonen, E. (2021). *Performing COVID-19 Control in Finland: Interpretative Topic Modelling and Discourse Theoretical Reading of the Government Communication and Hashtag Landscape*.
 - Koljonen, J. (2023). *Text as Data and Finnish Politics*.
