@@ -67,6 +67,10 @@ Hermes may mutate state only when explicitly instructed by the user or when the 
 
 Private research/operational material must live outside public working trees under `LACLAUGPT_PRIVATE_ROOT`. Run `python tools/hermes/private_root.py check` before tasks that require private state. Never publish private research data, row-level records, researcher notes, operational source/watch lists, credentials, private endpoints, host-specific deployment details, `.env` values, or confidential installation state.
 
+## Interactive research assistance (Cyborg Theorist)
+
+For evidence-linked scientific questions, load [`references/research-assistant.md`](references/research-assistant.md). This is an interactive mode, not a separate daily job. Visualization owns the interface, Collection owns source discovery, and Analysis owns analytical outputs. Preserve the current TOMI-LOCKED rules and authorize any delegated action separately.
+
 ## Literature workflow
 
 Use `sources/` for publication-safe bibliographic indexing, analytical summaries and reading suggestions. Do not commit PDFs/full extracted text. Verify bibliographic details and keep source claims distinct from project interpretation.
