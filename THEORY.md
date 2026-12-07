@@ -513,10 +513,10 @@ Future changes should strengthen this alignment rather than weaken it.
 
 ## References
 
+Carpentier, N. (2017). *The Discursive-Material Knot: Cyprus in Conflict and Community Media Participation*. Peter Lang. https://doi.org/10.3726/978-1-4331-3754-9
+
 Laclau, E. (2005). *On Populist Reason*. Verso.
 
 Laclau, E., & Mouffe, C. (2001). *Hegemony and Socialist Strategy: Towards a Radical Democratic Politics* (2nd ed.). Verso. Original work published 1985.
 
 Palonen, E. (2025). *The Birth and Death of Liberal Democracy in Hungary: The Populist Logic of Polarisation as Hegemony*. Helsinki University Press. https://doi.org/10.33134/pro-et-contra-4
-
-Carpentier, N. (2017). *The Discursive-Material Knot: Cyprus in Conflict and Community Media Participation*. Peter Lang. https://doi.org/10.3726/978-1-4331-3754-9
