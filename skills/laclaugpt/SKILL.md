@@ -16,7 +16,7 @@ Use this skill when an agent operates the LaclauGPT umbrella/meta repository. Th
 For AI26/project-level work, inspect:
 
 1. `LaclauGPT_Ideological_Contestation_Over_AI.md` and the relevant drafts listed in `docs/PUBLICATION_PLAN.md` (read-only)
-2. `docs/AI26_REFERENCE_CASE.md`
+2. `docs/AI26_REFERENCE_CASE.md` and `docs/AI26_ARENA_CONTRACT.md` (arena roles, grassroots relevance and privacy)
 3. `docs/CANONICAL_DATA_CONTRACT.md` and architecture/runtime docs
 4. the owning module's current public codebooks/configuration
 5. situation reports and the private literature archive (`LaclauGPT-Private/literature/`) where relevant
