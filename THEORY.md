@@ -71,6 +71,26 @@ sources:
     title: "The Politics of Orientation: Deleuze Meets Luhmann"
     publisher: State University of New York Press
     year: 2023
+  - id: zizek_1989
+    author: Slavoj Žižek
+    title: "The Sublime Object of Ideology"
+    publisher: Verso
+    year: 1989
+  - id: zizek_2004
+    author: Slavoj Žižek
+    title: "Organs without Bodies: On Deleuze and Consequences"
+    publisher: Routledge
+    year: 2004
+  - id: zizek_2020
+    author: Slavoj Žižek
+    title: "Hegel in a Wired Brain"
+    publisher: Bloomsbury Academic
+    year: 2020
+  - id: zizek_2025
+    author: Slavoj Žižek
+    title: "Quantum History"
+    publisher: Bloomsbury Academic
+    year: 2025
 interpretation_policy:
   evidence_first: true
   document_level_outputs_are_provisional: true
@@ -93,7 +113,7 @@ interpretation_policy:
 
 This file is the compact theoretical and methodological contract for LaclauGPT. It is written for both researchers and software agents. It summarises the concepts from Ernesto Laclau, Ernesto Laclau and Chantal Mouffe, and Emilia Palonen that are operationalised in this repository, and states what the code may and may not infer from textual data.
 
-It does **not** replace the books, the paper, or human interpretation. It defines the minimum conceptual discipline expected from prompts, schemas, code, tests, agents, visualisations, and documentation. It also cites Paul Feyerabend’s *Against Method* as a methodological classic behind AC/DT; that citation does not make “anything goes” a licence for arbitrary interpretation. Simon Lindgren’s *Data Theory* is cited as the computational-methodological companion to that stance; it does not make a model output into a theoretical concept. Lindgren’s *Critical Theory of AI* is cited for the ideology-behind/ideology-within distinction and for AI as an assemblage; it supplies no operational coding scheme. Lindgren’s edited *Hybrid Media Culture* is cited for the mutual constitution of online and offline settings and for the materiality of digital places; it is a sociological and methodological context, not a theory of AI. Hannah Richter’s *The Politics of Orientation* is cited only as a comparative Stage 3 source; it does not add an operational concept. The Baraldi–Corsi–Esposito keyword introduction to Luhmann is cited as a Stage 3 concept map; it supplies vocabulary for the comparison, not an operational method. Adrian Parr’s *The Deleuze Dictionary* is cited only as a Stage 3 concept map; it is neither a systematic ontology nor an operational method.
+It does **not** replace the books, the paper, or human interpretation. It defines the minimum conceptual discipline expected from prompts, schemas, code, tests, agents, visualisations, and documentation. It also cites Paul Feyerabend’s *Against Method* as a methodological classic behind AC/DT; that citation does not make “anything goes” a licence for arbitrary interpretation. Simon Lindgren’s *Data Theory* is cited as the computational-methodological companion to that stance; it does not make a model output into a theoretical concept. Lindgren’s *Critical Theory of AI* is cited for the ideology-behind/ideology-within distinction and for AI as an assemblage; it supplies no operational coding scheme. Lindgren’s edited *Hybrid Media Culture* is cited for the mutual constitution of online and offline settings and for the materiality of digital places; it is a sociological and methodological context, not a theory of AI. Žižek’s *The Sublime Object of Ideology* is cited as a Lacanian-Hegelian companion and internal critic of the discourse-theoretical vocabulary, not as a fourth founder of AC/DT; its nodal-point discussion is secondary to HSS, and its Lacanian categories are not coding labels. *Organs without Bodies* is cited as a counterposition on Deleuze and the multitude, not as the project’s ontology. *Hegel in a Wired Brain* is cited as an interpretive essay on the ideology of brain-computer interfaces and the Singularity, not as an empirical account of AI. *Quantum History* is cited as a counterposition on quantum consciousness, including its objection to Faggin’s QIP; that objection is not a refutation, and the publisher forbids AI training or long extraction from the text. Hannah Richter’s *The Politics of Orientation* is cited only as a comparative Stage 3 source; it does not add an operational concept. The Baraldi–Corsi–Esposito keyword introduction to Luhmann is cited as a Stage 3 concept map; it supplies vocabulary for the comparison, not an operational method. Adrian Parr’s *The Deleuze Dictionary* is cited only as a Stage 3 concept map; it is neither a systematic ontology nor an operational method.
 
 The central methodological principle is relational and evidence-first: LaclauGPT should analyse how political meanings, identities, demands, frontiers and collective subjects are articulated, rather than treating theory as a keyword dictionary or texts as containers of pre-existing ideological labels.
 
@@ -574,3 +594,11 @@ Palonen, E. (2025). *The Birth and Death of Liberal Democracy in Hungary: The Po
 Parr, A. (Ed.). (2010). *The Deleuze Dictionary* (Rev. ed.). Edinburgh University Press.
 
 Richter, H. (2023). *The Politics of Orientation: Deleuze Meets Luhmann*. State University of New York Press.
+
+Žižek, S. (1989). *The Sublime Object of Ideology*. Verso.
+
+Žižek, S. (2004). *Organs without Bodies: On Deleuze and Consequences*. Routledge.
+
+Žižek, S. (2020). *Hegel in a Wired Brain*. Bloomsbury Academic.
+
+Žižek, S. (2025). *Quantum History*. Bloomsbury Academic.
