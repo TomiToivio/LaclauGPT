@@ -95,6 +95,8 @@ Agents must not present provisional computational outputs as validated political
 
 ## AI26 public reference case
 
+**NooPunk AI26 Data Analysis uses Qwen Cloud for text and authorized multimodal inputs.** It is user-started, not an always-on worker. Do not select or fall back to Ollama or another provider on NooPunk; report an unavailable Qwen Cloud configuration. Laskin remains the always-on Analysis worker. See the [AI26 operations reference](skills/laclaugpt/references/ai26-operations.md).
+
 AI26 (`Ideological contestation over AI`) is the canonical public reference study for the current LaclauGPT architecture because the modular system is being developed primarily alongside the public paper draft in `LaclauGPT_Ideological_Contestation_Over_AI.md`. Agents should use AI26 when they need a realistic cross-module example, while keeping implementations study-agnostic.
 
 Public repositories MAY contain publication-safe AI26 methodology: project/arena definitions, conceptual codebooks, sensitising formation labels, analytic hints, public source-family examples, synthetic fixtures, example prompts and secret-free runtime profiles. This material should track the paper and documented situation reports.
