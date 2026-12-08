@@ -15,6 +15,8 @@ codebook (`kind: concept`) with the same id.
 
 Source vocabulary awaiting your decision — **not entries**: [Heiskala, *Semiotic Sociology* (2021)](glossary-sources/heiskala-2021-semiotic-sociology.md) and [Wong, *Multimodal Communication* (2019)](glossary-sources/wong-2019-multimodal-communication.md).
 
+Additional source vocabulary: [Martin and Ringham, *Dictionary of Semiotics* (2000)](glossary-sources/martin-ringham-2000-dictionary-of-semiotics.md).
+
 ## Template
 
 ```markdown
