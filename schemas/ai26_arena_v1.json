@@ -1,0 +1,68 @@
+{
+  "contract": "ai26-arena",
+  "version": "1.0.0",
+  "issued": "2026-12-08",
+  "issue": "TomiToivio/LaclauGPT#214",
+  "summary": "Versioned arena vocabulary, assignment rules and grassroots safeguards for AI26. Consumed by Collection (sampling), Analysis (interpretation) and Visualization (labels); none of them may redefine an arena locally.",
+  "arenas": {
+    "elite": {
+      "definition": "Global ideological leaders and influential public voices in AI discourse: researchers, intellectuals, entrepreneurs, CEOs, and the organizations and corporations through which they articulate AI-related political projects.",
+      "examples": ["Timnit Gebru", "Elon Musk", "Marc Andreessen", "Eliezer Yudkowsky", "OpenAI", "MIRI", "DAIR Institute"]
+    },
+    "parliamentary": {
+      "definition": "Public roles and institutions within parliamentary democracy and its wider political public sphere: politicians, government officials, researchers and media representatives when acting in those roles, plus parliaments, governments, universities, political parties and media organizations.",
+      "examples": ["parliamentary speeches", "official policy documents", "public institutional statements", "political journalism", "public expert contributions"]
+    },
+    "grassroots": {
+      "definition": "Ordinary citizens who are not acting in a public role, including grassroots participants in public discussions and collective mobilization.",
+      "examples": ["public AI-related discussions", "protest hashtags", "citizen campaigns", "participation in AI-focused protest movements"]
+    }
+  },
+  "dimensions": {
+    "separate": ["arena", "geography", "language", "actor_type", "ai_relevance"],
+    "rules": [
+      "arena describes the context and role of a contribution, not an immutable identity of the actor",
+      "geography and language are recorded per record and never inferred from arena or platform",
+      "actor_type is a description of the role at the time of the contribution, not a classification of the person",
+      "ai_relevance is decided by the existing relevance gate and is independent of arena"
+    ]
+  },
+  "assignment": {
+    "basis": "context_and_role",
+    "multiple_allowed": true,
+    "unknown_allowed": true,
+    "unknown_value": "unknown",
+    "evidence_required": true,
+    "from_actor_identity": false,
+    "from_platform": false,
+    "from_hashtag": false,
+    "organization_blanket_rule": false,
+    "note": "An influential protest organization's official account may be elite or grassroots organizational discourse depending on its role and discourse; the assignment is recorded with its evidence, never assumed."
+  },
+  "grassroots": {
+    "anonymise_participants_in_analysis_and_publication": true,
+    "relevance_gate_before_analysis": true,
+    "ambiguity_retained_for_review": true,
+    "exclusion_reasons_recorded": true,
+    "infer_identity_or_link_pseudonyms": false,
+    "identifying_details_allowed_in_publication": false,
+    "raw_identifiers_in_restricted_storage": "only where retention is justified"
+  },
+  "cross_module": {
+    "collection": {
+      "file": "LaclauGPT-Data-Collection/configs/studies/ai26.collection-codebook.yaml",
+      "arena_values": ["elites", "grassroots", "parliamentary"],
+      "note": "Collection uses plural arena ids; the singular ids in this contract map elites->elite. Discovery metadata never becomes an ideology label."
+    },
+    "analysis": {
+      "note": "Analysis may code a record in several arenas; unknown arena is counted separately, not assigned."
+    },
+    "visualization": {
+      "note": "Visualization renders the stored arena values and must not derive an arena from author or platform."
+    }
+  },
+  "immutability": {
+    "tomi_locked": "No TOMI-LOCKED scientific step, prompt or definition is changed by this contract.",
+    "history": "Existing arena assignments are not relabelled or migrated in bulk; unknown and multiple values remain valid."
+  }
+}

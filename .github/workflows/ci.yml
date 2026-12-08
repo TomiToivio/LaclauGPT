@@ -35,6 +35,8 @@ jobs:
 
       - name: Verify the §4.2 stratification rule (#88)
         run: python scripts/verify_stratification_88.py
+      - name: Verify the AI26 arena contract (#214)
+        run: python scripts/verify_ai26_arena_contract.py
       - name: Verify reported ports are declared
         run: python scripts/verify_reported_ports.py
       - name: Verify optional messaging/task contract
