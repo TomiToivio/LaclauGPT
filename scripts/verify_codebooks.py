@@ -19,7 +19,7 @@ CODEBOOKS = ROOT / "codebooks"
 ID = re.compile(r"^[a-z0-9][a-z0-9_]*$")
 CODEBOOK_ID = re.compile(r"^[a-z0-9][a-z0-9_.-]*$")
 WIKI = re.compile(r"^https://[a-z]{2,3}\.wikipedia\.org/wiki/[^ ]+$")
-KINDS = {"sign", "formation", "topic", "actor_role"}
+KINDS = {"concept", "sign", "formation", "topic", "actor_role"}
 STATES = {"PROVISIONAL", "CANONICAL", "discovered"}
 PROVENANCE = {"public-paper", "public-theory", "researcher", "model"}
 
@@ -95,6 +95,17 @@ def check_codebook(path: Path) -> list[str]:
             wiki = finnish.get("wikipedia")
             if wiki is not None and not WIKI.match(str(wiki)):
                 problems.append(f"{where}: finnish.wikipedia must be a Wikipedia URL")
+
+        if kind == "concept":
+            sources = entry.get("sources")
+            if not isinstance(sources, list) or not sources:
+                problems.append(f"{where}: concept entries require at least one source with a locator")
+            else:
+                for index_source, source in enumerate(sources):
+                    if not isinstance(source, dict) or not str(source.get("citation") or "").strip():
+                        problems.append(
+                            f"{where}: sources[{index_source}] needs a citation"
+                        )
 
         provenance = entry.get("provenance")
         if provenance is not None and provenance not in PROVENANCE:

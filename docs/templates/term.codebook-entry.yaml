@@ -1,0 +1,28 @@
+# Copy this block into the project codebook under `entries:` and fill it in.
+# Fields marked REQUIRED are enforced by scripts/verify_codebooks.py.
+# Nothing here is a term yet: this file is a template, not a codebook, and the verifier ignores it.
+
+- kind: concept
+  id: replace_with_stable_snake_case_id
+  english:
+    label: "English label"
+    definition: "One or two sentences, in the study's own words."
+  finnish:
+    label: "Suomenkielinen nimitys"
+    definition: "Yksi tai kaksi lausetta tutkimuksen omin sanoin."
+  # REQUIRED for concepts: at least one citation with a verified locator.
+  sources:
+    - citation: "van Leeuwen (2005), Introducing Social Semiotics, Routledge"
+      locator: "p. XX"
+  examples:
+    - "An instance that clearly is this term."
+  counterexamples:
+    - "An instance that is not, and why."
+  relations:
+    - target: other_term_id
+      relationship: "how the two are legitimately linked"
+  evidence_requirements: "What must be visible in the material for an annotation to count."
+  coding_guidance: "How to decide, including when to abstain."
+  must_not_license: "The inference this term must never be used to make."
+  provenance: researcher
+  state: PROVISIONAL
