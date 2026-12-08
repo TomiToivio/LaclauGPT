@@ -83,6 +83,15 @@ here are ontological, not operational:
 | adequate / inadequate ideas | *Ethics* II, Def. iv; II. xl, note ii | a graded vocabulary for interpretation (adequate vs partial), instead of binary "true/false coding" | that an LLM output is an adequate idea, or that a human code is one by default |
 | bondage / freedom (being determined by affects vs acting from adequate ideas) | *Ethics* IV, preface; IV. lxvii | a critical vocabulary for algorithmic determination, without moralising users | that a user is "in bondage" to a platform; that freedom is a measurable state |
 | *amor Dei intellectualis* | *Ethics* V. xxxii, coroll.; V. xxxiii | the endpoint of the immanence argument, for the theory section only | any empirical or consciousness claim |
+| thing-power | Bennett, *Vibrant Matter*, p. 3 | a name for the recalcitrance of matter inside an assemblage | a measurable property of a document or platform |
+| actant; distributive agency | Bennett, pp. 9, 21 ("an actant never really acts alone") | describing an event as a confederation of human and non-human actants | a single cause (platform, algorithm, author) for a compound effect |
+| assemblage as "ad hoc grouping" | Bennett, p. 23 (after Deleuze & Guattari) | the event-space shape of an arena, as opposed to a container | a group label, a partition of the world, or a schema entity |
+| correlationism and its exit | Shaviro, *The Universe of Things*, Introduction | why the Stage 3 theory claims realism at all, and what that claim costs | that rejecting correlationism relaxes evidential standards |
+| panexperientialism / panpsychism | Shaviro, chs. 3 and 5 ("mentality is a basic property of matter"; Whitehead's version as "antireductionalist naturalism") | the metaphysical thesis that the author reads into new materialism and speculative realism | that it is testable, or that it licenses attributing feeling to a model |
+| *aisthesis* (aesthetics as first philosophy) | Shaviro, ch. 7 | affect and feeling as constitutive of relation, not decoration | sentiment analysis as a measure of feeling |
+
+
+**Author's reading (2026-12-08):** Tomi reads new materialism and speculative realism as panpsychism, as he does Deleuze and Guattari. The table above keeps the distinction between that reading and the authors' own words — Bennett calls her position *vital materialism* and refuses both vitalism and mechanism; Shaviro *argues* that vital materialism and OOO entail panexperientialism. Both readings are recorded in `THEORY.md` §1.1.
 
 ## Deliberately absent
 
