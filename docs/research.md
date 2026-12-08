@@ -37,6 +37,7 @@ Palonen, M. E. E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarw
 ## Methodology and research design
 
 - [Theory and methodology](https://github.com/TomiToivio/LaclauGPT/blob/main/THEORY.md)
+- [Research agenda: eleven themes in four registers](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/RESEARCH_AGENDA.md)
 - [Multi-project architecture](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/architecture/MULTI_PROJECT_RESEARCH.md)
 - [Validation protocol](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/VALIDATION_PROTOCOL.md)
 - [Confidence and uncertainty](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/CONFIDENCE_AND_UNCERTAINTY.md)
