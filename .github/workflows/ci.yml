@@ -32,6 +32,10 @@ jobs:
 
       - name: Verify the §4.2 stratification rule (#88)
         run: python scripts/verify_stratification_88.py
+      - name: Verify shared codebooks (#222)
+        run: |
+          python -m pip install --quiet pyyaml
+          python scripts/verify_codebooks.py
       - name: Verify reported ports are declared
         run: python scripts/verify_reported_ports.py
       - name: Verify optional messaging/task contract
