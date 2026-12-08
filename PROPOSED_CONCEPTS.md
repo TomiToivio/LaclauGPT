@@ -379,7 +379,7 @@ Exactly two axes, ordinal, −2…+2, with three states that are not the middle 
 | `ideo.axis.economic_lr` | redistribution and public/collective ownership vs market allocation and economic liberalism | a welfare-state spending measure imported from a dataset |
 | `ideo.axis.social_lib_auth` | individual and civil liberties, pluralism vs restrictions, hierarchy and coercive authority | GAL–TAN under another name (related, not identical) |
 | `ideo.position` | an ordinal placement on one axis, in one window, from named spans | a party score; a per-document ideology label |
-| `ideo.evidence_state` | `evidenced` / `unknown` / `mixed` / `contested` | `0`, which is a coded neutral position |
+| `ideo.evidence_state` | `evidenced` / `unknown` / `mixed` / `not_applicable`, per the owner's decision on #185 | `0`, which is a coded neutral position; coder disagreement, which belongs in `ideo.uncertainty` |
 | `ideo.uncertainty` | the disagreement among evidence spans and coders for that placement | a model-reported confidence score |
 | `ideo.contract` | `instrumental` or `realist`, per `docs/ACDT_METHOD_CONTRACT.md` §2, §8 | an optional note |
 | `ideo.crosswalk` | the mapping declared between one axis and a benchmark dimension (CHES economic left–right, GAL–TAN, Manifesto categories) | an equivalence claim |
@@ -398,8 +398,8 @@ Exactly two axes, ordinal, −2…+2, with three states that are not the middle 
 
 | Proposed id | Definition | Must not become |
 |---|---|---|
-| `ctx.snapshot` | an as-of-date bundle of series, role assignments and dated events | a background story |
-| `ctx.as_of` | the date beyond which nothing entered the snapshot | a detail |
+| `ctx.snapshot` | an as-of-date bundle of series, role assignments and dated events | a background story; an injection of context into a locked Stage 1/2 output |
+| `ctx.as_of` | the cutoff: only data **published** by this date may enter, in the vintage current then | a detail; a mere date filter on the period a value describes |
 | `ctx.attached_to` | the analysis object the snapshot enriches, additively | a rewrite of that object |
 | `ctx.role_window` | an actor's institutional role over a dated interval | a fixed attribute |
 
@@ -440,9 +440,11 @@ aligned.
    `docs/ACDT_METHOD_CONTRACT.md` where the method-monism check now lives?
 8. **Rhizome.** Is `dmk.rhizome` worth keeping as a term at all, given the standing risk that a
    reader takes a network graph for it?
-9. **Compass contract (#185).** Do the `ideo.*` entries run as an *instrumental* reading aid or as a
-   *realist* measurement of a declared construct? The second requires an external validation target
-   before any number can be reported, and `ideo.contract` is where that choice is recorded.
+9. **Compass contract (#185).** The closing decision on #185 already says each placement is a
+   *candidate interpretation*, which is the instrumental reading. The open question is whether the
+   project ever adopts the *realist* alternative — a declared construct with an external validation
+   target — because that is a research programme, not a plugin setting. `ideo.contract` is where the
+   answer is recorded once.
 10. **Axis codebook ownership (#185).** One shared axis definition for every study, or one per study?
     A shared codebook makes studies comparable and makes every study inherit the first one's errors.
 11. **Party join key (#185).** Adopt `partyfacts_id` as the cross-source party identifier, or keep a
