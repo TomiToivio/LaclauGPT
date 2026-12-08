@@ -12,7 +12,7 @@ This is the one umbrella daily job, at 18:00 Europe/Helsinki on NooPunk. On ever
 
 1. Read issue #177 (the standing assignment and acceptance checklist) and issue #149
    (the December deadline and release tracker). Calculate days remaining in
-   Europe/Helsinki; do not invent a deadline.
+   Europe/Helsinki; only the AI26 plan is due 31 December 2026; other manuscript deadlines are TBD.
 2. Check #171 before changing any job or skill. One umbrella job, one report, no
    duplicate schedules. The three component daily jobs remain separate.
 3. Write the public report to `docs/reports/YYYY-MM-DD.md` in `TomiToivio/LaclauGPT`.
@@ -41,7 +41,7 @@ Review the current public state of:
 
 For all four, inspect relevant recent commits, open issues/PRs, CI/test status, unresolved review discussion and important documentation changes. Search before creating duplicate work.
 
-Also read [`MANUSCRIPTS.md`](https://github.com/TomiToivio/LaclauGPT/blob/main/MANUSCRIPTS.md), the manuscript relevant to the day's scope (the AI26 project plan for AI26 work; the AC/DT drafts for theory/method; preliminary results only when evidence exists), `THEORY.md`, AI26 reference material, the previous daily report when available, and new entries in the private literature archive (`LaclauGPT-Private/literature/`).
+Read all four drafts listed in `docs/PUBLICATION_PLAN.md`, prioritizing the current `LaclauGPT_Ideological_Contestation_Over_AI.md`, `THEORY.md`, AI26 reference material, the previous daily report when available, and new entries in the private literature archive (`LaclauGPT-Private/literature/`).
 
 ## Research/news scan
 
@@ -58,7 +58,7 @@ When a substantial new scientific source is genuinely relevant, write or update 
 
 ## Paper review
 
-Comment on meaningful changes, tensions, omissions or implications in the relevant manuscript(s), never in more than one unless the day's evidence genuinely crosses their scopes. Tomi alone writes the manuscripts. Place substantive proposals in separate Markdown files under `research/drafts/` and link them from the report. Report proofreading suggestions separately unless Tomi explicitly authorizes corrections to the specific file and passage in the current task. Check whether repo implementation/documentation is drifting from the relevant manuscript's theoretical and methodological claims.
+Comment on meaningful changes, tensions, omissions or implications in each relevant manuscript, identified by filename and revision; prioritize the AI26 plan. Tomi alone writes the manuscripts. Place substantive proposals in separate Markdown files under `research/drafts/` and link them from the report. Report proofreading suggestions separately unless Tomi explicitly authorizes corrections to the specific file and passage in the current task. Check whether repo implementation/documentation is drifting from the paper's theoretical and methodological claims.
 
 Pay special attention to category errors the project already guards against, including treating graph centrality as a nodal point, sentiment as antagonism, embedding similarity as ideological identity, model confidence as substantive validity, or codebook/context material as source evidence.
 

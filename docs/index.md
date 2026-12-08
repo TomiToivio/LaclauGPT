@@ -55,15 +55,15 @@ LaclauGPT is independently citable research software. The four repositories have
 
 Software author: [Tomi Toivio · ORCID 0000-0002-1335-0478](https://orcid.org/0000-0002-1335-0478), University of Helsinki. Initial pre-release: v0.1.0.
 
-## Published research and current manuscripts
+## Published research and current draft
 
 Palonen, M. E. E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarwal, V. (2026). Studying the 2024 European Elections through Short Videos: An AC/DT Approach. *Anali Hrvatskog politološkog društva*, 23(1). [DOI: 10.20901/an.23.06](https://doi.org/10.20901/an.23.06).
 
 [![Paper — Open Access](https://img.shields.io/badge/Paper-Open%20Access-orange)](https://hrcak.srce.hr/352155)
 
-[Four unpublished manuscripts](https://github.com/TomiToivio/LaclauGPT/blob/main/MANUSCRIPTS.md) · [Theory and methodology](https://github.com/TomiToivio/LaclauGPT/blob/main/THEORY.md) · [Citation metadata](https://github.com/TomiToivio/LaclauGPT/blob/main/CITATION.cff)
+[Current unpublished manuscript](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI.md) · [Theory and methodology](https://github.com/TomiToivio/LaclauGPT/blob/main/THEORY.md) · [Citation metadata](https://github.com/TomiToivio/LaclauGPT/blob/main/CITATION.cff)
 
-The manuscripts are written and edited only by Tomi Toivio. Software evolves continuously; historical phases are archived.
+The draft is written and edited only by Tomi Toivio. Software evolves continuously; historical phases are archived.
 
 > Model outputs are provisional evidence-linked interpretations, not final scientific findings. Human researcher validation is essential.
 
@@ -90,3 +90,5 @@ LaclauGPT grew out of research-software work at the **[Helsinki Hub on Emotions,
 **Funding.** CO3 and PLEDGE have been funded in the **Horizon Europe framework of the European Union (2024–27)**. ENDURE was a **Trans-Atlantic Platform funded consortium**; the work at the **University of Helsinki was funded by the Research Council of Finland (2022–25)**.
 
 Developed by [Tomi Toivio](https://orcid.org/0000-0002-1335-0478) since 2023 · [Contact](mailto:tomi.toivio@helsinki.fi) · <a rel="me" href="https://mastodon.social/@toivio">Mastodon</a>.
+
+See the [four-manuscript publication plan](PUBLICATION_PLAN.md) for all drafts and deadlines.

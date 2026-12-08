@@ -3,9 +3,9 @@ name: laclaugpt
 description: Use for LaclauGPT umbrella work: scientific coordination, literature, theory, methodology, paper support and cross-module contracts.
 ---
 
-**Publication policy (2026-12-08): The former phases 1–4 are retired and irrelevant to current planning.** Tomi owns four separate manuscripts, listed in [MANUSCRIPTS.md](https://github.com/TomiToivio/LaclauGPT/blob/main/MANUSCRIPTS.md): the AI26 project plan (the only dated deadline), the AC/DT discourse engine, the AC/DT assemblages-and-graphs extension, and the AI26 preliminary results. They are separate publications, not sequential phases. Do not plan, prioritize or organize current research by phase. Existing phase-labelled documents and identifiers are historical or compatibility material only. Collection, Analysis and Visualization evolve continuously on `main`, with future validated releases on `stable`; preserve scientific, privacy, provenance and module-boundary constraints.
+**Publication policy (2026-12-08, #210):** Four distinct Tomi-owned manuscripts are listed in [the publication plan](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/PUBLICATION_PLAN.md). Only the AI26 project plan is due 31 December 2026; the other three deadlines are TBD. These manuscripts are not numbered publication phases or software milestones. Archived phase-labelled material remains historical. Software evolves continuously within the existing core and optional Stage 3 boundaries.
 
-**Tomi-owned manuscripts:** the four manuscripts listed in [MANUSCRIPTS.md](https://github.com/TomiToivio/LaclauGPT/blob/main/MANUSCRIPTS.md) are read-only for agents on every branch. Tomi alone writes them. Do not edit, regenerate, merge proposals into, or otherwise change a manuscript without explicit authorization for the exact edit. Put evidence-backed suggestions in [research/drafts/](https://github.com/TomiToivio/LaclauGPT/tree/main/research/drafts); proposals are not adopted merely by merging them.
+**TOMI-LOCKED manuscripts:** All four drafts in the [publication plan](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/PUBLICATION_PLAN.md) are read-only for agents on every branch. Tomi alone writes them. Submit evidence-backed proposals separately in `research/drafts/`; never merge proposals into manuscripts without explicit authorization.
 
 # LaclauGPT umbrella agent skill
 
@@ -15,7 +15,7 @@ Use this skill when an agent operates the LaclauGPT umbrella/meta repository. Th
 
 For AI26/project-level work, inspect:
 
-1. [`MANUSCRIPTS.md`](https://github.com/TomiToivio/LaclauGPT/blob/main/MANUSCRIPTS.md) and the relevant Tomi-owned manuscript (read, never edit)
+1. `LaclauGPT_Ideological_Contestation_Over_AI.md` and the relevant drafts listed in `docs/PUBLICATION_PLAN.md` (read-only)
 2. `docs/AI26_REFERENCE_CASE.md`
 3. `docs/CANONICAL_DATA_CONTRACT.md` and architecture/runtime docs
 4. the owning module's current public codebooks/configuration

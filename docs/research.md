@@ -30,16 +30,9 @@ Palonen, M. E. E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarw
 
 [![Paper — Open Access](https://img.shields.io/badge/Paper-Open%20Access-orange)](https://hrcak.srce.hr/352155) · [Article DOI](https://doi.org/10.20901/an.23.06) · [CITATION.cff](https://github.com/TomiToivio/LaclauGPT/blob/main/CITATION.cff)
 
-## Current manuscripts · unpublished
+## Current manuscript · unpublished
 
-The authoritative list is [**MANUSCRIPTS.md**](https://github.com/TomiToivio/LaclauGPT/blob/main/MANUSCRIPTS.md). Tomi Toivio alone writes and edits all four:
-
-- [*LaclauGPT: Ideological Contestation Over AI*](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI.md) — AI26 project plan; deadline 31 December 2026.
-- [*LaclauGPT: AC/DT Discourse Engine*](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_AC_DT_Discourse_Engine.md) — general theory and methodology; TBD.
-- [*LaclauGPT: AC/DT Assemblages and Graphs*](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_AC_DT_Assemblages_and_Graphs.md) — Stage 3 extension; TBD.
-- [*LaclauGPT: Ideological Contestation Over AI — Preliminary Results*](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI_Preliminary_Results.md) — empirical results; TBD.
-
-Their claims and methods are provisional; they are not the published EP24 article.
+[**LaclauGPT: Ideological contestation over AI**](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI.md) is Tomi Toivio's current draft and remains his alone to write and edit. Its claims and methods are provisional; it is not the published EP24 article.
 
 ## Methodology and research design
 
@@ -52,3 +45,5 @@ Their claims and methods are provisional; they are not the published EP24 articl
 > Human-in-the-loop academic research only. Model outputs are evidence-linked preliminary interpretations requiring human validation.
 
 Developed by [Tomi Toivio](https://orcid.org/0000-0002-1335-0478), University of Helsinki · [Contact](mailto:tomi.toivio@helsinki.fi).
+
+See the [four-manuscript publication plan](PUBLICATION_PLAN.md) for all drafts and deadlines.

@@ -6,7 +6,6 @@ on:
     paths:
       - "docs/**"
       - "research/**"
-      - "MANUSCRIPTS.md"
       - "LaclauGPT_Ideological_Contestation_Over_AI.md"
       - "LaclauGPT_AC_DT_Discourse_Engine.md"
       - "LaclauGPT_AC_DT_Assemblages_and_Graphs.md"
@@ -38,11 +37,7 @@ jobs:
         run: |
           mkdir -p docs/research
           cp research/*.md docs/research/
-          cp MANUSCRIPTS.md docs/MANUSCRIPTS.md
-          cp LaclauGPT_Ideological_Contestation_Over_AI.md docs/LaclauGPT_Ideological_Contestation_Over_AI.md
-          cp LaclauGPT_AC_DT_Discourse_Engine.md docs/LaclauGPT_AC_DT_Discourse_Engine.md
-          cp LaclauGPT_AC_DT_Assemblages_and_Graphs.md docs/LaclauGPT_AC_DT_Assemblages_and_Graphs.md
-          cp LaclauGPT_Ideological_Contestation_Over_AI_Preliminary_Results.md docs/LaclauGPT_Ideological_Contestation_Over_AI_Preliminary_Results.md
+          cp LaclauGPT_Ideological_Contestation_Over_AI.md LaclauGPT_AC_DT_Discourse_Engine.md LaclauGPT_AC_DT_Assemblages_and_Graphs.md LaclauGPT_Ideological_Contestation_Over_AI_Preliminary_Results.md docs/
           cp THEORY.md docs/THEORY.md
 
       - name: Build with Jekyll

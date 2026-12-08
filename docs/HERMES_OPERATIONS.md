@@ -180,7 +180,7 @@ Cadence: daily.
 Actions:
 
 1. review the public repositories and the previous report;
-2. read MANUSCRIPTS.md and the relevant manuscript/theory/reference material;
+2. read docs/PUBLICATION_PLAN.md and the relevant manuscript/theory/reference material;
 3. summarize newly added public sources;
 4. search fresh AI26-relevant news and scientific literature;
 5. describe current AI26 discourse/trend signals with dates and sources;

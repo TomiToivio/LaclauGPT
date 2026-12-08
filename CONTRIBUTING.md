@@ -10,9 +10,9 @@ The project is intentionally modular. Before opening a pull request, please make
 
 ## The paper
 
-The current manuscripts are the four separate publications listed in **[`MANUSCRIPTS.md`](MANUSCRIPTS.md)**. They are **read-only for everyone but Tomi**: do not edit them, restructure them, regenerate them, or merge proposals into them. Only the AI26 project plan has a dated deadline (31 December 2026); the others are TBD. The full rule is in [AGENTS.md](AGENTS.md) (*TOMI-LOCKED paper authorship*).
+The four current drafts are listed in [the publication plan](docs/PUBLICATION_PLAN.md). All are **read-only for everyone but Tomi**; see [AGENTS.md](AGENTS.md) (*TOMI-LOCKED paper authorship*).
 
-Proposals, source audits and corrections go in [`research/`](research/README.md) as separate, dated files. The project's former four-phase paper plan (Phases 1–4) is retired: do not describe work as being "in" a phase or propose a "next phase", and do not treat the four manuscripts as sequential phases. The archival files under `research/` keep their phase-labelled names so old links resolve, but they are a record, not a plan.
+Proposals, source audits and corrections go in [`research/`](research/README.md) as separate, dated files. The project's former four-phase paper plan (Phases 1–4) is retired: do not describe work as being "in" a phase or propose a "next phase". The archival files under `research/` keep their phase-labelled names so old links resolve, but they are a record, not a plan.
 
 ## Project structure
 

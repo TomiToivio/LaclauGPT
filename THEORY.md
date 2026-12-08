@@ -45,11 +45,21 @@ sources:
     edition: 3
     publisher: Verso
     year: 1993
+  - id: lindgren_2014
+    author: Simon Lindgren (ed.)
+    title: "Hybrid Media Culture: Sensing Place in a World of Flows"
+    publisher: Routledge
+    year: 2014
   - id: lindgren_2020
     author: Simon Lindgren
     title: "Data Theory: Interpretive Sociology and Computational Methods"
     publisher: Polity
     year: 2020
+  - id: lindgren_2024
+    author: Simon Lindgren
+    title: "Critical Theory of AI"
+    publisher: Polity
+    year: 2024
   - id: parr_2010
     author: Adrian Parr (ed.)
     title: "The Deleuze Dictionary"
@@ -83,8 +93,7 @@ interpretation_policy:
 
 This file is the compact theoretical and methodological contract for LaclauGPT. It is written for both researchers and software agents. It summarises the concepts from Ernesto Laclau, Ernesto Laclau and Chantal Mouffe, and Emilia Palonen that are operationalised in this repository, and states what the code may and may not infer from textual data.
 
-It does **not** replace the books, the paper, or human interpretation. It defines the minimum conceptual discipline expected from prompts, schemas, code, tests, agents, visualisations, and documentation. It also cites Paul Feyerabend’s *Against Method* as a methodological classic behind AC/DT; that citation does not make “anything goes” a licence for arbitrary interpretation. Simon Lindgren’s *Data Theory* is cited as the computational-methodological companion to that stance; it does not make a model output into a theoretical concept. Hannah Richter’s *The Politics of Orientation* is cited only as a comparative Stage 3 source; it does not add an operational concept. The Baraldi–Corsi–Esposito keyword introduction to Luhmann is cited as a Stage 3 concept map; it supplies vocabulary for the comparison, not an operational method.
-It does **not** replace the books, the paper, or human interpretation. It defines the minimum conceptual discipline expected from prompts, schemas, code, tests, agents, visualisations, and documentation. It also cites Paul Feyerabend’s *Against Method* as a methodological classic behind AC/DT; that citation does not make “anything goes” a licence for arbitrary interpretation. Simon Lindgren’s *Data Theory* is cited as the computational-methodological companion to that stance; it does not make a model output into a theoretical concept. Hannah Richter’s *The Politics of Orientation* is cited only as a comparative Stage 3 source; it does not add an operational concept. Adrian Parr’s *The Deleuze Dictionary* is cited only as a Stage 3 concept map; it is neither a systematic ontology nor an operational method.
+It does **not** replace the books, the paper, or human interpretation. It defines the minimum conceptual discipline expected from prompts, schemas, code, tests, agents, visualisations, and documentation. It also cites Paul Feyerabend’s *Against Method* as a methodological classic behind AC/DT; that citation does not make “anything goes” a licence for arbitrary interpretation. Simon Lindgren’s *Data Theory* is cited as the computational-methodological companion to that stance; it does not make a model output into a theoretical concept. Lindgren’s *Critical Theory of AI* is cited for the ideology-behind/ideology-within distinction and for AI as an assemblage; it supplies no operational coding scheme. Lindgren’s edited *Hybrid Media Culture* is cited for the mutual constitution of online and offline settings and for the materiality of digital places; it is a sociological and methodological context, not a theory of AI. Hannah Richter’s *The Politics of Orientation* is cited only as a comparative Stage 3 source; it does not add an operational concept. The Baraldi–Corsi–Esposito keyword introduction to Luhmann is cited as a Stage 3 concept map; it supplies vocabulary for the comparison, not an operational method. Adrian Parr’s *The Deleuze Dictionary* is cited only as a Stage 3 concept map; it is neither a systematic ontology nor an operational method.
 
 The central methodological principle is relational and evidence-first: LaclauGPT should analyse how political meanings, identities, demands, frontiers and collective subjects are articulated, rather than treating theory as a keyword dictionary or texts as containers of pre-existing ideological labels.
 
@@ -554,7 +563,11 @@ Laclau, E. (2005). *On Populist Reason*. Verso.
 
 Laclau, E., & Mouffe, C. (2001). *Hegemony and Socialist Strategy: Towards a Radical Democratic Politics* (2nd ed.). Verso. Original work published 1985. Consulted as the 2014 Verso EPUB reissue, ISBN 978-1-78168-208-1.
 
+Lindgren, S. (Ed.). (2014). *Hybrid Media Culture: Sensing Place in a World of Flows*. Routledge.
+
 Lindgren, S. (2020). *Data Theory: Interpretive Sociology and Computational Methods*. Polity.
+
+Lindgren, S. (2024). *Critical Theory of AI*. Polity.
 
 Palonen, E. (2025). *The Birth and Death of Liberal Democracy in Hungary: The Populist Logic of Polarisation as Hegemony*. Helsinki University Press. https://doi.org/10.33134/pro-et-contra-4
 
