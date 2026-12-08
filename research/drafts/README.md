@@ -4,7 +4,7 @@ Tomi Toivio alone writes the research papers. This directory is where an agent p
 **proposal** instead of editing a manuscript. Full rule: `AGENTS.md` → *TOMI-LOCKED paper
 authorship*.
 
-The rule exists because of a concrete event: a direct edit to §4.2 of the manuscript (now `PAPER_DRAFT.md`) in
+The rule exists because of a concrete event: a direct edit to §4.2 of the manuscript (now `LaclauGPT_Ideological_Contestation_Over_AI.md`) in
 `b6bf48d` changed the manuscript without Tomi writing it. A count refresh, a sampling decision or
 an "align the paper with the code" request is **not** authorization to edit a paper — it is a
 request to prepare something Tomi can accept, reject or rewrite.
@@ -47,7 +47,7 @@ found is not reviewable.
 
 ## Rules
 
-1. Never edit `PAPER_DRAFT.md` (or any manuscript) from this directory's work.
+1. Never edit `LaclauGPT_Ideological_Contestation_Over_AI.md` (or any manuscript) from this directory's work.
 2. A proposal is not an authorization, and merging one is not accepting it.
 3. When superseded, mark `Status: superseded by NNNN-...` and leave the file in place; the history
    of what was proposed is part of the record.

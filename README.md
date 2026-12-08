@@ -56,7 +56,8 @@ zation`. Their outputs must remain visibly separate from observed research data.
 
 ## Research and methodology
 
-- [Current paper draft](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md) — unpublished, written and edited only by Tomi Toivio.
+- [AI26 project plan](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI.md) — unpublished, written and edited only by Tomi Toivio.
+- [Four-manuscript publication plan](docs/PUBLICATION_PLAN.md) — scopes and deadlines.
 - [Theory and methodology](https://github.com/TomiToivio/LaclauGPT/blob/main/THEORY.md) — Ernesto Laclau and Chantal Mouffe, supported by computational social science.
 - [Research website](https://tomitoivio.github.io/LaclauGPT/) · [Roadmap](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/ROADMAP.md).
 
