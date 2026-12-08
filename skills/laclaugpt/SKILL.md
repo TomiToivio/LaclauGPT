@@ -51,6 +51,8 @@ For the current public four-repository operational surface, Hermes must know and
 
 ## Hermes operations and schedules
 
+**NooPunk AI26 Data Analysis uses Qwen Cloud for text and authorized multimodal inputs.** It is user-started, not an always-on worker. Do not select or fall back to Ollama or another provider on NooPunk; report an unavailable Qwen Cloud configuration. Laskin remains the always-on Analysis worker.
+
 When Hermes is asked to perform repository operations, installation health checks, scheduled maintenance, or the daily public report, read the matching reference document instead of a separate skill:
 
 | Task | Reference |
