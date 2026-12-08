@@ -5,7 +5,9 @@ yet, no prompt reads it, no schema enforces it and no code depends on it. It exi
 write the concept list for each analysis step himself, by taking, editing or rejecting entries here.
 
 Source issues: [#190](https://github.com/TomiToivio/LaclauGPT/issues/190) (AC/DT inspirations,
-Carpentier's *Discursive-Material Knot*, optional Stage 3), with the registry it extends in
+Carpentier's *Discursive-Material Knot*, optional Stage 3) and
+[#185](https://github.com/TomiToivio/LaclauGPT/issues/185) (optional parliamentary-politics plugin),
+with the registry it extends in
 [`THEORY.md` §14](THEORY.md) and the AC/DT stance in
 [`docs/ACDT_METHOD_CONTRACT.md`](docs/ACDT_METHOD_CONTRACT.md).
 
@@ -34,6 +36,7 @@ Carpentier's *Discursive-Material Knot*, optional Stage 3), with the registry it
 | 6 DNA (optional) | discourse network (`dna.*`) | yes, from explicit coding only |
 | 7 SNA (optional) | network observation (`sna.*`) | yes, from observed ties only |
 | Stage 3 (optional, experimental) | Carpentier DMA (`dmk.*`) | no — see the warning in that section |
+| Stage 3 plugin (optional, future — #185) | parliamentary politics, axes, series, context (`pol.*`, `ideo.*`, `qts.*`, `ctx.*`, `hyp.*`) | no — a party score is never a document label |
 | everywhere | AC/DT method concepts (`method.*`) | **never** |
 
 The single most important rule in this file: **method concepts and the Stage 3 ontology are not
@@ -339,6 +342,85 @@ Two rules that follow from the matrix and that any Stage 3 implementation should
 
 ---
 
+# Optional Stage 3 plugin — parliamentary politics and socioeconomic context (proposal for #185)
+
+Source: [#185](https://github.com/TomiToivio/LaclauGPT/issues/185), with the method and the source
+inventory in
+[`research/drafts/2026-12-08-stage3-parliamentary-politics-proposal.md`](research/drafts/2026-12-08-stage3-parliamentary-politics-proposal.md).
+Read that file before this section: it carries the stance declaration, the epistemic typing and the
+licence status of every source, none of which a concept list can substitute for.
+
+**Read this before using any entry.** This plugin codes *public political statements about public
+institutions*, and it is the first part of the project that produces numbers about parties. Two
+things follow. First, a coded position is a `CANDIDATE_INTERPRETATION`, never a `MEASUREMENT`, and a
+statistical series is the reverse — the two never share a field. Second, **a party label is not an
+ideology and a score is not a finding**: no id below may be aggregated into a single party score
+without an explicit, reported aggregation rule.
+
+## 5i Political text coding (`pol.*`)
+
+| Proposed id | Definition | Must not become |
+|---|---|---|
+| `pol.issue_position` | a stated position on a named issue, with the demand it implies | a score on either axis (that is `ideo.*`) |
+| `pol.policy_demand` | what the speaker asks to be done, addressed to an institution | `DT_DEMAND` (the Laclauian category) or `desc.demand` (the descriptive one) |
+| `pol.promise` | a commitment to future action by the speaker's own organisation | evidence that the action happened |
+| `pol.argument` | the stated reason offered for a position or demand | the researcher's explanation of the position |
+| `pol.frame` | the problem definition and causal story the statement invokes | a topic label |
+| `pol.criticism_target` / `pol.support_target` | the actor, policy or institution addressed | an antagonist in the Laclauian sense |
+| `pol.agenda_shift` | a change in what the speaker talks about across comparable occasions | a salience measure (that is `qts.*`) |
+| `pol.role_at_date` | government / opposition / other, with validity dates | a proxy for ideology |
+
+## 5j Two-axis projection (`ideo.*`)
+
+Exactly two axes, ordinal, −2…+2, with three states that are not the middle of the scale.
+
+| Proposed id | Definition | Must not become |
+|---|---|---|
+| `ideo.axis.economic_lr` | redistribution and public/collective ownership vs market allocation and economic liberalism | a welfare-state spending measure imported from a dataset |
+| `ideo.axis.social_lib_auth` | individual and civil liberties, pluralism vs restrictions, hierarchy and coercive authority | GAL–TAN under another name (related, not identical) |
+| `ideo.position` | an ordinal placement on one axis, in one window, from named spans | a party score; a per-document ideology label |
+| `ideo.evidence_state` | `evidenced` / `unknown` / `mixed` / `contested` | `0`, which is a coded neutral position |
+| `ideo.uncertainty` | the disagreement among evidence spans and coders for that placement | a model-reported confidence score |
+| `ideo.contract` | `instrumental` or `realist`, per `docs/ACDT_METHOD_CONTRACT.md` §2, §8 | an optional note |
+| `ideo.crosswalk` | the mapping declared between one axis and a benchmark dimension (CHES economic left–right, GAL–TAN, Manifesto categories) | an equivalence claim |
+
+## 5k Quantitative series (`qts.*`)
+
+| Proposed id | Definition | Must not become |
+|---|---|---|
+| `qts.series` | a named measure, unit, geography and source, with its revision history | a trend |
+| `qts.observation` | one value at one period, with fieldwork vs publication date and vintage | a fact about a person |
+| `qts.denominator` / `qts.unit` | the base and the unit of the value (% share, pp, index, count, euro nominal/real) | interchangeable fields |
+| `qts.missingness` | why a value is absent: not collected, not published, suppressed | zero |
+| `qts.vintage` | retrieval date plus the revision the value belongs to | the date the value describes |
+
+## 5l Contextual snapshot (`ctx.*`)
+
+| Proposed id | Definition | Must not become |
+|---|---|---|
+| `ctx.snapshot` | an as-of-date bundle of series, role assignments and dated events | a background story |
+| `ctx.as_of` | the date beyond which nothing entered the snapshot | a detail |
+| `ctx.attached_to` | the analysis object the snapshot enriches, additively | a rewrite of that object |
+| `ctx.role_window` | an actor's institutional role over a dated interval | a fixed attribute |
+
+## 5m Explanatory hypotheses (`hyp.*`)
+
+| Proposed id | Definition | Must not become |
+|---|---|---|
+| `hyp.mnemonic` | one competing explanation for an observed change, stated so that it could be wrong | the conclusion |
+| `hyp.support` / `hyp.counter` | the evidence for and against, with dates and sources | a vote count of sources |
+| `hyp.evidence_class` | `association` / `actor_stated` / `researcher_inference` / `causal` | four words used interchangeably |
+| `hyp.alternative` | the rival explanation the mnemonic was tested against | an afterthought |
+| `hyp.scope_limit` | what the hypothesis cannot claim: aggregate data, no individual motive, no counterfactual | a disclaimer paragraph |
+
+**Three fences for this plugin specifically.** (1) A `pol.frame` is not a `dt.discourse`, and the
+plugin may not claim an articulation. (2) A `qts.observation` about a party is not evidence about its
+voters. (3) A `hyp.*` object is a `RESEARCH_CLAIM` in the sense of
+`docs/CANONICAL_DATA_CONTRACT.md` §9 and may never be published as a finding because the numbers
+aligned.
+
+---
+
 # Open questions for Tomi
 
 1. **Frontier.** Should `DT_FRONTIER` be one registry concept or two (`DT_US` / `DT_OTHER`)? The
@@ -358,6 +440,14 @@ Two rules that follow from the matrix and that any Stage 3 implementation should
    `docs/ACDT_METHOD_CONTRACT.md` where the method-monism check now lives?
 8. **Rhizome.** Is `dmk.rhizome` worth keeping as a term at all, given the standing risk that a
    reader takes a network graph for it?
+9. **Compass contract (#185).** Do the `ideo.*` entries run as an *instrumental* reading aid or as a
+   *realist* measurement of a declared construct? The second requires an external validation target
+   before any number can be reported, and `ideo.contract` is where that choice is recorded.
+10. **Axis codebook ownership (#185).** One shared axis definition for every study, or one per study?
+    A shared codebook makes studies comparable and makes every study inherit the first one's errors.
+11. **Party join key (#185).** Adopt `partyfacts_id` as the cross-source party identifier, or keep a
+    project-owned registry and map outward? This decides whether `qts.*` and `pol.*` can be joined
+    without a manual match per source.
 
 Nothing in this file changes a prompt, a schema, a step or an output. It is a list of things to
 decide.
