@@ -17,6 +17,31 @@ scaling, §11–13 method guards), `docs/CANONICAL_DATA_CONTRACT.md` (§9 episte
 `research/drafts/ONTOLOGY_NORMALIZATION_PROPOSAL.md` (resource matrix — reused, not repeated), and the
 closed issue #184 (glossary).
 
+## 0. Relation to the owner's decision — read this first
+
+Issue #185 was closed by the owner on **2026-12-08** with the planning decision recorded in
+[the closing comment](https://github.com/TomiToivio/LaclauGPT/issues/185#issuecomment-7501660482):
+the strategy is *retained as a future, independently enabled Stage 3 extension, not a mandatory
+pipeline dependency or a publication phase*, planning is complete and implementation is deferred until
+explicit approval after the core work. **That comment is the approved-scope planning reference. This
+file is not a rival to it.**
+
+This document exists because a plan that lives only in a tracker comment is invisible to the next
+session, which then rebuilds it wrongly or invents a version of it. What it adds to the decision is
+narrow and stated here so the two never contradict each other silently:
+
+| This file adds | The decision already settles |
+|---|---|
+| the **stance contract** (§2): a compass is a latent scale, so instrumental vs realist use is declared per study | that the extension is optional, disabled by default, and outside the core pipeline |
+| **epistemic typing** per layer (§3, §4) against `CANONICAL_DATA_CONTRACT` §9 | the work-package split A–F and their dependency order, which is the schedule |
+| the **verified source inventory** (§8): licence status, disposition, and what was checked on 2026-12-08 | that the sources are candidates rather than verified integrations |
+| **validation measures** named against `VALIDATION_PROTOCOL` §6 (§6 here) | that the first experiment is a small, researcher-selected, double-coded sample |
+| the eight open decisions (§11) | the axis anchors −2…+2 and the `unknown` / `mixed` / `not_applicable` statuses |
+
+Where the two differ, **the closing comment wins** and this file is corrected. The work packages A–F
+are the schedule; §10 below maps the issue's acceptance items onto them rather than proposing a
+different sequence.
+
 ---
 
 ## 1. What this proposes, and what it refuses
@@ -99,11 +124,12 @@ pol.statement_span
 
 ideo.position
   position_id, axis: economic_lr | social_lib_auth, value: -2..-1..0..+1..+2,
-  evidence_state: evidenced | unknown | mixed | contested,
+  evidence_state: evidenced | unknown | mixed | not_applicable,
   derived_from: [span_id...], window: {from, to}, contract: instrumental | realist,
   coder: {model, version, prompt_ref} | {human_id},
   epistemic: CANDIDATE_INTERPRETATION, review_status: PROVISIONAL
   -- no aggregation across actors, windows or axes without an aggregation_rule object
+  -- coder disagreement is recorded in ideo.uncertainty, never as a fifth state
 
 qts.observation
   series_id, measure, value, unit, denominator?, geography, source_url,
@@ -122,13 +148,17 @@ ctx.snapshot
   source, computed with pandas. The model may select, interpret and write prose about a number; it may
   not generate one. This is the issue's own instruction and the only version of it that survives
   pressure.
-- **R2 — unknown is not neutral.** `evidence_state` is four-valued. `0` is a coded neutral position;
-  `unknown` is missing evidence; `mixed` is contradictory evidence; `contested` is rival codings. A
-  report that shows only −2…+2 has thrown away the distinction the issue asks to preserve.
+- **R2 — unknown is not neutral.** `evidence_state` is four-valued, following the owner's scheme:
+  `0` is a coded neutral position; `unknown` is missing evidence; `mixed` is contradictory evidence;
+  `not_applicable` is the axis not bearing on this statement. Coder disagreement is not a fifth state —
+  it is `ideo.uncertainty`. A report that shows only −2…+2 has thrown away the distinction the issue
+  asks to preserve.
 - **R3 — party is not ideology.** No single score per party. Positions are per issue, per window, per
   codebook version. Aggregation happens only through an explicable rule, and both are reported.
-- **R4 — as-of-date discipline.** A snapshot carries `as_of`; nothing after `as_of` may enter it. This
-  is what makes contextual enrichment legitimate rather than hindsight.
+- **R4 — as-of-date discipline.** A snapshot carries `as_of`; what may enter it is decided by
+  **publication**, not by the date the value describes: only data *published by* the cutoff, including
+  the relevant historical vintage. A source with no publication date is unavailable for retrospective
+  comparison. This is what makes contextual enrichment legitimate rather than hindsight.
 - **R5 — aggregate-only inference.** A hypothesis object about voter motivation is out of scope by
   construction; the ecological fallacy is named in the object, not in a preamble.
 - **R6 — no silent promotion.** Epistemic type and review status are separate fields, as in §9/§9.1.
@@ -146,9 +176,11 @@ The one thing another analysis may call. It has to be boring on purpose.
 **Request** — `{country, actors[], role_kinds[], window{from,to}, as_of, series_ids[]}`.
 
 **Response** — a sidecar keyed by the enriched object's ID and run version: role assignments with
-validity dates; dated events with source links; the requested series restricted to `period_end ≤
-as_of` with vintages; the list of series or actors that could not be resolved (explicit abstention, not
-failure); the `snapshot_id` and retrieval timestamps.
+validity dates; dated events with source links; the requested series restricted to what was
+**published by `as_of`** (with the vintage that was current then), not to what was merely *dated*
+before it; the list of series or actors that could not be resolved, including any published after the
+cutoff or without a publication date (explicit abstention, not failure); the `snapshot_id` and
+retrieval timestamps.
 
 **Four properties:** additive (the enriched result is never rewritten); provenance-linked (every
 imported value keeps its own source); abstaining (a missing series yields "not assessed"); and
@@ -252,7 +284,11 @@ CHES's), and the honest answer is that `partyfacts_id` + `ParlGov` + `CHES` give
 
 - **The poll bottleneck.** Without a lawful machine-readable poll series, the example research question
   ("why has a governing party's popularity declined?") cannot be answered reproducibly for Finland.
-  Manual entry of a few dozen poll releases is defensible for a demonstration; it is not a method.
+  Manual entry of a few dozen poll releases is defensible for a demonstration; it is not a method — and
+  it has to record what makes polls comparable at all: question wording, population definition,
+  undecided-voter handling, sponsor, and sample design. A weighted, design-complex poll does not carry a
+  simple random-sample interval, so the uncertainty attached to a series is a property of the series,
+  not a formula applied to it.
 - **Circularity.** An LLM codes ideology; the same family of model is then asked to explain the pattern.
   Mitigation is structural (spans, double coding, external benchmarks), not rhetorical.
 - **Genre confusion.** Coalition programmes, government statements and party press releases are three
@@ -270,41 +306,63 @@ CHES's), and the honest answer is that `partyfacts_id` + `ParlGov` + `CHES` give
 
 ## 10. Roadmap — what each acceptance item would become
 
+**The schedule is the owner's work-package table A–F in
+[the closing comment](https://github.com/TomiToivio/LaclauGPT/issues/185#issuecomment-7501660482)**,
+not the rows below. This table only maps the issue's acceptance items onto that schedule so a later
+reader can see which package an item belongs to.
+
 None of these issues exists yet. Each belongs in its owning repository and waits for Tomi's approval.
 
-| Issue #185 acceptance item | Would become | Owning repo | Gate |
-|---|---|---|---|
-| 1. research-method proposal and source inventory | **this file** | umbrella | review by Tomi |
-| 2. transparent two-axis coding of a small set of public speeches, incl. contradictory and unknown positions | a bounded demo: one codebook version, ~20–40 coded spans, double-coded, agreement reported | Data Analysis | #1 accepted; axes fixed |
-| 3. one official election dataset + one documented poll series + one official macro series, with provenance and reproducible calculation | three small importers + a re-run test that reproduces every figure | Data Collection (adapters) / Analysis (calculation) | licence `CHECK`s closed per source |
-| 4. a time-aligned example of a popularity change with competing hypotheses and limits | a research brief demonstrating `hyp.*` objects; "association / actor-stated / researcher inference / causal" kept apart | Analysis | #3 landed |
-| 5. standalone text/statistical run, plus additive enrichment of one existing result without changing Stage 1–2 outputs | the `ctx.snapshot` contract implemented and an enrichment demo against a frozen result | Analysis | #2 and #3 |
-| 6. review of validation, portability, privacy, glossary and boundaries; bounded issues only on approval | a review note, not code | umbrella | #2–#5 |
+| Issue #185 acceptance item | Would become | Owner's package | Owning repo | Gate |
+|---|---|---|---|---|
+| 1. research-method proposal and source inventory | **this file** | A | umbrella | review by Tomi |
+| 2. transparent two-axis coding of a small set of public speeches, incl. contradictory and unknown positions | a bounded demo: one codebook version, ~20–40 coded spans, double-coded, agreement reported | A then C | Data Analysis | axes and statuses fixed (A); package C authorised |
+| 3. one official election dataset + one documented poll series + one official macro series, with provenance and reproducible calculation | three small importers + a re-run test that reproduces every figure | B then D | Data Collection (adapters) / Analysis (calculation) | licence `CHECK`s closed per source |
+| 4. a time-aligned example of a popularity change with competing hypotheses and limits | a research brief demonstrating `hyp.*` objects; "association / actor-stated / researcher inference / causal" kept apart | E | Analysis | C and D landed |
+| 5. standalone text/statistical run, plus additive enrichment of one existing result without changing Stage 1–2 outputs | the `ctx.snapshot` contract implemented and an enrichment demo against a frozen result | D, E | Analysis | C and D landed |
+| 6. review of validation, portability, privacy, glossary and boundaries; bounded issues only on approval | a review note, not code | F (review), plus A for the glossary | umbrella + Visualization | E's output exists to review |
 
-The order is forced: 2 before 4 (no positions, no hypotheses), 3 before 4 (no series, no timeline),
-5 after 2 and 3 (a snapshot of nothing is nothing).
+The order is the decision's: A before B/C/D, B before D, C and D before E, E before F. Reading the
+rows upwards, no positions means no hypotheses, no series means no timeline, and a snapshot of nothing
+is nothing.
 
 ---
 
-## 11. Decisions that are Tomi's
+## 11. Decisions — which are settled, which are still open
 
-1. **Contract for the compass.** Instrumental by default, or is a realist measurement intended? The
-   second is a research programme with a validation budget, not a plugin setting.
-2. **One shared codebook or one per study?** A per-study axis definition makes studies incomparable; a
-   shared one makes every study inherit the first one's mistakes.
-3. **Polls before a lawful series exists.** Manual documented entry for a demonstration, or defer the
-   example question entirely until a machine-readable source is agreed?
-4. **Unit of political agency.** Parties and parliamentary groups only, or individual MPs? The second
-   raises a privacy question this project has not yet had to answer.
-5. **First language.** Finnish only, or Finnish + Swedish from the start? Retrofitting the second
-   language after validation invalidates the validation.
-6. **`partyfacts_id` as the join key.** Adopt it, or keep the project's own party registry and map to
-   it? Adopting it borrows an external dependency for identity; refusing it costs a manual match per
-   source.
-7. **Where derived context lives.** Separate Mongo collections (queryable, shared) or sidecar files
-   (portable, no migration)? The canonical contract allows either; the choice constrains #160/#163.
-8. **Publication form.** Methods note, or code + docs only? A compass invites a paper; this project's
-   four manuscripts do not currently contain one.
+The closing comment settled more than this draft assumed. Listed so nothing settled is re-opened by
+an agent reading an old question:
+
+**Settled by the decision (2026-12-08):**
+
+| Question | The decision |
+|---|---|
+| Is the extension mandatory? | No — independently enabled, disabled by default, core Stage 1/2 outputs identical with it off |
+| Axis anchors and statuses | −2…+2 ordinal with `unknown` / `mixed` / `not_applicable`; never encoded as zero |
+| Is a coding a measurement? | No — each axis placement is a **candidate interpretation** with an evidence span; nothing is inferred from party membership alone |
+| Unit of agency | Wider than elected politicians: public-role contributors and institutions; arena and ideology independent |
+| Languages | Retain original Finnish/Swedish text and any translated span with provenance |
+| Where aggregate series live | Stored separately from text results with stable series/observation identifiers; MongoDB durable, CSV/JSONL interchange, Redis transient, graph optional |
+| Polls | In scope as documented public releases (fieldwork dates, sample and method, undecided handling, sponsor, uncertainty); do not mix incompatible series; no simple random-sample interval for design-complex polls |
+| As-of semantics | Published by the cutoff, including the historical vintage; no publication date means unavailable |
+| Scope of the study arena | Global arena with Finnish priority; AI26's topic stays AI |
+
+**Still open — and the compass question is the one that blocks package A:**
+
+1. **Contract for the compass.** The decision says each placement is a *candidate interpretation*, which
+   is the instrumental reading. Whether the project ever adopts a **realist** target — a declared
+   construct validated against external data — is a research programme, not a plugin setting, and it
+   is not decided. `ideo.contract` exists so the answer is recorded once.
+2. **One shared axis codebook or one per study?** A per-study definition makes studies incomparable; a
+   shared one makes every study inherit the first one's mistakes. Package A has to choose.
+3. **`partyfacts_id` as the join key.** Adopt it, or keep a project-owned registry and map outward?
+   Adopting it borrows an external dependency for identity; refusing it costs a manual match per
+   source. B/D depend on the answer.
+4. **Publication form.** Code and docs only, or a methods note? The decision rules out a *publication
+   phase*, which is a different question from whether a methods note is written.
+5. **MP-level coding.** The decision widens the actor set but leaves the privacy question implicit: an
+   individual MP's speech is public, a position profile assembled from it is a new artefact. Whether the
+   project builds that is open.
 
 ---
 

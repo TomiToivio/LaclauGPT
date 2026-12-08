@@ -55,7 +55,10 @@ something to decide against; nothing below is scheduled, authorized or partially
   ([#185](https://github.com/TomiToivio/LaclauGPT/issues/185)). Research-method proposal and source
   inventory:
   [`research/drafts/2026-12-08-stage3-parliamentary-politics-proposal.md`](../research/drafts/2026-12-08-stage3-parliamentary-politics-proposal.md);
-  proposed concept namespaces in [`PROPOSED_CONCEPTS.md`](../PROPOSED_CONCEPTS.md). Awaiting Tomi's
-  review of the stance contract, the axis codebook ownership and the party join key.
+  proposed concept namespaces in [`PROPOSED_CONCEPTS.md`](../PROPOSED_CONCEPTS.md). Planning is complete
+  and recorded in the
+  [closing decision](https://github.com/TomiToivio/LaclauGPT/issues/185#issuecomment-7501660482);
+  implementation waits for explicit approval, and the axis codebook ownership and the party join key are
+  still undecided.
 
 The [former roadmap](../research/FORMER_PHASE_ROADMAP.md) is preserved for historical context only.
