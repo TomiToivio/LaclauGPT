@@ -32,6 +32,20 @@ sources:
     year: 1677
     edition: "Project Gutenberg eBook #3800 (Elwes translation, 1883)"
     role: philosophical ground for the optional Stage 3 through modern Spinozism
+  - id: bennett_2010
+    author: Jane Bennett
+    title: Vibrant Matter
+    subtitle: A Political Ecology of Things
+    publisher: Duke University Press
+    year: 2010
+    role: new-materialist vocabulary for the optional Stage 3 (thing-power, actant, assemblage, distributive agency)
+  - id: shaviro_2014
+    author: Steven Shaviro
+    title: The Universe of Things
+    subtitle: On Speculative Realism
+    publisher: University of Minnesota Press
+    year: 2014
+    role: speculative-realist and Whiteheadian argument for panexperientialism, for the optional Stage 3 theory
 interpretation_policy:
   evidence_first: true
   document_level_outputs_are_provisional: true
@@ -77,6 +91,8 @@ Tomi states his own position in his own words: **"I am a Spinozist: a pantheist,
 - **not** a change to Stage 1 (multimodal social-semiotic reading) or Stage 2 (Laclau–Mouffe), which remain the TOMI-LOCKED core.
 
 What it does license is vocabulary and a research programme: the Stage 3 experiment may use *conatus* (Ethics III. vi–vii), affect as transition (III. xi; Def. aff. 1–3), *natura naturans/naturata* (I. xxix note), adequate ideas (II. Def. iv) and the bondage/freedom distinction (IV pref., IV. lxvii), each with the guardrails proposed in `PROPOSED_CONCEPTS.md`. Philosophical claims must be labelled as philosophy wherever they appear beside empirical results.
+
+Tomi extends the same reading to the rest of that stage's theory: **New Materialism** (Bennett's thing-power, actant and distributive agency) and **Speculative Realism** (Shaviro's Whiteheadian exit from correlationism) "both read as panpsychism to me", and so does **Deleuze and Guattari**. This is recorded as the author's interpretive stance, not as the self-description of those authors: Bennett's own term is *vital materialism* and she refuses both vitalism and mechanism, while Shaviro argues precisely that vital materialism and object-oriented ontology *entail* some sort of panexperientialism. The stance licenses the Stage 3 ontology and the vocabulary in `PROPOSED_CONCEPTS.md`; it does not make any of that vocabulary an entity type, a variable, or an inference rule for the pipeline.
 
 ## 2. Discourse and partial fixation
 
@@ -514,6 +530,7 @@ Any coding or repository-maintenance agent working on LaclauGPT should:
 | Laclau, *On Populist Reason* | demands, collective subject formation, equivalential chains, frontiers, naming, empty/floating signifiers, representation, affective investment, populism as political logic | Formula-compatible coding; names and affect as constitutive; populism not a fixed ideology |
 | Palonen, *The Birth and Death of Liberal Democracy in Hungary* | rhetoric-performative analysis, Formula of Populism, affective-antagonistic articulation, bipolar hegemony/polarisation, fringe-mainstream-competing dynamics, myths and imaginaries | explicit Us/Frontier schema, abstention, longitudinal/corpus comparison, dynamic rather than actor-essential labels |
 | Spinoza, *Ethics* (via Deleuze; optional Stage 3 only) | *conatus*, affect as transition, *natura naturans/naturata*, adequate ideas, bondage/freedom — the ontological vocabulary modern Spinozism hands to Deleuze, Hardt & Negri and DeLanda | no implementation in Stage 1/2; Stage 3 vocabulary only, with the guardrails in `PROPOSED_CONCEPTS.md`; never infer ontology from text |
+| Bennett, *Vibrant Matter*; Shaviro, *The Universe of Things* (optional Stage 3 only) | thing-power, actant, assemblage, distributive agency; correlationism and its Whiteheadian exit, panexperientialism as antireductionist naturalism | Stage 3 framing only: describe events as confederations of human and non-human actants; keep the panpsychist reading labelled as the author's interpretive stance |
 
 ## 18. Relation to current repository implementation
 
@@ -534,3 +551,7 @@ Laclau, E., & Mouffe, C. (2001). *Hegemony and Socialist Strategy: Towards a Rad
 Palonen, E. (2025). *The Birth and Death of Liberal Democracy in Hungary: The Populist Logic of Polarisation as Hegemony*. Helsinki University Press. https://doi.org/10.33134/pro-et-contra-4
 
 Spinoza, B. de (1677/1883). *Ethics (Ethica Ordine Geometrico Demonstrata)* (R. H. M. Elwes, Trans.). Project Gutenberg eBook #3800. (Original work published 1677.)
+
+Bennett, J. (2010). *Vibrant Matter: A Political Ecology of Things*. Duke University Press.
+
+Shaviro, S. (2014). *The Universe of Things: On Speculative Realism*. University of Minnesota Press.
