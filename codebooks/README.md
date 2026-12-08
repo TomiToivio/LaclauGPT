@@ -97,6 +97,29 @@ pp. 3–4), not a string in isolation.
 - **`candidates`** records what the sign *may* later turn out to be (floating signifier, empty signifier).
   A keyword match alone never establishes that the term functions as one in a particular speech.
 
+## 3b. `kind: concept` — an ontology term (Phase 1)
+
+A `concept` is a term of the analytical vocabulary itself — the things an annotator is asked to recognise —
+as opposed to a formation, which is a provisional aggregation label. Phase 1 terms (`sign`, and whatever
+Tomi agrees next) are concepts.
+
+```yaml
+- kind: concept
+  id: sign
+  english: {label: Sign, definition: "..."}
+  finnish: {label: Merkki, definition: "..."}
+  sources:
+    - {citation: "van Leeuwen (2005), Introducing Social Semiotics", locator: "p. XX"}
+  evidence_requirements: "..."
+  coding_guidance: "..."
+  must_not_license: "..."
+```
+
+At least one `sources` entry with a verified locator is required: a concept without a citation is an
+agent's invention, and this project does not add theory on its own. `examples`, `counterexamples`,
+`relations` and `must_not_license` are strongly recommended — the counterexamples are where ambiguity is
+made visible instead of quietly resolved.
+
 ## 4. `kind: formation`
 
 A provisional sensitising concept for aggregation and retrieval, never an actor's ideology.
