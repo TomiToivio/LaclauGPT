@@ -96,7 +96,10 @@ These are candidate Stage 3 fields. They are deliberately few, and each carries 
 | `political_economy_claim` | `none` / `national-opportunity` / `security-dependency` / `extraction-critique` / `frontier-competition` / `sovereignty` | the span making the economic claim | the text mentions the economy only as background |
 | `data_colonial_relation` | `absent` / `asserted` / `documented` | for `documented`, a span satisfying all three parts of the test | the passage criticises AI without naming a relation |
 | `antagonist` | `state` / `eu` / `big-tech` / `national-elite` / `migrants` / `media` / `other` / `none` | the named or implied frontier | no frontier is drawn |
+| `legitimation_frame` | `progress` / `convenience` / `participation` / `national-competitiveness` / `security` / `none` | the sentence that makes the extraction acceptable | the passage describes extraction without justifying it |
 | `observation` (optional layer) | `first-order` / `second-order` / `not-applicable` | who is observing whom, in institutional text | the text is not institutional |
+
+`legitimation_frame` was added after reading Mejias & Couldry (2024), whose "civilising mission" chapter names exactly the justificatory layer a discourse corpus holds in volume; without it the political-economy fields record the relation and miss what makes it sayable.
 
 The `formation_claim` addition is the dangerous one and should be debated first: adding three
 formations changes what the corpus is *for*. The alternative — keeping the six AI-attitude
