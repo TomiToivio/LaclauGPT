@@ -4,11 +4,7 @@ AI26, **Ideological contestation over AI**, is the canonical public example stud
 
 ## Research design
 
-The paper compares three arenas:
-
-1. **AI elites** — entrepreneurs, researchers, intellectuals, labs and adjacent ideological movements around frontier AI.
-2. **Grassroots mobilisation** — movements and conflicts around employment, creative work, surveillance, data extraction, environmental impacts, data centres, regulation and broader opposition/support.
-3. **Parliamentary and electoral politics** — party politics, parliamentary debate, election corpora, government/policy discourse and AI governance.
+The three global arenas are defined in the versioned [AI26 arena contract](AI26_ARENA_CONTRACT.md), including role overlap, grassroots relevance gating and privacy-safe presentation. Finland is heavily prioritized, especially parliamentary and grassroots coverage, while all three arenas remain global. Former FI27 is a sampling stream of AI26, not a second active study.
 
 The public project profile enables Laclaudian analysis, Palonen's Formula of Populism, sociotechnical imaginaries, sentiment, topics, entities, context memory, temporal analysis and multimodal analysis. Network/ANT/ValueFlows extensions remain optional rather than required defaults.
 
