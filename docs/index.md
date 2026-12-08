@@ -27,6 +27,8 @@ description: Open research infrastructure for computational discourse analysis.
 <section class="section">
 <div class="kicker">02 / RESEARCH STATUS</div>
 <h2>One architecture. Distinct studies.</h2>
+<h3>AI26 — Global first-order observation, local second-order observation.</h3>
+<p>AI26 observes global paradigm shifts and how Finnish society and politics observe, interpret and respond to them. Over time, discourse trends can be compared with mainstream news, opinion polls and socioeconomic indicators to contextualize discursive change without assuming causation.</p>
 <div class="cards">
 <article><span class="active">ACTIVE</span><h3>AI26</h3><p>Ideological contestation over AI. The current operational research programme.</p></article>
 <article><span>PLANNED · DISABLED</span><h3>FI27</h3><p>Finnish parliamentary election discourse. Not yet activated.</p></article>

@@ -44,6 +44,10 @@ The following repositories contain the original 2024 European Parliament electio
 
 ## Research projects
 
+**AI26 — Global first-order observation, local second-order observation.**
+
+AI26 observes global paradigm shifts and how Finnish society and politics observe, interpret and respond to them. Over time, discourse trends can be compared with mainstream news, opinion polls and socioeconomic indicators to contextualize discursive change without assuming causation.
+
 | Project | Status | Focus |
 | --- | --- | --- |
 | AI26 | Active | Ideological contestation over AI; longitudinal research |
