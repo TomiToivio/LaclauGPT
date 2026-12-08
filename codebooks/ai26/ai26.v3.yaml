@@ -1,0 +1,218 @@
+codebook_id: ai26
+format_version: "1"
+version: "2026-12-08"
+title: AI26 — Finnish parliamentary arena, shared sign ontology
+project: ai26
+description: >-
+  AI26 is the single active study. This version narrows the active arena to the Finnish parliamentary one
+  and starts the shared sign ontology used by Collection, Phase 1 social semiotics, Analysis and
+  Visualization. Other arenas are paused, not deleted: their configuration, queued jobs and collected
+  records remain and resume by editing `scope`.
+supersedes:
+  path: LaclauGPT-Data-Analysis:codebooks/public/ai26_v2.yaml
+  version: "2026-12-08"
+
+scope:
+  arenas: [parliamentary]
+  pause_other_arenas: true
+  note: >-
+    Arena membership follows the public role and context of the source (#666). An MP's AI policy video and
+    an Eduskunta API speech both qualify as parliamentary; a lab announcement, a grassroots campaign feed
+    or a company account does not, and is paused while remaining fully configured and retained.
+
+# Module-specific sections may be kept here (Analysis keeps its own under `sections:` in its v2 file);
+# this file carries only the shared vocabulary and the scope switch.
+
+entries:
+  # ---------------------------------------------------------------------------------------------
+  # Signs: a form linked to a concept. `candidates` records what the sign may later turn out to be,
+  # never what it has been shown to be in a particular speech.
+  # ---------------------------------------------------------------------------------------------
+  - kind: sign
+    id: artificial_intelligence
+    english:
+      signified: Artificial intelligence
+      definition: "Artificial intelligence is the most important empty signifier in the AI26 study."
+      wikipedia: https://en.wikipedia.org/wiki/Artificial_intelligence
+      signifiers:
+        symbols: ["artificial intelligence", "AI", "super intelligence"]
+    finnish:
+      signified: Tekoäly
+      definition: "Tekoäly on tärkein tyhjä merkitsijä AI26-tutkimuksessa."
+      wikipedia: https://fi.wikipedia.org/wiki/Teko%C3%A4ly
+      signifiers:
+        symbols: ["tekoäly", "tekoälyä", "tekoälystä"]
+    candidates: [empty_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: public-paper
+    state: PROVISIONAL
+
+  - kind: sign
+    id: large_language_model
+    english:
+      signified: Large language model
+      definition: "A model trained on text at scale; in political speech it names capabilities, promises and risks at once."
+      wikipedia: https://en.wikipedia.org/wiki/Large_language_model
+      signifiers:
+        symbols: ["large language model", "LLM", "language model", "ChatGPT"]
+    finnish:
+      signified: Kielimalli
+      definition: "Laajamittainen kielimalli; poliittisessa puheessa nimi sitoo yhteen kyvyt, lupaukset ja riskit."
+      wikipedia: https://fi.wikipedia.org/wiki/Kielimalli
+      signifiers:
+        symbols: ["kielimalli", "kielimallit", "suuri kielimalli"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis]
+    provenance: public-theory
+    state: PROVISIONAL
+
+  - kind: sign
+    id: algorithm
+    english:
+      signified: Algorithm
+      definition: "A procedure attributed with power over visibility and decisions; the least specific and most accusatory of the technical terms."
+      wikipedia: https://en.wikipedia.org/wiki/Algorithm
+      signifiers:
+        symbols: ["algorithm", "algorithmic"]
+    finnish:
+      signified: Algoritmi
+      definition: "Menettely, jolle annetaan valtaa näkyvyyteen ja päätöksiin; teknisistä termeistä epämääräisin ja syyttävin."
+      wikipedia: https://fi.wikipedia.org/wiki/Algoritmi
+      signifiers:
+        symbols: ["algoritmi", "algoritmit", "algoritminen"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis]
+    provenance: public-theory
+    state: PROVISIONAL
+
+  - kind: sign
+    id: automation
+    english:
+      signified: Automation
+      definition: "The substitution of human work by machinery; in parliamentary speech it carries labour, productivity and security at once."
+      wikipedia: https://en.wikipedia.org/wiki/Automation
+      signifiers:
+        symbols: ["automation", "automate", "automated"]
+    finnish:
+      signified: Automaatio
+      definition: "Ihmistyön korvaaminen koneilla; eduskuntapuheessa se kantaa samanaikaisesti työtä, tuottavuutta ja turvallisuutta."
+      wikipedia: https://fi.wikipedia.org/wiki/Automaatio
+      signifiers:
+        symbols: ["automaatio", "automatisointi", "automatisoitu"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis]
+    provenance: public-theory
+    state: PROVISIONAL
+
+  - kind: sign
+    id: data_centre
+    english:
+      signified: Data centre
+      definition: "Physical AI infrastructure; the term links compute to energy, land and regional policy."
+      wikipedia: https://en.wikipedia.org/wiki/Data_center
+      signifiers:
+        symbols: ["data centre", "data center", "datacentre"]
+    finnish:
+      signified: Datakeskus
+      definition: "Tekoälyn fyysinen infrastruktuuri; termi kytkee laskentatehon energiaan, maankäyttöön ja aluepolitiikkaan."
+      wikipedia: https://fi.wikipedia.org/wiki/Datakeskus
+      signifiers:
+        symbols: ["datakeskus", "datakeskukset", "datakeskuksia"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis]
+    provenance: public-theory
+    state: PROVISIONAL
+
+  - kind: sign
+    id: open_source
+    english:
+      signified: Open source
+      definition: "A licensing and governance claim about code and weights; in AI policy it is contested between competition, security and sovereignty arguments."
+      wikipedia: https://en.wikipedia.org/wiki/Open_source
+      signifiers:
+        symbols: ["open source", "open-source", "open weights"]
+    finnish:
+      signified: Avoin lähdekoodi
+      definition: "Lisenssi- ja hallintavaatimus koodista ja painoista; tekoälypolitiikassa kilpailun, turvallisuuden ja suvereniteetin argumentit kamppailevat sen merkityksestä."
+      wikipedia: https://fi.wikipedia.org/wiki/Avoin_l%C3%A4hdekoodi
+      signifiers:
+        symbols: ["avoin lähdekoodi", "avoin", "avointa lähdekoodia"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis]
+    provenance: public-theory
+    state: PROVISIONAL
+
+  # ---------------------------------------------------------------------------------------------
+  # Formations: provisional aggregation anchors inherited from ai26 v2. Never an actor's ideology.
+  # ---------------------------------------------------------------------------------------------
+  - kind: formation
+    id: accelerationist
+    english:
+      label: Accelerationist
+      definition: "Discourse linking accelerated AI or technological development to desirable transformation, growth or abundance. Techno-optimism and e/acc are not assumed synonymous."
+    finnish:
+      label: Kiihdytysajattelu
+      definition: "Diskurssi, joka kytkee tekoälyn tai teknologian nopeuttamisen toivottuun muutokseen, kasvuun tai runsauteen. Tekno-optimismi ja e/acc eivät ole synonyymeja."
+    aliases: [accelerationism, techno-optimism, e/acc]
+    provenance: public-paper
+    state: PROVISIONAL
+
+  - kind: formation
+    id: existential_risk
+    english:
+      label: Existential risk
+      definition: "Discourse centred on catastrophic or existential AI risk. 'Doomer' is a situated, contested label; neutral retrieval prefers x-risk language."
+    finnish:
+      label: Eksistentiaalinen riski
+      definition: "Diskurssi, jonka keskiössä on katastrofaalinen tai eksistentiaalinen tekoälyriski. 'Doomer' on tilannesidonnainen ja kiistelty nimitys."
+    aliases: [doomerism, x-risk, catastrophic risk]
+    provenance: public-paper
+    state: PROVISIONAL
+
+  - kind: formation
+    id: left_accelerationist
+    english:
+      label: Left accelerationist
+      definition: "Technology-positive projects tied to egalitarian, postcapitalist or redistributive politics."
+    finnish:
+      label: Vasemmistokiihdytysajattelu
+      definition: "Teknologiapositiiviset hankkeet, jotka kytkeytyvät tasa-arvoiseen, jälkikapitalistiseen tai uudelleenjakavaan politiikkaan."
+    aliases: [left-wing accelerationism, post-work techno-optimism]
+    provenance: public-paper
+    state: PROVISIONAL
+
+  - kind: formation
+    id: ai_safety
+    english:
+      label: AI safety
+      definition: "Alignment, evaluation, guardrails, pacing, standards and incident reporting; broader than existential risk and overlapping with it."
+    finnish:
+      label: Tekoälyn turvallisuus
+      definition: "Linjaus, arviointi, suojakaiteet, tahdin hidastaminen, standardit ja incidenttien raportointi; laajempi kuin eksistentiaalinen riski ja limittyy sen kanssa."
+    aliases: [alignment, AI safety]
+    provenance: public-paper
+    state: PROVISIONAL
+
+  - kind: formation
+    id: critical_ai
+    english:
+      label: Critical AI
+      definition: "Power, labour, inequality, discrimination, surveillance, extraction and hype critique; no single unified doctrine assumed."
+    finnish:
+      label: Kriittinen tekoälytutkimus
+      definition: "Valta, työ, eriarvoisuus, syrjintä, valvonta, riisto ja hypekritiikki; ei oleteta yhtä yhtenäistä oppirakennelmaa."
+    aliases: [critical AI studies, AI critique]
+    provenance: public-paper
+    state: PROVISIONAL
+
+  - kind: formation
+    id: anti_ai
+    english:
+      label: Anti-AI and deployment resistance
+      definition: "Opposition to a specific deployment is not automatically opposition to AI in general; pause, ban, job displacement, creator rights and data-centre opposition are distinct claims."
+    finnish:
+      label: Tekoälyn vastustus
+      definition: "Tietyn käyttöönoton vastustaminen ei ole automaattisesti tekoälyn vastustamista yleensä; tauko, kielto, työn syrjäytyminen, tekijänoikeudet ja datakeskusvastustus ovat erillisiä väitteitä."
+    aliases: [AI resistance, deployment resistance]
+    provenance: public-paper
+    state: PROVISIONAL
