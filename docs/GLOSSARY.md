@@ -13,6 +13,8 @@ codebook (`kind: concept`) with the same id.
 
 **No entry yet.** Tomi writes the first one.
 
+Source vocabulary awaiting your decision — **not entries**: [Heiskala, *Semiotic Sociology* (2021)](glossary-sources/heiskala-2021-semiotic-sociology.md).
+
 ## Template
 
 ```markdown
