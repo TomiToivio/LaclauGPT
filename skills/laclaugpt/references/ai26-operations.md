@@ -15,6 +15,8 @@ This skill coordinates the project. Module implementation remains in the owning 
 
 ## Scope
 
+**NooPunk AI26 Data Analysis uses Qwen Cloud for text and authorized multimodal inputs.** It is user-started, not an always-on worker. Do not select or fall back to Ollama or another provider on NooPunk; report an unavailable Qwen Cloud configuration. Laskin remains the always-on Analysis worker. For [#240](https://github.com/TomiToivio/LaclauGPT/issues/240), a passing one-off NooPunk canary must use the approved Qwen Cloud profile and isolated outputs. A Laskin run does not satisfy this check.
+
 Treat the current production path as:
 
 ```text
