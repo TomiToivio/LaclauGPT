@@ -46,4 +46,16 @@ Three tracks evolve together continuously:
 3. **Technology** — the real-time Collection → Analysis → Visualization pipeline, shared contracts, deployment profiles and research-facing interfaces.
 
 
+## Future backlog — planned, not current work
+
+Items here are deliberately outside the near-term priority. They exist so that a later decision has
+something to decide against; nothing below is scheduled, authorized or partially implemented.
+
+- **Optional Stage 3 plugin: parliamentary politics, two-axis ideology and socioeconomic context**
+  ([#185](https://github.com/TomiToivio/LaclauGPT/issues/185)). Research-method proposal and source
+  inventory:
+  [`research/drafts/2026-12-08-stage3-parliamentary-politics-proposal.md`](../research/drafts/2026-12-08-stage3-parliamentary-politics-proposal.md);
+  proposed concept namespaces in [`PROPOSED_CONCEPTS.md`](../PROPOSED_CONCEPTS.md). Awaiting Tomi's
+  review of the stance contract, the axis codebook ownership and the party join key.
+
 The [former roadmap](../research/FORMER_PHASE_ROADMAP.md) is preserved for historical context only.
