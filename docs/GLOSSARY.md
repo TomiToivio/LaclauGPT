@@ -13,7 +13,7 @@ codebook (`kind: concept`) with the same id.
 
 **No entry yet.** Tomi writes the first one.
 
-Source vocabulary awaiting your decision — **not entries**: [Heiskala, *Semiotic Sociology* (2021)](glossary-sources/heiskala-2021-semiotic-sociology.md).
+Source vocabulary awaiting your decision — **not entries**: [Heiskala, *Semiotic Sociology* (2021)](glossary-sources/heiskala-2021-semiotic-sociology.md) and [Wong, *Multimodal Communication* (2019)](glossary-sources/wong-2019-multimodal-communication.md).
 
 ## Template
 
