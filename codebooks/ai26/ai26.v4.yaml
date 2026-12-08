@@ -1,0 +1,470 @@
+codebook_id: ai26
+format_version: "1"
+version: "2026-12-08.2"
+title: AI26 — Finnish political and global AI discourse, shared sign ontology
+project: ai26
+description: >-
+  AI26 is the single active study. The owner has requested coverage of all Finnish public political topics
+  and AI-only discourse outside Finland, across the three existing arenas. Candidate signs are retrieval
+  aids, not findings. This revision is a reviewed deployment proposal; older results retain their pin.
+supersedes:
+  path: codebooks/ai26/ai26.v3.yaml
+  version: "2026-12-08"
+
+scope:
+  arenas: [parliamentary, grassroots, elites]
+  pause_other_arenas: false
+  topics_by_geography:
+    FI: all_public_political_issues
+    outside_FI: AI_only
+    unknown: pending_review
+  public_role: evidence_required
+  ordinary_or_unknown_role: grassroots_restricted_pending_review
+  note: >-
+    Context determines arena; no identity or ideology is inferred from searches, names or group membership.
+    Finland scope is determined by topic/geographic evidence, not language alone.
+    No public identifying grassroots names, quotations, source URLs, faces or voices.
+    Consumers must validate scope and privacy gates before activating this revision.
+
+# Module-specific sections may be kept here (Analysis keeps its own under `sections:` in its v2 file);
+# this file carries only the shared vocabulary and the scope switch.
+
+entries:
+  # ---------------------------------------------------------------------------------------------
+  # Signs: a form linked to a concept. `candidates` records what the sign may later turn out to be,
+  # never what it has been shown to be in a particular speech.
+  # ---------------------------------------------------------------------------------------------
+  - kind: sign
+    id: artificial_intelligence
+    english:
+      signified: Artificial intelligence
+      definition: "Artificial intelligence is the most important empty signifier in the AI26 study."
+      wikipedia: https://en.wikipedia.org/wiki/Artificial_intelligence
+      signifiers:
+        symbols: ["artificial intelligence", "AI", "super intelligence"]
+    finnish:
+      signified: Tekoäly
+      definition: "Tekoäly on tärkein tyhjä merkitsijä AI26-tutkimuksessa."
+      wikipedia: https://fi.wikipedia.org/wiki/Teko%C3%A4ly
+      signifiers:
+        symbols: ["tekoäly", "tekoälyä", "tekoälystä"]
+    candidates: [empty_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: public-paper
+    state: PROVISIONAL
+
+  - kind: sign
+    id: large_language_model
+    english:
+      signified: Large language model
+      definition: "A model trained on text at scale; in political speech it names capabilities, promises and risks at once."
+      wikipedia: https://en.wikipedia.org/wiki/Large_language_model
+      signifiers:
+        symbols: ["large language model", "LLM", "language model", "ChatGPT"]
+    finnish:
+      signified: Kielimalli
+      definition: "Laajamittainen kielimalli; poliittisessa puheessa nimi sitoo yhteen kyvyt, lupaukset ja riskit."
+      wikipedia: https://fi.wikipedia.org/wiki/Kielimalli
+      signifiers:
+        symbols: ["kielimalli", "kielimallit", "suuri kielimalli"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis]
+    provenance: public-theory
+    state: PROVISIONAL
+
+  - kind: sign
+    id: algorithm
+    english:
+      signified: Algorithm
+      definition: "A procedure attributed with power over visibility and decisions; the least specific and most accusatory of the technical terms."
+      wikipedia: https://en.wikipedia.org/wiki/Algorithm
+      signifiers:
+        symbols: ["algorithm", "algorithmic"]
+    finnish:
+      signified: Algoritmi
+      definition: "Menettely, jolle annetaan valtaa näkyvyyteen ja päätöksiin; teknisistä termeistä epämääräisin ja syyttävin."
+      wikipedia: https://fi.wikipedia.org/wiki/Algoritmi
+      signifiers:
+        symbols: ["algoritmi", "algoritmit", "algoritminen"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis]
+    provenance: public-theory
+    state: PROVISIONAL
+
+  - kind: sign
+    id: automation
+    english:
+      signified: Automation
+      definition: "The substitution of human work by machinery; in parliamentary speech it carries labour, productivity and security at once."
+      wikipedia: https://en.wikipedia.org/wiki/Automation
+      signifiers:
+        symbols: ["automation", "automate", "automated"]
+    finnish:
+      signified: Automaatio
+      definition: "Ihmistyön korvaaminen koneilla; eduskuntapuheessa se kantaa samanaikaisesti työtä, tuottavuutta ja turvallisuutta."
+      wikipedia: https://fi.wikipedia.org/wiki/Automaatio
+      signifiers:
+        symbols: ["automaatio", "automatisointi", "automatisoitu"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis]
+    provenance: public-theory
+    state: PROVISIONAL
+
+  - kind: sign
+    id: data_centre
+    english:
+      signified: Data centre
+      definition: "Physical AI infrastructure; the term links compute to energy, land and regional policy."
+      wikipedia: https://en.wikipedia.org/wiki/Data_center
+      signifiers:
+        symbols: ["data centre", "data center", "datacentre"]
+    finnish:
+      signified: Datakeskus
+      definition: "Tekoälyn fyysinen infrastruktuuri; termi kytkee laskentatehon energiaan, maankäyttöön ja aluepolitiikkaan."
+      wikipedia: https://fi.wikipedia.org/wiki/Datakeskus
+      signifiers:
+        symbols: ["datakeskus", "datakeskukset", "datakeskuksia"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis]
+    provenance: public-theory
+    state: PROVISIONAL
+
+  - kind: sign
+    id: open_source
+    english:
+      signified: Open source
+      definition: "A licensing and governance claim about code and weights; in AI policy it is contested between competition, security and sovereignty arguments."
+      wikipedia: https://en.wikipedia.org/wiki/Open_source
+      signifiers:
+        symbols: ["open source", "open-source", "open weights"]
+    finnish:
+      signified: Avoin lähdekoodi
+      definition: "Lisenssi- ja hallintavaatimus koodista ja painoista; tekoälypolitiikassa kilpailun, turvallisuuden ja suvereniteetin argumentit kamppailevat sen merkityksestä."
+      wikipedia: https://fi.wikipedia.org/wiki/Avoin_l%C3%A4hdekoodi
+      signifiers:
+        symbols: ["avoin lähdekoodi", "avoin", "avointa lähdekoodia"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis]
+    provenance: public-theory
+    state: PROVISIONAL
+
+  # ---------------------------------------------------------------------------------------------
+  # Formations: provisional aggregation anchors inherited from ai26 v2. Never an actor's ideology.
+  # ---------------------------------------------------------------------------------------------
+  - kind: formation
+    id: accelerationist
+    english:
+      label: Accelerationist
+      definition: "Discourse linking accelerated AI or technological development to desirable transformation, growth or abundance. Techno-optimism and e/acc are not assumed synonymous."
+    finnish:
+      label: Kiihdytysajattelu
+      definition: "Diskurssi, joka kytkee tekoälyn tai teknologian nopeuttamisen toivottuun muutokseen, kasvuun tai runsauteen. Tekno-optimismi ja e/acc eivät ole synonyymeja."
+    aliases: [accelerationism, techno-optimism, e/acc]
+    provenance: public-paper
+    state: PROVISIONAL
+
+  - kind: formation
+    id: existential_risk
+    english:
+      label: Existential risk
+      definition: "Discourse centred on catastrophic or existential AI risk. 'Doomer' is a situated, contested label; neutral retrieval prefers x-risk language."
+    finnish:
+      label: Eksistentiaalinen riski
+      definition: "Diskurssi, jonka keskiössä on katastrofaalinen tai eksistentiaalinen tekoälyriski. 'Doomer' on tilannesidonnainen ja kiistelty nimitys."
+    aliases: [doomerism, x-risk, catastrophic risk]
+    provenance: public-paper
+    state: PROVISIONAL
+
+  - kind: formation
+    id: left_accelerationist
+    english:
+      label: Left accelerationist
+      definition: "Technology-positive projects tied to egalitarian, postcapitalist or redistributive politics."
+    finnish:
+      label: Vasemmistokiihdytysajattelu
+      definition: "Teknologiapositiiviset hankkeet, jotka kytkeytyvät tasa-arvoiseen, jälkikapitalistiseen tai uudelleenjakavaan politiikkaan."
+    aliases: [left-wing accelerationism, post-work techno-optimism]
+    provenance: public-paper
+    state: PROVISIONAL
+
+  - kind: formation
+    id: ai_safety
+    english:
+      label: AI safety
+      definition: "Alignment, evaluation, guardrails, pacing, standards and incident reporting; broader than existential risk and overlapping with it."
+    finnish:
+      label: Tekoälyn turvallisuus
+      definition: "Linjaus, arviointi, suojakaiteet, tahdin hidastaminen, standardit ja incidenttien raportointi; laajempi kuin eksistentiaalinen riski ja limittyy sen kanssa."
+    aliases: [alignment, AI safety]
+    provenance: public-paper
+    state: PROVISIONAL
+
+  - kind: formation
+    id: critical_ai
+    english:
+      label: Critical AI
+      definition: "Power, labour, inequality, discrimination, surveillance, extraction and hype critique; no single unified doctrine assumed."
+    finnish:
+      label: Kriittinen tekoälytutkimus
+      definition: "Valta, työ, eriarvoisuus, syrjintä, valvonta, riisto ja hypekritiikki; ei oleteta yhtä yhtenäistä oppirakennelmaa."
+    aliases: [critical AI studies, AI critique]
+    provenance: public-paper
+    state: PROVISIONAL
+
+  - kind: formation
+    id: anti_ai
+    english:
+      label: Anti-AI and deployment resistance
+      definition: "Opposition to a specific deployment is not automatically opposition to AI in general; pause, ban, job displacement, creator rights and data-centre opposition are distinct claims."
+    finnish:
+      label: Tekoälyn vastustus
+      definition: "Tietyn käyttöönoton vastustaminen ei ole automaattisesti tekoälyn vastustamista yleensä; tauko, kielto, työn syrjäytyminen, tekijänoikeudet ja datakeskusvastustus ovat erillisiä väitteitä."
+    aliases: [AI resistance, deployment resistance]
+    provenance: public-paper
+    state: PROVISIONAL
+
+  - kind: sign
+    id: justice
+    english:
+      signified: "Justice"
+      definition: "Allocation of rights, burdens and opportunities; compare distributive, procedural and national claims."
+      signifiers:
+        symbols: ["justice","fairness"]
+    finnish:
+      signified: "Oikeudenmukaisuus"
+      definition: "Oikeuksien, vastuiden ja mahdollisuuksien jakautuminen; vertaile jakoa, menettelyä ja kansallisia vaatimuksia."
+      signifiers:
+        symbols: ["oikeudenmukaisuus","reiluus"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://www.sdp.fi/ajankohtaista/sdpn-poliittinen-ohjelma-rakentaa-oikeudenmukaisempaa-talouskasvua/"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
+
+  - kind: sign
+    id: freedom
+    english:
+      signified: "Freedom"
+      definition: "Individual, collective or institutional autonomy; test how limits and obligations are articulated."
+      signifiers:
+        symbols: ["freedom","liberty"]
+    finnish:
+      signified: "Vapaus"
+      definition: "Yksilön, yhteisön tai instituution autonomia; tarkastele rajoja ja velvollisuuksia."
+      signifiers:
+        symbols: ["vapaus","vapaampi"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://www.kokoomus.fi/eduskuntavaalit/"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
+
+  - kind: sign
+    id: security
+    english:
+      signified: "Security"
+      definition: "Protection against harm; distinguish social, economic, military, border and personal security in context."
+      signifiers:
+        symbols: ["security","safety"]
+    finnish:
+      signified: "Turvallisuus"
+      definition: "Suoja haitoilta; erota sosiaalinen, taloudellinen, sotilaallinen, rajaturvallisuus ja henkilökohtainen turvallisuus."
+      signifiers:
+        symbols: ["turvallisuus","turva"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://www.sdp.fi/ajankohtaista/sdpn-poliittinen-ohjelma-rakentaa-oikeudenmukaisempaa-talouskasvua/"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
+
+  - kind: sign
+    id: responsibility
+    english:
+      signified: "Responsibility"
+      definition: "Obligation and accountability; ask who bears responsibility and to whom."
+      signifiers:
+        symbols: ["responsibility","accountability"]
+    finnish:
+      signified: "Vastuu"
+      definition: "Velvollisuus ja tilivelvollisuus; kysy kuka kantaa vastuuta ja kenelle."
+      signifiers:
+        symbols: ["vastuu","vastuuta"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://www.perussuomalaiset.fi/ajankohtaista/kotimaa-kutsuu-kantamaan-vastuuta-perussuomalaisten-maahanmuuttopoliittinen-ohjelma-on-julkaistu/"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
+
+  - kind: sign
+    id: welfare_state
+    english:
+      signified: "Welfare state"
+      definition: "Public institutions for welfare and social protection; compare claims about rights, funding and fiscal sustainability."
+      signifiers:
+        symbols: ["welfare state"]
+    finnish:
+      signified: "Hyvinvointivaltio"
+      definition: "Hyvinvoinnin ja sosiaaliturvan julkiset instituutiot; vertaile oikeuksia, rahoitusta ja taloudellista kestävyyttä koskevia väitteitä."
+      wikipedia: https://fi.wikipedia.org/wiki/Hyvinvointivaltio
+      signifiers:
+        symbols: ["hyvinvointivaltio","hyvinvointiyhteiskunta"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://www.sdp.fi/tutustu/politiikka/poliittinen-ohjelma/"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
+
+  - kind: sign
+    id: economic_growth
+    english:
+      signified: "Economic growth"
+      definition: "Expansion of economic output; distinguish claims about growth's means, beneficiaries and ecological constraints."
+      signifiers:
+        symbols: ["economic growth","growth"]
+    finnish:
+      signified: "Talouskasvu"
+      definition: "Taloudellisen tuotannon kasvu; erota kasvun keinoja, hyötyjiä ja ekologisia rajoja koskevat väitteet."
+      wikipedia: https://fi.wikipedia.org/wiki/Talouskasvu
+      signifiers:
+        symbols: ["talouskasvu","kasvu"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://www.kokoomus.fi/tavoiteohjelma/talous/"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
+
+  - kind: sign
+    id: people
+    english:
+      signified: "The people"
+      definition: "Collective political subject invoked in discourse; determine who is included and excluded from evidence."
+      signifiers:
+        symbols: ["the people","citizens"]
+    finnish:
+      signified: "Kansa"
+      definition: "Diskurssissa nimetty kollektiivinen poliittinen subjekti; tunnista aineistosta mukaan luetut ja ulossuljetut."
+      signifiers:
+        symbols: ["kansa","kansalaiset","suomalaiset"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://www.perussuomalaiset.fi/yhteystiedot/kansanedustajat/"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
+
+  - kind: sign
+    id: democracy
+    english:
+      signified: "Democracy"
+      definition: "Political participation and public decision-making; distinguish competing accounts of representation and sovereignty."
+      signifiers:
+        symbols: ["democracy"]
+    finnish:
+      signified: "Demokratia"
+      definition: "Poliittinen osallistuminen ja julkinen päätöksenteko; erota edustusta ja suvereniteettia koskevat käsitykset."
+      wikipedia: https://fi.wikipedia.org/wiki/Demokratia
+      signifiers:
+        symbols: ["demokratia","kansanvalta"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://www.vihreat.fi/vihreiden-puolueohjelma-2027-2031/"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
+
+  - kind: sign
+    id: freedom_of_expression
+    english:
+      signified: "Freedom of expression"
+      definition: "Right to express opinions; compare claims about restrictions, responsibility and rights."
+      signifiers:
+        symbols: ["freedom of expression","free speech"]
+    finnish:
+      signified: "Sananvapaus"
+      definition: "Oikeus ilmaista mielipiteitä; vertaile rajoituksia, vastuuta ja oikeuksia koskevia väitteitä."
+      wikipedia: https://fi.wikipedia.org/wiki/Sananvapaus
+      signifiers:
+        symbols: ["sananvapaus","ilmaisunvapaus"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://fi.wikipedia.org/wiki/Sananvapaus"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
+
+  - kind: sign
+    id: sustainability
+    english:
+      signified: "Sustainability"
+      definition: "Continuity of social, ecological or economic conditions; preserve the specific dimension in context."
+      signifiers:
+        symbols: ["sustainability","sustainable"]
+    finnish:
+      signified: "Kestävyys"
+      definition: "Sosiaalisten, ekologisten tai taloudellisten edellytysten jatkuvuus; säilytä asiayhteydessä ilmaistu ulottuvuus."
+      signifiers:
+        symbols: ["kestävyys","kestävä"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://www.vihreat.fi/vihreiden-puolueohjelma-2027-2031/"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
+
+  - kind: sign
+    id: equality
+    english:
+      signified: "Equality"
+      definition: "Equal standing and opportunities; compare the subject, scope and proposed measures."
+      signifiers:
+        symbols: ["equality","equal opportunity"]
+    finnish:
+      signified: "Tasa-arvo"
+      definition: "Yhtäläinen asema ja mahdollisuudet; vertaile subjektia, laajuutta ja ehdotettuja keinoja."
+      signifiers:
+        symbols: ["tasa-arvo","yhdenvertaisuus"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://www.vihreat.fi/ohjelmat/tasa-arvo-ja-yhdenvertaisuusohjelma/"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
