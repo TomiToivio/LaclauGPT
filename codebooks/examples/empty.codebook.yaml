@@ -1,0 +1,12 @@
+codebook_id: example
+format_version: "1"
+version: "2026-12-08"
+title: Empty codebook (valid, no entries)
+project: example
+description: >-
+  A valid codebook with no entries. It exists so that a module can be tested against the format without
+  any study vocabulary, and so that a new study starts from a file that already loads.
+scope:
+  arenas: [parliamentary]
+  pause_other_arenas: true
+entries: []

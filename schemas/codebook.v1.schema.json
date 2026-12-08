@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/TomiToivio/LaclauGPT/schemas/codebook.v1.schema.json",
+  "title": "LaclauGPT codebook, format version 1",
+  "description": "Shape of a shared, human-readable codebook (codebooks/README.md). Module-specific sections are allowed and unchecked.",
+  "type": "object",
+  "required": ["codebook_id", "format_version", "version", "title", "project", "entries"],
+  "properties": {
+    "codebook_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_.-]*$"},
+    "format_version": {"const": "1"},
+    "version": {"type": "string", "minLength": 4},
+    "title": {"type": "string", "minLength": 3},
+    "project": {"type": "string", "minLength": 2},
+    "description": {"type": "string"},
+    "supersedes": {
+      "type": "object",
+      "properties": {
+        "path": {"type": "string"},
+        "version": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "scope": {
+      "type": "object",
+      "properties": {
+        "arenas": {
+          "type": "array",
+          "items": {"enum": ["elites", "parliamentary", "grassroots"]},
+          "uniqueItems": true
+        },
+        "pause_other_arenas": {"type": "boolean"}
+      },
+      "additionalProperties": true
+    },
+    "entries": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/entry"}
+    }
+  },
+  "$defs": {
+    "bilingual": {
+      "type": "object",
+      "required": ["definition"],
+      "properties": {
+        "label": {"type": "string", "minLength": 1},
+        "signified": {"type": "string", "minLength": 1},
+        "definition": {"type": "string", "minLength": 3},
+        "wikipedia": {
+          "type": "string",
+          "pattern": "^https://[a-z]{2,3}\\.wikipedia\\.org/wiki/[^ ]+$"
+        },
+        "aliases": {"type": "array", "items": {"type": "string"}},
+        "signifiers": {
+          "type": "object",
+          "properties": {
+            "symbols": {"type": "array", "items": {"type": "string"}},
+            "indices": {"type": "array", "items": {"type": "string"}},
+            "icons": {"type": "array", "items": {"type": "string"}}
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": true
+    },
+    "entry": {
+      "type": "object",
+      "required": ["kind", "id", "english"],
+      "properties": {
+        "kind": {"enum": ["sign", "formation", "topic", "actor_role"]},
+        "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_]*$"},
+        "english": {"$ref": "#/$defs/bilingual"},
+        "finnish": {"$ref": "#/$defs/bilingual"},
+        "provenance": {"enum": ["public-paper", "public-theory", "researcher", "model"]},
+        "state": {"enum": ["PROVISIONAL", "CANONICAL", "discovered"]},
+        "candidates": {
+          "type": "array",
+          "items": {"enum": ["floating_signifier", "empty_signifier", "nodal_point"]}
+        },
+        "stages": {
+          "type": "array",
+          "items": {"enum": ["collection", "phase1", "analysis", "visualization"]}
+        }
+      },
+      "additionalProperties": true,
+      "allOf": [
+        {
+          "if": {"properties": {"kind": {"const": "sign"}}},
+          "then": {"required": ["finnish"]}
+        },
+        {
+          "if": {"properties": {"provenance": {"const": "model"}}},
+          "then": {"properties": {"state": {"const": "discovered"}}}
+        }
+      ]
+    }
+  }
+}
