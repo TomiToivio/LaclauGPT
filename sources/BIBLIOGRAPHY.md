@@ -138,6 +138,18 @@ What may and may not be done with it:
   the model database tracks the models its editors consider to drive progress, not every model produced.
   A count taken from it is a count of the database, and a trend is a trend in the database.
 
+## 6a. Non-human intelligence and AI26 research agenda (#276)
+
+| Reference | Stable identifier |
+| --- | --- |
+| Pohjonen, Matti (2026). ‘Very small and a bit flat?’ Generative AI as miracle and magic trick. *Anthropological Theory* 26(3), 297–318. | [10.1177/14634996261471041](https://doi.org/10.1177/14634996261471041) |
+| Pesonen, Renne and Samuli Reijula (2026). Consciousness, creativity, and understanding are not obstacles to machine intelligence. *Synthese* 208, article 2. | [10.1007/s11229-026-05655-1](https://doi.org/10.1007/s11229-026-05655-1) |
+| Hayles, N. Katherine (2017). *Unthought: The Power of the Cognitive Nonconscious*. University of Chicago Press. | [10.7208/chicago/9780226447919.001.0001](https://doi.org/10.7208/chicago/9780226447919.001.0001) |
+
+Additional candidate book references in #276 (Hayles, Bennett, Shaviro) require edition verification before inclusion here. No reading notes are published.
+
+LaclauGPT
+
 ## 7. How to add an entry
 
 1. Confirm the metadata against the document itself or a publisher record. A DOI, ISBN or ISSN comes from the
