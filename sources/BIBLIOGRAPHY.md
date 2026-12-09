@@ -84,13 +84,14 @@ computed from it is a description of a coded graph, never an interpretation of a
 verified 9 December 2026 against the edition record naming Cambridge University Press, 2016; the publisher
 registers no DOI for the book in Crossref, so the ISBN is the stable identifier.
 
-## 6. Data sources and incident databases
+## 6. Data sources and databases
 
 | Item | Stable identifier |
 | --- | --- |
 | AI Incident Database, Responsible AI Collaborative. <https://incidentdatabase.ai/> | The project asks to be cited as: McGregor, S. (2021). Preventing Repeated Real World AI Failures by Cataloging Incidents: The AI Incident Database. *Proceedings of the Thirty-Third Annual Conference on Innovative Applications of Artificial Intelligence (IAAI-21)*. [10.1609/aaai.v35i17.17817](https://doi.org/10.1609/aaai.v35i17.17817). Individual incidents carry their own suggested citation at `/cite/<id>/` |
+| Epoch AI, <https://epoch.ai/> — data explorers and benchmarks on the trajectory of AI | No single identifier. Each data explorer is cited individually from its own page (`epoch.ai/data/…`), the site stating that complete citations are given per dataset; the institute's papers carry their own DOIs |
 
-This is a **data source**, not a theory source: a curated catalogue of AI and machine-learning harm
+**The AI Incident Database** is a **data source**, not a theory source: a curated catalogue of AI and machine-learning harm
 incidents, used to locate and date events, never to estimate how common a harm is — the incidents are
 editor-selected and journalist-reported. Its application code is Apache-2.0 (`LICENSE.txt` in
 `responsible-ai-collaborative/aiid`); the licence of the incident records is not stated on the pages checked
@@ -98,6 +99,26 @@ and is a task at import. Bulk access is the weekly MongoDB snapshot listed at `/
 GraphQL endpoint refuses non-authorised origins to a plain client. How the project uses the source, and
 what may be published from it, is recorded in
 [`docs/COMPARATIVE_SOURCE_REGISTRY.md`](../docs/COMPARATIVE_SOURCE_REGISTRY.md).
+
+**Epoch AI** is a research institute that publishes quantitative series on AI: a database of more than
+3 700 machine-learning models with compute, data and hardware attributes, a benchmark-results database
+(Epoch Capabilities Index, FrontierMath, MirrorCode, automation evaluations), and explorable data on data
+centres, chip sales and companies. It is a **data source, not a theory source**: the series describe
+capability, scale and industry structure, and say nothing about how AI is imagined, demanded or contested —
+which is the material this project analyses.
+
+What may and may not be done with it:
+
+- **Licence: Creative Commons Attribution (CC BY 4.0).** The site's own words: the data is "free to use,
+  distribute, and reproduce provided the source and authors are credited". Attribution is a real obligation
+  here, recorded per figure.
+- **Benchmark items are not covered.** The same statement excepts them: "benchmark questions and answers are
+  the property of their respective creators". FrontierMath problems are therefore *not* redistributable with
+  the surrounding dataset, and any benchmark item entering a figure must be checked separately.
+- **These are estimates and a curated selection, not a census.** Compute and training-data figures are
+  modelled estimates with uncertainty; the Epoch Capabilities Index is itself a fitted (Bayesian) model; and
+  the model database tracks the models its editors consider to drive progress, not every model produced.
+  A count taken from it is a count of the database, and a trend is a trend in the database.
 
 ## 7. How to add an entry
 
