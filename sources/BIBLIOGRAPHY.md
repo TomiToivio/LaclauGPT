@@ -84,7 +84,22 @@ computed from it is a description of a coded graph, never an interpretation of a
 verified 9 December 2026 against the edition record naming Cambridge University Press, 2016; the publisher
 registers no DOI for the book in Crossref, so the ISBN is the stable identifier.
 
-## 6. How to add an entry
+## 6. Data sources and incident databases
+
+| Item | Stable identifier |
+| --- | --- |
+| AI Incident Database, Responsible AI Collaborative. <https://incidentdatabase.ai/> | The project asks to be cited as: McGregor, S. (2021). Preventing Repeated Real World AI Failures by Cataloging Incidents: The AI Incident Database. *Proceedings of the Thirty-Third Annual Conference on Innovative Applications of Artificial Intelligence (IAAI-21)*. [10.1609/aaai.v35i17.17817](https://doi.org/10.1609/aaai.v35i17.17817). Individual incidents carry their own suggested citation at `/cite/<id>/` |
+
+This is a **data source**, not a theory source: a curated catalogue of AI and machine-learning harm
+incidents, used to locate and date events, never to estimate how common a harm is — the incidents are
+editor-selected and journalist-reported. Its application code is Apache-2.0 (`LICENSE.txt` in
+`responsible-ai-collaborative/aiid`); the licence of the incident records is not stated on the pages checked
+and is a task at import. Bulk access is the weekly MongoDB snapshot listed at `/research/snapshots`; the
+GraphQL endpoint refuses non-authorised origins to a plain client. How the project uses the source, and
+what may be published from it, is recorded in
+[`docs/COMPARATIVE_SOURCE_REGISTRY.md`](../docs/COMPARATIVE_SOURCE_REGISTRY.md).
+
+## 7. How to add an entry
 
 1. Confirm the metadata against the document itself or a publisher record. A DOI, ISBN or ISSN comes from the
    record, never from recollection and never from a model's suggestion.

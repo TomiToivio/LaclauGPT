@@ -60,6 +60,16 @@ Method: `curl -L` with a browser user agent from NooPunk; DOIs checked against t
 | M-Cult open-media workshops and manual | Production manuals, workshop records | m-cult.org | — verify | 2000s | Primary material for alternative-media history |
 | Finnish FLOSS Manuals | Finnish-language documentation | GitHub (TomiToivio) | Open documentation licence, verify | — | Reference corpus for participatory production |
 
+### AI incident and harm databases
+
+| Source | Unit | Access | Licence | Coverage | Ethics / separation |
+|---|---|---|---|---|---|
+| AI Incident Database (AIID), Responsible AI Collaborative — [incidentdatabase.ai](https://incidentdatabase.ai/) | A curated **incident**: one harm event, clustering one or more linked news reports, with date, title, involved entities, taxonomies (e.g. CSETv1) and named submitters and editors | Web, with per-incident citation pages (`/cite/<id>/` returns 200). Bulk: weekly MongoDB snapshot as `backup-YYYYMMDDhhmmss.tar.bz2` listed on `/research/snapshots` in a public Cloudflare R2 bucket — **291 files, earliest 2021-03-29, latest 2026-12-07 at 166,185,273 bytes** (HEAD 200; not downloaded here). A GraphQL endpoint exists at `/api/graphql` but **refuses an ordinary client**: `{"error":"Forbidden - Invalid origin","message":"API access is restricted to authorized domains"}` | **Code: Apache-2.0** (`LICENSE.txt`, Responsible AI Collaborative, Inc.). **The licence of the incident records themselves is not stated** on the About or Snapshots pages checked — verify before redistributing anything beyond metadata and links. The linked news articles belong to their publishers | Continuously updated; weekly snapshots since March 2021 | **A curated catalogue of harm, not a sample of discourse.** Incidents are editor-selected and journalist-reported, so a count is not a prevalence and an absent incident is not an absence of harm. Store incident metadata, entities and links, never scraped article text. A Finnish subset is a hand-built filter: record the query, the inclusion decision per incident and the snapshot date |
+
+The access line above was verified on 9 December 2026 by reading the site's own pages and by a `HEAD` on the
+newest snapshot; the API refusal is quoted as returned. Nothing was downloaded: the snapshot is ~158 MB of
+MongoDB BSON and decoding it is an import task, not a reading task.
+
 ### The data-labour pilot (candidate contextual sources)
 
 | Source | What it establishes | Citation and licence |
