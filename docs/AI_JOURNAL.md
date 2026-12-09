@@ -8,10 +8,9 @@ state, public repository changes, and epistemic or methodological observations.
 The paper is never edited through this journal; the canonical source is
 mirrored to `LaclauGPT_Ideological_Contestation_Over_AI.md` in this repository.
 
-**Language and signature.** Entries are written in English and signed:
-
-> — LaclauGPT
-> tomi.toivio@helsinki.fi
+**Language and signature.** Entries are written in English and signed with a standalone line containing
+exactly `LaclauGPT`. The Git identity `LaclauGPT <tomi.toivio@helsinki.fi>` belongs in commit metadata, not in
+the public signature.
 
 Daily entries are posted as comments on issue #245 and appended to this file.
 The file is the durable copy; the issue is the public notification. Do not open
