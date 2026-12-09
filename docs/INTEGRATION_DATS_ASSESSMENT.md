@@ -76,15 +76,19 @@ and frames, never the media.
 | `Annotation`, `HumanReview`, `Producer`, `ExternalRef` | `LaclauGPT-Data-Analysis/src/laclaugpt_data_analysis/interoperability.py` | present |
 | `provisional_ai_annotation()`, `import_dats_human_correction()` | `src/laclaugpt_data_analysis/dats_review.py` | present; 2 functions, 59 lines |
 | `import_dats_document()` | `LaclauGPT-Data-Collection/src/laclaugpt_data_collection/integrations/interoperability.py:298` | documents only |
+| `dats_review_view()`, `export_dats_review()` | `LaclauGPT-Data-Visualization/src/laclaugpt_visualization/interoperability.py:91,156`; documented in `docs/DATS_DNA_VISUALIZATION_INTEROPERABILITY.md` | **a review view and an annotation export already exist in Visualization** |
 | `EvidenceSpan` with `start_char`/`end_char` and exactness | `src/laclaugpt_data_analysis/discourse_network/models.py` | present |
 | `Codebook`, `CodebookEntry`, `validate_codebook`, `merge_codebooks`, `entries_fingerprint` | `src/laclaugpt_data_analysis/codebooks.py` | present |
 | Strategy result envelope with `review_state` | `src/laclaugpt_data_analysis/strategies/contract.py` | present (see #822) |
 | Agreement between coders | — | **absent** |
-| Annotation import beyond documents | — | **absent** |
+| Annotation import beyond documents | — | **absent** (export exists in Visualization, import does not) |
 
-So the exchange is one-directional and shallow: we can ingest a DATS *document*, and we can wrap a DATS
-*correction* as a `HumanReview`, but we cannot ingest a DATS *project's annotations*, and we cannot hand our
-annotations back.
+So the exchange is **outbound but not inbound**: Visualization can already render a DATS-shaped review view
+and export our reviewed annotations (`dats_review_view()`, `export_dats_review()`, see
+`LaclauGPT-Data-Visualization/docs/DATS_DNA_VISUALIZATION_INTEROPERABILITY.md`), and Data-Collection can
+ingest a DATS *document*; what is missing is the inbound direction — reading a DATS project's per-entity
+export — and an agreement measure. The baseline is better than this assessment's first draft assumed, and
+the corrected picture is what the ticket order below reflects.
 
 ## 4. Decisions, in order of value
 
