@@ -139,7 +139,7 @@ and record the tool, version, file hash and researcher.
 | Tool | Status on 9 December 2026 | Consequence |
 |---|---|---|
 | **RDMkit** | Public, live, reachable; overview and all stage pages read. | Usable as a practice standard; cite with access date, not as peer-reviewed evidence. |
-| **ATLAS.ti** | University of Helsinki campus licence confirmed by the IT Helpdesk; download centre is SSO-gated, so the listing was not independently opened from this host. Official ATLAS.ti documentation confirms QDPX project export/import. | Feasible for human coding, but requires an import/export adapter and a licence check for the specific user. |
+| **ATLAS.ti** | University of Helsinki campus licence confirmed by the IT Helpdesk; it covers university and home computers. The download centre is SSO-gated, so the listing was not independently opened from this host. Cloud/AI features transfer data outside the EU (US); personal data requires informing subjects and assessing the transfer, and Secret material must use the no-cloud/no-AI mode in Umpio. QDPX export/import exists but is a lowest-common-denominator format that loses product-specific features. | Feasible for human coding with an import/export adapter, an explicit data-transfer review and a licence check for the specific user. Do not send EP24 or confidential AI26 material to the cloud/AI features. |
 | **Jupyter** | Not installed on NooPunk (`jupyter` absent). | Install in an isolated environment; use for exploratory analysis, not production writes. |
 | **RStudio / R** | Not installed on NooPunk (`R`, `Rscript`, `rstudio` absent). | Install only when an R analysis is actually needed; the project already keeps optional R scripts separate. |
 | **Marimo** | Not installed (`marimo` module absent); open-source, Git-friendly Python notebooks, Apache-2.0. | Good fit for reproducible, reviewable notebooks; still needs the same export/import boundary. |
@@ -166,11 +166,13 @@ and record the tool, version, file hash and researcher.
   were read.
 - University of Helsinki IT Helpdesk, “Atlas.ti licence activation” and “ATLAS.ti's cloud and AI features
   available for University staff and students from 14 August 2025”.
-- ATLAS.ti manual, “QDPX — Universal Data & Project Exchange”.
+- ATLAS.ti manual, “QDPX — Universal Data & Project Exchange”; the manual notes that QDPX is a lowest-common-denominator format.
 - Marimo project documentation, <https://marimo.io/>.
 
 RDMkit is life-science-oriented and does not settle platform ethics, GDPR special-category inference or
-EP24 confidentiality. It does not require open data, and it cannot be used to justify publishing restricted
+EP24 confidentiality. The ATLAS.ti campus licence does not make its cloud/AI processing GDPR-safe for
+personal data; the Helpdesk page explicitly records transfer outside the EU and requires subject information
+and risk assessment. It does not require open data, and it cannot be used to justify publishing restricted
 material. The scores are a project-internal estimate, not an external audit.
 
 LaclauGPT
