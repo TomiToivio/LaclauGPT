@@ -1,0 +1,202 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/TomiToivio/LaclauGPT/schemas/nhi_attribution.v1.schema.json",
+  "title": "LaclauGPT NHI attribution record v1",
+  "description": "One attributed capacity claim about a non-human system (issue #276). Prototype only: nothing writes this schema yet, and no locked core prompt or manuscript depends on it. The record keeps three things apart that are easy to conflate: what an actor claims, what a document establishes, and what the researcher infers.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "record_id",
+    "study_id",
+    "arena",
+    "source",
+    "speaker",
+    "referent",
+    "attributed_capacity",
+    "capacity_status",
+    "modality",
+    "polarity",
+    "evidence",
+    "review"
+  ],
+  "properties": {
+    "schema_version": { "const": "nhi-attribution/1.0" },
+    "record_id": { "type": "string", "minLength": 1 },
+    "study_id": { "type": ["string", "null"], "description": "ai26, fi27, ... — a within-study arena is still a study." },
+    "arena": {
+      "type": "string",
+      "description": "Sampling cell this record belongs to; never inferred from the platform alone.",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["document_id", "source_url", "source_type", "date_published"],
+      "properties": {
+        "document_id": { "type": "string", "minLength": 1 },
+        "source_url": { "type": "string", "minLength": 1 },
+        "source_type": {
+          "enum": ["social_post", "news_article", "parliamentary_speech", "manifesto", "vendor_page", "interview", "video", "other"]
+        },
+        "date_published": { "type": ["string", "null"], "description": "ISO date; null is a known unknown, not a guess." },
+        "language": { "type": ["string", "null"], "description": "BCP-47 when known. Finnish and English variants are never conflated." }
+      }
+    },
+    "speaker": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["role"],
+      "properties": {
+        "role": {
+          "enum": ["politician", "party", "journalist", "company", "researcher", "activist", "civil_servant", "anonymous_user", "unknown"],
+          "description": "The actor making the claim, not the entity the claim is about."
+        },
+        "name": { "type": ["string", "null"] },
+        "party_affiliation": { "type": ["string", "null"], "description": "Dated, attributed affiliation; never applied to individual utterances as a stance." }
+      }
+    },
+    "referent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "referent_type"],
+      "properties": {
+        "text": { "type": "string", "minLength": 1, "description": "Verbatim mention of the system or class, in the source language." },
+        "referent_type": {
+          "enum": ["specific_model", "model_family", "system_class", "hypothetical_future_system", "biological_nonhuman", "speculative_anomalous", "unclear"],
+          "description": "'speculative_anomalous' is kept separate on purpose (research question 6) and never pooled with the others."
+        },
+        "canonical_referent_id": { "type": ["string", "null"] }
+      }
+    },
+    "attributed_capacity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["capacity", "surface_terms"],
+      "properties": {
+        "capacity": {
+          "enum": ["intelligence", "cognition", "understanding", "creativity", "agency", "consciousness", "sentience", "moral_standing", "autonomy", "other"],
+          "description": "One capacity per record. A sentence attributing three capacities is three records, because they are not equally contested."
+        },
+        "surface_terms": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 },
+          "description": "The words actually used, verbatim: 'älykkyys', 'understanding', 'stochastic parrot'."
+        },
+        "signifier_role": {
+          "enum": ["nodal_point_candidate", "floating_candidate", "empty_candidate", "not_significant", "undetermined"],
+          "description": "Candidate only. 'not_significant' and 'undetermined' are normal outcomes; ordinary technical use is not evidence of a Laclauian role."
+        },
+        "signifier_evidence": {
+          "type": ["string", "null"],
+          "description": "What in the text supports the candidate role (rival articulations, an equivalence chain, a receding content). Required in practice for any role other than undetermined."
+        }
+      }
+    },
+    "capacity_status": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["claim", "verification"],
+      "properties": {
+        "claim": { "const": "actor_attributed", "description": "This record always describes what an actor said, never what is true." },
+        "verification": {
+          "enum": ["not_checked", "supported_by_document", "contradicted_by_document", "unverifiable", "not_applicable"],
+          "description": "Whether the *document* supports the capability. A benchmark table can support 'scored X'; nothing here supports 'is conscious'."
+        },
+        "verification_note": { "type": ["string", "null"] }
+      }
+    },
+    "modality": {
+      "enum": ["asserted", "hedged", "questioned", "denied", "ironic", "quoted"],
+      "description": "'quoted' means the speaker reports someone else's claim; it is not the speaker's assertion."
+    },
+    "polarity": {
+      "enum": ["affirms_capacity", "denies_capacity", "neutral", "ambiguous"],
+      "description": "Direction of the claim about the capacity, not sentiment about AI."
+    },
+    "claimed_evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": ["benchmark", "demo", "anecdote", "interface_behaviour", "philosophical_argument", "none", "other"]
+        },
+        "description": { "type": ["string", "null"], "description": "What the actor offers as evidence, in their words where possible." }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["quote", "char_start", "char_end", "source_revision"],
+      "properties": {
+        "quote": { "type": "string", "minLength": 1, "description": "Verbatim span in the source language. A translated quotation is not evidence." },
+        "char_start": { "type": "integer", "minimum": 0 },
+        "char_end": { "type": "integer", "minimum": 1 },
+        "source_revision": { "type": "string", "minLength": 1, "description": "Offsets refer to a named revision; without it they cannot be re-checked." },
+        "timecode_seconds": { "type": ["number", "null"], "description": "For audio/video sources." }
+      }
+    },
+    "interpretation": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Researcher inference. Separate object, separate review, never merged into the observation.",
+      "properties": {
+        "note": { "type": ["string", "null"] },
+        "alternatives": { "type": "array", "items": { "type": "string" } },
+        "limitations": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": { "enum": ["proposed", "approved", "rejected", "abstained"] },
+        "reviewer": { "type": ["string", "null"] },
+        "reviewed_at": { "type": ["string", "null"] },
+        "disagreement_note": { "type": ["string", "null"], "description": "Coding disagreements are reported, not resolved away: they are the reliability evidence." }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": true,
+      "description": "Model, prompt or coder that produced the coding, plus the run it belongs to.",
+      "properties": {
+        "method": { "enum": ["human", "llm", "hybrid"], "description": "Hybrid must say which part did what." },
+        "model": { "type": ["string", "null"] },
+        "prompt_id": { "type": ["string", "null"] },
+        "run_id": { "type": ["string", "null"] }
+      }
+    }
+  },
+
+  "$defs": {},
+  "allOf": [
+    {
+      "description": "A denied or ironic claim cannot be marked as a verified capability.",
+      "if": { "properties": { "modality": { "enum": ["denied", "ironic", "quoted"] } } },
+      "then": {
+        "properties": {
+          "capacity_status": {
+            "properties": { "verification": { "not": { "enum": ["supported_by_document"] } } }
+          }
+        }
+      }
+    },
+    {
+      "description": "A speculative-anomalous referent never carries a verified capacity: the corpus cannot establish it.",
+      "if": { "properties": { "referent": { "properties": { "referent_type": { "const": "speculative_anomalous" } } } } },
+      "then": {
+        "properties": {
+          "capacity_status": { "properties": { "verification": { "enum": ["not_checked", "unverifiable", "not_applicable"] } } }
+        }
+      }
+    },
+    {
+      "description": "A signifier role other than undetermined must carry its evidence.",
+      "if": { "properties": { "attributed_capacity": { "properties": { "signifier_role": { "not": { "enum": ["not_significant", "undetermined"] } } } } } },
+      "then": { "properties": { "attributed_capacity": { "required": ["signifier_evidence"] } } }
+    }
+  ]
+}
