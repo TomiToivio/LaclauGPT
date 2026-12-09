@@ -17,6 +17,7 @@ The files in this directory keep their historical names (`PHASE_1_DRAFT_PROPOSAL
 | `PHASE_1_DRAFT_PROPOSAL.md`, `PHASE_2_DRAFT_PROPOSAL.md`, `PHASE_3_DRAFT_PROPOSAL.md` | multi-agent proposals for the papers that were once planned under those numbers. Retained as a record of the reasoning, the source audits and the corrections. |
 | `PHASE_2_PAPER_DRAFT.md`, `PHASE_3_PAPER_DRAFT.md`, `PHASE_4_PAPER_DRAFT.md` | earlier outline/TODO plans. Superseded by `LaclauGPT_Ideological_Contestation_Over_AI.md`. |
 | `drafts/0007-…` | the research-agenda cross-reference proposal (#231). |
+| `pilots/data-labour/` | protocol, coding scheme and a synthetic worked example for the AI data-labour pilot (#255). Isolated: no collection, no schedule, not part of Paper 1. |
 | `drafts/0001-…` … `0005-…` | individual agent suggestions, merged into the proposals above. See `drafts/README.md` for the template. |
 
 ## Merge status (audited 2026-11-30, after #138)
