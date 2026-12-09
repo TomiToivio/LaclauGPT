@@ -28,3 +28,15 @@ If you are asked to summarise a source, index a PDF, or maintain reading suggest
 
 `sources/pdfs/` remains a Git-ignored scratch directory for local PDFs. It is not an archive and nothing in
 it is tracked. The real store is documented in the private repository.
+
+## Public citation metadata (#244)
+
+This compact public citation entry point is not a copy of the private literature index and contains no literature summaries.
+
+- Palonen, M. E. E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarwal, V. (2026). Studying the 2024 European Elections through Short Videos: An AC/DT Approach. *Anali Hrvatskog politološkog društva*, 23(1). https://doi.org/10.20901/an.23.06
+- LaclauGPT software archive: https://doi.org/10.5281/zenodo.24714838 ; [citation metadata](../CITATION.cff).
+- ELIXIR RDMkit, Data life cycle: https://rdmkit.elixir-europe.org/data_life_cycle
+
+Add only verified public references directly relevant to public methodology; keep complete literature notes and indexing private.
+
+LaclauGPT
