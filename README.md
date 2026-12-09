@@ -211,3 +211,10 @@ The original LaclauGPT pipeline was used in the **2024 European Parliament elect
 - Historical branches are archival, not development or synchronization targets. The current manuscript ownership and all privacy, provenance and TOMI-LOCKED rules remain unchanged.
 
 LaclauGPT
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT.

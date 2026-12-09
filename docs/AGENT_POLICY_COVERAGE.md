@@ -31,9 +31,43 @@ records the active public repositories only. The private inventory and private e
 | Markdown signature | The canonical policy, this record and each rollout block end with `LaclauGPT`. | Present. |
 | Human responsibility | The canonical policy records proposed interpretation, evidence, uncertainty and the separate researcher decision. | Present. |
 
+## Verification: what is enforced, and what is not
+
+`scripts/verify_editing_policy.py` is the reviewable part of the policy. It runs in CI on every push
+(static mode) and, for a pull request, over the commits of that request:
+
+| Rule | What fails |
+| --- | --- |
+| `manuscript-statement-missing`, `manuscript-author-missing`, `manuscript-policy-link-missing` | A manuscript does not carry its authorship statement or the policy link. |
+| `publication-plan-parity` | The publication plan and the guard disagree about which files are manuscripts. |
+| `manuscript-claims-collaborative-regime` | A manuscript announces the wrong regime. |
+| `instruction-file-does-not-point-at-policy` | `AGENTS.md`, `CLAUDE.md`, `CODEX.md` or `HERMES.md` does not link the policy. |
+| `manuscript-change-unauthorized` | An agent commit changed a manuscript without `LaclauGPT-Task: proofreading\|translation\|references\|editorial-comment`. |
+| `manuscript-change-without-authorizer` | The same commit has no `Authorized-By:` trailer naming the human who asked. |
+| `collaborative-note-missing` | A Markdown file an agent touched in the reviewed range carries no collaborative-assemblage note. |
+| `agent-commit-author`, `agent-commit-committer` | An agent commit is not authored **and** committed by `LaclauGPT <tomi.toivio@helsinki.fi>`. |
+| `agent-alias-identity` | A commit identity reads like a model or tool name instead of `LaclauGPT`. |
+
+`scripts/verify_editing_policy_test.py` exercises every rule twice — clean fixture and defect — in a
+throwaway git repository, 15 cases, dependency-free. A guard that is only ever run against the real
+history cannot prove it rejects anything.
+
+**What the guard cannot do.** It cannot tell a proof-reading edit from a rewrite inside a manuscript; it
+enforces that the task was *declared* and a human *named*, and leaves the judgement to the reviewer. It
+does not inspect issues, reviews or comments (GitHub has no commit hook for prose), so the message
+signature remains verified by reading. Range mode judges only files the range touched, so adoption did not
+require rewriting untouched documents.
+
+**Deliberate scope of the note check.** The collaborative note is required where an agent edited a file in
+the reviewed range. On 9 December 2026 the 22 Markdown files already edited during this rollout were given
+the note in one pass; no untouched document was rewritten.
+
 ## Exceptions and open work
 
 - **LaclauGPT #248** is merged with a human author/committer. The policy cannot be made retroactively true; a history rewrite would be required, and that is the owner's decision.
+- **LaclauGPT `66f9955`** (the manuscript authorship statements, part of this rollout) changed all four
+  manuscripts in an agent commit with no task trailer. It predates the guard and was authorized by #247
+  itself, so it is recorded as a pre-rule exception rather than repaired by rewriting history.
 - **Multimodal #457** is conflicting and carries unrelated test/documentation changes. It must be rebased
   or replaced with a policy-only commit before review.
 - **Data-Collection #710** has failing lint and tests. **Data-Visualization #450** has failing Python test
@@ -44,3 +78,10 @@ records the active public repositories only. The private inventory and private e
 - The policy is **not** authorization to restart paused collection or to create new schedules.
 
 LaclauGPT
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT.

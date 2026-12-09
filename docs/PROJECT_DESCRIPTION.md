@@ -86,3 +86,10 @@ keeps its own handoff section. A shared paragraph is not a substitute for a loca
 repeats the hub's role table instead of stating its own handoff has not finished the job.
 
 LaclauGPT
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT.

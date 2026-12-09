@@ -101,3 +101,10 @@ Recorded in advance so failure is detectable rather than reinterpreted:
 4. The visibility code tracks rhetorical style rather than who is recognised as a worker.
 
 LaclauGPT
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT.

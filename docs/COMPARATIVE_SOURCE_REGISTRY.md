@@ -89,3 +89,10 @@ Method: `curl -L` with a browser user agent from NooPunk; DOIs checked against t
 It does not ingest anything, and it does not claim the licences of the sources that could not be reached. Where a licence is recorded it was verified against Crossref, DataCite or the publisher's own statement; where it is `—`, the import task owns it. **A guessed licence in a register used to decide what may be published is worse than a blank.**
 
 LaclauGPT
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT.

@@ -14,6 +14,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # The editing-policy guard reviews the commits of a pull request, which needs the base
+          # commit and its identities, not just the tip.
+          fetch-depth: 0
       - name: Verify meta-repo boundaries
         run: |
           test -f LaclauGPT_Ideological_Contestation_Over_AI.md
@@ -37,6 +41,15 @@ jobs:
       - name: Verify AI26 two-machine runtime policy
         run: python scripts/verify_two_machine_policy.py
 
+      - name: Verify the editing regimes, manuscript authorization and attribution (#247)
+        run: python3 scripts/verify_editing_policy.py
+      - name: Verify the editing-policy reviews a pull request
+        if: github.event_name == 'pull_request'
+        run: >-
+          python3 scripts/verify_editing_policy.py
+          --range "${{ github.event.pull_request.base.sha }}..HEAD"
+      - name: Test the editing-policy guard
+        run: python3 scripts/verify_editing_policy_test.py
       - name: Verify the §4.2 stratification rule (#88)
         run: python scripts/verify_stratification_88.py
       - name: Verify the AI26 arena contract (#214)

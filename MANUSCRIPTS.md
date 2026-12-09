@@ -27,3 +27,10 @@ Substantive suggestions go to `research/drafts/` as separate proposals.
 
 Everything else in the project — code, documentation, configs, schemas, protocols — is human-in-the-loop
 collective editing, not human-only.
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT.
