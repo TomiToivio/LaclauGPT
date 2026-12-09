@@ -51,6 +51,7 @@ publishes the profile and the examples, not a second implementation.
 | `schemas/laclaugpt-rdf-profile.ttl`, `schemas/laclaugpt-rdf.shacl.ttl`, `schemas/laclaugpt-context.v1.jsonld`, `schemas/rdf-project-settings.v1.schema.json` | The RDF profile, its SHACL shapes, the JSON-LD context and the project switch | `docs/RDF_APPLICATION_PROFILE.md` |
 | `schemas/acdt_method_registry.v1.yaml` | Registered analysis methods with their interpretation mode | `docs/ACDT_METHOD_CONTRACT.md` |
 | `schemas/ai26_arena_v1.json` | The public arena schema | `docs/AI26_ARENA_CONTRACT.md` |
+| `schemas/nhi_attribution.v1.schema.json` | One attributed capacity claim about a non-human system, with claimed evidence, verbatim span and review state; three conditional rules refuse a denied claim as a verified capability, a speculatively anomalous referent as verified at all, and a signifier role without its evidence | `docs/topics/NHI_CONTESTED_SIGNIFIERS.md` |
 | `schemas/laskin-service-ports.json` | Declared service ports for a deployment (no hosts, no credentials) | `scripts/verify_reported_ports.py` |
 
 ### The fixture set is two-sided on purpose
