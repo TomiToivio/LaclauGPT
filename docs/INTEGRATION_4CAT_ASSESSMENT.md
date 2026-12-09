@@ -206,5 +206,10 @@ last because it is the only one that touches review semantics.
   about source code at `aef743a56784`.
 - The version-compatibility requirement for cross-server import is 4CAT's own statement in
   `datasources/fourcat_import/import_4cat.py`; it is not tested here.
+---
 
-LaclauGPT
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT. The tickets proposed here are proposals and require
+human approval of scope before any implementation.
