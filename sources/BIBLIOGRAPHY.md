@@ -100,6 +100,24 @@ GraphQL endpoint refuses non-authorised origins to a plain client. How the proje
 what may be published from it, is recorded in
 [`docs/COMPARATIVE_SOURCE_REGISTRY.md`](../docs/COMPARATIVE_SOURCE_REGISTRY.md).
 
+## 6b. Non-human intelligence (topic registration, #276)
+
+Cited by [`docs/topics/NHI_CONTESTED_SIGNIFIERS.md`](../docs/topics/NHI_CONTESTED_SIGNIFIERS.md). Metadata
+checked against Crossref/OpenAlex on 2026-12-09; **an edition is not verified by a DOI**, so page-level
+citations must be checked against the copy before publication.
+
+| id | Reference | Stable identifier |
+| --- | --- | --- |
+| `pohjonen_2026` | Pohjonen, Matti (2026). 'Very small and a bit flat?' Generative AI as miracle and magic trick. *Anthropological Theory*, 26(3), 297–318. | [10.1177/14634996261471041](https://doi.org/10.1177/14634996261471041) — volume, issue and pages verified |
+| `pesonen_reijula_2026` | Pesonen, Renne and Samuli Reijula (2026). Consciousness, creativity, and understanding are not obstacles to machine intelligence. *Synthese*, 208, article 2. | [10.1007/s11229-026-05655-1](https://doi.org/10.1007/s11229-026-05655-1) — volume and article number verified; it is an article number, not issue 2 |
+| `hayles_2017` | Hayles, N. Katherine (2017). *Unthought: The Power of the Cognitive Nonconscious*. University of Chicago Press. | [10.7208/chicago/9780226447919.001.0001](https://doi.org/10.7208/chicago/9780226447919.001.0001) |
+| `hayles_1999` | Hayles, N. Katherine (1999). *How We Became Posthuman: Virtual Bodies in Cybernetics, Literature, and Informatics*. University of Chicago Press. | no DOI recorded |
+| `hayles_bacteria` | Hayles, N. Katherine. *Bacteria to AI: Human Futures with Our Nonhuman Symbionts*. University of Chicago Press. | **the DOI given in #276 does not resolve in Crossref** — verify the printed copy before citing |
+| `bennett_2010` | Bennett, Jane (2010). *Vibrant Matter: A Political Ecology of Things*. Duke University Press. | no DOI recorded |
+| `shaviro_2014` | Shaviro, Steven (2014). *The Universe of Things: On Speculative Realism*. University of Minnesota Press. | no DOI recorded |
+| `shaviro_discognition` | Shaviro, Steven. *Discognition*. Repeater Books. | no DOI recorded; year to verify |
+| `laclau_1996` | Laclau, Ernesto (1996). *Emancipation(s)*. Verso. | no DOI recorded |
+
 **Epoch AI** is a research institute that publishes quantitative series on AI: a database of more than
 3 700 machine-learning models with compute, data and hardware attributes, a benchmark-results database
 (Epoch Capabilities Index, FrontierMath, MirrorCode, automation evaluations), and explorable data on data

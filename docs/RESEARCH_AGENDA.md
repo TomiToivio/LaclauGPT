@@ -47,6 +47,14 @@ established theory of machine consciousness.
 | 7 | **Panpsychic Consciousness** — neo-Spinozist monism, panpsychism, and the distinction between intelligence, consciousness, cognition and agency | speculative (philosophical) | capabilities are not evidence of consciousness; the corpus cannot settle this |
 | 8 | **Biological Embodiment and Biosphere** — situated biological intelligence, affect, bodies, ecological interdependence, the material and energetic conditions of computation | empirical + speculative | data-centre ecology is measurable; "embodied intelligence" as an ontology is not |
 
+**Registered topic.** Theme 6 has a full topic registration in
+[`docs/topics/NHI_CONTESTED_SIGNIFIERS.md`](topics/NHI_CONTESTED_SIGNIFIERS.md)
+([#276](https://github.com/TomiToivio/LaclauGPT/issues/276)): the candidate signifiers in English and Finnish,
+the relevance rules, the six research questions mapped to phases, and an evidence-linked attribution record
+schema in [`schemas/nhi_attribution.v1.schema.json`](../schemas/nhi_attribution.v1.schema.json). Registration
+only — no collection, prompt or manuscript changes, and the corpus sample the issue asks for is explicitly
+**not measured**.
+
 PSI and other anomalous-intelligence hypotheses remain **speculative research questions** unless supported by
 robust evidence. The agenda's discipline is to keep three things apart that are easily confused: a
 philosophical possibility, a claim made by an actor in the corpus, and a validated empirical finding. AI26 can
