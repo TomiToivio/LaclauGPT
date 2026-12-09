@@ -1,5 +1,9 @@
 # LaclauGPT: Ideological contestation over AI
 
+> **Author: Tomi Toivio (tomi.toivio@helsinki.fi).** This manuscript is human-written. Agents may proof-read,
+> translate, format reference lists and add comments proposing improvements; they may not change the content.
+> See [human-in-the-loop and human-only editing](docs/HUMAN_IN_THE_LOOP.md).
+
 > **Tomi-owned working draft (2026-11-30):** Tomi will rewrite this manuscript soon. The old numbered publication phases are retired; the new paper may combine theory, methodology and preliminary results. Agents must not edit this manuscript without explicit permission from Tomi; submit separate suggestions in `research/drafts/`.
 
 ## Abstract

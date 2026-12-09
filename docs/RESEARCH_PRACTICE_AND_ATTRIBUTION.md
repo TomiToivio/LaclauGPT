@@ -37,6 +37,16 @@ permissions of each dataset. **EP24 confidentiality is preserved in every reposi
 
 ## 2. Human responsibility and attribution
 
+**Editing regimes (owner decision, 9 December 2026):** the four scientific manuscripts are **human-only** —
+agents may proof-read, translate, format reference lists and comment, nothing more. Everything else is
+**human-in-the-loop** collective editing. The reasoning and the full rule are in
+[HUMAN_IN_THE_LOOP.md](HUMAN_IN_THE_LOOP.md).
+
+Agents sign as `LaclauGPT`. When an agent edits a Markdown file it adds a short note recording that the text is
+edited collaboratively by the collective intelligence — an assemblage of **Tomi Toivio
+(tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet**.
+
+
 Researchers retain authority over scientific decisions and manuscript authorship. When a coding or
 interpretive decision requires human judgement, record the evidence, the proposed interpretation and the
 point requiring review. Record the researcher's decision separately, so another reader can trace how the
