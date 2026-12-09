@@ -163,5 +163,10 @@ be rushed. E may well conclude "reject as not our question", which is a perfectl
   it is the reason for a conservative decision, not a substitute for Tomi's own judgement.
 - No claim is made that our projections are numerically identical to DNA's; the test plan exists precisely
   because they might not be.
+---
 
-LaclauGPT
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT. The tickets proposed here are proposals and require
+human approval of scope before any implementation.
