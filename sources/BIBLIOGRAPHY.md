@@ -61,7 +61,17 @@ each file states its own rule that it adds no term to `docs/GLOSSARY.md`.
 | LaclauGPT Data Analysis. | [10.5281/zenodo.24714992](https://doi.org/10.5281/zenodo.24714992) |
 | LaclauGPT Data Visualization. | [10.5281/zenodo.24715116](https://doi.org/10.5281/zenodo.24715116) |
 
-## 4. How to add an entry
+## 4. Argumentation and semantic-web method
+
+| Reference | Stable identifier |
+| --- | --- |
+| Rahwan, Iyad, Bita Banihashemi, Chris Reed, Douglas Walton and Sherief Abdallah (2011). Representing and classifying arguments on the Semantic Web. *The Knowledge Engineering Review* 26(4), 487–511. | [10.1017/S0269888911000191](https://doi.org/10.1017/S0269888911000191) |
+
+This is a method and interoperability reference for typed argument graphs (AIF/OWL, Walton schemes and
+Description Logic classification). It is not a Laclauian theory source and does not supply articulation,
+equivalence, antagonism or hegemony.
+
+## 5. How to add an entry
 
 1. Confirm the metadata against the document itself or a publisher record. A DOI, ISBN or ISSN comes from the
    record, never from recollection and never from a model's suggestion.
@@ -77,7 +87,9 @@ LaclauGPT
 
 ---
 
-**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
-collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
-Language + Internet. Human participants retain agency, editorial authority and responsibility.
-AI-assisted contributions are attributed to LaclauGPT.
+**Human-in-the-loop editing note.** This Markdown is written collaboratively by the collective intelligence
+assemblage **Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet**. The working formula is
+**AI = Human + LLM + Language + Internet**. Tomi Toivio remains responsible for scientific decisions and
+final text; agent contributions are proposals subject to human review.
+
+LaclauGPT
