@@ -33,7 +33,8 @@ records the active public repositories only. The private inventory and private e
 
 ## Exceptions and open work
 
-- **LaclauGPT #248** must be rebased onto #251 or have its commit identity corrected; #247 does not accept a human name as the agent identity.\n- **Multimodal #457** is conflicting and carries unrelated test/documentation changes. It must be rebased
+- **LaclauGPT #248** is merged with a human author/committer. The policy cannot be made retroactively true; a history rewrite would be required, and that is the owner's decision.
+- **Multimodal #457** is conflicting and carries unrelated test/documentation changes. It must be rebased
   or replaced with a policy-only commit before review.
 - **Data-Collection #710** has failing lint and tests. The failure must be diagnosed; it is not excused by
   the policy change.
