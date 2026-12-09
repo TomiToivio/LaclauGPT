@@ -13,7 +13,7 @@ LaclauGPT releases are archived in Zenodo.
 - Software DOI: https://doi.org/10.5281/zenodo.24714838
 - Citation metadata: [CITATION.cff](CITATION.cff)
 
-Open-source social data science infrastructure for LLM-assisted computational discourse analysis of textual and multimodal corpora, grounded in Ernesto Laclau’s discourse theory. Developed by [Tomi Toivio](https://orcid.org/0000-0002-1335-0478) at the University of Helsinki since 2023.
+LaclauGPT is an open-source AC/DT (Anarcho-Computational/Discourse-Theoretical) pipeline for collecting, analysing and visualising research data. Originally created by [Tomi Toivio](https://orcid.org/0000-0002-1335-0478) in HEPP at the University of Helsinki for EP24, it combines multimodality, Laclau and Mouffe’s discourse theory and large language models. See [methodology, repository roles and data stewardship](docs/ACDT_RESEARCH_STEWARDSHIP.md). Software authorship is distinct from collective research authorship.
 
 ## Current project repositories
 
@@ -59,6 +59,9 @@ One generic pipeline is the approved direction: projects are versioned configura
 zation`. Their outputs must remain visibly separate from observed research data.
 
 ## Research and methodology
+
+[Public demo](https://laclaugpt.site/) · [Public bibliography](sources/README.md)
+
 
 - [AI26 project plan](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI.md) — unpublished, written and edited only by Tomi Toivio.
 - [Four-manuscript publication plan](docs/PUBLICATION_PLAN.md) — scopes and deadlines.
@@ -165,3 +168,5 @@ The original LaclauGPT pipeline was used in the **2024 European Parliament elect
 - An urgent production hotfix may branch from `main` only with Tomi's explicit approval; review and test it, merge through a PR, and incorporate the fix back into `develop`.
 - Production Laskin, Roihu and Jeeves deployments use stable `main` or a pinned validated release. Test development builds in isolated checkouts and test datasets; never disrupt active jobs or silently change production.
 - Historical branches are archival, not development or synchronization targets. The current manuscript ownership and all privacy, provenance and TOMI-LOCKED rules remain unchanged.
+
+LaclauGPT
