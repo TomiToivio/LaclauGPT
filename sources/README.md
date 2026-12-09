@@ -33,3 +33,18 @@ If you are asked to summarise a source, index a PDF, or maintain reading suggest
 
 `sources/pdfs/` remains a Git-ignored scratch directory for local PDFs. It is not an archive and nothing in
 it is tracked. The real store is documented in the private repository.
+
+## Public citation metadata (#244)
+
+The public citation entry point is [`BIBLIOGRAPHY.md`](BIBLIOGRAPHY.md): verified metadata and stable
+identifiers for the works the theory, method and publication documents cite. It is not a copy of the private
+literature index and contains no literature summaries.
+
+Two records that are not bibliography but are cited the same way:
+
+- LaclauGPT software archive: https://doi.org/10.5281/zenodo.24714838 ; [citation metadata](../CITATION.cff).
+- ELIXIR RDMkit, Data life cycle: https://rdmkit.elixir-europe.org/data_life_cycle
+
+Add only verified public references directly relevant to public methodology; keep complete literature notes and indexing private.
+
+LaclauGPT

@@ -34,6 +34,9 @@ The paper credits researchers from [CO3](https://www.co3socialcontract.eu/), [PL
 
 The canonical copy of this description, with the credit rules that follow from it, is
 [docs/PROJECT_DESCRIPTION.md](docs/PROJECT_DESCRIPTION.md). The module repositories carry the same block.
+For methodology, repository roles and research-data stewardship in one page, see
+[AC/DT research stewardship](docs/ACDT_RESEARCH_STEWARDSHIP.md); the routing table and inventory are in
+[docs/REPOSITORY_ROLES.md](docs/REPOSITORY_ROLES.md).
 
 ## Current project repositories
 
@@ -84,6 +87,9 @@ One generic pipeline is the approved direction: projects are versioned configura
 Separate from the empirical pipeline, agent-society and ideological-formation experiments are exploratory: they are labelled as simulations wherever they appear, and their outputs stay visibly separate from observed research data.
 
 ## Research and methodology
+
+[Public demo](https://laclaugpt.site/) · [Public bibliography](sources/README.md)
+
 
 - [AI26 project plan](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI.md) — unpublished, written and edited only by Tomi Toivio.
 - [Four-manuscript publication plan](docs/PUBLICATION_PLAN.md) — scopes and deadlines.
@@ -201,3 +207,5 @@ The original LaclauGPT pipeline was used in the **2024 European Parliament elect
 - An urgent production hotfix may branch from `main` only with Tomi's explicit approval; review and test it, merge through a PR, and incorporate the fix back into `develop`.
 - Production Laskin, Roihu and Jeeves deployments use stable `main` or a pinned validated release. Test development builds in isolated checkouts and test datasets; never disrupt active jobs or silently change production.
 - Historical branches are archival, not development or synchronization targets. The current manuscript ownership and all privacy, provenance and TOMI-LOCKED rules remain unchanged.
+
+LaclauGPT

@@ -263,3 +263,15 @@ PCM = HUMANS + AIS + LANGUAGES + INTERNET
 ```
 
 The Panpsychic Cyborg Multitude is our broader philosophical, social and political framing, not a claim of empirically demonstrated machine consciousness or an official scientific dependency. Maintain open source, open science and responsible open data; EP24 data must never be public. Keep this framing in agent instructions, not public README files or official project branding (#155). Respect scholarly disagreement and empirical methodological neutrality.
+
+## Shared research practice (#247)
+
+Load [the versioned research practice reference](skills/laclaugpt/references/research-practice.md) for research, attribution, AI26 comparative design and authorized private review tasks. Preserve all existing locks, publication and runtime boundaries. This does not authorize new jobs or collection restarts.
+
+LaclauGPT
+
+## AC/DT research stewardship (#244)
+
+Read [the shared methodology and data stewardship guide](docs/ACDT_RESEARCH_STEWARDSHIP.md) when coordinating modules, citations, release decisions or research data management. Preserve private literature and all manuscript locks. Public citation metadata is not a duplicate private index.
+
+LaclauGPT

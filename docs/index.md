@@ -8,8 +8,9 @@ description: Open research infrastructure for computational discourse analysis.
 <div class="kicker">SOCIAL DATA SCIENCE / DISCOURSE THEORY / OPEN RESEARCH</div>
 <h1>LACLAU<span>GPT</span></h1>
 <p class="tagline">One pipeline. Many research projects.</p>
-<p class="lede">Computational discourse analysis of textual and multimodal corpora, grounded in Ernesto Laclau’s discourse theory. Human interpretation remains at the centre.</p>
+<p class="lede">Open-source AC/DT (Anarcho-Computational/Discourse-Theoretical) research data collection, analysis and visualization. Originally created by Tomi Toivio in HEPP for EP24. Human interpretation remains at the centre.</p>
 <div class="actions"><a class="button primary" href="{{ '/research/' | relative_url }}">Research &amp; citation</a><a class="button" href="{{ '/project/' | relative_url }}">Explore the pipeline</a><a class="button" href="https://github.com/TomiToivio/LaclauGPT">GitHub ↗</a><a class="button" href="https://doi.org/10.5281/zenodo.24714838">Zenodo DOI ↗</a><a class="button" href="https://hrcak.srce.hr/352155">Open access paper ↗</a></div>
+<p><a href="https://github.com/TomiToivio/LaclauGPT/blob/main/docs/ACDT_RESEARCH_STEWARDSHIP.md">Methodology and data stewardship</a> · <a href="https://laclaugpt.site/">Public demo</a> (approved public material only; no EP24 data).</p>
 <div class="signal" aria-hidden="true"><span>DA</span></div>
 </section>
 <section class="section">
@@ -112,3 +113,5 @@ LaclauGPT grew out of research-software work at the **[Helsinki Hub on Emotions,
 Developed by [Tomi Toivio](https://orcid.org/0000-0002-1335-0478) since 2023 · [Contact](mailto:tomi.toivio@helsinki.fi) · <a rel="me" href="https://mastodon.social/@toivio">Mastodon</a>.
 
 See the [four-manuscript publication plan](PUBLICATION_PLAN.md) for all drafts and deadlines.
+
+LaclauGPT
