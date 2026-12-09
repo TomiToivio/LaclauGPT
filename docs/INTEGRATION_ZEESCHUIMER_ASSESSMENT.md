@@ -184,5 +184,10 @@ small and improve defensibility immediately.
   study with a fixed source inventory; what it lacks is fieldwork traceability, which is what A–D add.
 - The "Instagram partial page" example is Zeeschuimer's own documented case (`modules/instagram.js` TOOLTIP
   and `overwrite_partial`); it is not evidence about Instagram's behaviour today.
+---
 
-LaclauGPT
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT. The tickets proposed here are proposals and require
+human approval of scope before any implementation.
