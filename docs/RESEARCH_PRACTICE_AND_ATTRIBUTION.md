@@ -127,7 +127,7 @@ agency, intelligence or experience?* Tomi owns manuscript decisions.
 - In research and project reviews, connect one source to one decision. Offer a short journalistic angle and
   one hands-on exercise, rotating **Python** (parse a Hansard and test provenance), **JavaScript** (inspect
   how a dashboard represents missing coverage) and **R** (compare matched sampling frames).
-- Apply the ELIXIR RDMkit data life cycle to social research: stewardship and permitted uses at planning;
+- Apply the ELIXIR RDMkit data life cycle to social research (assessment and score: [`RDMKIT_LIFECYCLE_ASSESSMENT.md`](RDMKIT_LIFECYCLE_ASSESSMENT.md)): stewardship and permitted uses at planning;
   provenance and rights at collection; versions, transformations and validation samples at processing;
   restoration tests at preservation; access, licences, anonymisation and citation at sharing. Use a short
   architecture decision record when a choice affects obligations across modules.
