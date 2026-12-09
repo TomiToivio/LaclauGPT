@@ -1,4 +1,4 @@
-# AI Journal — daily paper & repo journal
+# AI Journal — daily paper and repository journal
 
 **Issue #245**: *Daily paper and repository journal* — the public home of the
 daily LaclauGPT journal. It replaces `TomiToivio/LaclauGPT-Discourse-Analysis#93`,
