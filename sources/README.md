@@ -7,6 +7,11 @@ The publication-safe literature workspace that used to be here — `SOURCES.md`,
 **This repository publishes no literature summaries.** Two places maintaining one bibliography is how an
 index rots, so there is one home for source stewardship and it is the private one.
 
+What this directory *does* publish is metadata: [`BIBLIOGRAPHY.md`](BIBLIOGRAPHY.md) lists the works the
+theory, method and publication documents cite, with a DOI, ISBN or ISSN where one exists — author, year,
+title, publisher, pointer, nothing else. A citation is public information; a note about what a source means is
+an interpretation, and interpretations are published as research output or not at all.
+
 Moved on 7 December 2026 (#153). The files crossed byte-identically; each one's `sha256` and the source
 commit are recorded in `LaclauGPT-Private/literature/archive/README.md`, so a later reader can prove the
 copy is the one that came across.

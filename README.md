@@ -13,7 +13,27 @@ LaclauGPT releases are archived in Zenodo.
 - Software DOI: https://doi.org/10.5281/zenodo.24714838
 - Citation metadata: [CITATION.cff](CITATION.cff)
 
-Open-source social data science infrastructure for LLM-assisted computational discourse analysis of textual and multimodal corpora, grounded in Ernesto Laclau’s discourse theory. Developed by [Tomi Toivio](https://orcid.org/0000-0002-1335-0478) at the University of Helsinki since 2023.
+<!-- shared-description:start -->
+**LaclauGPT** is an open-source AC/DT (Anarcho-Computational/Discourse-Theoretical) pipeline for collecting,
+analysing and visualising research data. [Tomi Toivio](https://orcid.org/0000-0002-1335-0478) created it in
+[HEPP at the University of Helsinki](https://www.helsinki.fi/en/conferences/emotions-populism-and-polarised-politics-media-and-culture)
+for the 2024 European Parliament election study (EP24). It brings social science and social data science
+together through multimodality, Laclau and Mouffe's discourse theory, and large language models.
+
+Credit the collective research design separately from software authorship. [Palonen et al.](https://doi.org/10.20901/an.23.06)
+describe AC/DT as an interpretive practice. Drawing on Feyerabend, researchers choose and revise methods as the
+material and research question demand. In EP24, researchers observed what curated feeds showed during a
+common collection period, kept field notes and used computational annotation to revisit the videos. A feed
+observation, an LLM annotation and a researcher's interpretation each have a different evidential status.
+Preserve those distinctions when documenting how a political claim was inferred from speech, images or sound.
+The paper credits researchers from [CO3](https://www.co3socialcontract.eu/), [PLEDGE](https://www.pledgeproject.eu/),
+[MORES](https://mores-horizon.eu/about) and [ENDURE](https://www.endure-project.org/project/index.html). See
+[Palonen et al., pp. 168–171](https://hrcak.srce.hr/file/508014) and the
+[Helka record](https://helka.helsinki.fi/permalink/358UOH_INST/1ict7no/cdi_crossref_primary_10_20901_an_23_06).
+<!-- shared-description:end -->
+
+The canonical copy of this description, with the credit rules that follow from it, is
+[docs/PROJECT_DESCRIPTION.md](docs/PROJECT_DESCRIPTION.md). The module repositories carry the same block.
 
 ## Current project repositories
 
@@ -27,6 +47,11 @@ LaclauGPT is a distributed research infrastructure. Its components have differen
 | [LaclauGPT-Data-Visualization](https://github.com/TomiToivio/LaclauGPT-Data-Visualization) | Dashboards, exploration and human review | Web server |
 
 `Collection → Analysis → Visualization` · Shared [canonical data contract](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/CANONICAL_DATA_CONTRACT.md).
+
+The four rows above are the working surface. [Repository roles and handoff](docs/REPOSITORY_ROLES.md) adds the
+supporting and archival repositories, states what each one owns, and gives the rule for deciding where a
+change goes. Two EP24 repositories are archival: they produced the published results and are not developed
+further.
 
 ## December 2026 release
 
@@ -56,14 +81,21 @@ AI26 observes global paradigm shifts and how Finnish society and politics observ
 
 One generic pipeline is the approved direction: projects are versioned configurations and research views, not software forks. Multi-project support is being introduced incrementally; AI26 remains the active runtime. FI27 is not yet activated and restricted EP24 data remain separate. [Multi-project architecture](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/architecture/MULTI_PROJECT_RESEARCH.md).
 
-zation`. Their outputs must remain visibly separate from observed research data.
+Separate from the empirical pipeline, agent-society and ideological-formation experiments are exploratory: they are labelled as simulations wherever they appear, and their outputs stay visibly separate from observed research data.
 
 ## Research and methodology
 
 - [AI26 project plan](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI.md) — unpublished, written and edited only by Tomi Toivio.
 - [Four-manuscript publication plan](docs/PUBLICATION_PLAN.md) — scopes and deadlines.
+- [Author-led open writing and publication](docs/OPEN_WRITING_AND_PUBLICATION.md) — who writes, how agents propose changes, and how preprints and venues are decided.
 - [Theory and methodology](https://github.com/TomiToivio/LaclauGPT/blob/main/THEORY.md) — Ernesto Laclau and Chantal Mouffe, supported by computational social science.
-- [Research website](https://tomitoivio.github.io/LaclauGPT/) · [Roadmap](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/ROADMAP.md).
+- [Public bibliography](sources/BIBLIOGRAPHY.md) — metadata and DOIs only; the reading notes are private.
+- [Research website](https://tomitoivio.github.io/LaclauGPT/) · [Public demo](https://laclaugpt.site/) · [Roadmap](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/ROADMAP.md).
+
+The [public demo](https://laclaugpt.site/) is the AI26 dashboard reading an approved, disclosure-reviewed
+extract: AI26 records only, an explicit field allowlist, no EP24, no row-level research data and no private
+operational fields. It is a demonstration of the visualization layer, not a data release, and publishing it
+does not authorise an AI26 dataset deposit. See [data publication policy](docs/DATA_PUBLICATION_POLICY.md).
 
 Software evolves continuously on `main`; historical phase labels are archival, not milestones. Model outputs are provisional evidence-linked interpretations for human review, not autonomous scientific conclusions. Keep research data, credentials and private operational configuration outside public Git.
 
@@ -117,10 +149,14 @@ See [`docs/installation/FULL_SYSTEM.md`](docs/installation/FULL_SYSTEM.md) for t
 
 ## Documentation
 
+- [Shared project description](docs/PROJECT_DESCRIPTION.md) · [Repository roles and handoff](docs/REPOSITORY_ROLES.md)
+- [Research-data lifecycle](docs/DATA_LIFECYCLE.md) · [Data publication policy](docs/DATA_PUBLICATION_POLICY.md)
+- [Public examples and schemas](docs/SCHEMA_EXAMPLES.md) — with the RDF, MongoDB, FalkorDB and Pydantic specifications they follow
+- [Author-led open writing and publication](docs/OPEN_WRITING_AND_PUBLICATION.md) · [Public bibliography](sources/BIBLIOGRAPHY.md)
 - [Full-system installation](docs/installation/FULL_SYSTEM.md)
 - [Architecture](docs/architecture/MODULAR_ARCHITECTURE.md) · [Plugin architecture](docs/architecture/PLUGIN_PLATFORM_ARCHITECTURE.md)
 - [AI26 execution architecture](docs/AI26_EXECUTION_ARCHITECTURE.md) · [Deployment profiles](docs/DEPLOYMENT_PROFILES.md)
-- [Runtime data](docs/RUNTIME_DATA.md) · [Data publication policy](docs/DATA_PUBLICATION_POLICY.md)
+- [Runtime data](docs/RUNTIME_DATA.md) · [Canonical data contract](docs/CANONICAL_DATA_CONTRACT.md)
 - [Historical research](docs/LEGACY_RESEARCH.md) · [Research archive](research/README.md)
 
 <!-- project-background:start -->

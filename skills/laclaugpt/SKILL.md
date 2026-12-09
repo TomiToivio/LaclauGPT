@@ -49,6 +49,14 @@ Storage (MongoDB, Redis, S3-compatible object storage) is deployment infrastruct
 
 For the current public four-repository operational surface, Hermes must know and inspect `TomiToivio/LaclauGPT`, `TomiToivio/LaclauGPT-Data-Collection`, `TomiToivio/LaclauGPT-Data-Analysis`, and `TomiToivio/LaclauGPT-Data-Visualization` while still routing implementation to the owning repository.
 
+## Repositories, shared text and public examples (#244)
+
+- `docs/REPOSITORY_ROLES.md` is the inventory: which repository owns a task, what it hands to whom, and which repositories are active, supporting or archival. Route the change; do not reimplement a module here.
+- `docs/PROJECT_DESCRIPTION.md` holds the one shared description of the project. The hub and module READMEs carry the same block between `shared-description` markers; `scripts/sync_shared_description.py --check README.md` proves a copy has not drifted. Edit the canonical block, then re-sync.
+- `docs/OPEN_WRITING_AND_PUBLICATION.md` governs manuscripts and venues: agents propose, Tomi decides and submits. A proposal is not an edit, and no results section is ever drafted from plausible numbers.
+- `docs/SCHEMA_EXAMPLES.md` indexes every public example with the RDF, MongoDB, FalkorDB or Pydantic specification it follows. `scripts/verify_schema_examples.py` fails when the index names a missing file or the synthetic trace no longer validates.
+- `sources/BIBLIOGRAPHY.md` is public bibliographic metadata only; the reading notes stay in `LaclauGPT-Private/literature/`.
+
 ## Hermes operations and schedules
 
 **NooPunk AI26 Data Analysis uses Qwen Cloud for text and authorized multimodal inputs.** It is user-started, not an always-on worker. Do not select or fall back to Ollama or another provider on NooPunk; report an unavailable Qwen Cloud configuration. Laskin remains the always-on Analysis worker.

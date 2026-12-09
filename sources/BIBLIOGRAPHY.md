@@ -1,0 +1,76 @@
+# Public bibliography
+
+**Status:** public bibliographic metadata for the sources LaclauGPT cites in its theory, method and
+publication documents ([#244](https://github.com/TomiToivio/LaclauGPT/issues/244)).
+**Contains:** author, year, title, publisher, and a stable identifier where one exists.
+**Does not contain:** summaries, reading notes, quotations, page excerpts, or PDFs.
+
+This page exists so that a reader of the public repository can check what the project cites and follow a DOI
+to the publisher's own record. It is not a reading list and not a literature review. The working notes, the
+per-source vocabulary extracts and the reading suggestions live in the private repository
+(`TomiToivio/LaclauGPT-Private/literature/`), because a note that says what a source means is an
+interpretation, and this repository publishes interpretations only as research output.
+
+The rule that keeps the two apart is in `sources/README.md` and in §"Source-reading workspace" of
+`AGENTS.md`: **metadata public, reading private.** A reference here is a pointer; the argument it supports is
+in `THEORY.md`, the manuscripts or a published paper.
+
+## 1. Theory and method (cited in `THEORY.md`)
+
+The identifiers below match the `sources:` block in [`THEORY.md`](../THEORY.md), which is the machine-readable
+copy that the analysis prompts are built from.
+
+| id | Reference | Stable identifier |
+| --- | --- | --- |
+| `baraldi_2021` | Baraldi, Claudio, Giancarlo Corsi and Elena Esposito (2021). *Unlocking Luhmann: A Keyword Introduction to Systems Theory*. Trans. Katherine Walker. Bielefeld University Press. | [10.14361/9783839456743](https://doi.org/10.14361/9783839456743) |
+| `laclau_2005` | Laclau, Ernesto (2005). *On Populist Reason*. Verso. | no DOI recorded |
+| `laclau_mouffe_2001` | Laclau, Ernesto and Chantal Mouffe (2001). *Hegemony and Socialist Strategy: Towards a Radical Democratic Politics*, 2nd ed. Verso. | no DOI recorded |
+| `palonen_2025` | Palonen, Emilia (2025). *The Birth and Death of Liberal Democracy in Hungary: The Populist Logic of Polarisation as Hegemony*. Helsinki University Press. | [10.33134/pro-et-contra-4](https://doi.org/10.33134/pro-et-contra-4) |
+| `carpentier_2017` | Carpentier, Nico (2017). *The Discursive-Material Knot: Cyprus in Conflict and Community Media Participation*. Peter Lang. | [10.3726/978-1-4331-3754-9](https://doi.org/10.3726/978-1-4331-3754-9) |
+| `feyerabend_1993` | Feyerabend, Paul (1993). *Against Method: Outline of an Anarchistic Theory of Knowledge*, 3rd ed. Verso. | no DOI recorded |
+| `lindgren_2014` | Lindgren, Simon, ed. (2014). *Hybrid Media Culture: Sensing Place in a World of Flows*. Routledge. | no DOI recorded |
+| `lindgren_2020` | Lindgren, Simon (2020). *Data Theory: Interpretive Sociology and Computational Methods*. Polity. | no DOI recorded |
+| `lindgren_2024` | Lindgren, Simon (2024). *Critical Theory of AI*. Polity. | no DOI recorded |
+| `parr_2010` | Parr, Adrian, ed. (2010). *The Deleuze Dictionary*, rev. ed. Edinburgh University Press. | no DOI recorded |
+| `richter_2023` | Richter, Hannah (2023). *The Politics of Orientation: Deleuze Meets Luhmann*. State University of New York Press. | no DOI recorded |
+| `zizek_1989` | Žižek, Slavoj (1989). *The Sublime Object of Ideology*. Verso. | no DOI recorded |
+| `zizek_2004` | Žižek, Slavoj (2004). *Organs without Bodies: On Deleuze and Consequences*. Routledge. | no DOI recorded |
+| `zizek_2020` | Žižek, Slavoj (2020). *Hegel in a Wired Brain*. Bloomsbury Academic. | no DOI recorded |
+| `zizek_2025` | Žižek, Slavoj (2025). *Quantum History*. Bloomsbury Academic. | no DOI recorded |
+
+## 2. Multimodality and social semiotics (source glossaries)
+
+These four sources were read in the repository and their vocabulary extracted for the term-by-term ontology
+workflow. The extracts are public because they are vocabulary with locators, not summaries of the argument;
+each file states its own rule that it adds no term to `docs/GLOSSARY.md`.
+
+| Reference | Stable identifier | Extract |
+| --- | --- | --- |
+| Heiskala, Risto (2021). *Semiotic Sociology*. Palgrave Studies in Relational Sociology, Palgrave Macmillan. | [10.1007/978-3-030-79367-8](https://doi.org/10.1007/978-3-030-79367-8) | [`docs/glossary-sources/heiskala-2021-semiotic-sociology.md`](../docs/glossary-sources/heiskala-2021-semiotic-sociology.md) |
+| Martin, Bronwen and Felizitas Ringham (2000). *Dictionary of Semiotics*. Cassell. | ISBN 0-304-70636-1 (paperback) | [`docs/glossary-sources/martin-ringham-2000-dictionary-of-semiotics.md`](../docs/glossary-sources/martin-ringham-2000-dictionary-of-semiotics.md) |
+| Taylor, Christopher J. (2003). "Multimodal Transcription in the Analysis, Translation and Subtitling of Italian Films." *The Translator* 9(2): 191–205. | [10.1080/13556509.2003.10799153](https://doi.org/10.1080/13556509.2003.10799153) | [`docs/glossary-sources/taylor-2003-multimodal-transcription.md`](../docs/glossary-sources/taylor-2003-multimodal-transcription.md) |
+| Wong, May (2019). *Multimodal Communication: A Social Semiotic Approach to Text and Image in Print and Digital Media*. Palgrave Pivot. | [10.1007/978-3-030-15428-8](https://doi.org/10.1007/978-3-030-15428-8) | [`docs/glossary-sources/wong-2019-multimodal-communication.md`](../docs/glossary-sources/wong-2019-multimodal-communication.md) |
+
+## 3. Project publications and software records
+
+| Item | Stable identifier |
+| --- | --- |
+| Palonen, M. E. E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K. and Agarwal, V. (2026). Studying the 2024 European Elections through Short Videos: An AC/DT Approach. *Anali Hrvatskog politološkog društva* 23(1). | [10.20901/an.23.06](https://doi.org/10.20901/an.23.06) · [open-access copy](https://hrcak.srce.hr/352155) |
+| LaclauGPT software (hub). | [10.5281/zenodo.24714838](https://doi.org/10.5281/zenodo.24714838) |
+| LaclauGPT Data Collection. | [10.5281/zenodo.24714908](https://doi.org/10.5281/zenodo.24714908) |
+| LaclauGPT Data Analysis. | [10.5281/zenodo.24714992](https://doi.org/10.5281/zenodo.24714992) |
+| LaclauGPT Data Visualization. | [10.5281/zenodo.24715116](https://doi.org/10.5281/zenodo.24715116) |
+
+## 4. How to add an entry
+
+1. Confirm the metadata against the document itself or a publisher record. A DOI, ISBN or ISSN comes from the
+   record, never from recollection and never from a model's suggestion.
+2. Add the row to the section it belongs to, keeping the `id` stable if `THEORY.md` already uses one.
+3. If the source needs a reading note, write it in `LaclauGPT-Private/literature/` and link nothing here.
+4. Never add a PDF, an extracted full text, a long quotation or a per-page locator table to this repository.
+
+A source that is read but not cited does not belong here. A source that is cited but not read belongs here
+only with the citation, not with an implied endorsement: `THEORY.md` states what each work is cited *for*,
+including the ones cited as a counterposition.
+
+LaclauGPT
