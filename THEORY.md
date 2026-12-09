@@ -591,7 +591,11 @@ Lindgren, S. (2024). *Critical Theory of AI*. Polity.
 
 Palonen, E. (2025). *The Birth and Death of Liberal Democracy in Hungary: The Populist Logic of Polarisation as Hegemony*. Helsinki University Press. https://doi.org/10.33134/pro-et-contra-4
 
+Palonen, M. E. E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarwal, V. (2026). Studying the 2024 European Elections through Short Videos: An AC/DT Approach. *Anali Hrvatskog politološkog društva*, 23(1), 167–198. https://doi.org/10.20901/an.23.06
+
 Parr, A. (Ed.). (2010). *The Deleuze Dictionary* (Rev. ed.). Edinburgh University Press.
+
+Rahwan, I., Banihashemi, B., Reed, C., Walton, D., & Abdallah, S. (2011). Representing and classifying arguments on the Semantic Web. *The Knowledge Engineering Review*, 26(4), 487–511. https://doi.org/10.1017/S0269888911000191
 
 Richter, H. (2023). *The Politics of Orientation: Deleuze Meets Luhmann*. State University of New York Press.
 
@@ -602,3 +606,12 @@ Richter, H. (2023). *The Politics of Orientation: Deleuze Meets Luhmann*. State 
 Žižek, S. (2020). *Hegel in a Wired Brain*. Bloomsbury Academic.
 
 Žižek, S. (2025). *Quantum History*. Bloomsbury Academic.
+
+---
+
+**Human-in-the-loop editing note.** This Markdown is written collaboratively by the collective intelligence
+assemblage **Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet**. The working formula is
+**AI = Human + LLM + Language + Internet**. Tomi Toivio remains responsible for scientific decisions and
+final text; agent contributions are proposals subject to human review.
+
+LaclauGPT
