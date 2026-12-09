@@ -164,10 +164,15 @@ and record the tool, version, file hash and researcher.
 - ELIXIR RDMkit, “Data life cycle”, <https://rdmkit.elixir-europe.org/data_life_cycle>, accessed
   9 December 2026. The overview and the Plan, Collect, Process, Analyse, Preserve, Share and Reuse pages
   were read.
-- University of Helsinki IT Helpdesk, “Atlas.ti licence activation” and “ATLAS.ti's cloud and AI features
-  available for University staff and students from 14 August 2025”.
-- ATLAS.ti manual, “QDPX — Universal Data & Project Exchange”; the manual notes that QDPX is a lowest-common-denominator format.
-- Marimo project documentation, <https://marimo.io/>.
+- University of Helsinki IT Helpdesk, “Atlas.ti licence activation”,
+  <https://helpdesk.it.helsinki.fi/en/instructions/computer-and-printing/software/atlasti-licence-activation>,
+  and “ATLAS.ti's cloud and AI features available for University staff and students from 14 August 2025”,
+  <https://helpdesk.it.helsinki.fi/en/news/atlastis-cloud-and-ai-features-available-university-staff-and-students-14-august-2025>.
+- ATLAS.ti manual, “QDPX — Universal Data & Project Exchange”,
+  <https://manuals.atlasti.com/Win/en/manual/Export/ExportQDPXUniversalDataExchange.html>; the manual notes
+  that QDPX is a lowest-common-denominator format.
+- Marimo project documentation, <https://marimo.io/> and <https://docs.marimo.io/>.
+- Jupyter, <https://jupyter.org/>; RStudio/Posit, <https://posit.co/products/open-source/rstudio/>.
 
 RDMkit is life-science-oriented and does not settle platform ethics, GDPR special-category inference or
 EP24 confidentiality. The ATLAS.ti campus licence does not make its cloud/AI processing GDPR-safe for
