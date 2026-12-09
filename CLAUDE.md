@@ -59,3 +59,11 @@ grep -R "TOMI-LOCKED" .
 - Reserve `stable` for a future tested release explicitly approved by Tomi. Until then use pinned validated commits/releases for production; do not treat current `main` as a stable release or automatically deploy it. No stable branch creation until validation and approval.
 - Preserve privacy, scientific methodology, TOMI-LOCKED, manuscript ownership, module boundaries, CI and review gates. No force pushes, automatic unreviewed issue merges or branch deletions. This policy supersedes earlier conflicting branch instructions only.
 
+## Research practice and attribution (issue #247)
+
+Follow [`docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md`](docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md): English
+academic register; public messages end with a standalone `LaclauGPT` line; agent commits use
+`LaclauGPT <tomi.toivio@helsinki.fi>` as author and committer; Markdown edits are signed `LaclauGPT`;
+researchers retain scientific decisions and human authorship.
+
+LaclauGPT

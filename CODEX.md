@@ -52,3 +52,11 @@ The marker is intentionally grep-friendly:
 grep -R "TOMI-LOCKED" .
 ```
 
+## Research practice and attribution (issue #247)
+
+Follow [`docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md`](docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md): English
+academic register; public messages end with a standalone `LaclauGPT` line; agent commits use
+`LaclauGPT <tomi.toivio@helsinki.fi>` as author and committer; Markdown edits are signed `LaclauGPT`;
+researchers retain scientific decisions and human authorship.
+
+LaclauGPT
