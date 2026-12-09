@@ -38,6 +38,8 @@ For methodology, repository roles and research-data stewardship in one page, see
 [AC/DT research stewardship](docs/ACDT_RESEARCH_STEWARDSHIP.md); the routing table and inventory are in
 [docs/REPOSITORY_ROLES.md](docs/REPOSITORY_ROLES.md).
 
+Project-wide research practice and agent attribution are defined in [`docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md`](docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md); implementation coverage is in [`docs/AGENT_POLICY_COVERAGE.md`](docs/AGENT_POLICY_COVERAGE.md).
+
 ## Current project repositories
 
 LaclauGPT is a distributed research infrastructure. Its components have different deployment requirements: collection needs a desktop environment for browser-based acquisition, large-scale textual and multimodal analysis requires supercomputing or substantial GPU resources, and visualization needs a web server to make results accessible to researchers. Separate repositories allow each component to be developed and deployed on suitable infrastructure while interoperating through shared data contracts. Co-located deployments are also possible when resources permit.
