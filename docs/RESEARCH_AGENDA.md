@@ -79,6 +79,12 @@ alongside the global developments that arena reacts to.
 The Finnish parliamentary arena is the **observation point**, not the conclusion: local reception of global
 technofeudalism is the object, and the global material is the thing received.
 
+## Theme 6 extension: contested non-human intelligence (#276)
+
+See [NHI pilot protocol](../research/pilots/non-human-intelligence/PROTOCOL.md) and [public bibliography](../sources/BIBLIOGRAPHY.md). This extends themes 2, 4 and 6–8 and the comparative design in #247, not the sampling frame or core analysis contract. Ask how actors attribute or deny intelligence, cognition, consciousness, understanding, creativity and agency, how these distinctions articulate political demands and boundaries, and how Finnish actors rearticulate global claims. Candidate signifiers include NHI, conscious AI, machine agency, AGI and superintelligence. Neither ambiguity nor frequency proves empty or floating signification. The HSSH Brown Bag seminar of 9 December 2026 is a contextual lead, not a transcript or corpus observation. Public citation metadata belongs in sources/BIBLIOGRAPHY.md; reading notes remain in the private literature archive. Stage 3 cognitive assemblage analysis is optional, not a prerequisite for empirical discourse analysis.
+
+LaclauGPT
+
 ## Part 3 — Candidate research questions
 
 Each question names what evidence would settle it. A question whose answer cannot be located in the corpus is
@@ -157,3 +163,5 @@ proposal accompanies this document.
    freely?
 3. Does the far-right / capitalism / AI question deserve its own bounded pilot, given it is the one where a
    normative commitment is most likely to shape coding?
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively maintained by Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet. Human participants retain agency, editorial authority and responsibility. AI-assisted contributions are attributed to LaclauGPT.
