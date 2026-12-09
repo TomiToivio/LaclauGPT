@@ -15,7 +15,7 @@ records the active public repositories only. The private inventory and private e
 
 | Repository | Effective instruction entry | Rollout PR | State on 9 December 2026 |
 |---|---|---|---|
-| `LaclauGPT` | `AGENTS.md`, `HERMES.md`, `CLAUDE.md`, `CODEX.md`; umbrella skill | #248 and #251 | Open. #251 supplies the canonical policy and this coverage record. #248 adds the pointer and skill reference, but its commit author **and** committer are `Tomi Toivio (ψ/acc) <tomi.toivio@helsinki.fi>`, not `LaclauGPT`; correct the identity before merge. `integrity` is red on the pre-existing `docs/reports/2026-12-09.md` port citation. |
+| `LaclauGPT` | `AGENTS.md`, `HERMES.md`, `CLAUDE.md`, `CODEX.md`; umbrella skill | #248 (merged), #249 (merged), #251 | Canonical policy and root pointer are on `main`. #248 was merged with author **and** committer `Tomi Toivio (ψ/acc) <tomi.toivio@helsinki.fi>`, not `LaclauGPT`; this is recorded as a policy exception because correcting it needs a history rewrite, which is the owner's decision. #251 adds this coverage record, the journal-signature correction and the `CLAUDE.md`/`CODEX.md` pointers. |
 | `LaclauGPT-Data-Collection` | `AGENTS.md`; `HERMES.md`, `CLAUDE.md`, `CODEX.md` defer to it | #710 | Open. `lint Python tree` and `tests` fail; not mergeable as green until those failures are explained or fixed. |
 | `LaclauGPT-Data-Analysis` | `AGENTS.md`, `skills/laclaugpt-data-analysis/SKILL.md`; other instruction files defer to `AGENTS.md` | #818 | Open. Checks were still running when this record was written. |
 | `LaclauGPT-Data-Visualization` | `AGENTS.md`; other instruction files defer to it | #450 | Open. Checks were still running when this record was written. |
@@ -27,7 +27,7 @@ records the active public repositories only. The private inventory and private e
 | Check | Evidence | State |
 |---|---|---|
 | Public message signature | This record's PR bodies and the rollout PR bodies end with a standalone `LaclauGPT` line. | Checked in the rollout PRs. |
-| Git author and committer | Policy commits on #251 and the module rollout branches show `LaclauGPT <tomi.toivio@helsinki.fi>` for both fields. | Verified by the GitHub commit API for #251, #710, #818, #450, #457, #34 and the private rollout. #248 fails: both fields are `Tomi Toivio (ψ/acc)`. |
+| Git author and committer | Policy commits on #251 and the module rollout branches show `LaclauGPT <tomi.toivio@helsinki.fi>` for both fields. | Verified by the GitHub commit API for #251, #710, #818, #450, #457, #34 and the private rollout. #248 (merged) fails: both fields are `Tomi Toivio (ψ/acc)`; recorded as an exception, not silently accepted. |
 | Markdown signature | The canonical policy, this record and each rollout block end with `LaclauGPT`. | Present. |
 | Human responsibility | The canonical policy records proposed interpretation, evidence, uncertainty and the separate researcher decision. | Present. |
 
