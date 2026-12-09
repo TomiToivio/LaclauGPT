@@ -15,6 +15,8 @@ LaclauGPT releases are archived in Zenodo.
 
 Open-source social data science infrastructure for LLM-assisted computational discourse analysis of textual and multimodal corpora, grounded in Ernesto Laclau’s discourse theory. Developed by [Tomi Toivio](https://orcid.org/0000-0002-1335-0478) at the University of Helsinki since 2023.
 
+Project-wide research practice and agent attribution are defined in [`docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md`](docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md); implementation coverage is in [`docs/AGENT_POLICY_COVERAGE.md`](docs/AGENT_POLICY_COVERAGE.md).
+
 ## Current project repositories
 
 LaclauGPT is a distributed research infrastructure. Its components have different deployment requirements: collection needs a desktop environment for browser-based acquisition, large-scale textual and multimodal analysis requires supercomputing or substantial GPU resources, and visualization needs a web server to make results accessible to researchers. Separate repositories allow each component to be developed and deployed on suitable infrastructure while interoperating through shared data contracts. Co-located deployments are also possible when resources permit.
