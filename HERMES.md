@@ -102,3 +102,8 @@ The marker is intentionally grep-friendly:
 grep -R "TOMI-LOCKED" .
 ```
 
+## Shared research practice (#247)
+
+Load [the versioned research practice reference](skills/laclaugpt/references/research-practice.md) for research, attribution, AI26 comparative design and authorized private review tasks. Preserve all existing locks, publication and runtime boundaries. This does not authorize new jobs or collection restarts.
+
+LaclauGPT
