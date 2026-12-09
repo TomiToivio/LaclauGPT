@@ -71,7 +71,20 @@ This is a method and interoperability reference for typed argument graphs (AIF/O
 Description Logic classification). It is not a Laclauian theory source and does not supply articulation,
 equivalence, antagonism or hegemony.
 
-## 5. How to add an entry
+## 5. Network-analysis method
+
+| Reference | Stable identifier |
+| --- | --- |
+| Barabási, Albert-László (2016). *Network Science*. Cambridge University Press. Free online edition at [networksciencebook.com](https://networksciencebook.com/). | ISBN 978-1-107-07626-6 |
+
+This is a method reference for the graph and network work — nodes, edges, degree and centrality,
+communities, and the network models that make a measured structure interpretable. It is not a Laclauian
+theory source: it supplies no articulation, equivalence, antagonism or hegemony vocabulary, and a measure
+computed from it is a description of a coded graph, never an interpretation of a discourse. Metadata
+verified 9 December 2026 against the edition record naming Cambridge University Press, 2016; the publisher
+registers no DOI for the book in Crossref, so the ISBN is the stable identifier.
+
+## 6. How to add an entry
 
 1. Confirm the metadata against the document itself or a publisher record. A DOI, ISBN or ISSN comes from the
    record, never from recollection and never from a model's suggestion.
