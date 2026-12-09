@@ -43,3 +43,10 @@ What agents may **not** do: edit `LaclauGPT_Ideological_Contestation_Over_AI.md`
 - Every measured number carries the query that produced it and the date.
 - A citation must name the edition it resolves to; a preprint is called a preprint.
 - Candidate computational outputs are never presented as validated findings.
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT.

@@ -106,4 +106,13 @@ grep -R "TOMI-LOCKED" .
 
 Load [the versioned research practice reference](skills/laclaugpt/references/research-practice.md) for research, attribution, AI26 comparative design and authorized private review tasks. Preserve all existing locks, publication and runtime boundaries. This does not authorize new jobs or collection restarts.
 
+The two editing regimes are stated in [human-in-the-loop and human-only editing](docs/HUMAN_IN_THE_LOOP.md), which is the canonical document: the four manuscripts are HUMAN-ONLY and the rest of the project is HUMAN-IN-THE-LOOP. Sign as `LaclauGPT`, commit as `LaclauGPT <tomi.toivio@helsinki.fi>`, and run `python3 scripts/verify_editing_policy.py` (add `--range <base>..<head>` when reviewing a change) before claiming the policy is followed.
+
 LaclauGPT
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT.

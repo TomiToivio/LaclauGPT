@@ -179,3 +179,10 @@ PUBLICATION REPOSITORY (later, where appropriate)
 ```
 
 See also [`DATA_PUBLICATION_POLICY.md`](DATA_PUBLICATION_POLICY.md).
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT.

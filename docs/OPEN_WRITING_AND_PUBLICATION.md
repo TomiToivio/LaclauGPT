@@ -82,3 +82,10 @@ described, row-level withheld" is a legitimate sentence. A citation to a private
 - A published paper is cited by its DOI, not by a repository path that may move.
 
 LaclauGPT
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT.

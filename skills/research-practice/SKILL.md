@@ -91,3 +91,10 @@ hands-on exercise. In weekly reviews propose one genuinely fresh research questi
 Avoid scope creep, and keep the December project plan and the validated core ahead of optional extensions.
 
 LaclauGPT
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT.

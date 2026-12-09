@@ -111,3 +111,10 @@ check in `scripts/verify_schema_examples.py` or an existing validator. `scripts/
 fails when this page names a file that does not exist, so the index cannot rot into a list of dead links.
 
 LaclauGPT
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT.

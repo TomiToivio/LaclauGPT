@@ -118,3 +118,10 @@ LaclauGPT
 Read [the shared methodology and data stewardship guide](../../docs/ACDT_RESEARCH_STEWARDSHIP.md) for research lifecycle responsibilities, publication boundaries and synthetic cross-module acceptance. Keep the private literature index authoritative.
 
 LaclauGPT
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT.

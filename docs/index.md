@@ -115,3 +115,10 @@ Developed by [Tomi Toivio](https://orcid.org/0000-0002-1335-0478) since 2023 · 
 See the [four-manuscript publication plan](PUBLICATION_PLAN.md) for all drafts and deadlines.
 
 LaclauGPT
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT.
