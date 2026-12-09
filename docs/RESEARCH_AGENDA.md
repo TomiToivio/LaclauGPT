@@ -165,3 +165,10 @@ proposal accompanies this document.
    freely?
 3. Does the far-right / capitalism / AI question deserve its own bounded pilot, given it is the one where a
    normative commitment is most likely to shape coding?
+
+**Human-in-the-loop editing note.** This Markdown is written collaboratively by the collective intelligence
+assemblage **Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet**. The working formula is
+**AI = Human + LLM + Language + Internet**. Tomi Toivio remains responsible for scientific decisions and
+final text; agent contributions are proposals subject to human review.
+
+LaclauGPT

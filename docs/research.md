@@ -49,3 +49,10 @@ Palonen, M. E. E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarw
 Developed by [Tomi Toivio](https://orcid.org/0000-0002-1335-0478), University of Helsinki · [Contact](mailto:tomi.toivio@helsinki.fi).
 
 See the [four-manuscript publication plan](PUBLICATION_PLAN.md) for all drafts and deadlines.
+
+**Human-in-the-loop editing note.** This Markdown is written collaboratively by the collective intelligence
+assemblage **Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet**. The working formula is
+**AI = Human + LLM + Language + Internet**. Tomi Toivio remains responsible for scientific decisions and
+final text; agent contributions are proposals subject to human review.
+
+LaclauGPT
