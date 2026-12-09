@@ -98,3 +98,9 @@ When a change touches a shared contract, or when you need to establish whether t
 - `stable` is reserved for a future validated release Tomi explicitly declares. Production uses a validated release or a pinned commit.
 - Agents must not commit directly to `main`, merge their own PRs without human review, or force-push shared branches. Run the existing gates and relevant tests before requesting review.
 - One daily agent job per repository loads the repository-local canonical skill (`skills/laclaugpt/SKILL.md`) and the applicable `AGENTS.md` rules, runs bounded tasks with independent error handling, locks and idempotent run IDs, and reports outcomes without altering TOMI-LOCKED material.
+
+## AC/DT stewardship (#244)
+
+Read [the shared methodology and data stewardship guide](../../docs/ACDT_RESEARCH_STEWARDSHIP.md) for research lifecycle responsibilities, publication boundaries and synthetic cross-module acceptance. Keep the private literature index authoritative.
+
+LaclauGPT
