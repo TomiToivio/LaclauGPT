@@ -51,7 +51,13 @@ attributes. There is no in-memory object model to consume, which is why file int
 
 ## 3. Feature/parity matrix against our implementation
 
-Our side: `LaclauGPT-Data-Analysis/src/laclaugpt_data_analysis/discourse_network/{models,network}.py`,
+Our side, baseline first: `LaclauGPT-Data-Analysis/docs/methods/dna_compatibility.md` already documents the
+DNA field mapping, agreement semantics and offset handling, and `LaclauGPT-Data-Analysis/scripts/r/rdna_interop.R`
+is a **pass-through bridge**: it validates `statement_id, actor_id, concept_id, source_url`, stamps
+`producer="rDNA-compatible"` and `interpretation_status="DESCRIPTIVE_ONLY"`, and leaves the rDNA calls to the
+researcher. So the R route exists as a file handoff but does not itself compute anything.
+
+The implementation under assessment: `LaclauGPT-Data-Analysis/src/laclaugpt_data_analysis/discourse_network/{models,network}.py`,
 `ai26_dna_graph_input.py`, `portable_exchange.py` (`write_graphml`, `read_graphml`),
 `analytical_strategies/discourse_network_analysis/`, and the tests
 `test_dna_interop.py`, `test_dna_native_compatibility.py`, `test_dna_statement_coding.py`,
@@ -82,7 +88,7 @@ Our side: `LaclauGPT-Data-Analysis/src/laclaugpt_data_analysis/discourse_network
 | Decision | Applies to | Reason |
 |---|---|---|
 | **interop** | statement/document/coder CSV in and out | the only licence-safe path; format is simple (document key, actor, concept, value, date, coder) |
-| **interop (optional, external)** | rDNA analyses | call `Rscript` against a user-installed rDNA with an exported CSV, read back a CSV/JSON result; never a dependency of our tests |
+| **interop (optional, external)** | rDNA analyses | call `Rscript` against a user-installed rDNA with an exported CSV, read back a CSV/JSON result; never a dependency of our tests. `scripts/r/rdna_interop.R` is the existing bridge and currently only passes the statement table through — a wrapper that runs `dna_polarization()`/`dna_backbone()` would be a new script, not a modification of that contract |
 | **reimplement** | polarization, backbone, phase transitions, scaling | measures are published and citable; code is not reusable |
 | **reject** | Java GUI, `.dna` SQLite project file format | undocumented internal schema; reading it would be reverse engineering, not interop |
 | **reject** | copying any Java or R source | see §5 |
