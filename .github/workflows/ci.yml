@@ -30,6 +30,10 @@ jobs:
           test ! -d tests
       - name: Verify cross-module canonical parity fixture
         run: python scripts/verify_cross_module_fixture.py
+      - name: Verify the shared project description has not drifted
+        run: python scripts/sync_shared_description.py --check README.md
+      - name: Verify public examples, tool documentation and the synthetic trace (#244)
+        run: python scripts/verify_schema_examples.py
       - name: Verify AI26 two-machine runtime policy
         run: python scripts/verify_two_machine_policy.py
 

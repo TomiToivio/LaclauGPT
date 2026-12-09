@@ -8,8 +8,9 @@ description: Open research infrastructure for computational discourse analysis.
 <div class="kicker">SOCIAL DATA SCIENCE / DISCOURSE THEORY / OPEN RESEARCH</div>
 <h1>LACLAU<span>GPT</span></h1>
 <p class="tagline">One pipeline. Many research projects.</p>
-<p class="lede">Computational discourse analysis of textual and multimodal corpora, grounded in Ernesto Laclau’s discourse theory. Human interpretation remains at the centre.</p>
+<p class="lede">Open-source AC/DT (Anarcho-Computational/Discourse-Theoretical) research data collection, analysis and visualization. Originally created by Tomi Toivio in HEPP for EP24. Human interpretation remains at the centre.</p>
 <div class="actions"><a class="button primary" href="{{ '/research/' | relative_url }}">Research &amp; citation</a><a class="button" href="{{ '/project/' | relative_url }}">Explore the pipeline</a><a class="button" href="https://github.com/TomiToivio/LaclauGPT">GitHub ↗</a><a class="button" href="https://doi.org/10.5281/zenodo.24714838">Zenodo DOI ↗</a><a class="button" href="https://hrcak.srce.hr/352155">Open access paper ↗</a></div>
+<p><a href="https://github.com/TomiToivio/LaclauGPT/blob/main/docs/ACDT_RESEARCH_STEWARDSHIP.md">Methodology and data stewardship</a> · <a href="https://laclaugpt.site/">Public demo</a> (approved public material only; no EP24 data).</p>
 <div class="signal" aria-hidden="true"><span>DA</span></div>
 </section>
 <section class="section">
@@ -35,6 +36,24 @@ description: Open research infrastructure for computational discourse analysis.
 <article><span>HISTORICAL</span><h3>EP24</h3><p>European Parliament elections and the methodological origins of LaclauGPT. Restricted data stay separate.</p></article>
 </div>
 <p>Multi-project support is an approved architecture being implemented incrementally, not a claim that every study is live. <a href="https://github.com/TomiToivio/LaclauGPT/blob/main/docs/architecture/MULTI_PROJECT_RESEARCH.md">Read the architecture ↗</a></p>
+</section>
+<section class="section">
+<div class="kicker">03 / PUBLIC DEMO</div>
+<h2>See the visualization layer on an approved extract</h2>
+<p><a href="https://laclaugpt.site/">laclaugpt.site</a> runs the AI26 dashboard on a disclosure-reviewed demo extract. It is a demonstration of how collected records, annotations and evidence become a view — not a data release.</p>
+<div class="cards">
+<article><span>DATASET SCOPE</span><h3>AI26 only</h3><p>AI26 records from the approved platforms and window, reduced to an explicit field allowlist: source URL, timestamps and the analysis fields the views draw. EP24 is refused rather than filtered, and no other study enters the bundle.</p></article>
+<article><span>WHAT IS HELD BACK</span><h3>Everything else</h3><p>Raw payloads, media references, native ids, review state, provenance internals and all row-level research data stay in controlled storage. Captions, quotations and small groups were reviewed for re-identification before release.</p></article>
+<article><span>WHAT IT PROVES</span><h3>The pipeline, end to end</h3><p>That a synthetic or approved record can be traced from collection through annotation to a rendered view using the documented schemas. <a href="https://github.com/TomiToivio/LaclauGPT/blob/main/docs/SCHEMA_EXAMPLES.md">Follow the trace ↗</a></p></article>
+</div>
+<p>Publishing a demo does not authorise an AI26 dataset deposit. The boundary is stated in the <a href="https://github.com/TomiToivio/LaclauGPT/blob/main/docs/DATA_PUBLICATION_POLICY.md">data publication policy</a> and the <a href="https://github.com/TomiToivio/LaclauGPT/blob/main/docs/DATA_LIFECYCLE.md">research-data lifecycle</a>.</p>
+</section>
+<section class="section">
+<div class="kicker">04 / HOW THIS PROJECT KNOWS WHAT IT KNOWS</div>
+<h2>AC/DT is an interpretive practice</h2>
+<p>LaclauGPT is an open-source AC/DT (Anarcho-Computational/Discourse-Theoretical) pipeline for collecting, analysing and visualising research data. <a href="https://orcid.org/0000-0002-1335-0478">Tomi Toivio</a> created it in <a href="https://www.helsinki.fi/en/conferences/emotions-populism-and-polarised-politics-media-and-culture">HEPP at the University of Helsinki</a> for the 2024 European Parliament election study (EP24). It brings social science and social data science together through multimodality, Laclau and Mouffe’s discourse theory, and large language models.</p>
+<p>Credit the collective research design separately from software authorship. <a href="https://doi.org/10.20901/an.23.06">Palonen et al.</a> describe AC/DT as an interpretive practice: drawing on Feyerabend, researchers choose and revise methods as the material and research question demand. In EP24, researchers observed what curated feeds showed during a common collection period, kept field notes and used computational annotation to revisit the videos. A feed observation, an LLM annotation and a researcher’s interpretation each have a different evidential status, and the documentation preserves that distinction.</p>
+<p>The paper credits researchers from <a href="https://www.co3socialcontract.eu/">CO3</a>, <a href="https://www.pledgeproject.eu/">PLEDGE</a>, <a href="https://mores-horizon.eu/about">MORES</a> and <a href="https://www.endure-project.org/project/index.html">ENDURE</a>; see <a href="https://hrcak.srce.hr/file/508014">Palonen et al., pp. 168–171</a>. The canonical text and the credit rules are in <a href="https://github.com/TomiToivio/LaclauGPT/blob/main/docs/PROJECT_DESCRIPTION.md">the shared project description</a>, and the repository roles and handoff in <a href="https://github.com/TomiToivio/LaclauGPT/blob/main/docs/REPOSITORY_ROLES.md">repository roles</a>.</p>
 </section>
 
 ## Legacy repositories — EP24
@@ -94,3 +113,5 @@ LaclauGPT grew out of research-software work at the **[Helsinki Hub on Emotions,
 Developed by [Tomi Toivio](https://orcid.org/0000-0002-1335-0478) since 2023 · [Contact](mailto:tomi.toivio@helsinki.fi) · <a rel="me" href="https://mastodon.social/@toivio">Mastodon</a>.
 
 See the [four-manuscript publication plan](PUBLICATION_PLAN.md) for all drafts and deadlines.
+
+LaclauGPT

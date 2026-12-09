@@ -269,3 +269,9 @@ The Panpsychic Cyborg Multitude is our broader philosophical, social and politic
 Load [the versioned research practice reference](skills/laclaugpt/references/research-practice.md) for research, attribution, AI26 comparative design and authorized private review tasks. Preserve all existing locks, publication and runtime boundaries. This does not authorize new jobs or collection restarts.
 
 LaclauGPT
+
+## AC/DT research stewardship (#244)
+
+Read [the shared methodology and data stewardship guide](docs/ACDT_RESEARCH_STEWARDSHIP.md) when coordinating modules, citations, release decisions or research data management. Preserve private literature and all manuscript locks. Public citation metadata is not a duplicate private index.
+
+LaclauGPT
