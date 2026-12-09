@@ -2,7 +2,7 @@
 
 **Issue #245**: *Daily paper and repository journal* — the public home of the
 daily LaclauGPT journal. It replaces `TomiToivio/LaclauGPT-Discourse-Analysis#93`,
-whose repository is archived and private. Entries may include canonical paper
+whose repository is private and no longer the journal home. Entries may include canonical paper
 state, public repository changes, and epistemic or methodological observations.
 
 The paper is never edited through this journal; the canonical source is
