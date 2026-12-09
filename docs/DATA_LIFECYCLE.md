@@ -1,12 +1,14 @@
 # LaclauGPT research-data lifecycle
 
-This document maps LaclauGPT onto the ELIXIR RDMkit data lifecycle and the project's publication boundary. The lifecycle applies to social-media corpora, multimodal derivatives and model-generated analysis records.
+This document maps LaclauGPT onto the ELIXIR RDMkit data lifecycle and the project's publication boundary. The lifecycle applies to social-media corpora, multimodal derivatives and model-generated analysis records. The source assessment, score and tool check are in [`RDMKIT_LIFECYCLE_ASSESSMENT.md`](RDMKIT_LIFECYCLE_ASSESSMENT.md).
 
 ## 1. PLAN
 
 Define before collection:
 
 - research questions and lawful/ethical basis;
+- a living data-management plan with owners, review dates and revision history;
+- versioned theory and method choices, so a codebook or sampling change is a recorded revision;
 - platforms, countries, time windows and sampling strategy;
 - collection method and relevant platform/API/provider agreements;
 - expected personal/special-category data;
@@ -32,6 +34,8 @@ Collectors and reproducible collection logic may be public; collected human data
 
 ## 3. PROCESS
 
+This is the RDMkit **processing** stage: it prepares evidence for interpretation. In the analysis pipeline it is **Stage 1 (multimodality)**.
+
 Processing includes format conversion, media download/fetch, ASR, OCR, keyframe extraction, normalization, deduplication and creation of canonical interchange records.
 
 Derived artifacts can remain personal data even when the original media is not copied into the derivative. ASR transcripts, OCR, keyframes, visual descriptions, per-document embeddings and identifiers therefore stay restricted by default.
@@ -49,6 +53,8 @@ Public artifacts: processing code, schemas, validators, parameter documentation 
 
 ## 4. ANALYSE
 
+This is the RDMkit **analysis** stage: it generates interpretations from processed evidence. In the analysis pipeline it is **Stage 2 (discourse theory)**; Stage 3 strategies are optional analysis.
+
 LaclauGPT model outputs are provisional until human review. Analysis can include summaries, topics, named entities, sentiment, Laclau/Mouffe/Palonen discourse categories, ideology-related classifications, embeddings and network-derived structures.
 
 Document-level outputs linked to people or posts remain restricted by default, especially political/ideological inference. Human review does not itself make a record anonymous.
@@ -56,6 +62,8 @@ Document-level outputs linked to people or posts remain restricted by default, e
 Public artifacts: analysis prompts, operational definitions, structured-output schemas, uncertainty/abstention rules, evaluation methods and conceptual codebooks.
 
 ## 5. REVIEW / ADJUDICATE
+
+Human review is a loop, not a comment box. A reviewed decision must be stored as a new version, with evidence, reviewer and timestamp, and the next analysis run must record which knowledge-base/codebook version it used. Unreviewed model text must never become training data or evidence.
 
 Human researchers validate model proposals, resolve codebook changes and assess evidence/uncertainty.
 
@@ -74,6 +82,8 @@ Before any public release, perform a separate disclosure review for:
 
 ## 6. PRESERVE
 
+Backup is not preservation. A backup protects against loss; preservation protects integrity, accessibility and usability over time, including format migration and metadata.
+
 Preserve only what the research purpose, agreements and institutional requirements justify.
 
 For restricted datasets:
@@ -88,6 +98,8 @@ GitHub is not the preservation location for restricted research data.
 
 ## 7. SHARE / PUBLISH
 
+Sharing is broader than open data. RDMkit's “as open as possible, as closed as necessary” governs the data; public scholarship is an additional professional obligation. Social scientists should participate in public discourse and politics, with a clear boundary between research evidence and the researcher's political voice.
+
 The default public package is:
 
 - code;
@@ -99,7 +111,9 @@ The default public package is:
 - workflow/provenance documentation;
 - synthetic examples;
 - disclosure-reviewed aggregate results;
-- metadata records describing restricted datasets.
+- metadata records describing restricted datasets;
+- public explanation: briefings, talks, teaching, media contributions and public writing that state the evidence and its limits;
+- a read-only public dashboard, which is a Share surface; an editing interface is Analysis, Collecting or Planning, not Share.
 
 Potential publication repositories such as Zenodo may be used for tagged software releases, documentation, synthetic datasets, safe aggregate datasets and metadata records with persistent identifiers.
 
