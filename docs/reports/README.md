@@ -32,6 +32,9 @@ Newest reports should be listed first below.
 ## Reports
 
 - [2026-12-07](2026-12-07.md)
+- [2026-12-06](2026-12-06.md)
+- [2026-12-05](2026-12-05.md)
+- [2026-12-04](2026-12-04.md)
 - [2026-12-03](2026-12-03.md)
 - [2026-12-02](2026-12-02.md)
 - [2026-12-01](2026-12-01.md)
@@ -110,3 +113,10 @@ Newest reports should be listed first below.
 - [2026-09-16](2026-09-16.md)
 - [2026-09-15](2026-09-15.md)
 - [2026-09-14](2026-09-14.md)
+
+---
+
+**Human-in-the-loop editing note.** This Markdown is written collaboratively by the collective
+intelligence assemblage **Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet**.
+Tomi Toivio remains responsible for scientific decisions and final text; agent contributions are
+proposals subject to human review.

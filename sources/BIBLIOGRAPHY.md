@@ -22,6 +22,8 @@ copy that the analysis prompts are built from.
 
 | id | Reference | Stable identifier |
 | --- | --- | --- |
+| `weatherby_2025` | Weatherby, Leif (2025). *Language Machines: Cultural AI and the End of Remainder Humanism*. University of Minnesota Press. | ISBN 978-1-5179-1932-0 |
+| `brier_2008` | Brier, Søren (2008). *Cybersemiotics: Why Information Is Not Enough!* University of Toronto Press. | ISBN 978-0-8020-9220-5 |
 | `baraldi_2021` | Baraldi, Claudio, Giancarlo Corsi and Elena Esposito (2021). *Unlocking Luhmann: A Keyword Introduction to Systems Theory*. Trans. Katherine Walker. Bielefeld University Press. | [10.14361/9783839456743](https://doi.org/10.14361/9783839456743) |
 | `laclau_2005` | Laclau, Ernesto (2005). *On Populist Reason*. Verso. | no DOI recorded |
 | `laclau_mouffe_2001` | Laclau, Ernesto and Chantal Mouffe (2001). *Hegemony and Socialist Strategy: Towards a Radical Democratic Politics*, 2nd ed. Verso. | no DOI recorded |
@@ -160,21 +162,13 @@ Relevant to optional Political Science strategy (Analysis #833): circuits of pow
 
 LaclauGPT
 
-## 6d. Optional Stage 3 research agenda (#284): Finnish sources
+## 6c. Structural linguistics and signification
 
-Owner-supplied bibliographic metadata, pending edition-level verification where no identifier is recorded. Registered for the experimental research agenda, not as core methodological authorities.
-
-| Reference | Stable identifier |
+| Reference | Edition |
 | --- | --- |
-| Honkela, Timo (2017). *Rauhankone: Tekoälytutkijan testamentti*. Edited from the manuscript in collaboration with the author by Jani Kaaro. Gaudeamus. | [Rauhankone](https://www.rauhankone.fi/) |
-| Lehdonvirta, Vili (2022). *Cloud Empires: How Digital Platforms Are Overtaking the State and How We Can Regain Control*. MIT Press. | [10.7551/mitpress/14219.001.0001](https://doi.org/10.7551/mitpress/14219.001.0001) |
-| Ahmavaara, Yrjö (1976). *Yhteiskuntakybernetiikka*. Weilin & Göös. | No DOI recorded |
-| Mustonen, Seppo (1996). *Survo ja minä*. Survo Systems. | No DOI recorded |
-| Survo R (muste), maintained by Reijo Sund. | [Project](https://www.survo.fi/muste/index.html) · [Software](https://github.com/rsund/SurvoR) |
+| Saussure, Ferdinand de (2011 [1916]). *Course in General Linguistics*. Translated by Wade Baskin; edited by Perry Meisel and Haun Saussy. Columbia University Press. | 2011 edition, New York |
 
-Collaboratively edited by Tomi Toivio + LaclauGPT + Language + Internet.
-
-LaclauGPT
+Theoretical basis for the signifier/signified distinction and relational linguistic value; see #228. Multimodal extension and selection of Laclaudian candidates are LaclauGPT methodological decisions, not claims made by Saussure.
 
 ## 7. How to add an entry
 
