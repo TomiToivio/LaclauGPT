@@ -1,0 +1,223 @@
+version: laclaugpt-crosswalk-2026-12-09
+issue: TomiToivio/LaclauGPT#259
+profile: schemas/laclaugpt-rdf-profile.ttl
+external_vocabularies:
+  skos:
+    iri: http://www.w3.org/2004/02/skos/core#
+    use: controlled vocabularies, preferred labels, broader/narrower relations
+  prov:
+    iri: http://www.w3.org/ns/prov#
+    use: runs, generation, attribution, derivation — every analytical object's provenance
+  oa:
+    iri: http://www.w3.org/ns/oa#
+    use: evidence spans and media selectors (text quote, time range, image region)
+  time:
+    iri: http://www.w3.org/2006/time#
+    use: intervals, instants, ongoing and open-ended periods
+  geosparql:
+    iri: http://www.opengis.net/ont/geosparql#
+    use: spatial features and geometries (issue
+  rdf:
+    iri: http://www.w3.org/1999/02/22-rdf-syntax-ns#
+    use: graph primitives
+  rdfs:
+    iri: http://www.w3.org/2000/01/rdf-schema#
+    use: labels
+    comments: null
+    subsumption: null
+  owl:
+    iri: http://www.w3.org/2002/07/owl#
+    use: class and property declarations
+  xsd:
+    iri: http://www.w3.org/2001/XMLSchema#
+    use: datatypes
+  dcterms:
+    iri: http://purl.org/dc/terms/
+    use: titles, identifiers, dates and rights on sources
+  schema:
+    iri: https://schema.org/
+    use: persons, organisations and places as published entities
+not_imported:
+- vocabulary: CIDOC-CRM
+  reason: A heritage-documentation model. Its event-centric apparatus would restructure our records around
+    conservation and custody, which is not what a discourse corpus is.
+- vocabulary: FRBR / LRM
+  reason: Bibliographic work-expression-manifestation-item. Useful for a library, not for utterances.
+- vocabulary: SIOC
+  reason: Online-community structure. We model actors and statements, not forums and threads.
+- vocabulary: Akoma Ntoso
+  reason: Excellent for legislative XML, but our parliamentary material is analysed as discourse, not
+    as law. If a legal-text layer is ever added, import it there, not into the analytical vocabulary.
+- vocabulary: full upper ontologies (BFO, DOLCE)
+  reason: They would force a metaphysical commitment on concepts we deliberately treat as contingent (a
+    "signifier" is not a continuant). Local classes with explicit provenance are cheaper.
+terms:
+- local: laclaugpt:Statement
+  relation: subClassOf
+  target: oa:Annotation
+  note: A statement is an annotation of a source span with an analytical body; the Web Annotation model
+    already defines the structure, so we inherit rather than reinvent it.
+- local: laclaugpt:Articulation
+  relation: local
+  reason: Laclau and Mouffe's articulation (H&SS p. 105) asserts that linked identities change. No general
+    ontology carries that claim, and mapping it to a mere relation would erase it.
+- local: laclaugpt:DiscourseFormation
+  relation: local
+  reason: A structured totality produced by articulation; not a skos:ConceptCollection.
+- local: laclaugpt:Signifier
+  relation: closeMatch
+  target: skos:Concept
+  note: 'Close, not equal: a skos:Concept is a unit of a controlled vocabulary; a signifier is a unit
+    whose meaning is contested in a discourse. The overlap is real, the identity is not.'
+- local: laclaugpt:DiscursiveRoleAssignment
+  relation: local
+  reason: Nodal point, empty signifier and floating signifier are roles assigned in a context, not intrinsic
+    types. Encoding them as subclasses of a general class would essentialise them.
+- local: laclaugpt:ChainOfEquivalence
+  relation: local
+  reason: An equivalential chain is a Laclauian construct; no external vocabulary asserts one.
+- local: laclaugpt:Antagonism
+  relation: local
+  reason: Antagonism is the appearance of an other blocking an identity's constitution — not any opposition.
+    Mapping it to a generic "conflict" or "opposes" predicate is the error this project exists to avoid.
+- local: laclaugpt:DiscursiveFrontier
+  relation: local
+  reason: The division organising political space around a blockage; internal to the theory.
+- local: laclaugpt:articulates
+  relation: local
+  reason: The property carries the identity-change claim; a generic rel:relatedTo would lose it.
+- local: laclaugpt:participatesInFormation
+  relation: subClassOf
+  target: prov:wasAttributedTo
+  note: 'Participation is the weaker, defensible claim: the signifier is attributed to a formation, and
+    the stronger theoretical reading stays in the class, not the property.'
+- local: laclaugpt:hasEvidence
+  relation: subClassOf
+  target: oa:hasTarget
+  note: Evidence is a target in the Web Annotation sense, with a selector.
+- local: laclaugpt:hasEquivalentMoment
+  relation: local
+  reason: Equality here is equivalence within a chain (contents persist, identities change), which is
+    not owl:sameAs and must never be written as such.
+- local: laclaugpt:constructsAntagonism
+  relation: local
+  reason: An analytical claim, not a factual link; local so that it always carries review state.
+- local: laclaugpt:constructsFrontier
+  relation: local
+  reason: As above.
+- local: laclaugpt:hasDiscursiveRole
+  relation: local
+  reason: Roles are assignments with provenance, not types.
+- local: laclaugpt:reviewState
+  relation: local
+  reason: Our review workflow (candidate, reviewed, rejected) is project policy. PROV records who asserted
+    something; it does not record whether a researcher accepted it.
+- local: laclaugpt:confidence
+  relation: local
+  reason: A model or annotator score is not a probability of truth and has no standard predicate.
+- local: laclaugpt:project
+  relation: closeMatch
+  target: dcterms:isPartOf
+  note: Project scoping is a collection membership; kept local for query ergonomics.
+- local: laclaugpt:actor
+  relation: subClassOf
+  target: prov:Agent
+  note: An actor in a discourse is an agent in the provenance sense. The subclass keeps the door open
+    for collective and non-human actors without claiming they are people.
+- local: laclaugpt:concept
+  relation: subClassOf
+  target: skos:Concept
+  note: A concept node in an analytical graph may be a skos:Concept when it comes from a controlled list.
+- local: laclaugpt:statement
+  relation: subClassOf
+  target: oa:Annotation
+  note: Lower-case variant retained for existing exports; both point at the annotation model.
+- local: laclaugpt:sourceNode
+  relation: subClassOf
+  target: rdf:subject
+  note: Graph plumbing; the RDF reification predicates are the general form.
+- local: laclaugpt:targetNode
+  relation: subClassOf
+  target: rdf:object
+  note: As above.
+- local: laclaugpt:edgeType
+  relation: local
+  reason: Our relation vocabulary is reviewed by researchers; it is not an open enumeration.
+- local: laclaugpt:directed
+  relation: local
+  reason: Graph plumbing for projections that cannot express direction natively.
+- local: laclaugpt:weight
+  relation: local
+  reason: A projection weight, not a measurement; kept local so it is never read as evidence.
+- local: laclaugpt:NodalPointRole
+  relation: local
+  reason: A role a signifier can hold in one formation and not in another; a class of assignment, not
+    a type of thing.
+- local: laclaugpt:FloatingSignifierRole
+  relation: local
+  reason: 'As above: contested fixation is a contextual assignment.'
+- local: laclaugpt:EmptySignifierRole
+  relation: local
+  reason: 'As above: emptiness is a function in a chain, not an intrinsic property.'
+- local: laclaugpt:role
+  relation: local
+  reason: A label on a role assignment; our review workflow vocabulary, not a general predicate.
+- local: laclaugpt:hasObservation
+  relation: local
+  reason: The link between a reading and the observations it rests on; no external predicate asserts that
+    a reading is supported by specific observations.
+- local: laclaugpt:supportedBy
+  relation: subClassOf
+  target: oa:hasTarget
+  note: An observation is supported by a target in the Web Annotation sense, addressed by a selector.
+stage1_extensions:
+- local: laclaugpt:Evidence
+  relation: subClassOf
+  target: oa:Annotation
+  note: A located item (speech, sound, writing, frame, region) with a selector and timing.
+- local: laclaugpt:Observation
+  relation: local
+  reason: A descriptive assertion bound to evidence IDs; no external class carries the evidence-required
+    rule.
+- local: laclaugpt:Reading
+  relation: local
+  reason: An interpretation bound to observations, with an alternative and a limitation. This is the object
+    the scientific method of the project is about; it has no standard vocabulary.
+- local: laclaugpt:SemioticResource
+  relation: local
+  reason: Social semiotics has no standard ontology. The nearest general idea (a mode of communication)
+    is not formalised, so the term stays local and cites Kress and van Leeuwen.
+- local: laclaugpt:Mode
+  relation: local
+  reason: Speech, writing, image, gesture, music — a closed analytical list, not an open class.
+stage2_extensions:
+- local: laclaugpt:Claim
+  relation: local
+  reason: A claim here is a discourse-analytical reading with a memo span and review state, NOT a Discourse
+    Graphs "claim" (a scholarly statement). The names collide; the meanings must not.
+- local: laclaugpt:Candidate
+  relation: local
+  reason: A participant proposed by the analysis and awaiting resolution; deliberately not owl:sameAs
+    an entity.
+non_equivalences:
+- pair:
+  - discoursegraphs:Claim
+  - laclaugpt:Claim
+  why: Discourse Graphs claims are scholarly synthesis statements (layer 3). Ours are analysis candidates
+    (layer 2). A shared word, two different objects.
+- pair:
+  - discoursegraphs:supports
+  - laclaugpt:hasEquivalentMoment
+  why: Evidential support is an argumentative relation; equivalence is a discursive one. Never interchangeable.
+- pair:
+  - discoursegraphs:opposes
+  - laclaugpt:Antagonism
+  why: An author can oppose a claim without an antagonistic frontier; antagonism requires a blocked identity.
+- pair:
+  - owl:sameAs
+  - laclaugpt:hasEquivalentMoment
+  why: Equivalence within a chain preserves difference; owl:sameAs asserts identity of individuals.
+- pair:
+  - skos:Concept
+  - laclaugpt:Signifier
+  why: A controlled-vocabulary unit is not a contested signifier, however often they coincide.
