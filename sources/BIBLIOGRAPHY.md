@@ -198,6 +198,8 @@ chapter summaries are published**; reading notes live in the private library.
 | Haven, Emmanuel, and Khrennikov, Andrei, eds. (2017). *The Palgrave Handbook of Quantum Models in Social Science: Applications and Grand Challenges*. London: Palgrave Macmillan. | ISBN 978-1-137-49275-3 |
 | Khrennikov, Andrei Y. (2023). *Open Quantum Systems in Biology, Cognitive and Social Sciences*. Cham: Springer. | ISBN 978-3-031-29023-7 |
 | Murphy, Michael P. A. (2021). *Quantum Social Theory for Critical International Relations Theorists: Quantizing Critique*. Cham: Palgrave Macmillan. | ISBN 978-3-030-60110-2 |
+| Pylkkänen, Paavo (2007). *Mind, Matter and the Implicate Order*. Berlin: Springer. | [10.1007/978-3-540-48058-7](https://doi.org/10.1007/978-3-540-48058-7) |
+| Wendt, Alexander (2015). *Quantum Mind and Social Science: Unifying Physical and Social Ontology*. Cambridge: Cambridge University Press. | [10.1017/cbo9781316005163](https://doi.org/10.1017/cbo9781316005163) |
 | Wojciechowski, Bartosz W. (2024). *Quantum Probability Theory, Psychology and Law*. London: Routledge. | <https://doi.org/10.4324/9781003402480> |
 
 Two sentences that must accompany any citation of this shelf: quantum-like models earn their place only by
