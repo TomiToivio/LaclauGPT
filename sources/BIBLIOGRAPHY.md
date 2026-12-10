@@ -150,6 +150,16 @@ Additional candidate book references in #276 (Hayles, Bennett, Shaviro) require 
 
 LaclauGPT
 
+## 6b. Power and political organization
+
+| Reference | Stable identifier |
+| --- | --- |
+| Clegg, Stewart R. (2023). *Frameworks of Power*. 2nd ed. SAGE Publications. | ISBN 978-1-5264-5691-5; paperback 978-1-5264-5692-2 |
+
+Relevant to optional Political Science strategy (Analysis #833): circuits of power, organization, agency and institutional conditions. Comparative theoretical use, not a replacement for the discourse-theoretical core.
+
+LaclauGPT
+
 ## 7. How to add an entry
 
 1. Confirm the metadata against the document itself or a publisher record. A DOI, ISBN or ISSN comes from the
