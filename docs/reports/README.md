@@ -113,3 +113,10 @@ Newest reports should be listed first below.
 - [2026-09-16](2026-09-16.md)
 - [2026-09-15](2026-09-15.md)
 - [2026-09-14](2026-09-14.md)
+
+---
+
+**Human-in-the-loop editing note.** This Markdown is written collaboratively by the collective
+intelligence assemblage **Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet**.
+Tomi Toivio remains responsible for scientific decisions and final text; agent contributions are
+proposals subject to human review.
