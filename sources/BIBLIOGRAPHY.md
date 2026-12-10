@@ -170,6 +170,38 @@ LaclauGPT
 
 Theoretical basis for the signifier/signified distinction and relational linguistic value; see #228. Multimodal extension and selection of Laclaudian candidates are LaclauGPT methodological decisions, not claims made by Saussure.
 
+## 6d. Discourse Graphs: software and scholarly knowledge synthesis (#293)
+
+Software references (accessed 2026-12-10; no release version claimed):
+
+| Reference | Identifier |
+| --- | --- |
+| Discourse Graphs Team (n.d.). *Discourse Graphs: A Tool for Collaborative Knowledge Synthesis* [research software project]. | https://discoursegraphs.com/ |
+| DiscourseGraphs (n.d.). *discourse-graph* [software; includes Roam Research client]. | https://github.com/DiscourseGraphs/discourse-graph |
+| DiscourseGraphs (n.d.). *discourse-graph-obsidian* [software]. | https://github.com/DiscourseGraphs/discourse-graph-obsidian |
+| DiscourseGraphs (n.d.). *Schemas: A Schema for Structured Scientific Knowledge* [developing interoperability specification]. | https://github.com/DiscourseGraphs/schemas |
+| Discourse Graphs Team (n.d.). *Documentation* [software documentation]. | https://discoursegraphs.com/docs |
+
+Publications and project resources (bibliographic registration, not a claim of close reading):
+
+| Reference | Identifier |
+| --- | --- |
+| Chan, Joel, Matthew Akamatsu, David Vargas, Lukas Kawerau and Michael Gartner (2024). *Steps Towards an Infrastructure for Scholarly Synthesis*. arXiv preprint. | https://arxiv.org/abs/2407.20666 |
+| Chan, Joel (2021). *Sustainable Authorship Models for a Discourse-Based Scholarly Communication Infrastructure*. Commonplace, Business of Knowing. | https://doi.org/10.21428/6ffd8432.8b4aad0c |
+| Chan, Joel (2020). *Knowledge synthesis: A conceptual model and practical guide*. OASIS Lab, PubPub, release 3. | https://oasislab.pubpub.org/pub/54t0y9mk/release/3 |
+| Akamatsu, Matthew and Evan Miyazono, in conversation with Tom Kalil (2023). *Discourse Graphs and the Future of Science*. Protocol Labs Research [interview]. | https://research.protocol.ai/blog/2023/discourse-graphs-and-the-future-of-science/ |
+| Akamatsu, Matthew (2023). *Sustainable coordination in research labs via graph-enabled idea boards*. Experiment [project record]. | https://doi.org/10.18258/57729 |
+| Chan, Joel (n.d.). *Discourse Graphs for Augmented Knowledge Synthesis: What and Why*. Author-hosted manuscript; date and publication status not verified. | https://joelchan.me/assets/pdf/Discourse_Graphs_for_Augmented_Knowledge_Synthesis__What_and_Why.pdf |
+| Chan, Chu Sern Joel, Aakanksha Naik, Matthew Akamatsu, Hanna Bekele, Erin Bransom, Ian Campbell and Jenna Sparks (2024). Overview of the Context24 Shared Task on Contextualizing Scientific Claims. Proceedings of the Fourth Workshop on Scholarly Document Processing. | https://aclanthology.org/2024.sdp-1.3/ |
+| Morabito, John S. and Joel Chan (2021). Managing Context during Scholarly Knowledge Synthesis: Process Patterns and System Mechanics. Creativity and Cognition. | https://joelchan.me/publications/ |
+| Zhu, Siyi and Joel Chan (2023). Exploring Distributed Synthesis: In-Progress Findings from Guided Tours of Scholarly Knowledge Synthesis Work Practices with A Distributed Lens. Companion Publication of the 2023 Conference on Computer Supported Cooperative Work and Social Computing. | https://joelchan.me/publications/ |
+
+Scope: scholarly knowledge synthesis and evidence/claim provenance; not a substitute for Laclauian discourse theory. No runtime imports or manuscript changes.
+
+Collaboratively edited by Tomi Toivio + LaclauGPT + Language + Internet.
+
+LaclauGPT
+
 ## 7. How to add an entry
 
 1. Confirm the metadata against the document itself or a publisher record. A DOI, ISBN or ISSN comes from the
