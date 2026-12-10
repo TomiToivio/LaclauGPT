@@ -128,3 +128,7 @@ the test of a useful cross-tab.
   Recording it in both risks two sources of truth; recording it only in readings loses reuse.
 - Does HEPP's AC/DT usage already have a house reading of Clegg? If a colleague recommended the book,
   that recommendation may carry a specific intended use that should be asked about rather than guessed.
+
+---
+
+*Collaborative assemblage: Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet.*
