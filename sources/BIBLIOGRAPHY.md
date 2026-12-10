@@ -195,6 +195,19 @@ Collaboratively edited by Tomi Toivio + LaclauGPT + Language + Internet.
 
 LaclauGPT
 
+## 6b. Contextual meaning, distinction calculus and quantum social science (#284)
+
+| ID | Reference | Identifier |
+|---|---|---|
+| `wittgenstein_2009` | Wittgenstein, Ludwig (2009 [1953]). *Philosophical Investigations*. Revised 4th ed., translated by G. E. M. Anscombe, P. M. S. Hacker and Joachim Schulte; revised by Hacker and Schulte. Wiley-Blackwell. | ISBN 9781405159289 |
+| `spencer_brown_1979` | Spencer-Brown, G. (1979 [1969]). *Laws of Form*. E. P. Dutton. | ISBN 0525475443 |
+| `wendt_2015` | Wendt, Alexander (2015). *Quantum Mind and Social Science: Unifying Physical and Social Ontology*. Cambridge University Press. | ISBN 9781107442924 |
+| `jiang_2026` | Jiang, Yiyan (2026). Unravelling Wendt's Ontological Confusions and Justifying the Alternative of Autopoietic Theory. *Systems Research and Behavioral Science*, 43(4), 1773–1793. | [10.1002/sres.70070](https://doi.org/10.1002/sres.70070) |
+| `zanotti_2025` | Zanotti, Laura (2025). Quantum social science as an ontological critique: Reflections on first principles, politics, and ethics. *TAO*. | [10.1016/j.tao.2025.100005](https://doi.org/10.1016/j.tao.2025.100005) |
+| `luo_et_al_2025` | Luo, Linhao, Zicheng Zhao, Gholamreza Haffari, Yuan-Fang Li, Chen Gong and Shirui Pan (2025). Graph-constrained Reasoning: Faithful Reasoning on Knowledge Graphs with Large Language Models. *Proceedings of ICML*, PMLR 267, 41540–41565. | [PMLR](https://proceedings.mlr.press/v267/luo25t.html) |
+
+Primary editions checked against supplied copies. Recent research screened at metadata/abstract level; no claim of full-text review. Further candidates with author metadata to verify are listed in #284. These sources motivate optional Stage 3 experiments and counterpositions, not changes to the core.
+
 ## 7. How to add an entry
 
 1. Confirm the metadata against the document itself or a publisher record. A DOI, ISBN or ISSN comes from the
