@@ -22,6 +22,8 @@ copy that the analysis prompts are built from.
 
 | id | Reference | Stable identifier |
 | --- | --- | --- |
+| `weatherby_2025` | Weatherby, Leif (2025). *Language Machines: Cultural AI and the End of Remainder Humanism*. University of Minnesota Press. | ISBN 978-1-5179-1932-0 |
+| `brier_2008` | Brier, Søren (2008). *Cybersemiotics: Why Information Is Not Enough!* University of Toronto Press. | ISBN 978-0-8020-9220-5 |
 | `baraldi_2021` | Baraldi, Claudio, Giancarlo Corsi and Elena Esposito (2021). *Unlocking Luhmann: A Keyword Introduction to Systems Theory*. Trans. Katherine Walker. Bielefeld University Press. | [10.14361/9783839456743](https://doi.org/10.14361/9783839456743) |
 | `laclau_2005` | Laclau, Ernesto (2005). *On Populist Reason*. Verso. | no DOI recorded |
 | `laclau_mouffe_2001` | Laclau, Ernesto and Chantal Mouffe (2001). *Hegemony and Socialist Strategy: Towards a Radical Democratic Politics*, 2nd ed. Verso. | no DOI recorded |
