@@ -1,4 +1,4 @@
-# LaclauGPT: AC/DT Assemblages and Graphs
+# LaclauGPT: AC/DT, Assemblaasien ja Graafien Ontologia
 
 > **Author: Tomi Toivio (tomi.toivio@helsinki.fi).** This manuscript is human-written. Agents may proof-read,
 > translate, format reference lists and add comments proposing improvements; they may not change the content.
