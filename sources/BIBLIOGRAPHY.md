@@ -160,6 +160,22 @@ Relevant to optional Political Science strategy (Analysis #833): circuits of pow
 
 LaclauGPT
 
+## 6d. Optional Stage 3 research agenda (#284): Finnish sources
+
+Owner-supplied bibliographic metadata, pending edition-level verification where no identifier is recorded. Registered for the experimental research agenda, not as core methodological authorities.
+
+| Reference | Stable identifier |
+| --- | --- |
+| Honkela, Timo (2017). *Rauhankone: Tekoälytutkijan testamentti*. Edited from the manuscript in collaboration with the author by Jani Kaaro. Gaudeamus. | [Rauhankone](https://www.rauhankone.fi/) |
+| Lehdonvirta, Vili (2022). *Cloud Empires: How Digital Platforms Are Overtaking the State and How We Can Regain Control*. MIT Press. | [10.7551/mitpress/14219.001.0001](https://doi.org/10.7551/mitpress/14219.001.0001) |
+| Ahmavaara, Yrjö (1976). *Yhteiskuntakybernetiikka*. Weilin & Göös. | No DOI recorded |
+| Mustonen, Seppo (1996). *Survo ja minä*. Survo Systems. | No DOI recorded |
+| Survo R (muste), maintained by Reijo Sund. | [Project](https://www.survo.fi/muste/index.html) · [Software](https://github.com/rsund/SurvoR) |
+
+Collaboratively edited by Tomi Toivio + LaclauGPT + Language + Internet.
+
+LaclauGPT
+
 ## 7. How to add an entry
 
 1. Confirm the metadata against the document itself or a publisher record. A DOI, ISBN or ISSN comes from the
