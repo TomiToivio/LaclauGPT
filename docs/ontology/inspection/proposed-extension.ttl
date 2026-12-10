@@ -1,0 +1,29 @@
+@prefix lg: <https://w3id.org/laclaugpt/> .
+@prefix schema: <https://schema.org/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix ex: <https://w3id.org/laclaugpt/example/> .
+<https://w3id.org/laclaugpt/proposal/287> a owl:Ontology ; rdfs:comment "Proposal only; not deployed. LaclauGPT #287." .
+lg:Actor a owl:Class ; rdfs:label "Actor"@en, "Toimija"@fi ; rdfs:comment "Contextual participation role; does not imply consciousness." .
+lg:HumanActor a owl:Class ; rdfs:subClassOf lg:Actor ; rdfs:label "Human actor"@en, "Ihmistoimija"@fi .
+lg:CollectiveActor a owl:Class ; rdfs:subClassOf lg:Actor ; rdfs:label "Collective actor"@en, "Kollektiivinen toimija"@fi .
+lg:NonHumanActor a owl:Class ; rdfs:subClassOf lg:Actor ; rdfs:label "Non-human actor"@en, "Ei-inhimillinen toimija"@fi .
+lg:AIActor a owl:Class ; rdfs:subClassOf lg:NonHumanActor ; rdfs:label "AI actor"@en, "Tekoälytoimija"@fi .
+lg:actorEntity a owl:ObjectProperty ; rdfs:domain lg:Actor ; rdfs:range schema:Thing .
+lg:actionActor a owl:ObjectProperty ; rdfs:domain schema:Action ; rdfs:range lg:Actor .
+lg:Affect a owl:Class ; rdfs:label "Affect"@en, "Affekti"@fi .
+lg:Emotion a owl:Class ; rdfs:subClassOf lg:Affect ; rdfs:label "Emotion"@en, "Tunne"@fi .
+lg:Sentiment a owl:Class ; rdfs:subClassOf lg:Affect ; rdfs:label "Sentiment"@en, "Arvottava suhtautuminen"@fi .
+lg:DisplayedAffect a owl:Class ; rdfs:subClassOf lg:Affect ; rdfs:label "Displayed affect"@en, "Ilmaistu affekti"@fi .
+lg:affectTarget a owl:ObjectProperty ; rdfs:domain lg:Affect .
+lg:affectExpressor a owl:ObjectProperty ; rdfs:domain lg:Affect .
+lg:AliasEntry a owl:Class ; rdfs:label "Alias entry"@en, "Nimivariantti"@fi .
+lg:aliasOf a owl:ObjectProperty ; rdfs:domain lg:AliasEntry .
+lg:surfaceForm a owl:DatatypeProperty ; rdfs:domain lg:AliasEntry .
+lg:aliasKind a owl:DatatypeProperty ; rdfs:domain lg:AliasEntry .
+lg:aliasScope a owl:DatatypeProperty ; rdfs:domain lg:AliasEntry .
+ex:ai a skos:Concept ; skos:prefLabel "artificial intelligence"@en, "tekoäly"@fi ; skos:altLabel "AI"@en .
+ex:orpo a schema:Person ; schema:name "Petteri Orpo" .
+ex:orpo-title-fi a lg:AliasEntry ; lg:aliasOf ex:orpo ; lg:surfaceForm "Pääministeri Orpo"@fi ; lg:aliasKind "title-bearing" ; lg:aliasScope "Verify office and source date before resolving." .
+ex:orpo-title-en a lg:AliasEntry ; lg:aliasOf ex:orpo ; lg:surfaceForm "Prime Minister Orpo"@en ; lg:aliasKind "title-bearing" ; lg:aliasScope "Verify office and source date before resolving." .
