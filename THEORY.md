@@ -73,6 +73,19 @@ sources:
     title: "Cours de linguistique generale"
     publisher: Payot
     year: 1916
+  - id: saussure_2011
+    author: Ferdinand de Saussure
+    title: "Course in General Linguistics"
+    subtitle: "Translated by Wade Baskin; edited by Perry Meisel and Haun Saussy"
+    publisher: Columbia University Press
+    year: 2011
+    note: English translation of Cours de linguistique generale (1916); the edition cited in the manuscript
+  - id: weatherby_2025
+    author: Leif Weatherby
+    title: "Language Machines: Cultural AI and the End of Remainder Humanism"
+    publisher: University of Minnesota Press
+    year: 2025
+    note: companion source for the structuralist reading of large language models
   - id: derrida_1976
     author: Jacques Derrida
     title: "Of Grammatology"
@@ -462,6 +475,15 @@ concept_registry:
     requires: [organising_relations, evidence]
     rejects: [frequency_only]
     primary_sources: [laclau_mouffe_2001, laclau_2005, palonen_2025]
+
+  signifier:
+    id: DT_SIGNIFIER
+    level: document
+    definition: the Saussurean unit of the sign — the bond between a signifier (sound-image or form) and a signified (concept) — whose value is differential and arbitrary within a system of signs
+    requires: [differential_position, evidence]
+    rejects: [word_only, nomenclature, topic_label]
+    primary_sources: [saussure_1916, saussure_2011]
+    note: structuralist base for the signifier family; floating and empty signifiers are discourse-theoretical uses of this base
 
   floating_signifier:
     id: DT_FLOATING
