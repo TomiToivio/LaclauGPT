@@ -162,6 +162,50 @@ Relevant to optional Political Science strategy (Analysis #833): circuits of pow
 
 LaclauGPT
 
+## 6e. Systems theory, cybernetics and Finnish social computation (#284)
+
+Offline registrations from the owner research agenda (2026-12-10). Metadata only: no book contents are stored or
+summarised here, and none of these is an adopted method.
+
+| Reference | Stable identifier |
+| --- | --- |
+| Ahmavaara, Yrjö (1976). *Yhteiskuntakybernetiikka*. Helsinki: Weilin & Göös. | no DOI issued; title, author and 1976 date confirmed via Open Library |
+| Beer, Stafford (1972). *Brain of the Firm*. London: Allen Lane. | ISBN not verified in this session; title, author and 1972 edition confirmed via Open Library |
+| Honkela, Timo (2017). *Rauhankone: Tekoälytutkijan testamentti*. Edited from the manuscript in collaboration with the author by Jani Kaaro. Helsinki: Gaudeamus. | ISBN not verified; title, author and 2017 date supplied by the owner (Gaudeamus) |
+| Lehdonvirta, Vili (2022). *Cloud Empires: How Digital Platforms Are Overtaking the State and How We Can Regain Control*. Cambridge, MA: MIT Press. | <https://doi.org/10.7551/mitpress/14219.001.0001> |
+| Luhmann, Niklas (1995). *Social Systems*. Stanford, CA: Stanford University Press. | ISBN not verified; title, author and 1995 edition confirmed via Open Library |
+| Mustonen, Seppo (1996). *Survo ja minä*. Helsinki: Survo Systems. | no DOI issued; project site <https://www.survo.fi/muste/index.html> |
+| Spencer-Brown, George (1969). *Laws of Form*. London: George Allen and Unwin. | ISBN 0-525-47544-3 (Dutton paperback) |
+| Wiener, Norbert (1948). *Cybernetics, or Control and Communication in the Animal and the Machine*. Cambridge, MA: MIT Press. | ISBN not verified; title, author and 1948 first edition confirmed via Open Library |
+
+Role: candidate vocabulary and comparison frames for optional Stage 3 strategies (neuro-symbolic extraction,
+social cybernetics, second-order observation). The author caution that applies to all of them: a formal apparatus
+supplies a way of describing a system, not evidence that the social system *is* that apparatus. Spencer-Brown's
+calculus is a notation, Luhmann's systems theory is a theoretical appropriation of it, and neither entails anything
+about AI26's corpus.
+
+LaclauGPT
+
+## 6f. Quantum social science shelf (metadata only, #284 A.3)
+
+Registered so that a quantum claim can be judged against the field rather than against popular writing. **No
+chapter summaries are published**; reading notes live in the private library.
+
+| Reference | Stable identifier |
+| --- | --- |
+| Atmanspacher, Harald, and Rickles, Dean (2022). *Dual-Aspect Monism and the Deep Structure of Meaning*. London: Routledge. | ISBN 978-1-032-21264-7 |
+| Bagarello, Fabio (2019). *Quantum Concepts in the Social, Ecological and Biological Sciences*. Cambridge: Cambridge University Press. | <https://doi.org/10.1017/9781108684781> |
+| Haven, Emmanuel, and Khrennikov, Andrei, eds. (2017). *The Palgrave Handbook of Quantum Models in Social Science: Applications and Grand Challenges*. London: Palgrave Macmillan. | ISBN 978-1-137-49275-3 |
+| Khrennikov, Andrei Y. (2023). *Open Quantum Systems in Biology, Cognitive and Social Sciences*. Cham: Springer. | ISBN 978-3-031-29023-7 |
+| Murphy, Michael P. A. (2021). *Quantum Social Theory for Critical International Relations Theorists: Quantizing Critique*. Cham: Palgrave Macmillan. | ISBN 978-3-030-60110-2 |
+| Wojciechowski, Bartosz W. (2024). *Quantum Probability Theory, Psychology and Law*. London: Routledge. | <https://doi.org/10.4324/9781003402480> |
+
+Two sentences that must accompany any citation of this shelf: quantum-like models earn their place only by
+out-predicting a classical baseline on the same data, and a metaphysical thesis (the project's Ψ) is never
+supported by citing a modelling toolkit.
+
+LaclauGPT
+
 ## 6c. Structural linguistics and signification
 
 | Reference | Edition |
