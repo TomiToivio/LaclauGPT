@@ -73,3 +73,9 @@ laclaugpt:reviewState a owl:DatatypeProperty ;
 laclaugpt:confidence a owl:DatatypeProperty ;
     rdfs:range xsd:decimal ;
     rdfs:label "confidence"@en .
+
+# Minimal Stage 1 candidate vocabulary (#228); reuse historical names.
+laclaugpt:Actor a owl:Class ; rdfs:label "Represented actor"@en ; rdfs:comment "An evidence-linked participant in a represented action; not necessarily an identified person."@en .
+laclaugpt:Affect a owl:Class ; rdfs:label "Affect"@en ; rdfs:comment "Contextual affect annotation; Stage 1 records displayed cues, not inferred inner states or Stage 2 investment."@en .
+laclaugpt:SentimentAssessment a owl:Class ; rdfs:label "Sentiment assessment"@en ; rdfs:comment "Attributed evaluation of a target in a source context, not an intrinsic property of the target."@en .
+laclaugpt:expressesAffect a owl:ObjectProperty ; rdfs:range laclaugpt:Affect ; rdfs:label "expresses affect"@en .
