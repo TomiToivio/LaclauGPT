@@ -248,6 +248,44 @@ Collaboratively edited by Tomi Toivio + LaclauGPT + Language + Internet.
 
 LaclauGPT
 
+## 6g. AI-empire, political-economy and singularitarian shelf (supplied 2026-12-10, #284)
+
+Registration-only: the edition stated is the edition held as the source file. Reading notes live in
+the private library (rows 107–117); none of these is an adopted method and none is endorsed as a
+finding about AI.
+
+| Reference | Edition used as source |
+| --- | --- |
+| Zuboff, Shoshana (2019). *The Age of Surveillance Capitalism*. PublicAffairs. | EPUB, © 2019 PublicAffairs; ISBN 978-1-61039-569-4 (print) |
+| Srnicek, Nick (2025). *Silicon Empires: The Fight for the Future of AI*. Cambridge: Polity Press. | EPUB, Polity 2025; ISBN 978-1-5095-5049-4 (Open Library) |
+| Tacheva, Jasmina & Srividya Ramasubramanian (2023). "AI Empire: Unraveling the Interlocking Systems of Oppression in Generative AI's Global Order." *Big Data & Society* 10(2). | PDF, 13 pp; [10.1177/20539517231219241](https://doi.org/10.1177/20539517231219241) |
+| Varoufakis, Yanis (2023). *Technofeudalism: What Killed Capitalism*. London: The Bodley Head. | PDF, 259 pp; first published 2023 (copyright page) |
+| Bostrom, Nick (2014). *Superintelligence: Paths, Dangers, Strategies*. Oxford University Press. | EPUB, OUP 2014 |
+| Bender, Emily M. & Alex Hanna (2025). *The AI Con: How to Fight Big Tech's Hype and Create the Future We Want*. HarperCollins. | EPUB, © 2025 Bender and Hanna (copyright page); ISBN 978-0-06-341856-1 (Open Library) |
+| Mollick, Ethan (2024). *Co-Intelligence: Living and Working with AI*. Portfolio/Penguin. | EPUB, Penguin 2024 |
+| Kurzweil, Ray (2024). *The Singularity Is Nearer: When We Merge with AI*. Viking. | EPUB, 2024; ISBN 978-0-399-56276-1 (Open Library) |
+| Kurzweil, Ray (1999). *The Age of Spiritual Machines: When Computers Exceed Human Intelligence*. Viking. | EPUB, 1999 |
+| Rothblatt, Martine (2014). *Virtually Human: The Promise—and the Peril—of Digital Immortality*. New York: St. Martin's Press. | EPUB, St. Martin's Press 2014; ISBN 978-1-250-04663-5 (Open Library) |
+| Becker, Adam (2025). *More Everything Forever: AI Overlords, Tech Bros, and the Singularity*. New York: Basic Books. | EPUB, Basic Books 2025; ISBN 978-1-5416-1959-3 (Open Library) |
+
+LaclauGPT
+
+## 6h. Discourse-analysis and digital-media method shelf (supplied 2026-12-10–11, #284)
+
+Registration-only: the edition stated is the edition held as the source file, per the owner's
+instruction to record the edition used. Reading notes live in the private library (rows 118–121).
+Lindgren is the computational pillar of the project's AC/DT reading (Anarcho = Feyerabend,
+Computational = Lindgren, Discourse-Theoretical = Mouffe & Laclau).
+
+| Reference | Edition used as source |
+| --- | --- |
+| Lindgren, Simon (2017). *Digital Media and Society*. London: SAGE. | 1st edition; PDF, 391 pp; © Simon Lindgren 2017, first published 2017 (copyright page) |
+| Gee, James Paul (2014). *How to Do Discourse Analysis: A Toolkit*. Abingdon: Routledge. | 2nd edition (first published 2011); PDF, 217 pp; © 2011, 2014 (copyright page) |
+| Tannen, Deborah, Heidi E. Hamilton & Deborah Schiffrin, eds. (2015). *The Handbook of Discourse Analysis*, 2nd ed. Chichester: Wiley Blackwell. | 2nd edition; PDF, 983 pp; this second edition first published 2015 (copyright page) |
+| van Leeuwen, Theo (2008). *Discourse and Practice: New Tools for Critical Discourse Analysis*. Oxford: Oxford University Press. | PDF, 192 pp; © 2008 Oxford University Press (copyright page); ISBN 978-0-19-532331-3 |
+
+LaclauGPT
+
 ## 7. How to add an entry
 
 1. Confirm the metadata against the document itself or a publisher record. A DOI, ISBN or ISSN comes from the
