@@ -52,3 +52,15 @@ Analysis main (paths relative to https://github.com/TomiToivio/LaclauGPT-Data-An
 - discourse_theory/step_1_discourse_theory.py (fdedf4c), phase2/schemas/phase2_discourse_theory.schema.json (aba0385), phase2/glossary/discourse_theory_v1.yaml (b5bc14d), phase2/contract_v2.py (1d1e274), phase2/prompt.py (aab4825), analysis/phase_2/discourse_analysis/system_prompt_v2.md (ddad81c)
 - codebooks/public/ai26_v2.yaml (3577eae), ep24_fi_pl_v2.yaml (745103f), hungary26_context_v1.yaml (466efeb).
 This is a consolidated review list, not exhaustive field-by-field coverage certification. Remaining checks: full locked prompt, older/fallback prompt variants if actually routed, nested codebook values/aliases, source/collection contracts, runtime profile pins, and schema/codebook mismatches. Do not expand optional methods to achieve coverage. No manuscript changes. No OWL/graph implementation required now.
+
+## Vocabulary activation register (owner directive, #293)
+
+| Vocabulary | Status for core | Use and limits |
+|---|---|---|
+| Schema.org | Active application profile | Generic source/entity/action/event terms; verify actual field mapping. |
+| Wikidata | Active enrichment vocabulary | Selected QIDs, property IRIs, aliases, qualifiers and references; cached/approved identity candidates, not mandatory online requests. [RDF](https://www.wikidata.org/wiki/Wikidata:RDF), [access](https://www.wikidata.org/wiki/Wikidata:Data_access). |
+| Discourse Graphs | Active scope, mapping verification pending | Research claims/questions/evidence; do not identify with political discourse assertions. |
+| LaclauGPT | Active local vocabulary | Existing Phase 0–2 contracts; locked roles and predicates unchanged. |
+| ValueFlows | Passive/reserved | https://w3id.org/valueflows/ont/vf# ; [documentation](https://www.valueflo.ws/). Reference only, no import, extraction, mappings, validation or runtime dependency. |
+
+Parliamentary data sources remain optional enrichment. Expanded DT canon and #284 are references/backlog only, not additional core classes. This table describes authorized scope, not deployment certification. Remaining coverage checks above are open.
