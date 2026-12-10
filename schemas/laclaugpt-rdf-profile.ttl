@@ -73,3 +73,47 @@ laclaugpt:reviewState a owl:DatatypeProperty ;
 laclaugpt:confidence a owl:DatatypeProperty ;
     rdfs:range xsd:decimal ;
     rdfs:label "confidence"@en .
+
+# ---- Stage 1 (issue #783) and Stage 2 (issue #782) additions -------------------------------
+# Nothing external covers these: the Web Annotation model supplies the annotation structure (see
+# oa:Annotation in schemas/ontology_crosswalk.v1.yaml) but not the observational or interpretive
+# levels of the method, and social semiotics has no standard ontology.
+
+laclaugpt:Evidence a owl:Class ;
+    rdfs:label "Evidence"@en ;
+    rdfs:comment "A located item in a source: speech, sound, writing, a video interval, an image region or a frame. Carries a locator and a timing status; subsumed by the Web Annotation model."@en .
+
+laclaugpt:Observation a owl:Class ;
+    rdfs:label "Observation"@en ;
+    rdfs:comment "A descriptive statement bound to at least one evidence item. An observation asserts what is available to a reader, never what it means."@en ;
+    rdfs:subClassOf laclaugpt:Statement .
+
+laclaugpt:Reading a owl:Class ;
+    rdfs:label "Reading"@en ;
+    rdfs:comment "An interpretation bound to observations, carrying an alternative and a limitation where they exist. The unit the project's method is about; deliberately not a claim of fact."@en .
+
+laclaugpt:SemioticResource a owl:Class ;
+    rdfs:label "Semiotic resource"@en ;
+    rdfs:comment "An available action, material or form whose affordance a social-semiotic analysis describes (Kress 2010; van Leeuwen 2005). Local because no standard ontology formalises the concept."@en .
+
+laclaugpt:Mode a owl:Class ;
+    rdfs:label "Semiotic mode"@en ;
+    rdfs:comment "One socially organised means of meaning-making: speech, writing, image, gesture, music. A closed analytical list, not an open class."@en .
+
+laclaugpt:Claim a owl:Class ;
+    rdfs:label "Discourse-analytical claim"@en ;
+    rdfs:comment "A provisional interpretation with a memo span and a review state. NOT a Discourse Graphs claim, which is a scholarly synthesis statement; the shared word is a false friend."@en .
+
+laclaugpt:Candidate a owl:Class ;
+    rdfs:label "Analysis candidate"@en ;
+    rdfs:comment "A participant proposed by the analysis and awaiting resolution. Deliberately not owl:sameAs any resolved entity."@en .
+
+laclaugpt:hasObservation a owl:ObjectProperty ;
+    rdfs:domain laclaugpt:Reading ;
+    rdfs:range laclaugpt:Observation ;
+    rdfs:label "has observation"@en .
+
+laclaugpt:supportedBy a owl:ObjectProperty ;
+    rdfs:domain laclaugpt:Observation ;
+    rdfs:range laclaugpt:Evidence ;
+    rdfs:label "supported by"@en .

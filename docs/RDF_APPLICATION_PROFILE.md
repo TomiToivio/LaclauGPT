@@ -340,3 +340,26 @@ An RDF implementation conforms to this profile when:
 - at least JSON-LD, Turtle and N-Quads/N-Triples can be exported;
 - GraphRAG/store/dashboard components remain optional;
 - privacy/data-boundary rules are preserved.
+
+## 8. Reuse: the crosswalk between this profile and external vocabularies
+
+This profile is deliberately small, and the reason it can stay small is that the generic work is done
+by established vocabularies. Which ones, and for which term, is recorded mechanically in
+[`schemas/ontology_crosswalk.v1.yaml`](../schemas/ontology_crosswalk.v1.yaml) and explained in
+[`ONTOLOGY_CROSSWALK.md`](ONTOLOGY_CROSSWALK.md).
+
+The rule that governs it: reuse an external term when it means the same thing, declare a local term
+when nothing external means it, and never claim equivalence for a term that is this project's
+contribution. `scripts/verify_ontology_crosswalk.py` enforces that, including a refusal of any
+`equivalentClass` link for a theoretical term — the check runs in CI.
+
+Current state: 39 terms, 12 mapped to eleven namespaces (`skos`, `prov`, `oa`, `time`, `geosparql`,
+`dcterms`, `schema`, and the RDF stack), 27 local with a stated reason, and five explicit
+non-equivalences where a reader would most likely assume a mapping that is wrong.
+
+---
+
+**Editing note.** This document is edited collaboratively by the collective intelligence: an assemblage of
+Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet.
+
+LaclauGPT
