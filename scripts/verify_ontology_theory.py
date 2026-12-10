@@ -94,6 +94,12 @@ def check() -> list[str]:
     if "**HSS**" not in text or "**OPR**" not in text:
         problems.append("the two primary sources named in #287 are not both cited")
 
+    # Both books must be quoted, not merely named in the references: a lineage note that cites OPR only in the
+    # bibliography is a note that has not read it.
+    for source in ("HSS", "OPR"):
+        if not re.search(rf"^> — \*\*{source}\*\*", text, re.MULTILINE):
+            problems.append(f"{source} is named but never quoted with a locator")
+
     if "secondary" not in text.lower():
         problems.append("the secondary source is not marked as secondary")
 
