@@ -1,0 +1,509 @@
+codebook_id: ai26
+format_version: "1"
+version: "2026-12-10.2"
+title: AI26 — Finnish political and global AI discourse, shared sign ontology
+project: ai26
+description: >-
+  AI26 is the single active study. The owner has requested coverage of all Finnish public political topics
+  and AI-only discourse outside Finland, across the three existing arenas. Candidate signs are retrieval
+  aids, not findings. This revision is a reviewed deployment proposal; older results retain their pin.
+supersedes:
+  path: codebooks/ai26/ai26.v5.yaml
+  version: "2026-12-10"
+
+scope:
+  arenas: [parliamentary, grassroots, elites]
+  pause_other_arenas: false
+  topics_by_geography:
+    FI: all_public_political_issues
+    outside_FI: AI_only
+    unknown: pending_review
+  public_role: evidence_required
+  ordinary_or_unknown_role: grassroots_restricted_pending_review
+  note: >-
+    Context determines arena; no identity or ideology is inferred from searches, names or group membership.
+    Finland scope is determined by topic/geographic evidence, not language alone.
+    No public identifying grassroots names, quotations, source URLs, faces or voices.
+    Consumers must validate scope and privacy gates before activating this revision.
+
+# Module-specific sections may be kept here (Analysis keeps its own under `sections:` in its v2 file);
+# this file carries only the shared vocabulary and the scope switch.
+
+entries:
+  # ---------------------------------------------------------------------------------------------
+  # Signs: a form linked to a concept. `candidates` records what the sign may later turn out to be,
+  # never what it has been shown to be in a particular speech.
+  # ---------------------------------------------------------------------------------------------
+  - kind: sign
+    id: artificial_intelligence
+    english:
+      signified: Artificial intelligence
+      definition: "Artificial intelligence is the most important empty signifier in the AI26 study."
+      wikipedia: https://en.wikipedia.org/wiki/Artificial_intelligence
+      signifiers:
+        symbols: ["artificial intelligence", "AI", "super intelligence"]
+    finnish:
+      signified: Tekoäly
+      definition: "Tekoäly on tärkein tyhjä merkitsijä AI26-tutkimuksessa."
+      wikipedia: https://fi.wikipedia.org/wiki/Teko%C3%A4ly
+      signifiers:
+        symbols: ["tekoäly", "tekoälyä", "tekoälystä"]
+    candidates: [empty_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: public-paper
+    state: PROVISIONAL
+
+  - kind: sign
+    id: large_language_model
+    english:
+      signified: Large language model
+      definition: "A model trained on text at scale; in political speech it names capabilities, promises and risks at once."
+      wikipedia: https://en.wikipedia.org/wiki/Large_language_model
+      signifiers:
+        symbols: ["large language model", "LLM", "language model", "ChatGPT"]
+    finnish:
+      signified: Kielimalli
+      definition: "Laajamittainen kielimalli; poliittisessa puheessa nimi sitoo yhteen kyvyt, lupaukset ja riskit."
+      wikipedia: https://fi.wikipedia.org/wiki/Kielimalli
+      signifiers:
+        symbols: ["kielimalli", "kielimallit", "suuri kielimalli"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis]
+    provenance: public-theory
+    state: PROVISIONAL
+
+  - kind: sign
+    id: algorithm
+    english:
+      signified: Algorithm
+      definition: "A procedure attributed with power over visibility and decisions; the least specific and most accusatory of the technical terms."
+      wikipedia: https://en.wikipedia.org/wiki/Algorithm
+      signifiers:
+        symbols: ["algorithm", "algorithmic"]
+    finnish:
+      signified: Algoritmi
+      definition: "Menettely, jolle annetaan valtaa näkyvyyteen ja päätöksiin; teknisistä termeistä epämääräisin ja syyttävin."
+      wikipedia: https://fi.wikipedia.org/wiki/Algoritmi
+      signifiers:
+        symbols: ["algoritmi", "algoritmit", "algoritminen"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis]
+    provenance: public-theory
+    state: PROVISIONAL
+
+  - kind: sign
+    id: automation
+    english:
+      signified: Automation
+      definition: "The substitution of human work by machinery; in parliamentary speech it carries labour, productivity and security at once."
+      wikipedia: https://en.wikipedia.org/wiki/Automation
+      signifiers:
+        symbols: ["automation", "automate", "automated"]
+    finnish:
+      signified: Automaatio
+      definition: "Ihmistyön korvaaminen koneilla; eduskuntapuheessa se kantaa samanaikaisesti työtä, tuottavuutta ja turvallisuutta."
+      wikipedia: https://fi.wikipedia.org/wiki/Automaatio
+      signifiers:
+        symbols: ["automaatio", "automatisointi", "automatisoitu"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis]
+    provenance: public-theory
+    state: PROVISIONAL
+
+  - kind: sign
+    id: data_centre
+    english:
+      signified: Data centre
+      definition: "Physical AI infrastructure; the term links compute to energy, land and regional policy."
+      wikipedia: https://en.wikipedia.org/wiki/Data_center
+      signifiers:
+        symbols: ["data centre", "data center", "datacentre"]
+    finnish:
+      signified: Datakeskus
+      definition: "Tekoälyn fyysinen infrastruktuuri; termi kytkee laskentatehon energiaan, maankäyttöön ja aluepolitiikkaan."
+      wikipedia: https://fi.wikipedia.org/wiki/Datakeskus
+      signifiers:
+        symbols: ["datakeskus", "datakeskukset", "datakeskuksia"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis]
+    provenance: public-theory
+    state: PROVISIONAL
+
+  - kind: sign
+    id: open_source
+    english:
+      signified: Open source
+      definition: "A licensing and governance claim about code and weights; in AI policy it is contested between competition, security and sovereignty arguments."
+      wikipedia: https://en.wikipedia.org/wiki/Open_source
+      signifiers:
+        symbols: ["open source", "open-source", "open weights"]
+    finnish:
+      signified: Avoin lähdekoodi
+      definition: "Lisenssi- ja hallintavaatimus koodista ja painoista; tekoälypolitiikassa kilpailun, turvallisuuden ja suvereniteetin argumentit kamppailevat sen merkityksestä."
+      wikipedia: https://fi.wikipedia.org/wiki/Avoin_l%C3%A4hdekoodi
+      signifiers:
+        symbols: ["avoin lähdekoodi", "avoin", "avointa lähdekoodia"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis]
+    provenance: public-theory
+    state: PROVISIONAL
+
+  # ---------------------------------------------------------------------------------------------
+  # Formations: provisional aggregation anchors inherited from ai26 v2. Never an actor's ideology.
+  # ---------------------------------------------------------------------------------------------
+  - kind: formation
+    id: accelerationist
+    english:
+      label: Accelerationist
+      definition: "Discourse linking accelerated AI or technological development to desirable transformation, growth or abundance. Techno-optimism and e/acc are not assumed synonymous."
+    finnish:
+      label: Kiihdytysajattelu
+      definition: "Diskurssi, joka kytkee tekoälyn tai teknologian nopeuttamisen toivottuun muutokseen, kasvuun tai runsauteen. Tekno-optimismi ja e/acc eivät ole synonyymeja."
+    aliases: [accelerationism, techno-optimism, e/acc]
+    provenance: public-paper
+    state: PROVISIONAL
+
+  - kind: formation
+    id: existential_risk
+    english:
+      label: Existential risk
+      definition: "Discourse centred on catastrophic or existential AI risk. 'Doomer' is a situated, contested label; neutral retrieval prefers x-risk language."
+    finnish:
+      label: Eksistentiaalinen riski
+      definition: "Diskurssi, jonka keskiössä on katastrofaalinen tai eksistentiaalinen tekoälyriski. 'Doomer' on tilannesidonnainen ja kiistelty nimitys."
+    aliases: [doomerism, x-risk, catastrophic risk]
+    provenance: public-paper
+    state: PROVISIONAL
+
+  - kind: formation
+    id: left_accelerationist
+    english:
+      label: Left accelerationist
+      definition: "Technology-positive projects tied to egalitarian, postcapitalist or redistributive politics."
+    finnish:
+      label: Vasemmistokiihdytysajattelu
+      definition: "Teknologiapositiiviset hankkeet, jotka kytkeytyvät tasa-arvoiseen, jälkikapitalistiseen tai uudelleenjakavaan politiikkaan."
+    aliases: [left-wing accelerationism, post-work techno-optimism]
+    provenance: public-paper
+    state: PROVISIONAL
+
+  - kind: formation
+    id: ai_safety
+    english:
+      label: AI safety
+      definition: "Alignment, evaluation, guardrails, pacing, standards and incident reporting; broader than existential risk and overlapping with it."
+    finnish:
+      label: Tekoälyn turvallisuus
+      definition: "Linjaus, arviointi, suojakaiteet, tahdin hidastaminen, standardit ja incidenttien raportointi; laajempi kuin eksistentiaalinen riski ja limittyy sen kanssa."
+    aliases: [alignment, AI safety]
+    provenance: public-paper
+    state: PROVISIONAL
+
+  - kind: formation
+    id: critical_ai
+    english:
+      label: Critical AI
+      definition: "Power, labour, inequality, discrimination, surveillance, extraction and hype critique; no single unified doctrine assumed."
+    finnish:
+      label: Kriittinen tekoälytutkimus
+      definition: "Valta, työ, eriarvoisuus, syrjintä, valvonta, riisto ja hypekritiikki; ei oleteta yhtä yhtenäistä oppirakennelmaa."
+    aliases: [critical AI studies, AI critique]
+    provenance: public-paper
+    state: PROVISIONAL
+
+  - kind: formation
+    id: anti_ai
+    english:
+      label: Anti-AI and deployment resistance
+      definition: "Opposition to a specific deployment is not automatically opposition to AI in general; pause, ban, job displacement, creator rights and data-centre opposition are distinct claims."
+    finnish:
+      label: Tekoälyn vastustus
+      definition: "Tietyn käyttöönoton vastustaminen ei ole automaattisesti tekoälyn vastustamista yleensä; tauko, kielto, työn syrjäytyminen, tekijänoikeudet ja datakeskusvastustus ovat erillisiä väitteitä."
+    aliases: [AI resistance, deployment resistance]
+    provenance: public-paper
+    state: PROVISIONAL
+
+  - kind: sign
+    id: justice
+    english:
+      signified: "Justice"
+      definition: "Allocation of rights, burdens and opportunities; compare distributive, procedural and national claims."
+      signifiers:
+        symbols: ["justice","fairness"]
+    finnish:
+      signified: "Oikeudenmukaisuus"
+      definition: "Oikeuksien, vastuiden ja mahdollisuuksien jakautuminen; vertaile jakoa, menettelyä ja kansallisia vaatimuksia."
+      signifiers:
+        symbols: ["oikeudenmukaisuus","reiluus"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://www.sdp.fi/ajankohtaista/sdpn-poliittinen-ohjelma-rakentaa-oikeudenmukaisempaa-talouskasvua/"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
+
+  - kind: sign
+    id: freedom
+    english:
+      signified: "Freedom"
+      definition: "Individual, collective or institutional autonomy; test how limits and obligations are articulated."
+      signifiers:
+        symbols: ["freedom","liberty"]
+    finnish:
+      signified: "Vapaus"
+      definition: "Yksilön, yhteisön tai instituution autonomia; tarkastele rajoja ja velvollisuuksia."
+      signifiers:
+        symbols: ["vapaus","vapaampi"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://www.kokoomus.fi/eduskuntavaalit/"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
+
+  - kind: sign
+    id: security
+    english:
+      signified: "Security"
+      definition: "Protection against harm; distinguish social, economic, military, border and personal security in context."
+      signifiers:
+        symbols: ["security","safety"]
+    finnish:
+      signified: "Turvallisuus"
+      definition: "Suoja haitoilta; erota sosiaalinen, taloudellinen, sotilaallinen, rajaturvallisuus ja henkilökohtainen turvallisuus."
+      signifiers:
+        symbols: ["turvallisuus","turva"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://www.sdp.fi/ajankohtaista/sdpn-poliittinen-ohjelma-rakentaa-oikeudenmukaisempaa-talouskasvua/"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
+
+  - kind: sign
+    id: responsibility
+    english:
+      signified: "Responsibility"
+      definition: "Obligation and accountability; ask who bears responsibility and to whom."
+      signifiers:
+        symbols: ["responsibility","accountability"]
+    finnish:
+      signified: "Vastuu"
+      definition: "Velvollisuus ja tilivelvollisuus; kysy kuka kantaa vastuuta ja kenelle."
+      signifiers:
+        symbols: ["vastuu","vastuuta"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://www.perussuomalaiset.fi/ajankohtaista/kotimaa-kutsuu-kantamaan-vastuuta-perussuomalaisten-maahanmuuttopoliittinen-ohjelma-on-julkaistu/"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
+
+  - kind: sign
+    id: welfare_state
+    english:
+      signified: "Welfare state"
+      definition: "Public institutions for welfare and social protection; compare claims about rights, funding and fiscal sustainability."
+      signifiers:
+        symbols: ["welfare state"]
+    finnish:
+      signified: "Hyvinvointivaltio"
+      definition: "Hyvinvoinnin ja sosiaaliturvan julkiset instituutiot; vertaile oikeuksia, rahoitusta ja taloudellista kestävyyttä koskevia väitteitä."
+      wikipedia: https://fi.wikipedia.org/wiki/Hyvinvointivaltio
+      signifiers:
+        symbols: ["hyvinvointivaltio","hyvinvointiyhteiskunta"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://www.sdp.fi/tutustu/politiikka/poliittinen-ohjelma/"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
+
+  - kind: sign
+    id: economic_growth
+    english:
+      signified: "Economic growth"
+      definition: "Expansion of economic output; distinguish claims about growth's means, beneficiaries and ecological constraints."
+      signifiers:
+        symbols: ["economic growth","growth"]
+    finnish:
+      signified: "Talouskasvu"
+      definition: "Taloudellisen tuotannon kasvu; erota kasvun keinoja, hyötyjiä ja ekologisia rajoja koskevat väitteet."
+      wikipedia: https://fi.wikipedia.org/wiki/Talouskasvu
+      signifiers:
+        symbols: ["talouskasvu","kasvu"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://www.kokoomus.fi/tavoiteohjelma/talous/"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
+
+  - kind: sign
+    id: people
+    english:
+      signified: "The people"
+      definition: "Collective political subject invoked in discourse; determine who is included and excluded from evidence."
+      signifiers:
+        symbols: ["the people","citizens"]
+    finnish:
+      signified: "Kansa"
+      definition: "Diskurssissa nimetty kollektiivinen poliittinen subjekti; tunnista aineistosta mukaan luetut ja ulossuljetut."
+      signifiers:
+        symbols: ["kansa","kansalaiset","suomalaiset"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://www.perussuomalaiset.fi/yhteystiedot/kansanedustajat/"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
+
+  - kind: sign
+    id: democracy
+    english:
+      signified: "Democracy"
+      definition: "Political participation and public decision-making; distinguish competing accounts of representation and sovereignty."
+      signifiers:
+        symbols: ["democracy"]
+    finnish:
+      signified: "Demokratia"
+      definition: "Poliittinen osallistuminen ja julkinen päätöksenteko; erota edustusta ja suvereniteettia koskevat käsitykset."
+      wikipedia: https://fi.wikipedia.org/wiki/Demokratia
+      signifiers:
+        symbols: ["demokratia","kansanvalta"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://www.vihreat.fi/vihreiden-puolueohjelma-2027-2031/"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
+
+  - kind: sign
+    id: freedom_of_expression
+    english:
+      signified: "Freedom of expression"
+      definition: "Right to express opinions; compare claims about restrictions, responsibility and rights."
+      signifiers:
+        symbols: ["freedom of expression","free speech"]
+    finnish:
+      signified: "Sananvapaus"
+      definition: "Oikeus ilmaista mielipiteitä; vertaile rajoituksia, vastuuta ja oikeuksia koskevia väitteitä."
+      wikipedia: https://fi.wikipedia.org/wiki/Sananvapaus
+      signifiers:
+        symbols: ["sananvapaus","ilmaisunvapaus"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://fi.wikipedia.org/wiki/Sananvapaus"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
+
+  - kind: sign
+    id: sustainability
+    english:
+      signified: "Sustainability"
+      definition: "Continuity of social, ecological or economic conditions; preserve the specific dimension in context."
+      signifiers:
+        symbols: ["sustainability","sustainable"]
+    finnish:
+      signified: "Kestävyys"
+      definition: "Sosiaalisten, ekologisten tai taloudellisten edellytysten jatkuvuus; säilytä asiayhteydessä ilmaistu ulottuvuus."
+      signifiers:
+        symbols: ["kestävyys","kestävä"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://www.vihreat.fi/vihreiden-puolueohjelma-2027-2031/"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
+
+  - kind: sign
+    id: equality
+    english:
+      signified: "Equality"
+      definition: "Equal standing and opportunities; compare the subject, scope and proposed measures."
+      signifiers:
+        symbols: ["equality","equal opportunity"]
+    finnish:
+      signified: "Tasa-arvo"
+      definition: "Yhtäläinen asema ja mahdollisuudet; vertaile subjektia, laajuutta ja ehdotettuja keinoja."
+      signifiers:
+        symbols: ["tasa-arvo","yhdenvertaisuus"]
+    candidates: [floating_signifier]
+    stages: [collection, phase1, analysis, visualization]
+    provenance: model
+    state: discovered
+    sources:
+      - citation: "https://www.vihreat.fi/ohjelmat/tasa-arvo-ja-yhdenvertaisuusohjelma/"
+        locator: "Public source, accessed 2026-12-08; seed for retrieval, not theory proof"
+    evidence_requirements: "Compare competing contextual articulations; retain original evidence and alternatives."
+    must_not_license: "No actor ideology, floating or empty signifier classification from a keyword alone."
+
+  # Issue #309: research topics, not observed signs or formation assignments.
+  - {"kind":"topic","id":"data_centres","english":{"label":"Data centers","definition":"Physical facilities housing computing infrastructure.","aliases":["data center","data centers","data centre","data centres","data center water footprint","hyperscale data centre"]},"finnish":{"label":"datakeskukset","definition":"Laskentainfrastruktuuria sisältävät fyysiset laitokset.","aliases":["datakeskukset","konesalit","datakeskus","datakeskusten","konesali","datakeskusten sähkönkulutus","datakeskuksen hukkalämpö","konesalien vedenkulutus"]},"provenance":"model","state":"discovered","research_question":{"english":"How are data centers articulated as investment, infrastructure or environmental burdens?","finnish":"Miten datakeskukset artikuloidaan investointeina, infrastruktuurina tai ympäristökuormana?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Resource Management Challenges in AI-Driven Data Centers (2026)","url":"https://doi.org/10.3390/resources15090115","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"}],"coding_guidance":"Retain source context and distinguish mention from endorsement. Distinguish projected and measured energy, direct and indirect water, local and global footprint; record units and period.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match.","relations":[{"target":"data_centre","relationship":"related_sign"}]}
+  - {"kind":"topic","id":"surveillance_capitalism","english":{"label":"Surveillance capitalism","definition":"Commercial accumulation through monitoring and monetizing behavioral data.","aliases":["Surveillance capitalism"]},"finnish":{"label":"valvontakapitalismi","definition":"Kaupallinen kasautuminen käyttäytymisdatan seurannan ja kaupallistamisen avulla.","aliases":["valvontakapitalismi"]},"provenance":"model","state":"discovered","research_question":{"english":"How are surveillance and data monetization legitimized or contested?","finnish":"Miten valvontaa ja datan kaupallistamista oikeutetaan tai vastustetaan?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Shoshana Zuboff, The Age of Surveillance Capitalism (candidate reference)","locator":"Background reading lead; verify before evidentiary use"},{"citation":"Corporate Quasi-Sovereignty: Big Tech and the Politics of Sovereign Authority in the Digital Age (2026)","url":"https://doi.org/10.1111/psj.70142","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"}],"coding_guidance":"Retain source context and distinguish mention from endorsement.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"drone_warfare","english":{"label":"Drone warfare","definition":"Military use of unmanned aircraft and associated systems.","aliases":["Drone warfare","autonomous weapons","military AI"]},"finnish":{"label":"droonisodankäynti","definition":"Miehittämättömien ilma-alusten ja niihin liittyvien järjestelmien sotilaallinen käyttö.","aliases":["droonisodankäynti","lennokkisodankäynti","droonisodankäynnin","autonomiset asejärjestelmät"]},"provenance":"model","state":"discovered","research_question":{"english":"How are autonomy, military necessity and accountability articulated?","finnish":"Miten autonomia, sotilaallinen välttämättömyys ja vastuu artikuloidaan droonisodankäynnissä?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"SIPRI, Towards Multilateral Policy on Autonomous Weapon Systems (2025 report)","url":"https://www.sipri.org/publications/2025/other-publications/towards-multilateral-policy-autonomous-weapon-systems","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"}],"coding_guidance":"Retain source context and distinguish mention from endorsement. Distinguish remote-controlled platforms, autonomy and AI decision support; focus on law, accountability and political discourse.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"data_colonialism","english":{"label":"Data colonialism","definition":"Appropriation of data and social life through unequal relations of power.","aliases":["Data colonialism","algorithmic colonialism","digital colonialism","data sovereignty"]},"finnish":{"label":"datakolonialismi","definition":"Datan ja sosiaalisen elämän haltuunotto eriarvoisten valtasuhteiden kautta.","aliases":["datakolonialismi","datakolonialismin","digitaalinen kolonialismi","datasuvereniteetti"]},"provenance":"model","state":"discovered","research_question":{"english":"How are global inequalities in data appropriation and sovereignty represented?","finnish":"Miten datan haltuunoton ja datasuvereniteetin globaalit eriarvoisuudet esitetään?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Couldry & Mejias, The Costs of Connection; Data Grab","locator":"Background reading lead; verify before evidentiary use"},{"citation":"Digital colonialism, techno-sovereignty, and infrastructural power (2026)","url":"https://doi.org/10.3389/fpos.2026.1811790","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"},{"citation":"Digital Colonialism and Algorithmic Power: Data Sovereignty and AI Governance in the Global South (2026)","url":"https://doi.org/10.5709/alp-02.01.2026-03","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"}],"coding_guidance":"Retain source context and distinguish mention from endorsement.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"agent_swarms","english":{"label":"Agent swarms","definition":"Coordinated groups of software agents.","aliases":["Agent swarms","multi-agent systems","LLM agents"]},"finnish":{"label":"tekoälyagenttien parvet","definition":"Ohjelmistoagenttien koordinoidut ryhmät.","aliases":["tekoälyagenttien parvet","moniagenttijärjestelmät","tekoälyagenttien","moniagenttijärjestelmä"]},"provenance":"model","state":"discovered","research_question":{"english":"How are collective AI agency and human oversight framed?","finnish":"Miten tekoälyn kollektiivinen toimijuus ja ihmisen valvonta kehystetään?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Understanding Agent Scaling in LLM-Based Multi-Agent Systems via Diversity (2026 preprint)","url":"https://arxiv.org/abs/2602.03794","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"}],"coding_guidance":"Distinguish software-agent swarms from physical drone swarms. Distinguish benchmark results, coordination architecture, task structure and general capability claims.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"nonhuman_intelligence","english":{"label":"Non-human intelligence","definition":"Intelligence attributed to entities other than humans.","aliases":["Non-human intelligence"]},"finnish":{"label":"ei-inhimillinen älykkyys","definition":"Muille kuin ihmisille annettu älykkyyden määre.","aliases":["ei-inhimillinen älykkyys","NHI"]},"provenance":"model","state":"discovered","research_question":{"english":"How are claims about non-human intelligence distinguished, legitimized and disputed?","finnish":"Miten ei-inhimillistä älykkyyttä koskevia väitteitä erotellaan, oikeutetaan ja kiistetään?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Identifying indicators of consciousness in AI systems (2025 online)","url":"https://doi.org/10.1016/j.tics.2025.10.011","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"}],"coding_guidance":"Distinguish animal cognition, AI and UAP-related claims; no inference of extraterrestrial existence.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"conscious_ai","english":{"label":"Conscious AI","definition":"Claims or questions about subjective experience in AI systems.","aliases":["Conscious AI","AI sentience","machine consciousness","seemingly conscious AI"]},"finnish":{"label":"tietoinen tekoäly","definition":"Tekoälyjärjestelmien subjektiivista kokemusta koskevat väitteet ja kysymykset.","aliases":["tietoinen tekoäly","tekoälyn tietoisuus","konetietoisuus","tekoälyn tietoisuudesta"]},"provenance":"model","state":"discovered","research_question":{"english":"How are machine consciousness, moral status and skepticism articulated?","finnish":"Miten koneiden tietoisuus, moraalinen asema ja epäily artikuloidaan?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Identifying indicators of consciousness in AI systems (2025 online)","url":"https://doi.org/10.1016/j.tics.2025.10.011","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"},{"citation":"Seemingly conscious AI risks (2026)","url":"https://doi.org/10.1007/s43681-026-01294-x","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"},{"citation":"Calibration and transfer in indicator-based assessments of artificial consciousness (2026)","url":"https://doi.org/10.1093/nc/niag061","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"}],"coding_guidance":"Retain source context and distinguish mention from endorsement. Distinguish subjective experience, attributed consciousness, theory-derived indicators and their calibration; self-report is not proof.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"apocalyptic_authoritarianism","english":{"label":"Apocalyptic authoritarianism","definition":"Political projects that connect catastrophic futures to authoritarian responses.","aliases":["end times fascism","apocalyptic authoritarianism","apocalyptic politics"]},"finnish":{"label":"apokalyptinen autoritarismi","definition":"Katastrofaalisia tulevaisuuskuvia autoritaarisiin ratkaisuihin yhdistävät poliittiset hankkeet.","aliases":["apokalyptinen autoritarismi","lopun aikojen fasismi","apokalyptinen politiikka"]},"provenance":"model","state":"discovered","research_question":{"english":"How do narratives of catastrophe, selective survival and elite exit legitimate political exclusion?","finnish":"Miten katastrofia, valikoivaa selviytymistä ja eliittien irtautumista koskevat kertomukset oikeuttavat poliittista ulossulkemista?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"End Times Fascism (supplied edition; full metadata and locators pending)","locator":"Background reading lead; verify before evidentiary use"},{"citation":"Materialized Science Fiction: The Tech Oligarchy’s Blueprint for a New Global Order (2026)","url":"https://doi.org/10.1093/isagsq/ksag002","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"}],"coding_guidance":"Original critical label is attributed; related concepts: supremacist survivalism, elite exit, apocalyptic politics. Do not equate catastrophe narratives with fascism.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"techno_authoritarianism","english":{"label":"Techno-authoritarianism","definition":"Political projects linking technological authority to restricted democratic accountability.","aliases":["Nerd Reich","tech fascism","techno-fascism","technofascism","corporate sovereignty","techno-libertarianism"]},"finnish":{"label":"teknologia-autoritarismi","definition":"Teknologista valtaa rajoitettuun demokraattiseen vastuuseen yhdistävät poliittiset hankkeet.","aliases":["teknologia-autoritarismi","teknofasismi","yritysten suvereniteetti"]},"provenance":"model","state":"discovered","research_question":{"english":"How are technological elites, corporate sovereignty and alternatives to democracy articulated?","finnish":"Miten teknologiaeliitit, yritysten suvereniteetti ja demokratian vaihtoehdot artikuloidaan?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Gil Duran, The Nerd Reich (supplied edition; locators pending)","locator":"Background reading lead; verify before evidentiary use"},{"citation":"Technofascism: AI, Big Tech, and the new authoritarianism (2026)","url":"https://doi.org/10.1007/s00146-026-02862-9","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"},{"citation":"Corporate Quasi-Sovereignty: Big Tech and the Politics of Sovereign Authority in the Digital Age (2026)","url":"https://doi.org/10.1111/psj.70142","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"}],"coding_guidance":"Related concepts: Dark Enlightenment, neoreaction, network state, secession. No automatic ideology attribution. Treat corporate quasi-sovereignty, technofascism and techno-libertarianism as related but distinct theoretical constructs, not synonyms or actor classifications.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"ai_slop","english":{"label":"AI slop","definition":"Pejorative label for perceived low-quality synthetic content.","aliases":["AI slop","AI-generated slop"]},"finnish":{"label":"tekoälyroska","definition":"Heikkolaatuiseksi koettua synteettistä sisältöä kuvaava kielteinen ilmaus.","aliases":["tekoälyroska","tekoälymoska","tekoälyroskaa","tekoälyroskan","tekoälymoskaa"]},"provenance":"model","state":"discovered","research_question":{"english":"How is low-quality synthetic content linked to cultural value, authenticity and platform incentives?","finnish":"Miten heikkolaatuinen tekoälysisältö liitetään kulttuuriseen arvoon, aitouteen ja alustojen kannustimiin?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"AI ‘slop’ is a social judgement (2026)","url":"https://doi.org/10.1038/s41562-026-02639-6","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"},{"citation":"The social and cultural life of artificial intelligence (AI) slop: A research framework (2026)","url":"https://doi.org/10.1177/20539517261506941","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"}],"coding_guidance":"Retain source context and distinguish mention from endorsement. Code the attributed judgment separately from evidence of synthetic generation; content being AI-generated does not establish slop.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"ai_unemployment","english":{"label":"AI unemployment","definition":"Employment loss or anticipated displacement attributed to AI.","aliases":["AI unemployment","AI job displacement","AI-related job losses"]},"finnish":{"label":"tekoälytyöttömyys","definition":"Tekoälyn aiheuttamaksi tulkittu tai ennakoitu työpaikkojen menetys.","aliases":["tekoälytyöttömyys","tekoälyn aiheuttama työttömyys","tekoälytyöttömyyttä","tekoälyn aiheuttamat irtisanomiset"]},"provenance":"model","state":"discovered","research_question":{"english":"How are job displacement, productivity and redistribution contested?","finnish":"Miten työpaikkojen katoamisesta, tuottavuudesta ja tulonjaosta kamppaillaan?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Brynjolfsson, Chandar & Chen, Canaries in the Coal Mine? (2026 revision; working paper)","url":"https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"}],"coding_guidance":"Retain source context and distinguish mention from endorsement. Distinguish exposure, adoption, task substitution, hiring, employment and unemployment; record geography, period, denominator and causal claim separately.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"recursive_self_improvement","english":{"label":"Recursive self-improvement (RSI; original recurrent self-improvement)","definition":"Hypothesized improvement of a system's capacity to improve itself.","aliases":["recursive self-improvement","RSI","recurrent self-improvement"]},"finnish":{"label":"rekursiivinen itsensä kehittäminen","definition":"Oletettu järjestelmän kyky kehittää omaa itsensä kehittämisen kykyään.","aliases":["rekursiivinen itsensä kehittäminen"]},"provenance":"model","state":"discovered","research_question":{"english":"How is recursive improvement constructed as opportunity, prediction or threat?","finnish":"Miten rekursiivinen itsensä kehittäminen rakennetaan mahdollisuudeksi, ennusteeksi tai uhaksi?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Nick Bostrom, Superintelligence","locator":"Background reading lead; verify before evidentiary use"}],"coding_guidance":"Repeated optimization is not necessarily recursive self-improvement.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"ai_alignment","english":{"label":"AI alignment","definition":"Efforts to align AI behavior with specified goals, values or constraints.","aliases":["AI alignment","alignment research","AI control problem"]},"finnish":{"label":"tekoälyn arvojen ja tavoitteiden yhteensovittaminen","definition":"Pyrkimykset sovittaa tekoälyn toiminta määriteltyihin tavoitteisiin, arvoihin tai rajoitteisiin.","aliases":["tekoälyn arvojen ja tavoitteiden yhteensovittaminen","tekoälyn linjaaminen","tekoälyn linjaus","tekoälyn hallintaongelma"]},"provenance":"model","state":"discovered","research_question":{"english":"Whose values and goals define aligned AI?","finnish":"Kenen arvot ja tavoitteet määrittävät yhteensovitetun tekoälyn?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Nick Bostrom, Superintelligence","locator":"Background reading lead; verify before evidentiary use"}],"coding_guidance":"Retain source context and distinguish mention from endorsement.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"stochastic_parrots","english":{"label":"Stochastic parrots","definition":"Critical metaphor for language models that generate linguistic patterns without established understanding.","aliases":["Stochastic parrots"]},"finnish":{"label":"stokastiset papukaijat","definition":"Kriittinen metafora kielimalleille, jotka tuottavat kielellisiä rakenteita ilman osoitettua ymmärrystä.","aliases":["stokastiset papukaijat"]},"provenance":"model","state":"discovered","research_question":{"english":"How is the metaphor used to contest understanding and AI competence?","finnish":"Miten metaforaa käytetään tekoälyn ymmärryksen ja kyvykkyyden kyseenalaistamiseen?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Bender et al., On the Dangers of Stochastic Parrots (2021)","locator":"Background reading lead; verify before evidentiary use"},{"citation":"Identifying indicators of consciousness in AI systems (2025 online)","url":"https://doi.org/10.1016/j.tics.2025.10.011","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"}],"coding_guidance":"Retain source context and distinguish mention from endorsement.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"transhumanism","english":{"label":"Transhumanism","definition":"Movement concerned with technological enhancement of human capacities.","aliases":["Transhumanism"]},"finnish":{"label":"transhumanismi","definition":"Ihmisen kykyjen teknologiseen parantamiseen keskittyvä aatesuuntaus.","aliases":["transhumanismi"]},"provenance":"model","state":"discovered","research_question":{"english":"How are human enhancement, autonomy and inequality articulated?","finnish":"Miten ihmisen kykyjen parantaminen, autonomia ja eriarvoisuus artikuloidaan?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Bess & Pasulka (eds.), Posthumanism (2018)","locator":"Background reading lead; verify before evidentiary use"}],"coding_guidance":"Retain source context and distinguish mention from endorsement.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"posthumanism","english":{"label":"Posthumanism","definition":"Diverse approaches questioning human exceptionalism or exploring transformations beyond the human.","aliases":["Posthumanism"]},"finnish":{"label":"posthumanismi","definition":"Ihmisen erityisasemaa kyseenalaistavat tai ihmisen ylittäviä muutoksia tutkivat suuntaukset.","aliases":["posthumanismi"]},"provenance":"model","state":"discovered","research_question":{"english":"How are human exceptionalism, nonhuman agency and technological transformation contested?","finnish":"Miten ihmisen erityisasemasta, ei-inhimillisestä toimijuudesta ja teknologisesta muutoksesta kamppaillaan?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Bess & Pasulka (eds.), Posthumanism (2018), introduction","locator":"Background reading lead; verify before evidentiary use"}],"coding_guidance":"Distinguish critical posthumanism from enhancement-oriented transhumanism.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"longtermism","english":{"label":"Longtermism","definition":"Ethical view assigning substantial importance to the long-run future.","aliases":["Longtermism"]},"finnish":{"label":"longtermismi","definition":"Pitkän aikavälin tulevaisuudelle huomattavaa painoarvoa antava eettinen näkemys.","aliases":["longtermismi","pitkän aikavälin etiikka"]},"provenance":"model","state":"discovered","research_question":{"english":"How are future generations weighed against present needs?","finnish":"Miten tulevien sukupolvien etuja punnitaan suhteessa nykyisiin tarpeisiin?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"}],"coding_guidance":"Retain source context and distinguish mention from endorsement.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"effective_altruism","english":{"label":"Effective altruism","definition":"Movement using evidence and reasoning to improve the impact of altruistic action.","aliases":["effective altruism","EA"]},"finnish":{"label":"efektiivinen altruismi","definition":"Näyttöä ja päättelyä altruistisen toiminnan vaikuttavuuden parantamiseen käyttävä liike.","aliases":["efektiivinen altruismi","vaikuttava altruismi","tehokas altruismi"]},"provenance":"model","state":"discovered","research_question":{"english":"How are evidence, moral priorities and resource allocation articulated?","finnish":"Miten näyttö, moraaliset painopisteet ja resurssien kohdentaminen artikuloidaan?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"}],"coding_guidance":"Retain source context and distinguish mention from endorsement.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"rationalist_movement","english":{"label":"Rationalism","definition":"Contemporary community emphasizing probabilistic reasoning and epistemic practice.","aliases":["Rationalism"]},"finnish":{"label":"rationalismi","definition":"Todennäköisyyspäättelyä ja tiedollisia käytäntöjä korostava nykyinen yhteisö.","aliases":["rationalismi","rationalistiyhteisö"]},"provenance":"model","state":"discovered","research_question":{"english":"How does the contemporary rationalist movement frame knowledge, risk and decision-making?","finnish":"Miten nykyinen rationalistiliike kehystää tiedon, riskit ja päätöksenteon?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"}],"coding_guidance":"Distinguish contemporary rationalist community from philosophical rationalism.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"effective_accelerationism","english":{"label":"Effective accelerationism (e/acc)","definition":"Movement advocating accelerated technological development under the e/acc label.","aliases":["effective accelerationism","e/acc"]},"finnish":{"label":"efektiivinen akselerationismi","definition":"Teknologisen kehityksen kiihdyttämistä e/acc-tunnuksen alla ajava liike.","aliases":["efektiivinen akselerationismi","kiihdytysajattelu"]},"provenance":"model","state":"discovered","research_question":{"english":"How is technological acceleration legitimized and opposed?","finnish":"Miten teknologista kiihdyttämistä oikeutetaan ja vastustetaan?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"}],"coding_guidance":"Retain source context and distinguish mention from endorsement.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"cosmism","english":{"label":"Cosmism","definition":"Traditions connecting human transformation with cosmic futures.","aliases":["Cosmism"]},"finnish":{"label":"kosmismi","definition":"Ihmisen muutosta kosmisiin tulevaisuuksiin yhdistävät ajatteluperinteet.","aliases":["kosmismi"]},"provenance":"model","state":"discovered","research_question":{"english":"How are immortality, cosmic expansion and human destiny articulated?","finnish":"Miten kuolemattomuus, kosminen laajentuminen ja ihmiskunnan kohtalo artikuloidaan?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Bess & Pasulka (eds.), Posthumanism (2018), chapter 13","locator":"Background reading lead; verify before evidentiary use"}],"coding_guidance":"Distinguish Russian cosmism from contemporary cosmic-future discourse.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"anthropocene","english":{"label":"Anthropocene","definition":"Concept describing human-driven planetary transformation.","aliases":["Anthropocene"]},"finnish":{"label":"antroposeeni","definition":"Ihmistoiminnan aiheuttamaa planetaarista muutosta kuvaava käsite.","aliases":["antroposeeni"]},"provenance":"model","state":"discovered","research_question":{"english":"How is AI situated within planetary environmental transformation?","finnish":"Miten tekoäly sijoitetaan planetaariseen ympäristömuutokseen?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Bess & Pasulka (eds.), Posthumanism (2018), introduction","locator":"Background reading lead; verify before evidentiary use"},{"citation":"Resource Management Challenges in AI-Driven Data Centers (2026)","url":"https://doi.org/10.3390/resources15090115","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"}],"coding_guidance":"Retain source context and distinguish mention from endorsement.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"simulation_hypothesis","english":{"label":"Simulation hypothesis","definition":"Hypothesis that experienced reality is computationally simulated.","aliases":["Simulation hypothesis"]},"finnish":{"label":"simulaatiohypoteesi","definition":"Hypoteesi siitä, että koettu todellisuus on laskennallisesti simuloitu.","aliases":["simulaatiohypoteesi"]},"provenance":"model","state":"discovered","research_question":{"english":"How are computational reality narratives mobilized in AI discourse?","finnish":"Miten laskennallista todellisuutta koskevia kertomuksia käytetään tekoälydiskurssissa?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Rizwan Virk, The Simulation Hypothesis (content verification pending)","locator":"Background reading lead; verify before evidentiary use"}],"coding_guidance":"Retain source context and distinguish mention from endorsement.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"superintelligence","english":{"label":"Superintelligence","definition":"Hypothetical intelligence substantially exceeding human capabilities across relevant domains.","aliases":["Superintelligence"]},"finnish":{"label":"superäly","definition":"Hypoteettinen älykkyys, joka ylittää ihmisen kyvyt huomattavasti olennaisilla alueilla.","aliases":["superäly"]},"provenance":"model","state":"discovered","research_question":{"english":"How is superintelligence articulated as salvation, competitive advantage or existential risk?","finnish":"Miten superäly artikuloidaan pelastuksena, kilpailuetuna tai eksistentiaalisena riskinä?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Nick Bostrom, Superintelligence","locator":"Background reading lead; verify before evidentiary use"}],"coding_guidance":"Retain source context and distinguish mention from endorsement.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"artificial_general_intelligence","english":{"label":"Artificial general intelligence","definition":"Contested concept of broadly capable general-purpose AI.","aliases":["Artificial general intelligence"]},"finnish":{"label":"yleinen tekoäly","definition":"Kiistanalainen käsite laaja-alaisesti kyvykkäästä yleiskäyttöisestä tekoälystä.","aliases":["yleinen tekoäly","AGI"]},"provenance":"model","state":"discovered","research_question":{"english":"How do actors contest AGI definitions, timelines and governance?","finnish":"Miten toimijat kiistelevät yleisen tekoälyn määritelmistä, aikatauluista ja hallinnasta?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Karen Hao, Empire of AI; Bostrom, Superintelligence","locator":"Background reading lead; verify before evidentiary use"}],"coding_guidance":"Retain source context and distinguish mention from endorsement.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"cyberpunk","english":{"label":"Cyberpunk","definition":"Genre and cultural imagery combining advanced technology and social inequality.","aliases":["Cyberpunk"]},"finnish":{"label":"kyberpunk","definition":"Korkean teknologian ja yhteiskunnallisen eriarvoisuuden yhdistävä lajityyppi ja kuvasto.","aliases":["kyberpunk"]},"provenance":"model","state":"discovered","research_question":{"english":"How are cyberpunk imaginaries mobilized to interpret technological power?","finnish":"Miten kyberpunkin kuvastoja käytetään teknologisen vallan tulkintaan?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Materialized Science Fiction: The Tech Oligarchy’s Blueprint for a New Global Order (2026)","url":"https://doi.org/10.1093/isagsq/ksag002","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"}],"coding_guidance":"Retain source context and distinguish mention from endorsement.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"cyborg","english":{"label":"Cyborg","definition":"Human-machine hybrid or technologically integrated organism.","aliases":["Cyborg"]},"finnish":{"label":"kyborgi","definition":"Ihmisen ja koneen hybridi tai teknologisesti integroitunut organismi.","aliases":["kyborgi"]},"provenance":"model","state":"discovered","research_question":{"english":"How are human-machine assemblages and agency represented?","finnish":"Miten ihmisen ja koneen sommitelmia sekä toimijuutta esitetään?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Bess & Pasulka (eds.), Posthumanism (2018), chapter 7","locator":"Background reading lead; verify before evidentiary use"},{"citation":"An instantaneous voice-synthesis neuroprosthesis (2025)","url":"https://doi.org/10.1038/s41586-025-09127-3","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"}],"coding_guidance":"Retain source context and distinguish mention from endorsement.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"brain_computer_interface","english":{"label":"Brain-computer interface","definition":"Interface enabling communication between brain activity and a computing system.","aliases":["brain-computer interface","BCI","brain-machine interface","neuroprosthesis","brain-to-voice"]},"finnish":{"label":"aivo-tietokoneliitäntä","definition":"Aivotoiminnan ja tietokonejärjestelmän välisen viestinnän mahdollistava rajapinta.","aliases":["aivo-tietokoneliitäntä","aivo-konerajapinta","BCI","aivokäyttöliittymä","neuroproteesi","aivo-tietokonerajapinta"]},"provenance":"model","state":"discovered","research_question":{"english":"How are neurotechnology, accessibility, consent and enhancement framed?","finnish":"Miten neuroteknologia, saavutettavuus, suostumus ja kykyjen parantaminen kehystetään?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Bess & Pasulka (eds.), Posthumanism (2018), chapter 7","locator":"Background reading lead; verify before evidentiary use"},{"citation":"An instantaneous voice-synthesis neuroprosthesis (2025)","url":"https://doi.org/10.1038/s41586-025-09127-3","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"}],"coding_guidance":"Retain source context and distinguish mention from endorsement. Distinguish clinical evidence from company announcements, individual case studies and speculative enhancement.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"intelligence_explosion","english":{"label":"Intelligence explosion","definition":"Hypothesized rapid increase in intelligence through positive feedback.","aliases":["Intelligence explosion"]},"finnish":{"label":"älykkyysräjähdys","definition":"Oletettu älykkyyden nopea kasvu positiivisen palautteen kautta.","aliases":["älykkyysräjähdys","älyräjähdys"]},"provenance":"model","state":"discovered","research_question":{"english":"How are rapid capability growth and discontinuity narratives articulated?","finnish":"Miten kyvykkyyksien nopea kasvu ja epäjatkuvuutta koskevat kertomukset artikuloidaan?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Nick Bostrom, Superintelligence","locator":"Background reading lead; verify before evidentiary use"}],"coding_guidance":"Retain source context and distinguish mention from endorsement.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"neuralink_discourse","english":{"label":"Neuralink","definition":"Neurotechnology company; a named organization, not a generic interface.","aliases":["Neuralink"]},"finnish":{"label":"Neuralink","definition":"Neuroteknologiayritys; nimetty organisaatio, ei yleinen rajapinta.","aliases":["Neuralink"]},"provenance":"model","state":"discovered","research_question":{"english":"How is Neuralink represented across medical, corporate and enhancement discourses?","finnish":"Miten Neuralinkiä esitetään lääketieteellisissä, yritys- ja kykyjen parantamisen diskursseissa?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"}],"coding_guidance":"Resolve Neuralink separately as an organization.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"ai_incident","english":{"label":"AI incident","definition":"Reported event involving actual or suspected AI-related harm or failure.","aliases":["AI incident","AI incidents","AI-related harm"]},"finnish":{"label":"tekoälypoikkeama","definition":"Raportoitu tapahtuma, johon liittyy todellinen tai epäilty tekoälyhaitta tai -virhe.","aliases":["tekoälypoikkeama","tekoälyvahinko","tekoälyyn liittyvä vaaratilanne","tekoälypoikkeamat","tekoälyvahingot"]},"provenance":"model","state":"discovered","research_question":{"english":"How are failures, harms and responsibility attributed?","finnish":"Miten tekoälyn virheitä, haittoja ja vastuuta määritellään ja kohdennetaan?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"AI Incident Database; OECD AI Incidents Monitor (candidate)","locator":"Background reading lead; verify before evidentiary use"}],"coding_guidance":"Distinguish reported incident from hypothetical risk.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"extractivism","english":{"label":"Extractivism","definition":"Intensive appropriation of resources, labor or data under unequal power relations.","aliases":["extractivism","extractionism"]},"finnish":{"label":"ekstraktivismi","definition":"Resurssien, työn tai datan voimaperäinen haltuunotto eriarvoisissa valtasuhteissa.","aliases":["ekstraktivismi","luonnonvarojen ja datan riistävä hyödyntäminen"]},"provenance":"model","state":"discovered","research_question":{"english":"How are mineral, energy, labor and data extraction connected to AI?","finnish":"Miten mineraalien, energian, työn ja datan hyödyntäminen kytketään tekoälyyn?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Kate Crawford, Atlas of AI; Couldry & Mejias, The Costs of Connection","locator":"Background reading lead; verify before evidentiary use"},{"citation":"Digital colonialism, techno-sovereignty, and infrastructural power (2026)","url":"https://doi.org/10.3389/fpos.2026.1811790","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"},{"citation":"Resource Management Challenges in AI-Driven Data Centers (2026)","url":"https://doi.org/10.3390/resources15090115","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"}],"coding_guidance":"Retain source context and distinguish mention from endorsement.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"ai_chips","english":{"label":"AI chips","definition":"Semiconductors designed or deployed for AI workloads.","aliases":["AI chips"]},"finnish":{"label":"tekoälysirut","definition":"Tekoälylaskentaan suunnitellut tai käytetyt puolijohdepiirit.","aliases":["tekoälysirut","tekoälypiirit"]},"provenance":"model","state":"discovered","research_question":{"english":"How are compute supply, sovereignty and geopolitical competition articulated?","finnish":"Miten laskentakapasiteetin saatavuus, suvereniteetti ja geopoliittinen kilpailu artikuloidaan?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Digital colonialism, techno-sovereignty, and infrastructural power (2026)","url":"https://doi.org/10.3389/fpos.2026.1811790","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"},{"citation":"Resource Management Challenges in AI-Driven Data Centers (2026)","url":"https://doi.org/10.3390/resources15090115","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"}],"coding_guidance":"Retain source context and distinguish mention from endorsement.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"tech_oligarchs","english":{"label":"Tech oligarchs","definition":"Critical label for concentrated technology-sector wealth and political power.","aliases":["Tech oligarchs"]},"finnish":{"label":"teknologiaoligarkit","definition":"Teknologiasektorin keskittynyttä varallisuutta ja poliittista valtaa kuvaava kriittinen ilmaus.","aliases":["teknologiaoligarkit","teknologiaeliitti"]},"provenance":"model","state":"discovered","research_question":{"english":"How is concentrated technological wealth translated into political authority or challenged?","finnish":"Miten keskittynyt teknologiavarallisuus muuttuu poliittiseksi vallaksi tai miten sitä haastetaan?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Yanis Varoufakis, Technofeudalism; Gil Duran, The Nerd Reich","locator":"Background reading lead; verify before evidentiary use"},{"citation":"Technofascism: AI, Big Tech, and the new authoritarianism (2026)","url":"https://doi.org/10.1007/s00146-026-02862-9","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"},{"citation":"Materialized Science Fiction: The Tech Oligarchy’s Blueprint for a New Global Order (2026)","url":"https://doi.org/10.1093/isagsq/ksag002","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"},{"citation":"Corporate Quasi-Sovereignty: Big Tech and the Politics of Sovereign Authority in the Digital Age (2026)","url":"https://doi.org/10.1111/psj.70142","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"}],"coding_guidance":"Retain source context and distinguish mention from endorsement.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"ai_pause","english":{"label":"Pause AI","definition":"Proposals to suspend or slow AI development; distinguish the named movement.","aliases":["Pause AI"]},"finnish":{"label":"tekoälykehityksen tauottaminen","definition":"Ehdotukset tekoälykehityksen keskeyttämisestä tai hidastamisesta; erota nimetty liike.","aliases":["tekoälykehityksen tauottaminen","PauseAI"]},"provenance":"model","state":"discovered","research_question":{"english":"How are moratoria, safety and innovation trade-offs articulated?","finnish":"Miten kehitystauot, turvallisuus ja innovaatioiden väliset jännitteet artikuloidaan?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"}],"coding_guidance":"Resolve PauseAI separately as an organization; generic pause proposals are not membership.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"ai_protest","english":{"label":"AI protest","definition":"Collective protest directed at AI development, deployment or governance.","aliases":["AI protest","AI protests","anti-AI protest"]},"finnish":{"label":"tekoälyprotestit","definition":"Tekoälyn kehittämiseen, käyttöön tai hallintaan kohdistuva kollektiivinen protesti.","aliases":["tekoälyprotestit","tekoälyn vastaiset protestit","tekoälyprotesteja","tekoälyn vastainen protesti"]},"provenance":"model","state":"discovered","research_question":{"english":"What demands and collective identities emerge in protests over AI?","finnish":"Millaisia vaatimuksia ja kollektiivisia identiteettejä tekoälyä koskevissa protesteissa syntyy?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"The social and cultural life of artificial intelligence (AI) slop: A research framework (2026)","url":"https://doi.org/10.1177/20539517261506941","locator":"Publisher/index abstract or landing page, accessed 2026-12-10; full-text review pending"}],"coding_guidance":"Retain source context and distinguish mention from endorsement.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
+  - {"kind":"topic","id":"butlerian_jihad","english":{"label":"Butlerian jihad","definition":"Fictional revolt against thinking machines in Dune, also invoked as a political metaphor.","aliases":["Butlerian jihad"]},"finnish":{"label":"butlerilainen jihad","definition":"Dyyni-teoksen fiktiivinen kapina ajattelevia koneita vastaan, myös poliittisena metaforana.","aliases":["butlerilainen jihad","ajattelevien koneiden vastainen kapina"]},"provenance":"model","state":"discovered","research_question":{"english":"How is the Dune reference used to articulate resistance to AI?","finnish":"Miten Dyyni-viittausta käytetään tekoälyvastarinnan artikuloimiseen?"},"sources":[{"citation":"LaclauGPT issue #309","locator":"Researcher-requested theme; question is a provisional agent formulation"},{"citation":"Frank Herbert, Dune (candidate reference)","locator":"Background reading lead; verify before evidentiary use"}],"coding_guidance":"Distinguish fictional reference, metaphor and actual collective action.","evidence_requirements":"Record original contextual evidence, speaker, date and source provenance.","must_not_license":"No ideology, empirical prevalence or floating/empty signifier classification from a topic match."}
