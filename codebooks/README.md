@@ -163,3 +163,14 @@ and the rules above (unique ids, required bilingual definitions for signs, `mode
 3. Run `python scripts/verify_codebooks.py`.
 4. Open a reviewed PR. A content change is a scientific change: state it in the PR body and keep the
    previous file in place, because earlier results were coded with it.
+
+
+## AI26 v5 research topics (#309)
+
+[ai26.v5.yaml](ai26/ai26.v5.yaml) preserves v4 and adds 37 discovered bilingual topic entries. Each has a research question, definitions, aliases and provenance. The data-centre topic links to the existing sign rather than replacing it. The topic identifiers are not entity identifiers or formation assignments. Research questions are optional metadata; do not activate retrieval or change analysis prompts without module review. Keep the existing deployment pin until tested and approved. Background reading leads require source verification; they are not evidence of prevalence. Operational source lists and literature notes remain private.
+
+For validation, run `python scripts/verify_codebooks.py` and compare against v4; confirm all 37 questions remain bilingual, identifiers are unique, and all new entries have discovered status. Test Finnish morphological matching, ambiguous terms and multiple topic matches in the owning module before activation. Measure coverage separately by arena and language using a documented sample and denominator.
+
+Collaboratively edited by the collective intelligence assemblage Tomi Toivio + LaclauGPT + Language + Internet.
+
+LaclauGPT
