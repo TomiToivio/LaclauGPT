@@ -17,3 +17,10 @@ Diskurssiteoriaa laajennetaan Nico Carpentierin kehittämän diskursiivis-materi
 Merkitsijä on Ferdinand de Saussuren kehittämä strukturalismin käsite. Merkki koostuu merkitsijästä ja merkitystä. Merkitsijä on C.S.Peircen semiotiikan mukaan ikoni, indeksi tai symboli: ikoni on merkityn näköinen (esimerkiksi pilakuva), indeksi viittaa merkittyyn (esimerkiksi tuli ja savu), symbolin liittyminen merkittyyn on puhtaasti sopimuksenvarainen (esimerkiksi kielen sanat, hakaristin kaltaiset poliittiset symbolit). Strukturalismi on noussut laajojen kielimallien myötä uuteen suosioon: Kielimallien voidaan sanoa olevan strukturalistisia, sillä sanan merkitys määrittyy sen suhteeesta muihin sanoihin. Tämä pätee sekä 
 
 
+## Lähteet
+
+Brier, S. (2008). *Cybersemiotics: Why information is not enough!* University of Toronto Press.
+
+Saussure, F. de (2011). *Course in general linguistics* (W. Baskin, Trans.; P. Meisel & H. Saussy, Eds.). Columbia University Press. (Original work published 1916).
+
+Weatherby, L. (2025). *Language machines: Cultural AI and the end of remainder humanism*. University of Minnesota Press.
