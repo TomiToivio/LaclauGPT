@@ -37,8 +37,8 @@ copy that the analysis prompts are built from.
 | `richter_2023` | Richter, Hannah (2023). *The Politics of Orientation: Deleuze Meets Luhmann*. State University of New York Press. | no DOI recorded |
 | `zizek_1989` | Žižek, Slavoj (1989). *The Sublime Object of Ideology*. Verso. | no DOI recorded |
 | `zizek_2004` | Žižek, Slavoj (2004). *Organs without Bodies: On Deleuze and Consequences*. Routledge. | no DOI recorded |
-| `zizek_2020` | Žižek, Slavoj (2020). *Hegel in a Wired Brain*. Bloomsbury Academic. | no DOI recorded |
-| `zizek_2025` | Žižek, Slavoj (2025). *Quantum History*. Bloomsbury Academic. | no DOI recorded |
+| `zizek_2020` | Žižek, Slavoj (2020). *Hegel in a Wired Brain*. Bloomsbury Academic. | ISBN 9781350124424 (EPUB) |
+| `zizek_2025` | Žižek, Slavoj (2025). *Quantum History: A New Materialist Philosophy*. Bloomsbury Academic. | ISBN 9781350566439 (PDF); 9781350566446 (eBook) |
 
 ## 2. Multimodality and social semiotics (source glossaries)
 
@@ -169,6 +169,31 @@ LaclauGPT
 | Saussure, Ferdinand de (2011 [1916]). *Course in General Linguistics*. Translated by Wade Baskin; edited by Perry Meisel and Haun Saussy. Columbia University Press. | 2011 edition, New York |
 
 Theoretical basis for the signifier/signified distinction and relational linguistic value; see #228. Multimodal extension and selection of Laclaudian candidates are LaclauGPT methodological decisions, not claims made by Saussure.
+
+## 6d. Experimental analytical strategies: quantum social science and media archaeology (#284)
+
+Bibliographic metadata from researcher-supplied editions. Optional Stage 3 only; no claim of close reading or empirical validation.
+
+| Reference | Identifier |
+| --- | --- |
+| Plotnitsky, Arkady and Emmanuel Haven, eds. (2023). *The Quantum-Like Revolution: A Festschrift for Andrei Khrennikov*. Springer. | [10.1007/978-3-031-12986-5](https://doi.org/10.1007/978-3-031-12986-5) |
+| Barad, Karen (2007). *Meeting the Universe Halfway: Quantum Physics and the Entanglement of Matter and Meaning*. Duke University Press. | ISBN 9780822388128 |
+| Murphy, Michael P. A. (2021). *Quantum Social Theory for Critical International Relations Theorists: Quantizing Critique*. Palgrave Macmillan. | [10.1007/978-3-030-60111-9](https://doi.org/10.1007/978-3-030-60111-9) |
+| von Baeyer, Hans Christian (2016). *QBism: The Future of Quantum Physics*. Harvard University Press. | ISBN 9780674504646 |
+| Gilder, George (1989). *Microcosm: The Quantum Revolution in Economics and Technology*. Simon & Schuster. | ISBN 0671509691 |
+| Wojciechowski, Bartosz W. (2024). *Quantum Probability Theory, Psychology and Law: Modelling Legal Decision Making with Quantum Principles*. Routledge. | [10.4324/9781003402480](https://doi.org/10.4324/9781003402480) |
+| Khrennikov, Andrei Y. (2023). *Open Quantum Systems in Biology, Cognitive and Social Sciences*. Springer. | [10.1007/978-3-031-29024-4](https://doi.org/10.1007/978-3-031-29024-4) |
+| Bagarello, Fabio (2019). *Quantum Concepts in the Social, Ecological and Biological Sciences*. Cambridge University Press. | [10.1017/9781108684781](https://doi.org/10.1017/9781108684781) |
+| Haven, Emmanuel and Andrei Khrennikov, eds. (2017). *The Palgrave Handbook of Quantum Models in Social Science: Applications and Grand Challenges*. Palgrave Macmillan. | [10.1057/978-1-137-49276-0](https://doi.org/10.1057/978-1-137-49276-0) |
+| Parikka, Jussi (2015). *A Geology of Media*. University of Minnesota Press. | ISBN 9780816695522 |
+| Parikka, Jussi (2010). *Insect Media: An Archaeology of Animals and Technology*. University of Minnesota Press. | ISBN 9780816667406 |
+| Huhtamo, Erkki and Jussi Parikka, eds. (2011). *Media Archaeology: Approaches, Applications, and Implications*. University of California Press. | ISBN not verified in supplied EPUB metadata |
+
+Existing references `zizek_2020` and `zizek_2025` above cover the two additional distinct works; Quantum History PDF and EPUB are not separate works.
+
+Collaboratively edited by Tomi Toivio + LaclauGPT + Language + Internet.
+
+LaclauGPT
 
 ## 7. How to add an entry
 
