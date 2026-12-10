@@ -163,6 +163,30 @@ This is the step where a document may carry discourse-theoretical candidates. Al
 | ✔ `DT_AFFECT` | affective loading through which signification acquires political force | a sentiment score, a fixed positive/negative mapping |
 | proposed `dt.formation` | a provisional ideological formation the record participates in | the six AI26 labels are reproducibility anchors, not a closed ontology; a record may overlap or stay unclassified |
 
+## 4g Žižek: the fantasy of the wired brain (proposed)
+
+Owner decision, 2026-12-10: Žižek is a **representative of discourse theory**, and *Hegel in a Wired Brain*
+(2020) is a primary source for the AI-ideology vocabulary. The entries below are candidates for the Stage 3
+concept list — not for Stage 1 or 2, because each one is an interpretation of what a discourse *promises*, not a
+description of what it says. All are `proposed`: none exists in `THEORY.md` §14 yet.
+
+| Proposed id | Definition | Must not become |
+|---|---|---|
+| `dt.singularity_fantasy` | the promise that a technological threshold will abolish antagonism and deliver a reconciled society | a topic label for any mention of AI progress; a prediction about technology |
+| `dt.wired_brain` | the fantasy of a subject that needs no body — mind uploaded, interfaced, or absorbed into a network | a description of an actual brain-computer interface product |
+| `dt.ideology_of_the_interface` | the way an interface is presented as neutral access while it reorganises the subject who uses it | a usability judgement; a UX concept |
+| `dt.enjoyment_of_the_symptom` | the attachment that keeps a subject invested in the very arrangement that frustrates it (Lacanian, via Žižek) | a sentiment score; a psychological diagnosis of an author |
+| `dt.ideological_cynicism` | the structure in which a claim is known to be false and acted on anyway — "they know it, and they still do it" | a lie-detection label; a credibility score |
+
+Why these and not others: each names a way an AI discourse can be *ideological* without being false. The
+school's own vocabulary (empty signifier, frontier, equivalence) explains how "AI" gathers demands; these five
+explain why the gathering holds even when the promises fail. That is the gap the owner identified, and it is
+Žižek's contribution to it.
+
+Reading rule for whoever implements these: an entry may be recorded only when the artefact itself displays the
+structure — the promise, the interface, the investment, the cynicism — with a quotable span. A record that
+merely mentions "AI" evidences none of them.
+
 ## 4f Populism and the Palonen layer
 
 | Id | Concept | Note |
@@ -453,3 +477,10 @@ aligned.
 
 Nothing in this file changes a prompt, a schema, a step or an output. It is a list of things to
 decide.
+
+---
+
+**Human-in-the-loop editing note.** This Markdown is written collaboratively by the collective
+intelligence assemblage **Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet**.
+Tomi Toivio remains responsible for scientific decisions and final text; agent contributions are
+proposals subject to human review.

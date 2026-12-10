@@ -33,6 +33,71 @@ sources:
     publisher: Helsinki University Press
     year: 2025
     doi: 10.33134/pro-et-contra-4
+  - id: mouffe_2018
+    author: Chantal Mouffe
+    title: "For a Left Populism"
+    publisher: Verso
+    year: 2018
+  - id: howarth_glynos_2007
+    author: David Howarth and Jason Glynos
+    title: "Logics of Critical Explanation in Social and Political Theory"
+    publisher: Routledge
+    year: 2007
+  - id: torfing_1999
+    author: Jacob Torfing
+    title: "New Theories of Discourse: Laclau, Mouffe and Zizek"
+    publisher: Blackwell
+    year: 1999
+  - id: stavrakakis_2007
+    author: Yannis Stavrakakis
+    title: "The Lacanian Left: Psychoanalysis, Theory, Politics"
+    publisher: Edinburgh University Press
+    year: 2007
+  - id: marchart_2007
+    author: Oliver Marchart
+    title: "Post-Foundational Political Thought"
+    publisher: Edinburgh University Press
+    year: 2007
+  - id: panizza_2005
+    author: Francisco Panizza (ed.)
+    title: "Populism and the Mirror of Democracy"
+    publisher: Verso
+    year: 2005
+  - id: butler_laclau_zizek_2000
+    author: Judith Butler, Ernesto Laclau and Slavoj Zizek
+    title: "Contingency, Hegemony, Universality: Contemporary Dialogues on the Left"
+    publisher: Verso
+    year: 2000
+  - id: saussure_1916
+    author: Ferdinand de Saussure
+    title: "Cours de linguistique generale"
+    publisher: Payot
+    year: 1916
+  - id: derrida_1976
+    author: Jacques Derrida
+    title: "Of Grammatology"
+    publisher: Johns Hopkins University Press
+    year: 1976
+  - id: lacan_1966
+    author: Jacques Lacan
+    title: "Ecrits"
+    publisher: Seuil
+    year: 1966
+  - id: wittgenstein_1953
+    author: Ludwig Wittgenstein
+    title: "Philosophical Investigations"
+    publisher: Blackwell
+    year: 1953
+  - id: rorty_1989
+    author: Richard Rorty
+    title: "Contingency, Irony, and Solidarity"
+    publisher: Cambridge University Press
+    year: 1989
+  - id: gramsci_1971
+    author: Antonio Gramsci
+    title: "Selections from the Prison Notebooks"
+    publisher: International Publishers
+    year: 1971
   - id: carpentier_2017
     author: Nico Carpentier
     title: "The Discursive-Material Knot: Cyprus in Conflict and Community Media Participation"
@@ -119,7 +184,7 @@ interpretation_policy:
 
 This file is the compact theoretical and methodological contract for LaclauGPT. It is written for both researchers and software agents. It summarises the concepts from Ernesto Laclau, Ernesto Laclau and Chantal Mouffe, and Emilia Palonen that are operationalised in this repository, and states what the code may and may not infer from textual data.
 
-It does **not** replace the books, the paper, or human interpretation. It defines the minimum conceptual discipline expected from prompts, schemas, code, tests, agents, visualisations, and documentation. It also cites Paul Feyerabend’s *Against Method* as a methodological classic behind AC/DT; that citation does not make “anything goes” a licence for arbitrary interpretation. Simon Lindgren’s *Data Theory* is cited as the computational-methodological companion to that stance; it does not make a model output into a theoretical concept. Lindgren’s *Critical Theory of AI* is cited for the ideology-behind/ideology-within distinction and for AI as an assemblage; it supplies no operational coding scheme. Lindgren’s edited *Hybrid Media Culture* is cited for the mutual constitution of online and offline settings and for the materiality of digital places; it is a sociological and methodological context, not a theory of AI. Žižek’s *The Sublime Object of Ideology* is cited as a Lacanian-Hegelian companion and internal critic of the discourse-theoretical vocabulary, not as a fourth founder of AC/DT; its nodal-point discussion is secondary to HSS, and its Lacanian categories are not coding labels. *Organs without Bodies* is cited as a counterposition on Deleuze and the multitude, not as the project’s ontology. *Hegel in a Wired Brain* is cited as an interpretive essay on the ideology of brain-computer interfaces and the Singularity, not as an empirical account of AI. *Quantum History* is cited as a counterposition on quantum consciousness, including its objection to Faggin’s QIP; that objection is not a refutation, and the publisher forbids AI training or long extraction from the text. Hannah Richter’s *The Politics of Orientation* is cited only as a comparative Stage 3 source; it does not add an operational concept. The Baraldi–Corsi–Esposito keyword introduction to Luhmann is cited as a Stage 3 concept map; it supplies vocabulary for the comparison, not an operational method. Adrian Parr’s *The Deleuze Dictionary* is cited only as a Stage 3 concept map; it is neither a systematic ontology nor an operational method. Stewart R. Clegg’s *Frameworks of Power* is cited as a comparative source on power — episodic, dispositional and facilitative circuits, with organization as the fixing factor — for Stage 3 interpretation and for the institutional-position fields of the political-science strategy. It supplies no Stage 1 coding label, no entity type and no resolution rule, and it is kept as a separate axis from Luhmann’s systems rather than merged into them; the reasoning is recorded in `docs/POWER_FRAMEWORKS_CLEGG.md`.
+It does **not** replace the books, the paper, or human interpretation. It defines the minimum conceptual discipline expected from prompts, schemas, code, tests, agents, visualisations, and documentation. It also cites Paul Feyerabend’s *Against Method* as a methodological classic behind AC/DT; that citation does not make “anything goes” a licence for arbitrary interpretation. Simon Lindgren’s *Data Theory* is cited as the computational-methodological companion to that stance; it does not make a model output into a theoretical concept. Lindgren’s *Critical Theory of AI* is cited for the ideology-behind/ideology-within distinction and for AI as an assemblage; it supplies no operational coding scheme. Lindgren’s edited *Hybrid Media Culture* is cited for the mutual constitution of online and offline settings and for the materiality of digital places; it is a sociological and methodological context, not a theory of AI. Žižek is counted, on the owner’s decision of 2026-12-10, as a **representative of discourse theory** rather than only an outside critic — not as a fourth founder, and not as a replacement for the HSS / On Populist Reason line. *The Sublime Object of Ideology* supplies the ideological reading of the signifier (its nodal-point discussion remains secondary to HSS, and its Lacanian categories are not coding labels). *Organs without Bodies* stays a counterposition on Deleuze and the multitude, not the project’s ontology. *Hegel in a Wired Brain* is a **primary source for the AI-ideology vocabulary** — the Singularity as a fantasy that promises to abolish antagonism, and the wired brain as the fantasy of a subject without a body — while remaining an interpretive essay, not an empirical account of AI. The roster of the school is in `docs/DISCOURSE_THEORY_SCHOOL.md`. *Quantum History* is cited as a counterposition on quantum consciousness, including its objection to Faggin’s QIP; that objection is not a refutation, and the publisher forbids AI training or long extraction from the text. Hannah Richter’s *The Politics of Orientation* is cited only as a comparative Stage 3 source; it does not add an operational concept. The Baraldi–Corsi–Esposito keyword introduction to Luhmann is cited as a Stage 3 concept map; it supplies vocabulary for the comparison, not an operational method. Adrian Parr’s *The Deleuze Dictionary* is cited only as a Stage 3 concept map; it is neither a systematic ontology nor an operational method. Stewart R. Clegg’s *Frameworks of Power* is cited as a comparative source on power — episodic, dispositional and facilitative circuits, with organization as the fixing factor — for Stage 3 interpretation and for the institutional-position fields of the political-science strategy. It supplies no Stage 1 coding label, no entity type and no resolution rule, and it is kept as a separate axis from Luhmann’s systems rather than merged into them; the reasoning is recorded in `docs/POWER_FRAMEWORKS_CLEGG.md`.
 
 The central methodological principle is relational and evidence-first: LaclauGPT should analyse how political meanings, identities, demands, frontiers and collective subjects are articulated, rather than treating theory as a keyword dictionary or texts as containers of pre-existing ideological labels.
 
@@ -586,6 +651,32 @@ Clegg, S. R. (2023). *Frameworks of Power* (2nd ed.). SAGE Publications. Origina
 Carpentier, N. (2017). *The Discursive-Material Knot: Cyprus in Conflict and Community Media Participation*. Peter Lang. https://doi.org/10.3726/978-1-4331-3754-9
 
 Feyerabend, P. (1993). *Against Method: Outline of an Anarchistic Theory of Knowledge* (3rd ed.). Verso. Original work published 1975.
+
+Mouffe, C. (2018). *For a Left Populism*. Verso.
+
+Howarth, D., & Glynos, J. (2007). *Logics of Critical Explanation in Social and Political Theory*. Routledge.
+
+Torfing, J. (1999). *New Theories of Discourse: Laclau, Mouffe and Žižek*. Blackwell.
+
+Stavrakakis, Y. (2007). *The Lacanian Left*. Edinburgh University Press.
+
+Marchart, O. (2007). *Post-Foundational Political Thought*. Edinburgh University Press.
+
+Panizza, F. (Ed.). (2005). *Populism and the Mirror of Democracy*. Verso.
+
+Butler, J., Laclau, E., & Žižek, S. (2000). *Contingency, Hegemony, Universality*. Verso.
+
+Saussure, F. de (1916). *Cours de linguistique générale*. Payot.
+
+Derrida, J. (1976). *Of Grammatology*. Johns Hopkins University Press.
+
+Lacan, J. (1966). *Écrits*. Seuil.
+
+Wittgenstein, L. (1953). *Philosophical Investigations*. Blackwell.
+
+Rorty, R. (1989). *Contingency, Irony, and Solidarity*. Cambridge University Press.
+
+Gramsci, A. (1971). *Selections from the Prison Notebooks*. International Publishers.
 
 Laclau, E. (2005). *On Populist Reason*. Verso.
 
