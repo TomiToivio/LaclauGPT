@@ -160,6 +160,14 @@ Relevant to optional Political Science strategy (Analysis #833): circuits of pow
 
 LaclauGPT
 
+## 6c. Structural linguistics and signification
+
+| Reference | Edition |
+| --- | --- |
+| Saussure, Ferdinand de (2011 [1916]). *Course in General Linguistics*. Translated by Wade Baskin; edited by Perry Meisel and Haun Saussy. Columbia University Press. | 2011 edition, New York |
+
+Theoretical basis for the signifier/signified distinction and relational linguistic value; see #228. Multimodal extension and selection of Laclaudian candidates are LaclauGPT methodological decisions, not claims made by Saussure.
+
 ## 7. How to add an entry
 
 1. Confirm the metadata against the document itself or a publisher record. A DOI, ISBN or ISSN comes from the
