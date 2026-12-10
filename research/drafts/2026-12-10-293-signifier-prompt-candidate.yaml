@@ -1,0 +1,45 @@
+# Proposed prompt/codebook input, not activated; canonical registry remains docs/ontology/terms.yaml.
+status: draft
+issue: TomiToivio/LaclauGPT#293
+language_of_manuscript: fi
+sources:
+  saussure_2011:
+    locator: "Part I ch. I §§1–3; Part II chs. IV–V"
+    isbn: "978-0-231-52795-8"
+  weatherby_2025:
+    locator: "Introduction, pp. 1–2; ch. 1 (reading priority)"
+    isbn: "978-1-5179-1932-0"
+  brier_2008:
+    locator: "Ch. 6 §§6.2–6.5; ch. 10 §10.4 (reading priorities)"
+    isbn: "978-0-8020-9220-5"
+  laclau_2005:
+    locator: "Chs. 4–5"
+terms:
+  - id: lg.signifier
+    label: {en: Signifier, fi: Merkitsijä}
+    definition: "Saussurean sound-image, the sign's form-side, associated with a concept rather than directly with an external object. Written forms are operational evidence of linguistic signs."
+    source: saussure_2011
+    stage: 1
+    evidence: [source_id, original_surface_form, modality, locator, language]
+    rule: "Extract only salient forms; distinguish form, contextual signified candidate, and topic. Multimodal extension is a project method, not Saussure's original definition."
+  - id: lg.floating_signifier
+    label: {en: Floating signifier, fi: Kelluva merkitsijä}
+    source: laclau_2005
+    stage: 2
+    definition: "A signifier whose fixation is contested across rival articulations or political frontiers."
+    evidence: [signifier_id, competing_articulations, source_locators, context]
+    counterexample: "Polysemy alone."
+  - id: lg.empty_signifier
+    label: {en: Empty signifier, fi: Tyhjä merkitsijä}
+    source: laclau_2005
+    stage: 2
+    definition: "A signifier that represents a wider equivalential chain or absent fullness beyond its particular content."
+    evidence: [signifier_id, represented_demands, equivalential_relations, source_locators, context]
+    counterexample: "A frequent or vague word alone."
+prompt_rules:
+  - "Keep Stage 1 signifier candidates separate from Stage 2 contextual role assignments."
+  - "Do not infer a role from a codebook candidate or keyword match; abstain if evidence is missing."
+  - "Keep Peircean icon/index/symbol classification distinct from Saussure's dyad."
+  - "Weatherby's structuralist account of LLMs is a theoretical argument, not proof that tokens equal signifiers."
+  - "Derrida is next reading step; distinguish critique of closure from Laclau's technical empty signifier."
+activation: "After Tomi reviews; reconcile with existing registry, glossary and prompt generation, then test. No runtime change today."
