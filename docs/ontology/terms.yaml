@@ -1,0 +1,212 @@
+# The term registry: one row per glossary term, machine-readable (#287).
+#
+# The Markdown glossary is where the definitions and examples live; this file is what code and prompts can be
+# validated against. The two must not disagree — scripts/verify_ontology_glossary.py fails when they do.
+#
+# status: draft = written and quotable, awaiting Tomi's review. Nothing here is safe to use in code or a
+#         system prompt until its status is `approved`.
+# rdf:    the term in schemas/laclaugpt-rdf-profile.ttl, or empty when nothing carries it yet.
+# field:  the Analysis/codebook field that carries the concept, or empty.
+version: ontology-terms-2026-12-10
+issue: TomiToivio/LaclauGPT#287
+sources:
+  HSS:
+    cite: "Laclau & Mouffe (2014 [1985]). Hegemony and Socialist Strategy. Verso."
+    locators: chapter_and_section
+  OPR:
+    cite: "Laclau (2005). On Populist Reason. Verso."
+    locators: chapter_and_section
+terms:
+  - id: lg.articulation
+    label: Articulation
+    stage: 2
+    source: HSS
+    locator: "Ch. 3"
+    status: draft
+    rdf: "laclaugpt:Articulation"
+    field: ""
+    counterexample: required
+  - id: lg.discourse
+    label: Discourse
+    stage: 2
+    source: HSS
+    locator: "Ch. 3"
+    status: draft
+    rdf: "laclaugpt:DiscourseFormation"
+    field: ""
+    counterexample: required
+  - id: lg.element
+    label: Element
+    stage: 2
+    source: HSS
+    locator: "Ch. 3"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+  - id: lg.moment
+    label: Moment
+    stage: 2
+    source: HSS
+    locator: "Ch. 3"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+  - id: lg.field_of_discursivity
+    label: Field of discursivity
+    stage: 2
+    source: HSS
+    locator: "Ch. 3"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+  - id: lg.nodal_point
+    label: Nodal point
+    stage: 2
+    source: HSS
+    locator: "Ch. 3"
+    status: draft
+    rdf: "laclaugpt:NodalPointRole"
+    field: "role_candidate=nodal"
+    counterexample: required
+  - id: lg.subject_position
+    label: Subject position
+    stage: 2
+    source: HSS
+    locator: "Ch. 1"
+    status: draft
+    rdf: "laclaugpt:DiscursiveRoleAssignment"
+    field: ""
+    counterexample: required
+  - id: lg.antagonism
+    label: Antagonism
+    stage: 2
+    source: HSS
+    locator: "Ch. 3"
+    status: draft
+    rdf: "laclaugpt:Antagonism"
+    field: ""
+    counterexample: required
+  - id: lg.equivalence
+    label: Equivalence (logic of)
+    stage: 2
+    source: HSS
+    locator: "Ch. 3"
+    status: draft
+    rdf: "laclaugpt:ChainOfEquivalence"
+    field: ""
+    counterexample: required
+  - id: lg.difference
+    label: Difference (logic of)
+    stage: 2
+    source: HSS
+    locator: "Ch. 3"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+  - id: lg.hegemony
+    label: Hegemony
+    stage: 2
+    source: HSS
+    locator: "Ch. 1"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+  - id: lg.demand
+    label: Demand
+    stage: 2
+    source: OPR
+    locator: "Ch. 4"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+  - id: lg.democratic_demand
+    label: Democratic demand
+    stage: 2
+    source: OPR
+    locator: "Ch. 4"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+  - id: lg.popular_demand
+    label: Popular demand
+    stage: 2
+    source: OPR
+    locator: "Ch. 4"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+  - id: lg.empty_signifier
+    label: Empty signifier
+    stage: 2
+    source: OPR
+    locator: "Ch. 4"
+    status: draft
+    rdf: "laclaugpt:EmptySignifierRole"
+    field: "empty_signifier_candidate"
+    counterexample: required
+  - id: lg.floating_signifier
+    label: Floating signifier
+    stage: 2
+    source: OPR
+    locator: "Ch. 5"
+    status: draft
+    rdf: "laclaugpt:FloatingSignifierRole"
+    field: "role_candidate=floating"
+    counterexample: required
+    note: >-
+      Structurally different from the empty signifier, and the referents largely overlap (OPR Ch. 5). The two
+      roles must not be modelled as mutually exclusive.
+  - id: lg.heterogeneity
+    label: Social heterogeneity
+    stage: 2
+    source: OPR
+    locator: "Ch. 5"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+  - id: lg.populism
+    label: Populism
+    stage: 2
+    source: OPR
+    locator: "Ch. 5"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+    note: "Three variables, each separately evidenced. Never a per-item score or an ideology label."
+  - id: lg.subordination
+    label: Subordination
+    stage: 2
+    source: HSS
+    locator: "Ch. 4"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+  - id: lg.oppression
+    label: Oppression
+    stage: 2
+    source: HSS
+    locator: "Ch. 4"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+  - id: lg.domination
+    label: Domination
+    stage: 2
+    source: HSS
+    locator: "Ch. 4"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
