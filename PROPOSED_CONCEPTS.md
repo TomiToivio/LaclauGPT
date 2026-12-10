@@ -126,10 +126,19 @@ This is the step where a document may carry discourse-theoretical candidates. Al
 
 | Id | Concept | Note |
 |---|---|---|
+| ✔ `DT_SIGNIFIER` | signifier | Saussurean base of the whole signifier family: the sign as the bond of signifier and signified, differential and arbitrary value. Sources: Saussure (1916, 2011); Weatherby (2025) for the structuralist reading of LLMs |
 | proposed | `dt.signifier_candidate` | a form the record uses that could carry a differential position; the weakest, most rejectable claim in the step |
 | ✔ `DT_ELEMENT` | element | difference not yet articulated into a discourse |
 | ✔ `DT_MOMENT` | moment | differential position articulated within a discourse |
 | ✔ `DT_DISCOURSE` | discourse | structured but incomplete totality; never a topic or a cluster |
+
+**Paper content-plan entry 1 (proposal, 2026-12-10).** The paper's first entry is the signifier
+family: **Signifier / Floating Signifier / Empty Signifier**. The reference order is Saussure's
+signifier and structuralism first; Derrida and empty signifiers come next. Machine-readable
+registry entries: `DT_SIGNIFIER` (this file's base), `DT_FLOATING`, `DT_EMPTY` — all already in
+`THEORY.md` §14. Sources registered there: `saussure_1916` (original), `saussure_2011` (Baskin /
+Meisel / Saussy edition), `weatherby_2025` (Language Machines). Tomi writes the paper in Finnish;
+this file only names the concepts, it does not draft the paper.
 
 ## 4b Articulation, equivalence, difference
 
