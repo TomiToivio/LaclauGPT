@@ -224,7 +224,7 @@ Synthetic adapters in module repositories MUST test, at minimum:
 9. an imported external analytical result remains namespaced and is not promoted to a Laclauian fact;
 10. public CI uses synthetic fixtures only.
 
-Reference fixtures live under `docs/fixtures/interoperability/`.
+Reference fixtures live under `fixtures/interoperability/` (one fixture root, per `docs/ARTIFACT_LOCATIONS.md`).
 
 ## 10. Cross-repository implementation ownership
 
@@ -237,3 +237,10 @@ The module repositories implement adapters, parsers, exporters, tests and UI. Th
 ## 11. Non-goals
 
 This contract does not reimplement DATS, DNA, Gephi, 4CAT or mature statistical libraries; does not make external software outputs theoretical ground truth; does not merge the three runtime modules; and does not permit private study data to be copied into the public repository.
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT.
