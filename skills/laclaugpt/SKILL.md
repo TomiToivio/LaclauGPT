@@ -99,11 +99,12 @@ When a change touches a shared contract, or when you need to establish whether t
 - **Interactive repository work:** use the sections below plus the owning module's
   canonical skill when the task crosses into Collection, Analysis or Visualization.
 
-## Branch and daily-agent workflow (2026-12-07)
+## Branch and daily-agent workflow (2026-12-11)
 
-- `main` is the single active development and integration branch. Start each issue on a short-lived `issue-<n>` branch from current `main` and open a reviewed PR against `main`.
-- `develop`/`development` are retired after being merged into `main`; preserve their history, never advance or synchronize them.
-- `stable` is reserved for a future validated release Tomi explicitly declares. Production uses a validated release or a pinned commit.
+- `main` is the up-to-date development and integration branch, until Tomi declares a stable version. Start each issue from current `main` on the branch `issue-<n>` (repository-local issue number) and open a reviewed PR against `main`.
+- **One shared branch per issue:** every agent working issue #n commits to that same `issue-<n>` branch. Fetch it before your first commit, check the issue comments before starting and before pushing, state which files you are touching, push early and pull before you push. Do not create a per-agent or per-task branch for an issue that already has one; work that needs its own branch needs its own issue.
+- `develop`/`development` are retired; preserve their history, never advance or synchronize them, and never target them with a pull request.
+- `stable` is reserved for a version Tomi explicitly declares. Production uses a validated release or a pinned commit; current `main` is not automatically stable.
 - Agents must not commit directly to `main`, merge their own PRs without human review, or force-push shared branches. Run the existing gates and relevant tests before requesting review.
 - One daily agent job per repository loads the repository-local canonical skill (`skills/laclaugpt/SKILL.md`) and the applicable `AGENTS.md` rules, runs bounded tasks with independent error handling, locks and idempotent run IDs, and reports outcomes without altering TOMI-LOCKED material.
 
