@@ -10,6 +10,7 @@ import sys
 from pathlib import Path
 
 import pytest
+import yaml
 
 # The meta-repo has no top-level `tests/` package (its CI asserts that), so this file is run from anywhere by
 # putting the repository root on the path itself.
@@ -22,8 +23,11 @@ from tools.entity_resolution import (
     audit,
     check,
     classify_defect,
+    entries_from_v1,
+    load,
     lookup_key,
     migrate_v1,
+    regressions,
     split_qualifier,
     validate_entry,
 )
@@ -201,3 +205,121 @@ def test_audit_counts_signed_fields_rather_than_describing_them():
     assert result["signed_counts"]["scope"] == 1
     assert result["entries_with_bare_aliases"] == 1
     assert result["fully_signed"] is False
+
+
+# ------------------------------------------------------- the live v1 codebook shape --
+
+
+def _v1_document() -> dict:
+    """The shape the shared codebooks actually have: bilingual blocks, signifiers, no scope, no reviewer."""
+    return {
+        "codebook_id": "ai26",
+        "format_version": "1",
+        "version": "2026-12-10.2",
+        "entries": [
+            {
+                "kind": "sign",
+                "id": "example_sign",
+                "english": {
+                    "signified": "Example sign",
+                    "definition": "A sign used by the fixture.",
+                    "signifiers": {"symbols": ["example", "the example"]},
+                },
+                "finnish": {
+                    "signified": "Esimerkki",
+                    "definition": "Testimerkitsijä.",
+                    "signifiers": {"symbols": ["esimerkki"]},
+                },
+                "provenance": "public-theory",
+                "state": "PROVISIONAL",
+            },
+            {
+                "kind": "formation",
+                "id": "example_formation",
+                "english": {"label": "Formation", "definition": "A formation."},
+                "finnish": {"label": "Formaatio"},
+                "aliases": ["formationism"],
+                "state": "discovered",
+            },
+        ],
+    }
+
+
+def test_v1_adapter_tags_the_language_the_block_states_and_nothing_else():
+    entries = entries_from_v1(_v1_document())
+    sign = entries[0]
+    by_label = {alias["label"]: alias for alias in sign["aliases"]}
+    assert by_label["example"]["language"] == "en"
+    assert by_label["esimerkki"]["language"] == "fi"
+    assert all(alias["scope"] == "" for alias in sign["aliases"]), "v1 scope is unchecked, not global"
+    assert all(alias["valid_from"] == "" for alias in sign["aliases"])
+
+
+def test_v1_adapter_keeps_the_codebook_kind_instead_of_translating_it():
+    entries = entries_from_v1(_v1_document())
+    assert [entry["kind"] for entry in entries] == ["sign", "formation"], (
+        "a sign is not a signifier and a formation is not a topic: translating the kind changes the claim"
+    )
+    assert all(validate_entry(entry) == [] for entry in entries)
+
+
+def test_v1_adapter_leaves_unrecorded_fields_empty_rather_than_plausible():
+    entries = entries_from_v1(_v1_document())
+    assert entries[0]["scope"] == "" and entries[0]["authority_ids"] == []
+    assert entries[0]["reviewed_by"] == ""
+    assert entries[0]["version"] == "2026-12-10.2", "the entry carries the document version it came from"
+    assert entries[0]["status"] == "proposed" and entries[1]["status"] == "proposed"
+
+
+def test_an_entry_without_an_english_definition_is_still_read_from_the_finnish_block():
+    document = _v1_document()
+    del document["entries"][1]["english"]["definition"]
+    entry = entries_from_v1(document)[1]
+    assert entry["definition"] == ""
+    assert entry["label"] == "Formation", "the label still exists; only what is absent stays absent"
+
+
+def test_load_reads_a_v1_document_through_the_adapter(tmp_path):
+    path = tmp_path / "codebook.yaml"
+    path.write_text(yaml.safe_dump(_v1_document(), allow_unicode=True), encoding="utf-8")
+    entries = load(path)
+    assert len(entries) == 2
+    assert entries[0]["migrated_from"] == "v1"
+    assert audit(entries)["entries"] == 2
+
+
+def test_audit_counts_alias_languages_separately_from_entries():
+    entries = entries_from_v1(_v1_document())
+    result = audit(entries)
+    assert result["aliases"] == 4
+    assert result["aliases_with_language"] == 3, "the top-level formation alias states no language"
+    assert result["aliases_with_scope"] == 0
+    assert result["signed_share"]["definition"] == 1.0
+
+
+def test_a_signed_share_drop_is_a_regression_and_a_rise_is_not():
+    baseline = {"signed_share": {"definition": 1.0, "scope": 0.5}}
+    worse = {"signed_share": {"definition": 1.0, "scope": 0.25}}
+    better = {"signed_share": {"definition": 1.0, "scope": 0.75}}
+    assert regressions(worse, baseline) == ["scope: 0.500 -> 0.250"]
+    assert regressions(better, baseline) == []
+    assert regressions(worse, baseline, tolerance=0.3) == [], "tolerance absorbs a deliberate, bounded drop"
+
+
+def test_the_gate_and_its_baseline_agree_end_to_end(tmp_path):
+    """The gate has to be exercised as a gate: a baseline recorded, then a signed-share drop refused."""
+    from tools.codebook_audit import main
+
+    codebook = tmp_path / "codebook.yaml"
+    baseline_dir = tmp_path / "audit"
+    codebook.write_text(yaml.safe_dump(_v1_document(), allow_unicode=True), encoding="utf-8")
+    argv = ["--codebooks-dir", str(tmp_path), "--baseline-dir", str(baseline_dir)]
+
+    assert main(argv + ["--update-baselines"]) == 0
+    assert main(argv) == 0
+
+    document = _v1_document()
+    del document["entries"][0]["english"]["definition"]
+    del document["entries"][0]["finnish"]["definition"]
+    codebook.write_text(yaml.safe_dump(document, allow_unicode=True), encoding="utf-8")
+    assert main(argv) == 1, "one of two entries lost its definition, so signed share fell from 1.0 to 0.5"

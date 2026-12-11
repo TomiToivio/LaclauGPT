@@ -1,0 +1,24 @@
+{
+  "entries": 12,
+  "invalid": 0,
+  "entries_with_bare_aliases": 0,
+  "aliases": 50,
+  "aliases_with_language": 36,
+  "aliases_with_scope": 0,
+  "signed_counts": {
+    "definition": 12,
+    "scope": 0,
+    "authority_ids": 0,
+    "valid_from": 0,
+    "reviewed_by": 0
+  },
+  "signed_share": {
+    "definition": 1.0,
+    "scope": 0.0,
+    "authority_ids": 0.0,
+    "valid_from": 0.0,
+    "reviewed_by": 0.0
+  },
+  "fully_signed": false,
+  "codebook": "codebooks/ai26/ai26.v3.yaml"
+}

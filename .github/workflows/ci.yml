@@ -64,6 +64,13 @@ jobs:
         run: |
           python -m pip install --quiet pyyaml
           python scripts/verify_codebooks.py
+      - name: Verify entity-resolution behaviour and the codebook audit gate (#313)
+        # Both rows of the "machine-checked parts" table in docs/DATA_STEWARD_PROTOCOL.md. A merge is blocked when
+        # a veto stops firing, when the cascade starts resolving by similarity, or when a codebook loses signed share.
+        run: |
+          python -m pip install --quiet pyyaml pytest
+          python -m pytest tools/entity_resolution/test_entity_resolution.py -q
+          python tools/codebook_audit.py --codebooks-dir codebooks --baseline-dir codebooks/audit
       - name: Verify reported ports are declared
         run: python scripts/verify_reported_ports.py
       - name: Verify optional messaging/task contract

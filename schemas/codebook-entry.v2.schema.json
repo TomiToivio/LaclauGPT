@@ -10,7 +10,8 @@
     "id": {"type": "string", "minLength": 1, "description": "Stable identifier; never reused for a different meaning."},
     "kind": {
       "type": "string",
-      "enum": ["person", "organisation", "party", "place", "country", "role", "topic", "signifier", "emotion"]
+      "enum": ["person", "organisation", "party", "place", "country", "role", "topic", "signifier", "emotion", "concept", "sign", "formation", "actor_role"],
+      "description": "Entity kinds (person … emotion) and the codebook vocabulary the shared v1 codebooks use (concept, sign, formation, actor_role). The v1 kinds are preserved verbatim by the adapter: a sign is not a signifier and a formation is not a topic."
     },
     "label": {"type": "string", "minLength": 1},
     "definition": {"type": "string", "description": "What the entry covers, in the register of the codebook."},
@@ -46,7 +47,7 @@
       "description": "Invented examples. Real examples belong in the private repository."
     },
     "ambiguity_flags": {"type": "array", "items": {"type": "string"}},
-    "version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "version": {"type": "string", "pattern": "^(\\d+\\.\\d+\\.\\d+|\\d{4}-\\d{2}-\\d{2}(\\.\\d+)?)$", "description": "Semantic version, or the date-based version the shared codebooks actually use (2026-12-10.2). A migrated entry carries the version of the document it came from rather than a version invented for it."},
     "status": {"type": "string", "enum": ["proposed", "reviewed", "superseded"]},
     "reviewed_by": {"type": "string"},
     "reviewed_on": {"type": "string", "format": "date"},
