@@ -6,7 +6,14 @@ tests the mechanism, never the material.
 
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
 import pytest
+
+# The meta-repo has no top-level `tests/` package (its CI asserts that), so this file is run from anywhere by
+# putting the repository root on the path itself.
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from tools.entity_resolution import (
     Alias,
