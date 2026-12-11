@@ -44,7 +44,10 @@ protocols, synthetic fixtures and aggregate statements approved for release.
 - Records carry `project_id`; retrieval fails closed without a scope (`#825`).
 - Studies are cases, not arena samples: FI27 enters AI26 as a partition, not as extra rows without provenance.
 - Codebooks are versioned per case, and the audit gate (`tools/codebook_audit.py`) reports signed share per
-  codebook rather than for "the codebook" in aggregate.
+  codebook rather than for "the codebook" in aggregate. It runs against the shared codebooks in the shape they
+  actually have, and its recorded baselines are the measurement: in `ai26.v6` all 60 entries carry a definition,
+  and none can record a scope, an authority id, a validity bound or a reviewer. That is the gap a v2 entry closes,
+  stated as four numbers instead of an adjective.
 
 ## What a reprocessing run must record
 
@@ -56,6 +59,8 @@ protocols, synthetic fixtures and aggregate statements approved for release.
 5. the output class, which is the higher of source class and any new sensitivity introduced by linking.
 
 LaclauGPT
+
+Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet
 
 ---
 

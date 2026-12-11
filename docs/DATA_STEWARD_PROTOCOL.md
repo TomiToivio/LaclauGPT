@@ -77,13 +77,28 @@ operational layer beneath them.
 
 ## Machine-checked parts in this repository
 
+These checks run in `.github/workflows/ci.yml`, so "machine-checked" means a pull request is blocked, not that a
+command somewhere could be run. A gate nobody executes is a document, not a gate.
+
 | check | command | fails when |
 |---|---|---|
-| codebook entry shape | `python tools/codebook_audit.py --codebook <file>` | an entry lacks a definition, a scope, an authority id or a reviewer, or loses signed share against its baseline |
+| codebook entry shape and signed share | `python tools/codebook_audit.py --codebooks-dir codebooks --baseline-dir codebooks/audit` | an entry lacks a definition, cannot record a scope, an authority id, a validity bound or a reviewer, or loses signed share against its recorded baseline |
 | entity resolution behaviour | `python -m pytest tools/entity_resolution/test_entity_resolution.py` | a veto stops firing, or the cascade starts resolving by similarity |
 | derived-offset validity | Stage 0 tests | a claimed span falls outside the retained source length |
 
+The audit reads the codebooks in the shape they actually have. The shared AI26 codebooks are format version 1 —
+bilingual blocks, signifiers rather than alias objects, no per-entry scope or reviewer — so they are read through
+the adapter in `tools/entity_resolution/codebook.py` rather than rewritten first. The recorded baselines state, per
+revision, what that shape can and cannot carry: a baseline of `definition 1.00` with `scope 0.00` is the honest
+description of a codebook whose entries have definitions and no scopes, and the gate fails if either number moves
+in the wrong direction.
+
+To change a baseline deliberately, run `--update-baselines` in the same pull request that changes the codebook, so
+the revision and its recorded share are reviewed together.
+
 LaclauGPT
+
+Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet
 
 ---
 
