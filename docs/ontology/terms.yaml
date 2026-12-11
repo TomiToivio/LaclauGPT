@@ -183,6 +183,16 @@ terms:
     field: ""
     counterexample: required
     note: "Three variables, each separately evidenced. Never a per-item score or an ideology label."
+  - id: lg.political_frontier
+    label: Political frontier
+    stage: 2
+    source: OPR
+    locator: "Ch. 4"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+    note: "Formation-level assessment like hegemony; requires two camps, an equivalential link, and an excluded adversary. Wording to be verified against the edition before approval."
   - id: lg.subordination
     label: Subordination
     stage: 2
