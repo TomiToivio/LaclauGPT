@@ -54,6 +54,7 @@ publishes the profile and the examples, not a second implementation.
 | `schemas/ontology_crosswalk.v1.yaml` | Every RDF-profile term mapped to an external vocabulary, or kept local with a stated reason; checked by `scripts/verify_ontology_crosswalk.py` in CI | `docs/ONTOLOGY_CROSSWALK.md` |
 | `schemas/nhi_attribution.v1.schema.json` | One attributed capacity claim about a non-human system, with claimed evidence, verbatim span and review state; three conditional rules refuse a denied claim as a verified capability, a speculatively anomalous referent as verified at all, and a signifier role without its evidence | `docs/topics/NHI_CONTESTED_SIGNIFIERS.md` |
 | `schemas/laskin-service-ports.json` | Declared service ports for a deployment (no hosts, no credentials) | `scripts/verify_reported_ports.py` |
+| `schemas/codebook-entry.v2.schema.json` | One codebook entry whose aliases carry language, scope and validity, with explicit provenance and review state; validated by `tools/entity_resolution/codebook.py` | `docs/DATA_STEWARD_PROTOCOL.md` |
 
 ### The fixture set is two-sided on purpose
 
