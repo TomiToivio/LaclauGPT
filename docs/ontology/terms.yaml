@@ -116,6 +116,15 @@ terms:
     rdf: ""
     field: ""
     counterexample: required
+  - id: lg.contingency
+    label: Contingency
+    stage: 2
+    source: HSS
+    locator: "Ch. 3"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
   - id: lg.demand
     label: Demand
     stage: 2

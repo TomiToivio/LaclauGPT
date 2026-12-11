@@ -266,6 +266,40 @@ had to be abandoned.
 
 ---
 
+## lg.contingency — Contingency
+
+**Definition.** The non-necessity of any particular articulation, order or identity: that things are
+articulated this way but could have been otherwise. Laclau and Mouffe's premise that the social is open
+and never finally sutured — no element's identity is guaranteed by an underlying necessity, so every
+articulation is contingent (**HSS**, Ch. 3). The non-necessary character of articulations is what makes
+hegemony possible at all: hegemony is the contingent articulatory practice that fills a hiatus in
+necessity.
+
+**Scope.** A property of articulations, orders and identities — not of events in a probabilistic sense.
+Do not conflate contingency with randomness, chance or unpredictability, and do not treat a frequent or
+observed regularity as necessary.
+
+**Operational criteria.** For a candidate order or articulation, ask whether the material shows it was
+constructed rather than given: alternatives existed, the link required work, or it could have been
+otherwise. Record the evidence of non-necessity (competing articulations, failed alternatives,
+dislocations) separately from evidence of mere co-occurrence or frequency.
+
+**Example.** Two demands linked by a common adversary could have been linked differently or not at all;
+the link is an articulation whose contingency is shown by the presence of alternative equivalential
+projects in the field.
+
+**Counterexample.** "The petition got 10 000 signatures, so the demand is necessary" — volume is not
+necessity; a frequent demand may be thoroughly contingent. Equally, an unpredictable event is not thereby
+a contingent **articulation**; contingency here is about the constructedness of social relations, not
+about prediction.
+
+**Evidence.** The alternatives or foreclosures that establish non-necessity, each with spans; absence of
+evidence of alternatives is not itself evidence of necessity.
+
+**Mapping.** none yet; like hegemony, contingency is evaluated at formation level, not per item.
+
+---
+
 ## lg.demand — Demand
 
 **Definition.** The minimal unit of popular identity formation: "the notion of 'demand' is ambiguous in
@@ -458,6 +492,7 @@ material articulates it as an antagonism.
 | equivalence | HSS Ch. 3 | `laclaugpt:ChainOfEquivalence` | none |
 | difference | HSS Ch. 3 | — | none |
 | hegemony | HSS Ch. 1 | — | none |
+| contingency | HSS Ch. 3 | — | none |
 | demand | OPR Ch. 4 | — | **none — largest gap** |
 | democratic / popular demand | OPR Ch. 4 | — | none |
 | empty signifier | OPR Ch. 4 | `laclaugpt:EmptySignifierRole` | `empty_signifier_candidate` |
@@ -466,8 +501,8 @@ material articulates it as an antagonism.
 | populism | OPR Ch. 5 | — | none |
 | subordination / oppression / domination | HSS Ch. 4 | — | none |
 
-**What the gaps say.** Eight of the twenty-one terms have an RDF class; only three have an Analysis field. The
-remaining eighteen have no representation, and the **demand** — the minimal unit of the whole theory — has none
+**What the gaps say.** Eight of the twenty-two terms have an RDF class; only three have an Analysis field. The
+remaining nineteen have no representation, and the **demand** — the minimal unit of the whole theory — has none
 anywhere. That is the finding of this pass, and it is why the demand record should be the first schema change,
 not the last. `scripts/verify_ontology_glossary.py` prints these counts on every run, so the gap cannot quietly
 stop being mentioned.
