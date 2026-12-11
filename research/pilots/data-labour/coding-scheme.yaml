@@ -1,0 +1,104 @@
+# Coding scheme — pilot-local proposal, version 1
+#
+# NOT the AI26 codebook. Not an approved ontology term. Nothing here enters codebooks/ or docs/GLOSSARY.md.
+# Owner approval is required before any of these codes is used on real material.
+#
+# Issue: LaclauGPT#255 (child of #247)
+# Scope: AI data labour pilot, Kenya / Finland / US
+# LaclauGPT
+
+pilot: data-labour
+version: 1
+status: proposal
+project_id: pilot-datalabour      # never inferred; keeps pilot writes out of the ai26 corpus
+approved_by: null
+
+unit_of_observation: claim_about_data_labour
+
+codes:
+
+  # ---- visibility: is the human work present, and in what form? --------------------------
+  # The core variable. Ordered from most to least recognition of the worker.
+  visibility:
+    - id: named_worker
+      label: Worker named or quoted
+      definition: A person doing the data work appears as a speaker, a named individual, or a quoted account.
+      evidence_required: a quotation, a name, or a first-person account attributed to a worker
+      must_not_license: does not establish working conditions; an account is not a measurement
+
+    - id: named_relation
+      label: Labour relation named, worker unnamed
+      definition: The work is described as performed by a category of people (contractors, crowdworkers, prisoners, freelancers) without an individual.
+      evidence_required: an explicit labour relation in the text
+      must_not_license: does not establish that the described relation is the one in this specific supply chain
+
+    - id: implied_by_practice
+      label: Implied through a practice
+      definition: The work is implied by naming an activity (labelling, moderation, red-teaming) without naming who performs it.
+      evidence_required: the activity appears; no actor is assigned
+      must_not_license: does not establish human labour; the activity may be described as automated
+
+    - id: implied_by_scale
+      label: Implied by scale or cost
+      definition: Labour is implied only through a claim about scale, cost or speed of data production.
+      evidence_required: the scale or cost claim, quoted
+      must_not_license: cheapest code to over-apply; require the claim to be about data production specifically
+
+    - id: absent
+      label: Labour not present
+      definition: The text makes a claim about AI with no reference to the human work behind the data.
+      evidence_required: the document, plus the search that establishes the absence
+      must_not_license: absence in one document is not absence in a corpus; corpus-level absence needs its own search
+
+  # ---- role: where the worker is placed in the account ----------------------------------
+  role:
+    - id: worker_subject
+      label: Acting subject
+      definition: The worker acts, decides, refuses or negotiates.
+    - id: worker_object
+      label: Object of the account
+      definition: The worker is acted upon, protected, harmed or studied.
+    - id: supplier
+      label: Supplier or partner
+      definition: The worker appears as a firm or partner in a supply relation, not as a person.
+    - id: unnamed_input
+      label: Unnamed input
+      definition: Only the data is mentioned; no human is placed anywhere.
+    - id: not_applicable
+      label: Not applicable
+      definition: The claim carries no worker at all (required with visibility=absent).
+
+  # ---- frontier: does the claim divide the social space? --------------------------------
+  frontier:
+    type: boolean
+    definition: True when the claim opposes two sides (them/us, sector/public, capital/labour).
+    evidence_required: both sides quotable from the same claim
+    must_not_license: a division asserted by the analyst is not a frontier in the text
+
+  # ---- second-order observation ---------------------------------------------------------
+  observes_global_claim:
+    type: object
+    nullable: true
+    fields:
+      present: boolean            # does the claim refer to a claim made elsewhere?
+      linked_claim_ref: string    # evidence ID of the observed claim; null if the speaker names no source
+      link_evidenced: boolean     # false when the speaker refers to an unspecified "they say"
+    must_not_license: an unevidenced link is not a link; record it as such rather than supplying one
+
+  # ---- mandatory provenance -------------------------------------------------------------
+provenance_required:
+  - evidence_id
+  - locator                 # character span, timestamp, or page
+  - arena                   # elite | parliamentary | grassroots_worker_led
+  - country                 # FI | KE | US | other
+  - language                # fi | en | sw | other
+  - speaker_role            # firm_leadership | politician | official | worker | organisation | journalist
+  - date
+  - genre_note              # statement | reporting_about | documented_audience_response
+
+rules:
+  - A document may yield several claims; each carries its own evidence ID.
+  - Exclusions are recorded with a reason, never dropped silently.
+  - Denominators are published per arena x country before any comparison.
+  - Observation and interpretation are separate fields; interpretation cites observation IDs.
+  - Competing readings are both retained.

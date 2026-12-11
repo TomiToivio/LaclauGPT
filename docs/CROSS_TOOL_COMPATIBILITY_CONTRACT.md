@@ -194,6 +194,20 @@ Every theoretical promotion from a descriptive/computational result to a Laclaui
 | MCA/GDA/correspondence | relational social space | R/Python | `AnalyticalResult` | coded categorical data | axes require substantive interpretation |
 | descriptive/inferential statistics | prevalence/association | scipy/statsmodels/R | `AnalyticalResult` | documented sample/design | statistical association is not discourse-theory causation |
 | LLM-assisted close reading | structured interpretive proposals | LLM/RAG | provisional analysis objects | quoted evidence + prompt/model provenance | requires human validation |
+| discourse-graph synthesis | human-curated question/claim/evidence graph | [Discourse Graphs](https://github.com/DiscourseGraphs/discourse-graph) (Obsidian/Roam, Apache-2.0) | `GraphProjection`, `EvidenceSpan`, `ResearchNote`; no direct mapping to Laclauian objects | source + claim/evidence link + reviewer | argumentation grammar, not Laclauian discourse; manual; no corpus extraction; optional sync backend |
+| rhetorical structure parsing (eRST) | discourse relations and token-anchored signals | eRST / DMRST / DisCoDisCo | `GraphProjection`, `EvidenceSpan`; no direct Laclauian mapping | token-anchored signals + parse + human review | rhetorical relations are not Laclauian relations; English annotated genres; parser proof of concept |
+
+**Discourse Graphs is a peripheral tooling reference, not a theory source.** Its Question/Claim/Evidence/
+Source grammar models scientific argumentation; it has no articulation, equivalence, nodal point,
+antagonism or hegemony, and no corpus-analysis capability. The private source record pins the commit,
+license and limits. No dependency, adapter or schema change follows from this row; a future bounded
+review-UI spike would still have to preserve `EvidenceSpan`, `HumanReview` and canonical provenance.
+
+**eRST is a method reference, not an ontology.** Its primary tree, signal-licensed secondary edges and
+token-anchored signals are useful for representing rhetorical relation structure and explainable evidence
+for a parse. Its labels are rhetorical, not Laclauian: `EXPLANATION-EVIDENCE` does not establish an
+articulation, and rhetorical prominence does not establish a nodal point. The parser is an English,
+genre-bounded proof of concept; any use must remain provisional and human-reviewed.
 
 ## 9. Round-trip invariants
 

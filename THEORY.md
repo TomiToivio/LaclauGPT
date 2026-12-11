@@ -7,6 +7,13 @@ human_readable: true
 machine_readable: true
 normative_for_agents: true
 sources:
+  - id: baraldi_2021
+    author: Claudio Baraldi, Giancarlo Corsi and Elena Esposito
+    title: "Unlocking Luhmann: A Keyword Introduction to Systems Theory"
+    translator: Katherine Walker
+    publisher: Bielefeld University Press
+    year: 2021
+    doi: 10.14361/9783839456743
   - id: laclau_2005
     author: Ernesto Laclau
     title: On Populist Reason
@@ -15,6 +22,7 @@ sources:
   - id: laclau_mouffe_2001
     author: Ernesto Laclau and Chantal Mouffe
     title: Hegemony and Socialist Strategy
+    subtitle: Towards a Radical Democratic Politics
     edition: 2
     publisher: Verso
     year: 2001
@@ -38,7 +46,7 @@ sources:
     subtitle: A Political Ecology of Things
     publisher: Duke University Press
     year: 2010
-    role: new-materialist vocabulary for the optional Stage 3 (thing-power, actant, assemblage, distributive agency)
+    role: new-materialist thing-power and distributive agency, for the optional Stage 3 theory
   - id: shaviro_2014
     author: Steven Shaviro
     title: The Universe of Things
@@ -46,6 +54,153 @@ sources:
     publisher: University of Minnesota Press
     year: 2014
     role: speculative-realist and Whiteheadian argument for panexperientialism, for the optional Stage 3 theory
+  - id: mouffe_2018
+    author: Chantal Mouffe
+    title: "For a Left Populism"
+    publisher: Verso
+    year: 2018
+  - id: howarth_glynos_2007
+    author: David Howarth and Jason Glynos
+    title: "Logics of Critical Explanation in Social and Political Theory"
+    publisher: Routledge
+    year: 2007
+  - id: torfing_1999
+    author: Jacob Torfing
+    title: "New Theories of Discourse: Laclau, Mouffe and Zizek"
+    publisher: Blackwell
+    year: 1999
+  - id: stavrakakis_2007
+    author: Yannis Stavrakakis
+    title: "The Lacanian Left: Psychoanalysis, Theory, Politics"
+    publisher: Edinburgh University Press
+    year: 2007
+  - id: marchart_2007
+    author: Oliver Marchart
+    title: "Post-Foundational Political Thought"
+    publisher: Edinburgh University Press
+    year: 2007
+  - id: panizza_2005
+    author: Francisco Panizza (ed.)
+    title: "Populism and the Mirror of Democracy"
+    publisher: Verso
+    year: 2005
+  - id: butler_laclau_zizek_2000
+    author: Judith Butler, Ernesto Laclau and Slavoj Zizek
+    title: "Contingency, Hegemony, Universality: Contemporary Dialogues on the Left"
+    publisher: Verso
+    year: 2000
+  - id: saussure_1916
+    author: Ferdinand de Saussure
+    title: "Cours de linguistique generale"
+    publisher: Payot
+    year: 1916
+  - id: saussure_2011
+    author: Ferdinand de Saussure
+    title: "Course in General Linguistics"
+    subtitle: "Translated by Wade Baskin; edited by Perry Meisel and Haun Saussy"
+    publisher: Columbia University Press
+    year: 2011
+    note: English translation of Cours de linguistique generale (1916); the edition cited in the manuscript
+  - id: weatherby_2025
+    author: Leif Weatherby
+    title: "Language Machines: Cultural AI and the End of Remainder Humanism"
+    publisher: University of Minnesota Press
+    year: 2025
+    note: companion source for the structuralist reading of large language models
+  - id: derrida_1976
+    author: Jacques Derrida
+    title: "Of Grammatology"
+    publisher: Johns Hopkins University Press
+    year: 1976
+  - id: lacan_1966
+    author: Jacques Lacan
+    title: "Ecrits"
+    publisher: Seuil
+    year: 1966
+  - id: wittgenstein_1953
+    author: Ludwig Wittgenstein
+    title: "Philosophical Investigations"
+    publisher: Blackwell
+    year: 1953
+  - id: rorty_1989
+    author: Richard Rorty
+    title: "Contingency, Irony, and Solidarity"
+    publisher: Cambridge University Press
+    year: 1989
+  - id: gramsci_1971
+    author: Antonio Gramsci
+    title: "Selections from the Prison Notebooks"
+    publisher: International Publishers
+    year: 1971
+  - id: carpentier_2017
+    author: Nico Carpentier
+    title: "The Discursive-Material Knot: Cyprus in Conflict and Community Media Participation"
+    publisher: Peter Lang
+    year: 2017
+    doi: 10.3726/978-1-4331-3754-9
+  - id: feyerabend_1993
+    author: Paul Feyerabend
+    title: "Against Method: Outline of an Anarchistic Theory of Knowledge"
+    edition: 3
+    publisher: Verso
+    year: 1993
+  - id: lindgren_2014
+    author: Simon Lindgren (ed.)
+    title: "Hybrid Media Culture: Sensing Place in a World of Flows"
+    publisher: Routledge
+    year: 2014
+  - id: lindgren_2020
+    author: Simon Lindgren
+    title: "Data Theory: Interpretive Sociology and Computational Methods"
+    publisher: Polity
+    year: 2020
+  - id: lindgren_2024
+    author: Simon Lindgren
+    title: "Critical Theory of AI"
+    publisher: Polity
+    year: 2024
+  - id: haraway_1991
+    author: Donna J. Haraway
+    title: "Simians, Cyborgs, and Women: The Reinvention of Nature"
+    publisher: Free Association Books
+    year: 1991
+  - id: clegg_2023
+    author: Stewart R. Clegg
+    title: "Frameworks of Power"
+    edition: 2
+    publisher: SAGE Publications
+    year: 2023
+  - id: parr_2010
+    author: Adrian Parr (ed.)
+    title: "The Deleuze Dictionary"
+    edition: revised
+    publisher: Edinburgh University Press
+    year: 2010
+  - id: richter_2023
+    author: Hannah Richter
+    title: "The Politics of Orientation: Deleuze Meets Luhmann"
+    publisher: State University of New York Press
+    year: 2023
+  - id: zizek_1989
+    author: Slavoj Žižek
+    title: "The Sublime Object of Ideology"
+    publisher: Verso
+    year: 1989
+  - id: zizek_2004
+    author: Slavoj Žižek
+    title: "Organs without Bodies: On Deleuze and Consequences"
+    publisher: Routledge
+    year: 2004
+  - id: zizek_2020
+    author: Slavoj Žižek
+    title: "Hegel in a Wired Brain"
+    publisher: Bloomsbury Academic
+    year: 2020
+  - id: zizek_2025
+    author: Slavoj Žižek
+    title: "Quantum History"
+    publisher: Bloomsbury Academic
+    year: 2025
 interpretation_policy:
   evidence_first: true
   document_level_outputs_are_provisional: true
@@ -68,7 +223,7 @@ interpretation_policy:
 
 This file is the compact theoretical and methodological contract for LaclauGPT. It is written for both researchers and software agents. It summarises the concepts from Ernesto Laclau, Ernesto Laclau and Chantal Mouffe, and Emilia Palonen that are operationalised in this repository, and states what the code may and may not infer from textual data.
 
-It does **not** replace the books, the paper, or human interpretation. It defines the minimum conceptual discipline expected from prompts, schemas, code, tests, agents, visualisations, and documentation.
+It does **not** replace the books, the paper, or human interpretation. It defines the minimum conceptual discipline expected from prompts, schemas, code, tests, agents, visualisations, and documentation. It also cites Paul Feyerabend’s *Against Method* as a methodological classic behind AC/DT; that citation does not make “anything goes” a licence for arbitrary interpretation. Simon Lindgren’s *Data Theory* is cited as the computational-methodological companion to that stance; it does not make a model output into a theoretical concept. Lindgren’s *Critical Theory of AI* is cited for the ideology-behind/ideology-within distinction and for AI as an assemblage; it supplies no operational coding scheme. Lindgren’s edited *Hybrid Media Culture* is cited for the mutual constitution of online and offline settings and for the materiality of digital places; it is a sociological and methodological context, not a theory of AI. Žižek is counted, on the owner’s decision of 2026-12-10, as a **representative of discourse theory** rather than only an outside critic — not as a fourth founder, and not as a replacement for the HSS / On Populist Reason line. *The Sublime Object of Ideology* supplies the ideological reading of the signifier (its nodal-point discussion remains secondary to HSS, and its Lacanian categories are not coding labels). *Organs without Bodies* stays a counterposition on Deleuze and the multitude, not the project’s ontology. *Hegel in a Wired Brain* is a **primary source for the AI-ideology vocabulary** — the Singularity as a fantasy that promises to abolish antagonism, and the wired brain as the fantasy of a subject without a body — while remaining an interpretive essay, not an empirical account of AI. The roster of the school is in `docs/DISCOURSE_THEORY_SCHOOL.md`. *Quantum History* is cited as a counterposition on quantum consciousness, including its objection to Faggin’s QIP; that objection is not a refutation, and the publisher forbids AI training or long extraction from the text. Hannah Richter’s *The Politics of Orientation* is cited only as a comparative Stage 3 source; it does not add an operational concept. The Baraldi–Corsi–Esposito keyword introduction to Luhmann is cited as a Stage 3 concept map; it supplies vocabulary for the comparison, not an operational method. Adrian Parr’s *The Deleuze Dictionary* is cited only as a Stage 3 concept map; it is neither a systematic ontology nor an operational method. Stewart R. Clegg’s *Frameworks of Power* is cited as a comparative source on power — episodic, dispositional and facilitative circuits, with organization as the fixing factor — for Stage 3 interpretation and for the institutional-position fields of the political-science strategy. It supplies no Stage 1 coding label, no entity type and no resolution rule, and it is kept as a separate axis from Luhmann’s systems rather than merged into them; the reasoning is recorded in `docs/POWER_FRAMEWORKS_CLEGG.md`. Donna J. Haraway’s *Simians, Cyborgs, and Women* is cited for the cyborg as an ironic political myth rather than a technological prediction, for irony as the refusal to resolve contradictions into a larger whole, and for situated knowledges — the privilege of partial perspective, which is why every observation here records its model, version and prompt. It supplies no coding label, no topic list and no stage; the reasoning and the limits are in `docs/HARAWAY_CYBORG.md`.
 
 The central methodological principle is relational and evidence-first: LaclauGPT should analyse how political meanings, identities, demands, frontiers and collective subjects are articulated, rather than treating theory as a keyword dictionary or texts as containers of pre-existing ideological labels.
 
@@ -361,6 +516,15 @@ concept_registry:
     rejects: [frequency_only]
     primary_sources: [laclau_mouffe_2001, laclau_2005, palonen_2025]
 
+  signifier:
+    id: DT_SIGNIFIER
+    level: document
+    definition: the Saussurean unit of the sign — the bond between a signifier (sound-image or form) and a signified (concept) — whose value is differential and arbitrary within a system of signs
+    requires: [differential_position, evidence]
+    rejects: [word_only, nomenclature, topic_label]
+    primary_sources: [saussure_1916, saussure_2011]
+    note: structuralist base for the signifier family; floating and empty signifiers are discourse-theoretical uses of this base
+
   floating_signifier:
     id: DT_FLOATING
     level: corpus
@@ -544,14 +708,81 @@ Future changes should strengthen this alignment rather than weaken it.
 
 ## References
 
+Baraldi, C., Corsi, G., & Esposito, E. (2021). *Unlocking Luhmann: A Keyword Introduction to Systems Theory* (K. Walker, Trans.). Bielefeld University Press. https://doi.org/10.14361/9783839456743
+
+Clegg, S. R. (2023). *Frameworks of Power* (2nd ed.). SAGE Publications. Original work published 1989.
+
+Carpentier, N. (2017). *The Discursive-Material Knot: Cyprus in Conflict and Community Media Participation*. Peter Lang. https://doi.org/10.3726/978-1-4331-3754-9
+
+Feyerabend, P. (1993). *Against Method: Outline of an Anarchistic Theory of Knowledge* (3rd ed.). Verso. Original work published 1975.
+
+Mouffe, C. (2018). *For a Left Populism*. Verso.
+
+Howarth, D., & Glynos, J. (2007). *Logics of Critical Explanation in Social and Political Theory*. Routledge.
+
+Torfing, J. (1999). *New Theories of Discourse: Laclau, Mouffe and Žižek*. Blackwell.
+
+Stavrakakis, Y. (2007). *The Lacanian Left*. Edinburgh University Press.
+
+Marchart, O. (2007). *Post-Foundational Political Thought*. Edinburgh University Press.
+
+Panizza, F. (Ed.). (2005). *Populism and the Mirror of Democracy*. Verso.
+
+Butler, J., Laclau, E., & Žižek, S. (2000). *Contingency, Hegemony, Universality*. Verso.
+
+Saussure, F. de (1916). *Cours de linguistique générale*. Payot.
+
+Derrida, J. (1976). *Of Grammatology*. Johns Hopkins University Press.
+
+Lacan, J. (1966). *Écrits*. Seuil.
+
+Wittgenstein, L. (1953). *Philosophical Investigations*. Blackwell.
+
+Rorty, R. (1989). *Contingency, Irony, and Solidarity*. Cambridge University Press.
+
+Gramsci, A. (1971). *Selections from the Prison Notebooks*. International Publishers.
+
+Haraway, D. J. (1991). *Simians, Cyborgs, and Women: The Reinvention of Nature*. Free Association Books.
+
 Laclau, E. (2005). *On Populist Reason*. Verso.
 
-Laclau, E., & Mouffe, C. (2001). *Hegemony and Socialist Strategy: Towards a Radical Democratic Politics* (2nd ed.). Verso. Original work published 1985.
+Laclau, E., & Mouffe, C. (2001). *Hegemony and Socialist Strategy: Towards a Radical Democratic Politics* (2nd ed.). Verso. Original work published 1985. Consulted as the 2014 Verso EPUB reissue, ISBN 978-1-78168-208-1.
 
-Palonen, E. (2025). *The Birth and Death of Liberal Democracy in Hungary: The Populist Logic of Polarisation as Hegemony*. Helsinki University Press. https://doi.org/10.33134/pro-et-contra-4
+Lindgren, S. (Ed.). (2014). *Hybrid Media Culture: Sensing Place in a World of Flows*. Routledge.
 
-Spinoza, B. de (1677/1883). *Ethics (Ethica Ordine Geometrico Demonstrata)* (R. H. M. Elwes, Trans.). Project Gutenberg eBook #3800. (Original work published 1677.)
+Lindgren, S. (2020). *Data Theory: Interpretive Sociology and Computational Methods*. Polity.
+
+Lindgren, S. (2024). *Critical Theory of AI*. Polity.
 
 Bennett, J. (2010). *Vibrant Matter: A Political Ecology of Things*. Duke University Press.
 
+Palonen, E. (2025). *The Birth and Death of Liberal Democracy in Hungary: The Populist Logic of Polarisation as Hegemony*. Helsinki University Press. https://doi.org/10.33134/pro-et-contra-4
+
 Shaviro, S. (2014). *The Universe of Things: On Speculative Realism*. University of Minnesota Press.
+
+Spinoza, B. de (1677/1883). *Ethics (Ethica Ordine Geometrico Demonstrata)* (R. H. M. Elwes, Trans.). Project Gutenberg eBook #3800. (Original work published 1677.)
+
+Palonen, M. E. E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarwal, V. (2026). Studying the 2024 European Elections through Short Videos: An AC/DT Approach. *Anali Hrvatskog politološkog društva*, 23(1), 167–198. https://doi.org/10.20901/an.23.06
+
+Parr, A. (Ed.). (2010). *The Deleuze Dictionary* (Rev. ed.). Edinburgh University Press.
+
+Rahwan, I., Banihashemi, B., Reed, C., Walton, D., & Abdallah, S. (2011). Representing and classifying arguments on the Semantic Web. *The Knowledge Engineering Review*, 26(4), 487–511. https://doi.org/10.1017/S0269888911000191
+
+Richter, H. (2023). *The Politics of Orientation: Deleuze Meets Luhmann*. State University of New York Press.
+
+Žižek, S. (1989). *The Sublime Object of Ideology*. Verso.
+
+Žižek, S. (2004). *Organs without Bodies: On Deleuze and Consequences*. Routledge.
+
+Žižek, S. (2020). *Hegel in a Wired Brain*. Bloomsbury Academic.
+
+Žižek, S. (2025). *Quantum History*. Bloomsbury Academic.
+
+---
+
+**Human-in-the-loop editing note.** This Markdown is written collaboratively by the collective intelligence
+assemblage **Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet**. The working formula is
+**AI = Human + LLM + Language + Internet**. Tomi Toivio remains responsible for scientific decisions and
+final text; agent contributions are proposals subject to human review.
+
+LaclauGPT

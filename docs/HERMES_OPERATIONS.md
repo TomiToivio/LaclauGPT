@@ -117,7 +117,7 @@ stale instruction under authorized maintenance, then verify the live unit.
 Keep historical reports intact; the port guard distinguishes pre-retirement
 measurements from new claims.
 
-Use `skills/hermes-ai26-operations/SKILL.md` for the complete live verification contract.
+Use `skills/laclaugpt/references/ai26-operations.md` for the complete live verification contract.
 
 A valid health check must inspect current repository/runtime state and answer whether the real AI26 pipeline is moving fresh data through:
 
@@ -180,7 +180,7 @@ Cadence: daily.
 Actions:
 
 1. review the public repositories and the previous report;
-2. read the current paper/theory/reference material;
+2. read docs/PUBLICATION_PLAN.md and the relevant manuscript/theory/reference material;
 3. summarize newly added public sources;
 4. search fresh AI26-relevant news and scientific literature;
 5. describe current AI26 discourse/trend signals with dates and sources;

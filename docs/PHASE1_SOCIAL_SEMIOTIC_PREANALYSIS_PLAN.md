@@ -19,7 +19,7 @@ The following were read from `phase-1`. Blob SHAs pin the inspected file content
 
 | Inspected file | Blob SHA | Consequence |
 | --- | --- | --- |
-| Meta: `PAPER_DRAFT.md` | `346cfd9680ecb1444b3f397e7c59c8d1963ef4c3` | Preserve theoretical framework and human review; transformations remain distinguishable from media. |
+| Meta: `LaclauGPT_Ideological_Contestation_Over_AI.md` | `346cfd9680ecb1444b3f397e7c59c8d1963ef4c3` | Preserve theoretical framework and human review; transformations remain distinguishable from media. |
 | Meta: `docs/CANONICAL_DATA_CONTRACT.md` | `179f93659bb72c6f2b7532d2c34e320569286f49` | Normative 1.1.0-draft source units, alignments and evidence graph semantics. |
 | Analysis: `plugin_pipeline.py` | `8c84e5affc2450633f88e9949a89997df1671286` | Plugins return mappings from copied records; results go into a namespaced envelope. |
 | Analysis: `canonical.py` | `c44705e309493f6dee6850ae38368b71be53c2f7` | Runtime schema is 1.2.0; source units/alignments/analytical objects from the normative draft are not first-class fields here. |
@@ -42,7 +42,7 @@ Concrete gaps to address:
 
 ## 2. Methodological boundary
 
-The issue and the existing [source summary](../sources/SUMMARIES.md) nominate Kress/van Leeuwen, Halliday/SFL, image–text relations, a light Saussurean relational vocabulary and a cautious denotation/connotation distinction.
+The issue and the existing source summary (private archive, #153) nominate Kress/van Leeuwen, Halliday/SFL, image–text relations, a light Saussurean relational vocabulary and a cautious denotation/connotation distinction.
 
 Wanselin, Danielsson and Wikman (2022) combine SFL and multimodal tools to examine content, resources and positioning in two educational texts containing writing, drawings and symbols. That study provides an applied reference for resource inventory and textual/ideational/interpersonal organization; it does not validate automated analysis of social video or audio. Temporal, acoustic and interface handling below is a **LaclauGPT design adaptation requiring validation**, not a claim made by that study.
 
@@ -330,6 +330,6 @@ Proposed pilot promotion gates: all structural tests pass; no unflagged fabricat
 ## 11. References and source of truth
 
 - [Issue #61](https://github.com/TomiToivio/LaclauGPT/issues/61): scope and required separation.
-- [The paper draft](../PAPER_DRAFT.md), [AI26 reference](AI26_REFERENCE_CASE.md), [canonical data contract](CANONICAL_DATA_CONTRACT.md), [runtime data](RUNTIME_DATA.md), [phase branching](PHASE_BRANCHING.md).
+- [The paper draft](../LaclauGPT_Ideological_Contestation_Over_AI.md), [AI26 reference](AI26_REFERENCE_CASE.md), [canonical data contract](CANONICAL_DATA_CONTRACT.md), [runtime data](RUNTIME_DATA.md), [phase branching](PHASE_BRANCHING.md).
 - Analysis [plugin contract](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/blob/phase-1/docs/PLUGIN_PIPELINE.md) and [runtime](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/blob/phase-1/docs/ANALYSIS_RUNTIME.md).
 - Wanselin, H., Danielsson, K., & Wikman, S. (2022). Analysing Multimodal Texts in Science—a Social Semiotic Perspective. *Research in Science Education*, 52, 891–907. https://doi.org/10.1007/s11165-021-10027-5. Online publication: 2021. The technical contract above is our proposed adaptation, not a schema supplied by this paper.

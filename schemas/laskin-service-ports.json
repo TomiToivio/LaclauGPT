@@ -1,46 +1,67 @@
 {
-  "comment": "Current service inventory and historical retractions for daily reports. Retired services may be reported as healthy in dated records through their last service date, but not in later reports. Phantom services never qualify for historical health claims. See issues #74 and #97.",
-  "machine": "laskin",
-  "ports": {
-    "8504": {
-      "service": "ai26-dashboard.service",
-      "kind": "visualization",
-      "ours": true,
-      "owner": "Tomi / LaclauGPT Data Visualization",
-      "note": "Only active Laskin visualization endpoint: consolidated private AI26 dashboard. Verified migration 2026-11-26 (Data-Visualization #330/#337). Probe the configured private bind, not an assumed loopback."
-    },
-    "11435": {
-      "service": "ollama-analysis",
-      "kind": "inference",
-      "ours": true,
-      "note": "Tomi's own analysis Ollama."
-    },
-    "11434": {
-      "service": "ollama-other-user",
-      "kind": "inference",
-      "ours": false,
-      "note": "A DIFFERENT user's Ollama. Never treated as ours, and no models are loaded onto it."
-    },
-    "11500": {
-      "service": "vasamallama-gateway",
-      "kind": "inference",
-      "ours": true,
-      "note": "vasamallama model gateway."
-    }
+ "comment": "Current service inventory and historical retractions for daily reports. Retired services may be reported as healthy in dated records through their last service date, but not in later reports. Phantom services never qualify for historical health claims. See issues #74 and #97.",
+ "machine": "laskin",
+ "ports": {
+  "8504": {
+   "service": "ai26-dashboard.service",
+   "kind": "visualization",
+   "ours": true,
+   "owner": "Tomi / LaclauGPT Data Visualization",
+   "note": "Only active Laskin visualization endpoint: consolidated private AI26 dashboard. Verified migration 2026-11-26 (Data-Visualization #330/#337). Probe the configured private bind, not an assumed loopback."
   },
-  "retracted": {
-    "8551": {
-      "note": "Asserted as a 'second dashboard' in the reports of 2026-10-04, -06, -07, -08 and -09 and in the standing maintenance spec, and repeated for six days. It was never a product endpoint: the visualization service exposes one port, and at most :8551 was an unmanaged orphan Streamlit process reparented to PID 1, which systemctl restart never touched (see the 2026-10-10 correction, issue #74). Listed so the record can name it while retracting it - never as a health signal."
-    },
-    "8501": {
-      "note": "Former AI26 visualization unit laclaugpt-visualization-ai26.service; stopped and disabled by the consolidated dashboard migration on 2026-11-26. Never restart or treat as current. The migration-day report includes pre-cutover observations.",
-      "last_service_date": "2026-11-26"
-    },
-    "8502": {
-      "note": "Former EP24 researcher dashboard retired on Laskin by the same migration. Not an active service; do not restart."
-    },
-    "8503": {
-      "note": "Former live-steps dashboard retired by the same migration. Not an active service; do not restart."
-    }
+  "11435": {
+   "service": "ollama-analysis",
+   "kind": "inference",
+   "ours": true,
+   "note": "Tomi's own analysis Ollama."
+  },
+  "11434": {
+   "service": "ollama-other-user",
+   "kind": "inference",
+   "ours": false,
+   "note": "A DIFFERENT user's Ollama. Never treated as ours, and no models are loaded onto it."
+  },
+  "11500": {
+   "service": "vasamallama-gateway",
+   "kind": "inference",
+   "ours": true,
+   "note": "vasamallama model gateway."
+  },
+  "8505": {
+   "service": "laclaugpt-public-demo",
+   "kind": "public-demo",
+   "ours": true,
+   "owner": "Tomi / LaclauGPT Data Visualization",
+   "note": "Public AI26 demo (laclaugpt.site), DEMO_MODE with approved public material only; bound to the private network, exposed through the public host. Cited by daily reports since 2026-12-08 and undeclared until now, which made the reported-port guard fail on main. Known defect: the public host answers every path with the application index (Data-Visualization #442). Kind is public-demo, not visualization: the guard's single-visualization invariant protects the private admin dashboard on :8504, and the public surface is a different service that must stay distinguishable from it."
+  },
+  "8765": {
+   "service": "ai26-capture.service",
+   "kind": "capture",
+   "ours": true,
+   "machine": "noopunk",
+   "note": "NooPunk browser capture backend. Declared 2026-12-10 because the daily report of that date cites it as unmeasured; a port must be declared once rather than restated in prose."
+  },
+  "8766": {
+   "service": "fi27-capture.service",
+   "kind": "capture",
+   "ours": true,
+   "machine": "noopunk",
+   "note": "NooPunk FI27 capture backend, the stream merged into AI26 (#666). Declared 2026-12-10 for the same reason as :8765."
   }
+ },
+ "retracted": {
+  "8551": {
+   "note": "Asserted as a 'second dashboard' in the reports of 2026-10-04, -06, -07, -08 and -09 and in the standing maintenance spec, and repeated for six days. It was never a product endpoint: the visualization service exposes one port, and at most :8551 was an unmanaged orphan Streamlit process reparented to PID 1, which systemctl restart never touched (see the 2026-10-10 correction, issue #74). Listed so the record can name it while retracting it - never as a health signal."
+  },
+  "8501": {
+   "note": "Former AI26 visualization unit laclaugpt-visualization-ai26.service; stopped and disabled by the consolidated dashboard migration on 2026-11-26. Never restart or treat as current. The migration-day report includes pre-cutover observations.",
+   "last_service_date": "2026-11-26"
+  },
+  "8502": {
+   "note": "Former EP24 researcher dashboard retired on Laskin by the same migration. Not an active service; do not restart."
+  },
+  "8503": {
+   "note": "Former live-steps dashboard retired by the same migration. Not an active service; do not restart."
+  }
+ }
 }

@@ -42,3 +42,7 @@ MongoDB/S3/Redis are not required in CI for this fixture. Their adapters should 
 ## Updating the fixture
 
 This file is a schema-drift tripwire. Breaking changes require either backward-compatible consumers or a new fixture version. Do not overwrite an older fixture in a way that makes historical contract expectations ambiguous.
+
+## AI26 arena acceptance cases
+
+`ai26_arena_cases_v1.json` is a synthetic semantic test matrix for [the arena contract](../../docs/AI26_ARENA_CONTRACT.md). Modules should validate actual assignment metadata, relevance gating and privacy-safe presentation against these cases; this is not a change to the canonical record schema or a replacement for the parity fixture.

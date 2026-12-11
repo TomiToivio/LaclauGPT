@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/TomiToivio/LaclauGPT/schemas/phase1-annotation.v1.schema.json",
+  "title": "Phase 1 term annotation, version 1",
+  "description": "One coder's (human or model) observation of one agreed ontology term in one source. The annotation is an observation, not a conclusion; it names the codebook version that defined the term and the source it was made in.",
+  "type": "object",
+  "required": [
+    "annotation_id",
+    "entry_id",
+    "codebook_id",
+    "codebook_version",
+    "source_url",
+    "observation",
+    "provenance"
+  ],
+  "properties": {
+    "annotation_id": {"type": "string", "minLength": 1},
+    "entry_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_]*$",
+      "description": "Stable term id from the codebook; never a label."
+    },
+    "codebook_id": {"type": "string", "minLength": 2},
+    "codebook_version": {"type": "string", "minLength": 4},
+    "source_url": {"type": "string", "minLength": 8},
+    "source_record_id": {"type": ["string", "null"]},
+    "language": {"type": ["string", "null"]},
+    "matched_form": {
+      "type": ["string", "null"],
+      "description": "The observable form the coder saw (a signifier), not the concept."
+    },
+    "location": {
+      "type": ["object", "null"],
+      "description": "Where in the source; shape depends on the modality.",
+      "properties": {
+        "kind": {"enum": ["char_span", "timestamp", "frame", "page", "region", "unknown"]},
+        "start": {"type": ["integer", "number", "null"]},
+        "end": {"type": ["integer", "number", "null"]},
+        "note": {"type": ["string", "null"]}
+      },
+      "additionalProperties": true
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "quote": {"type": "string"},
+          "locator": {"type": "string"}
+        },
+        "additionalProperties": true
+      }
+    },
+    "observation": {
+      "type": "string",
+      "minLength": 3,
+      "description": "What the coder observed, in the codebook's terms. Not an interpretation of the actor."
+    },
+    "uncertainty": {
+      "type": ["string", "number", "null"],
+      "description": "How unsure the coder is, and why; free-form so a sentence is allowed."
+    },
+    "abstained": {
+      "type": "boolean",
+      "default": false,
+      "description": "True when the material does not support the term; an abstention is a result."
+    },
+    "status": {"enum": ["draft", "reviewed", "rejected"], "default": "draft"},
+    "provenance": {
+      "type": "object",
+      "required": ["coder"],
+      "properties": {
+        "coder": {"enum": ["human", "model"]},
+        "model": {"type": ["string", "null"]},
+        "prompt_version": {"type": ["string", "null"]},
+        "run_id": {"type": ["string", "null"]},
+        "created_at": {"type": ["string", "null"]}
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}

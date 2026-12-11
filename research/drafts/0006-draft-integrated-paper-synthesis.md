@@ -1,7 +1,7 @@
 # 0006 — Integrated paper synthesis and cross-agent merge audit
 
 **Status:** pending author review; proposal, not manuscript text.
-**Paper and section:** [PAPER_DRAFT.md](../../PAPER_DRAFT.md), whole-paper structure and empirical/methodological claim boundaries.
+**Paper and section:** [LaclauGPT_Ideological_Contestation_Over_AI.md](../../LaclauGPT_Ideological_Contestation_Over_AI.md), whole-paper structure and empirical/methodological claim boundaries.
 **Proposal type:** editorial synthesis, evidence and citation reconciliation.
 **Prepared by:** ChatGPT, 2026-11-30, against umbrella commit [1c20208](https://github.com/TomiToivio/LaclauGPT/commit/1c2020849498bd7225d51a105b96aed5237d2373).
 **Authorized to edit the manuscript:** no.

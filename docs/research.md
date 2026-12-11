@@ -32,11 +32,13 @@ Palonen, M. E. E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarw
 
 ## Current manuscript · unpublished
 
-[**LaclauGPT: Ideological contestation over AI**](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md) is Tomi Toivio's current draft and remains his alone to write and edit. Its claims and methods are provisional; it is not the published EP24 article.
+[**LaclauGPT: Ideological contestation over AI**](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI.md) is Tomi Toivio's current draft and remains his alone to write and edit. Its claims and methods are provisional; it is not the published EP24 article.
 
 ## Methodology and research design
 
 - [Theory and methodology](https://github.com/TomiToivio/LaclauGPT/blob/main/THEORY.md)
+- [Research agenda: eleven themes in four registers](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/RESEARCH_AGENDA.md)
+- [Registered topic: non-human intelligence, conscious AI and machine agency as contested signifiers](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/topics/NHI_CONTESTED_SIGNIFIERS.md)
 - [Multi-project architecture](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/architecture/MULTI_PROJECT_RESEARCH.md)
 - [Validation protocol](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/VALIDATION_PROTOCOL.md)
 - [Confidence and uncertainty](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/CONFIDENCE_AND_UNCERTAINTY.md)
@@ -45,3 +47,12 @@ Palonen, M. E. E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarw
 > Human-in-the-loop academic research only. Model outputs are evidence-linked preliminary interpretations requiring human validation.
 
 Developed by [Tomi Toivio](https://orcid.org/0000-0002-1335-0478), University of Helsinki · [Contact](mailto:tomi.toivio@helsinki.fi).
+
+See the [four-manuscript publication plan](PUBLICATION_PLAN.md) for all drafts and deadlines.
+
+**Human-in-the-loop editing note.** This Markdown is written collaboratively by the collective intelligence
+assemblage **Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet**. The working formula is
+**AI = Human + LLM + Language + Internet**. Tomi Toivio remains responsible for scientific decisions and
+final text; agent contributions are proposals subject to human review.
+
+LaclauGPT

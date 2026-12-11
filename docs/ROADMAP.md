@@ -1,8 +1,8 @@
 # Research and continuous development
 
-**Publication policy (2026-11-30): The former phases 1–4 are retired and irrelevant to current planning.** Tomi will write a new manuscript soon, potentially combining theory, methodology and preliminary results formerly assigned to phases 1–3. Do not plan, prioritize or organize current research by phase. Existing phase-labelled documents and identifiers are historical or compatibility material only. Collection, Analysis and Visualization evolve continuously on `main`; preserve scientific, privacy, provenance and module-boundary constraints.
+**Publication policy (2026-12-08, #210):** Four distinct Tomi-owned manuscripts are listed in [the publication plan](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/PUBLICATION_PLAN.md). Only the AI26 project plan is due 31 December 2026; the other three deadlines are TBD. These manuscripts are not numbered publication phases or software milestones. Archived phase-labelled material remains historical. Software evolves continuously within the existing core and optional Stage 3 boundaries.
 
-**Tomi-owned manuscript:** [PAPER_DRAFT.md](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md) is read-only for agents on every branch. Tomi alone rewrites it. Do not edit, regenerate, merge proposals into, or otherwise change the manuscript without explicit authorization for the exact edit. Put evidence-backed suggestions in [research/drafts/](https://github.com/TomiToivio/LaclauGPT/tree/main/research/drafts); proposals are not adopted merely by merging them.
+**TOMI-LOCKED manuscripts:** All four drafts in the [publication plan](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/PUBLICATION_PLAN.md) are read-only for agents on every branch. Tomi alone writes them. Submit evidence-backed proposals separately in `research/drafts/`; never merge proposals into manuscripts without explicit authorization.
 
 ## Current research plan
 
@@ -45,5 +45,20 @@ Three tracks evolve together continuously:
 2. **Methodology** — operationalisation of discourse theory, computational and LLM-assisted methods, validation, uncertainty, provenance and human-in-the-loop interpretation.
 3. **Technology** — the real-time Collection → Analysis → Visualization pipeline, shared contracts, deployment profiles and research-facing interfaces.
 
+
+## Future backlog — planned, not current work
+
+Items here are deliberately outside the near-term priority. They exist so that a later decision has
+something to decide against; nothing below is scheduled, authorized or partially implemented.
+
+- **Optional Stage 3 plugin: parliamentary politics, two-axis ideology and socioeconomic context**
+  ([#185](https://github.com/TomiToivio/LaclauGPT/issues/185)). Research-method proposal and source
+  inventory:
+  [`research/drafts/2026-12-08-stage3-parliamentary-politics-proposal.md`](../research/drafts/2026-12-08-stage3-parliamentary-politics-proposal.md);
+  proposed concept namespaces in [`PROPOSED_CONCEPTS.md`](../PROPOSED_CONCEPTS.md). Planning is complete
+  and recorded in the
+  [closing decision](https://github.com/TomiToivio/LaclauGPT/issues/185#issuecomment-7501660482);
+  implementation waits for explicit approval, and the axis codebook ownership and the party join key are
+  still undecided.
 
 The [former roadmap](../research/FORMER_PHASE_ROADMAP.md) is preserved for historical context only.

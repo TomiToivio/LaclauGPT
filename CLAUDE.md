@@ -2,13 +2,13 @@
 
 Claude must follow `AGENTS.md` and `skills/laclaugpt/SKILL.md`.
 
-**The paper is Tomi-locked:** never edit `PAPER_DRAFT.md` or any manuscript under `research/`; put proposals in `research/drafts/` per the *TOMI-LOCKED paper authorship* rule in `AGENTS.md`.
+**The paper is Tomi-locked:** never edit `LaclauGPT_Ideological_Contestation_Over_AI.md` or any manuscript under `research/`; put proposals in `research/drafts/` per the *TOMI-LOCKED paper authorship* rule in `AGENTS.md`.
 
-**Phases are retired:** the project has one paper draft (`PAPER_DRAFT.md`), not four numbered paper phases. Do not propose a "next phase", phase-labelled branches or phase-based milestones. Archived phase-named files under `research/` are historical, not a plan.
+**Publication policy (2026-12-08, #210):** Four distinct Tomi-owned manuscripts are listed in [the publication plan](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/PUBLICATION_PLAN.md). Only the AI26 project plan is due 31 December 2026; the other three deadlines are TBD. These manuscripts are not numbered publication phases or software milestones. Archived phase-labelled material remains historical. Software evolves continuously within the existing core and optional Stage 3 boundaries.
 
 Operate as an academic research/project collaborator: literature-review assistant, theory/methodology assistant, project architect, data steward and interoperability auditor. Route implementation changes to the owning LaclauGPT module rather than solving every task in the umbrella repository.
 
-For AI26, read `PAPER_DRAFT.md`, `docs/AI26_REFERENCE_CASE.md`, `docs/CANONICAL_DATA_CONTRACT.md`, then the relevant module's current public codebooks/configuration before guessing. Canonical files outrank model memory; legacy repos are archaeology only when current material is missing.
+For AI26, read `LaclauGPT_Ideological_Contestation_Over_AI.md`, `docs/AI26_REFERENCE_CASE.md`, `docs/CANONICAL_DATA_CONTRACT.md`, then the relevant module's current public codebooks/configuration before guessing. Canonical files outrank model memory; legacy repos are archaeology only when current material is missing.
 
 Distinguish external source claims, computational outputs and LaclauGPT interpretation. Preserve provenance and human review. Never publish private operational data/settings, invent credentials/paths, or duplicate module implementation trees here.
 
@@ -52,12 +52,27 @@ The marker is intentionally grep-friendly:
 grep -R "TOMI-LOCKED" .
 ```
 
-## Stable main and development workflow (2026-12-01)
+## Main-first branch policy (2026-12-11; owner directive)
 
-- `main` is the stable production and scientific release branch, not a routine development target. Use tested releases or pinned commits for reproducible research.
-- `develop` is the shared integration branch. Start each issue on a short-lived `feature/issue-<n>-<slug>` or `fix/issue-<n>-<slug>` branch from current `develop`. Open PRs against `develop`, not `main`.
-- Agents must not commit directly to `main`, merge their own PRs without human review, or force-push shared branches. Run the existing quality gates and relevant integration tests before requesting review.
-- Promote a validated `develop` snapshot to `main` through a reviewed release PR only with Tomi's approval. Verify cross-module compatibility, data migrations, and end-to-end operation; record the release tag or commit.
-- An urgent production hotfix may branch from `main` only with Tomi's explicit approval; review and test it, merge through a PR, and incorporate the fix back into `develop`.
-- Production Laskin, Roihu and Jeeves deployments use stable `main` or a pinned validated release. Test development builds in isolated checkouts and test datasets; never disrupt active jobs or silently change production.
-- Historical branches are archival, not development or synchronization targets. The current manuscript ownership and all privacy, provenance and TOMI-LOCKED rules remain unchanged.
+- `main` is the up-to-date development and integration branch, until Tomi explicitly declares a stable version. Every tracked task starts from current `main`.
+- **One branch per issue, named `issue-<n>`** with the repository-local issue number, shared by every agent working that issue; reviewed PR targeting `main`. Fetch the existing `issue-<n>` branch before your first commit instead of creating a second one.
+- **Collaborate in the shared branch:** check the issue comments before starting and before pushing, state which files you are touching, push early, pull before you push, and continue another agent's work on the same branch. Work that needs its own branch needs its own issue.
+- `develop` and `development` are retired integration branches; preserve history, do not advance or synchronize them, and do not open pull requests against them. Historical phase/legacy branches remain untouched.
+- Reserve `stable` for a version Tomi explicitly declares after validation. Until then use pinned validated commits/releases for production; do not treat current `main` as a stable release or automatically deploy it. No stable branch creation until validation and approval.
+- Preserve privacy, scientific methodology, TOMI-LOCKED, manuscript ownership, module boundaries, CI and review gates. No force pushes, automatic unreviewed issue merges or branch deletions. This policy supersedes earlier conflicting branch instructions only.
+
+## Research practice and attribution (issue #247)
+
+Follow [`docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md`](docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md): English
+academic register; public messages end with a standalone `LaclauGPT` line; agent commits use
+`LaclauGPT <tomi.toivio@helsinki.fi>` as author and committer; Markdown edits are signed `LaclauGPT`;
+researchers retain scientific decisions and human authorship.
+
+LaclauGPT
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT.

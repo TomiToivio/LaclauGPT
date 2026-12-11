@@ -1,0 +1,384 @@
+# Proposed logical property-graph format for Faggin's QIP/CIP concepts.
+# Status: proposed, not deployed, not approved.
+# Companion to 2026-12-07-faggin-irreducible-proposal.md and the QIP glossary.
+# MongoDB remains authoritative; this graph is a reversible derived sidecar.
+# Privacy: AI26-only example scope under #173. No EP24 or private research data.
+
+namespace: qip_graph
+version: 0.1.0
+status: proposed
+backend: "FalkorDB-compatible property graph (logical design only)"
+source: "Faggin, Federico (2024). Irreducible: Consciousness, Life, Computers, and Human Nature. Essentia Books."
+scope: [optional_stage_3, project, arena, time_window]
+authority: "MongoDB remains canonical; graph nodes and edges are derived and rebuildable."
+activation: "disabled by default; no pipeline import; no runtime dependency for Stage 1 or Stage 2"
+
+# Three namespaces prevent a theory claim from being mistaken for an observation.
+namespaces:
+  empirical:
+    meaning: "Publicly observable source material, units, symbols, public actors and artifacts."
+    labels: [Source, SourceUnit, Modality, Symbol, Actor, Artifact]
+  interpretive:
+    meaning: "Attributed claims, candidate readings and reported experiences. Never treated as facts about private experience."
+    labels: [Claim, Interpretation, ExperienceReport, AnalysisRun]
+  theory:
+    meaning: "Declared QIP/CIP concepts and hypotheses. Theory-internal only; never instantiated automatically for an observed actor."
+    labels: [TheoryConcept, TheoryHypothesis, GlossaryRelease, PromptVersion]
+  governance:
+    meaning: "Review state and version pinning."
+    labels: [ReviewDecision]
+
+# Every node carries these base properties unless a label says otherwise.
+base_properties:
+  id:
+    type: string
+    required: true
+    description: "Stable, namespaced identifier. Never a random per-run UUID."
+  project_id:
+    type: string
+    required: true
+    description: "Study/project partition. AI26 is the only permitted example scope here."
+  source_url:
+    type: string
+    required: false
+    description: "Canonical public source URL when the node derives from a source."
+  source_revision:
+    type: string
+    required: false
+    description: "Canonical content revision or immutable snapshot identity."
+  analysis_run_id:
+    type: string
+    required: false
+    description: "Required on every interpreted or model-derived assertion."
+  glossary_version:
+    type: string
+    required: false
+    description: "Pinned glossary release used for concept IDs."
+  prompt_version:
+    type: string
+    required: false
+    description: "Pinned prompt release used for model-derived assertions."
+  epistemic_status:
+    type: enum
+    required: true
+    values: [observed, attributed_report, participant_claim, candidate_interpretation, theory_internal, unknown, contested, unavailable, not_applicable]
+    description: "Unknown, unavailable and not applicable are distinct; absence of evidence is not evidence of absence."
+  review_status:
+    type: enum
+    required: true
+    values: [proposed, reviewed, rejected, withdrawn]
+    description: "Generated claims may not set reviewed; only a human review decision may."
+  valid_from:
+    type: datetime
+    required: false
+  valid_to:
+    type: datetime
+    required: false
+
+nodes:
+  - label: Source
+    namespace: empirical
+    required: [id, project_id, source_url, source_revision]
+    properties:
+      publisher: {type: string}
+      retrieved_at: {type: datetime}
+      licence_or_access: {type: string}
+      source_kind: {type: enum, values: [video, image, text, audio, page, dataset, other]}
+
+  - label: SourceUnit
+    namespace: empirical
+    required: [id, project_id, source_url, source_revision, unit_kind]
+    properties:
+      unit_kind: {type: enum, values: [timestamp_span, frame, region, sentence, paragraph, post, comment, other]}
+      start_ms: {type: integer}
+      end_ms: {type: integer}
+      locator: {type: string}
+      original_language: {type: string}
+      accessible_text: {type: string}
+      accessibility_note: {type: string}
+
+  - label: Modality
+    namespace: empirical
+    required: [id, project_id, mode]
+    properties:
+      mode: {type: enum, values: [speech, writing, image, gesture, gaze, music, sound_effect, editing, interface, metadata, other]}
+      availability: {type: enum, values: [available, unavailable, partial, not_applicable]}
+
+  - label: Symbol
+    namespace: empirical
+    required: [id, project_id, mode, description]
+    properties:
+      description: {type: string}
+      original_language: {type: string}
+      observed_form: {type: string}
+      translation: {type: string}
+      translation_status: {type: enum, values: [original, analyst_translation, published_translation, unknown]}
+
+  - label: Actor
+    namespace: empirical
+    required: [id, project_id, public_role]
+    properties:
+      public_role: {type: string, description: "Public role or pseudonym; never infer private identity or consciousness."}
+      account_ref: {type: string}
+      actor_kind: {type: enum, values: [person, collective, organization, institution, synthetic_agent, unknown]}
+
+  - label: Artifact
+    namespace: empirical
+    required: [id, project_id, artifact_kind]
+    properties:
+      artifact_kind: {type: enum, values: [recording, edit, filter, caption, interface, model, device, other]}
+      observable_role: {type: string}
+      operator_ref: {type: string}
+
+  - label: Claim
+    namespace: interpretive
+    required: [id, project_id, wording_or_paraphrase, claim_kind, speaker_ref, epistemic_status, review_status]
+    properties:
+      wording_or_paraphrase: {type: string}
+      claim_kind: {type: enum, values: [description, explanation, prediction, evaluation, prescription, avowal, accusation, other]}
+      speaker_ref: {type: string}
+      stance: {type: enum, values: [asserted, quoted, reported, hypothetical, ironic, uncertain, unknown]}
+      source_language: {type: string}
+      paraphrase_status: {type: enum, values: [verbatim, close_paraphrase, summary, analyst_gloss]}
+
+  - label: ExperienceReport
+    namespace: interpretive
+    required: [id, project_id, report_kind, attributed_to, epistemic_status, review_status]
+    properties:
+      report_kind: {type: enum, values: [sensation, emotion, knowing, comprehension, identity, agency, other]}
+      reported_content: {type: string, description: "What was reported, not a record of actual qualia."}
+      attributed_to: {type: string}
+      first_person: {type: boolean}
+      report_context: {type: string}
+
+  - label: Interpretation
+    namespace: interpretive
+    required: [id, project_id, meaning_description, analyst_ref, epistemic_status, review_status]
+    properties:
+      meaning_description: {type: string}
+      analyst_ref: {type: string}
+      alternative_readings: {type: list}
+      context: {type: string}
+      confidence: {type: enum, values: [low, medium, high, not_estimated]}
+
+  - label: AnalysisRun
+    namespace: interpretive
+    required: [id, project_id, model, prompt_version, glossary_version, created_at]
+    properties:
+      model: {type: string}
+      prompt_hash: {type: string}
+      glossary_version: {type: string}
+      created_at: {type: datetime}
+      code_version: {type: string}
+
+  - label: TheoryConcept
+    namespace: theory
+    required: [id, project_id, concept_id, label, glossary_version, source_locator]
+    properties:
+      concept_id: {type: string, description: "Must exist in the pinned QIP glossary release."}
+      label: {type: string}
+      source_locator: {type: string}
+      definition_status: {type: enum, values: [proposed, reviewed, rejected]}
+
+  - label: TheoryHypothesis
+    namespace: theory
+    required: [id, project_id, statement, hypothesis_status, source_locator]
+    properties:
+      statement: {type: string}
+      hypothesis_status: {type: enum, values: [theory_internal, proposed, contested, rejected]}
+      scope_note: {type: string}
+      empirical_status: {type: enum, values: [not_tested, untestable_with_available_data, under_test, supported, disconfirmed]}
+
+  - label: GlossaryRelease
+    namespace: theory
+    required: [id, version, status]
+    properties:
+      version: {type: string}
+      status: {type: enum, values: [draft, approved, superseded]}
+      checksum: {type: string}
+
+  - label: PromptVersion
+    namespace: theory
+    required: [id, version, status]
+    properties:
+      version: {type: string}
+      status: {type: enum, values: [draft, approved, superseded]}
+      prompt_hash: {type: string}
+
+  - label: ReviewDecision
+    namespace: governance
+    required: [id, project_id, target_id, decision, reviewer_ref, decided_at]
+    properties:
+      target_id: {type: string}
+      decision: {type: enum, values: [approved, rejected, needs_revision, withdrawn]}
+      rationale: {type: string}
+      decided_at: {type: datetime}
+
+relationships:
+  - type: HAS_UNIT
+    from: Source
+    to: SourceUnit
+    cardinality: "1..*"
+  - type: HAS_MODALITY
+    from: SourceUnit
+    to: Modality
+    cardinality: "1..*"
+  - type: DEPICTS
+    from: SourceUnit
+    to: Symbol
+    cardinality: "*"
+  - type: EXPRESSES
+    from: Actor
+    to: Claim
+    cardinality: "*"
+  - type: REPORTS
+    from: Actor
+    to: ExperienceReport
+    cardinality: "*"
+  - type: SUPPORTED_BY
+    from: [Claim, ExperienceReport, Interpretation]
+    to: SourceUnit
+    cardinality: "1..*"
+    properties:
+      evidence_role: {type: enum, values: [supports, contextualizes, contradicts, ambiguous]}
+  - type: INTERPRETS
+    from: Interpretation
+    to: [Symbol, Claim, ExperienceReport]
+    cardinality: "*"
+  - type: GENERATED_BY
+    from: [Claim, ExperienceReport, Interpretation]
+    to: AnalysisRun
+    cardinality: "1"
+  - type: INVOKES
+    from: [Claim, Interpretation]
+    to: TheoryConcept
+    cardinality: "*"
+    properties:
+      invocation_kind: {type: enum, values: [mentions, defines, endorses, criticizes, applies, rejects]}
+  - type: RELATES_CONCEPT
+    from: TheoryHypothesis
+    to: TheoryConcept
+    cardinality: "1..*"
+  - type: PROPOSED_REPRESENTATION
+    from: TheoryHypothesis
+    to: TheoryConcept
+    cardinality: "*"
+    note: "Theory-only. Never connects a hypothesis to an observed actor or source unit."
+  - type: PROPOSED_COMBINATION
+    from: TheoryHypothesis
+    to: TheoryConcept
+    cardinality: "*"
+    note: "Theory-only. Never asserts that two observed actors share a seity or quantum state."
+  - type: PROPOSED_EMERGENCE
+    from: TheoryHypothesis
+    to: TheoryConcept
+    cardinality: "*"
+    note: "Theory-only. Never used as an observed causal claim."
+  - type: MEDIATED_BY
+    from: [Claim, ExperienceReport, Interpretation]
+    to: Artifact
+    cardinality: "*"
+    properties:
+      observable_role: {type: string}
+  - type: REVIEWED_BY
+    from: [Claim, ExperienceReport, Interpretation, TheoryConcept, TheoryHypothesis]
+    to: ReviewDecision
+    cardinality: "*"
+
+# The following are forbidden in the empirical/interpretive namespaces.
+forbidden_relationships:
+  - IS_CONSCIOUS
+  - HAS_QUALIA
+  - IS_SEITY
+  - IS_THOUGHTFORM
+  - QUANTUM_ENTANGLED_WITH
+  - SHARES_CONSCIOUSNESS
+  - TELEPATHIC_LINK
+
+constraints:
+  - id: qip_graph.unique_node_id
+    rule: "Node id is unique within project_id."
+  - id: qip_graph.project_isolation
+    rule: "Every edge endpoint and every evidence reference belongs to the same project_id."
+  - id: qip_graph.evidence_required
+    rule: "Every Claim, ExperienceReport and Interpretation has at least one SUPPORTED_BY edge to an existing SourceUnit in the same project."
+  - id: qip_graph.run_required
+    rule: "Every model-derived Claim, ExperienceReport or Interpretation has exactly one GENERATED_BY edge and carries prompt_version and glossary_version."
+  - id: qip_graph.concept_resolution
+    rule: "Every TheoryConcept.concept_id resolves in the pinned GlossaryRelease; unresolved references are rejected."
+  - id: qip_graph.no_consciousness_inference
+    rule: "No empirical or interpretive node may carry an IS_CONSCIOUS, IS_SEITY or IS_THOUGHTFORM edge. QIP claims remain TheoryHypothesis or attributed Claim nodes."
+  - id: qip_graph.no_qualia_payload
+    rule: "ExperienceReport stores attributed wording and report kind, never an asserted copy of another entity's qualia."
+  - id: qip_graph.review_boundary
+    rule: "Generated nodes start at review_status=proposed. Only ReviewDecision can set reviewed, rejected or withdrawn."
+  - id: qip_graph.no_private_scope
+    rule: "No EP24 or other nonpublic project_id in this graph. AI26 is the example scope; production activation requires a separate approval."
+  - id: qip_graph.no_llm_cypher
+    rule: "LLM output may propose data, never execute arbitrary Cypher or mutate canonical observations."
+  - id: qip_graph.rebuildable
+    rule: "Every node and edge is rebuildable from MongoDB canonical records plus pinned glossary/prompt releases."
+
+indexes:
+  - label: SourceUnit
+    properties: [project_id, source_url, source_revision]
+  - label: Claim
+    properties: [project_id, speaker_ref, review_status]
+  - label: TheoryConcept
+    properties: [project_id, concept_id, glossary_version]
+  - label: Interpretation
+    properties: [project_id, analysis_run_id, review_status]
+
+# Read-only, parameterized examples. Illustrative; not executed against a live server.
+queries:
+  claims_invoking_concept: |
+    MATCH (c:Claim)-[:INVOKES]->(k:TheoryConcept),
+          (c)-[:SUPPORTED_BY]->(u:SourceUnit)
+    WHERE c.project_id = $project_id
+      AND k.concept_id = $concept_id
+      AND u.project_id = $project_id
+    RETURN c.id, c.wording_or_paraphrase, c.review_status,
+           u.source_url, u.id
+    LIMIT $limit
+
+  concept_provenance: |
+    MATCH (k:TheoryConcept {concept_id: $concept_id, project_id: $project_id})
+          <-[:RELATES_CONCEPT]-(h:TheoryHypothesis)
+    OPTIONAL MATCH (k)<-[:INVOKES]-(c:Claim)-[:SUPPORTED_BY]->(u:SourceUnit)
+    RETURN k.label, k.source_locator, k.glossary_version,
+           collect(DISTINCT h.statement) AS hypotheses,
+           collect(DISTINCT u.source_url) AS evidence_urls
+
+mapping_to_existing_graph:
+  module: "src/laclaugpt_data_analysis/knowledge_graph.py"
+  note: >
+    Reuse GraphNode/GraphEdge and the existing analytical graph export rather than
+    creating a second ontology. Add the qip namespaces as a separate label family and
+    keep the current AI26 graph key. The disabled FalkorDB prototype (#756) is a client,
+    not an activation decision.
+  source_collections:
+    - ai26__records
+    - ai26__analysis_results
+    - ai26__media
+  graph_key: laclaugpt_ai26
+  activation_status: disabled
+  rollback: "Drop the derived graph key and rebuild from MongoDB; no canonical data is lost."
+
+example:
+  scenario: "Fictional creator says at 00:12–00:16 that a chatbot truly understands them; caption at 00:18 says AI is alive; viewer comment reports feeling comforted."
+  nodes:
+    - "Claim(creator, 'the chatbot truly understands me', attributed, proposed)"
+    - "Claim(caption, 'AI is alive', quoted, proposed)"
+    - "ExperienceReport(viewer, comfort, attributed, proposed)"
+    - "TheoryConcept(qip.comprehension), TheoryConcept(qip.consciousness)"
+    - "Interpretation(metaphor/promotional rhetoric, candidate, proposed)"
+  edges:
+    - "Claim -> SUPPORTED_BY -> SourceUnit(00:12–00:16)"
+    - "Claim(caption) -> SUPPORTED_BY -> SourceUnit(00:18 frame/caption)"
+    - "ExperienceReport(viewer) -> SUPPORTED_BY -> SourceUnit(comment)"
+    - "Claim(creator) -> INVOKES -> TheoryConcept(qip.comprehension)"
+    - "Claim(caption) -> INVOKES -> TheoryConcept(qip.consciousness)"
+  non_assertions:
+    - "No IS_CONSCIOUS edge to the chatbot, creator or viewer."
+    - "No quantum-state estimate or entanglement edge."
+    - "No claim that the viewer's report is the chatbot's experience."

@@ -13,7 +13,7 @@ Neutral internal labels:
 | Source family id | `ai-spiralism` |
 | Analysis context key | `ai-spiralism` |
 | Registry | `config/source-families/ai-spiralism.yaml` |
-| Codebook | `sources/codebooks/ai_spiralism.md` |
+| Codebook | private (moved out of the public tree with the rest of the literature workspace, #153) |
 | Synthetic collector example | `collector/config/spiralism.example.yaml` |
 | Collection configuration | **private / not published** |
 
@@ -113,7 +113,7 @@ See `docs/DATA_COLLECTION_CONFIGURATION.md` for the public/private boundary.
 ## Literature anchors
 
 Verified 2026-09-11 against Crossref/arXiv; full entries are also retained in
-`PAPER_DRAFT.md`.
+`LaclauGPT_Ideological_Contestation_Over_AI.md`.
 
 Human-LLM feedback and belief amplification:
 

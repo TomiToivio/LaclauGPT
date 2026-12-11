@@ -1,0 +1,7 @@
+canonical_id,type,language,preferred_label,alias,alias_kind,scope
+"example:orpo","Person","en","Petteri Orpo","Prime Minister Orpo","title-bearing","office/time context required"
+"example:orpo","Person","fi","Petteri Orpo","Pääministeri Orpo","title-bearing","office/time context required"
+"example:orpo","Person","fi","Petteri Orpo","Orpo","ambiguous surname","manual or contextual resolution"
+"example:ai","Concept","en","artificial intelligence","AI","abbreviation","candidate"
+"example:ai","Concept","fi","tekoäly","tekoälyn","inflection","candidate"
+"example:ai","Concept","en","artificial intelligence","artificial intelligence","preferred translation of tekoäly","same concept only; preserve original signifier"

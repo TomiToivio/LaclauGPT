@@ -1,0 +1,489 @@
+# Draft extension glossary; not canonical or approved.
+namespace: qip
+version: 0.1.0
+status: proposed
+source: "Faggin, Federico (2024). Irreducible. Essentia Books. ISBN 9781803415093."
+aliases_note: "Finnish aliases are proposed project translations, not official translations."
+scope: [optional_stage_3, project, arena, time_window]
+entries:
+  - id: qip.consciousness
+    label: "Consciousness"
+    aliases: {fi: "Tajunta; tietoisuus"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "7; 8; Glossary: QIP, Qualia"
+    definition: "Private phenomenal experiencing, irreducible in Faggin's account."
+    operationalization: "Code explicit claims or experience reports, never actual consciousness."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "Speaker reports feeling pain."
+    not_sufficient: "A face showing a grimace proves consciousness."
+    related: ["qip.qualia","qip.qip","qip.seity"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.qualia
+    label: "Qualia"
+    aliases: {fi: "Kvaliat"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "7; Glossary: Qualia"
+    definition: "The felt qualities of an entity’s subjective experience."
+    operationalization: "Record reports of sensory or emotional qualities as attributed accounts."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "Speaker describes a vivid red sensation."
+    not_sufficient: "RGB values encode the sensation itself."
+    related: ["qip.consciousness","qip.meaning"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.one
+    label: "One"
+    aliases: {fi: "Yksi"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "9; Glossary: One"
+    definition: "Faggin's foundational holistic reality, creative and self-knowing, encompassing actual and potential existence."
+    operationalization: "Code explicit metaphysical claims of unity with attribution."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A participant describes reality as one conscious whole."
+    not_sufficient: "A connected graph proves cosmic unity."
+    related: ["qip.consciousness_unit","qip.part_whole","qip.creative_principle"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.creative_principle
+    label: "Creative principle"
+    aliases: {fi: "Luova periaate"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "9, The Creative Principle"
+    definition: "The proposed open-ended self-development of One through new knowing and manifestations."
+    operationalization: "Identify explicitly expressed metaphysical creativity claims."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A speaker argues existence is ongoing self-creation."
+    not_sufficient: "A novel generated sentence establishes cosmic creativity."
+    related: ["qip.one","qip.direct_knowing"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.consciousness_unit
+    label: "Consciousness unit (CU)"
+    aliases: {fi: "Tietoisuusyksikkö"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "8–11; Glossary: Consciousness unit"
+    definition: "An elementary seity arising as a distinct perspective of One's self-knowing."
+    operationalization: "Code discussion of CUs as theoretical entities only."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A video explains elementary perspectives of One."
+    not_sufficient: "A social-media account is a CU."
+    related: ["qip.one","qip.seity","qip.part_whole"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.seity
+    label: "Seity"
+    aliases: {fi: "Seity; itseydellinen olento"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "8, A New Term: Seity; 10; Glossary: Seity"
+    definition: "A proposed quantum entity possessing experience, reflexive identity and free agency together."
+    operationalization: "Record explicit uses of the concept, not inferred instances."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A lecturer defines seity using three properties."
+    not_sufficient: "A person or AI is classified as a seity from a clip."
+    related: ["qip.consciousness","qip.identity","qip.free_will","qip.thoughtform"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.thoughtform
+    label: "Thoughtform"
+    aliases: {fi: "Ajatusmuoto"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "10–11; Glossary: Thoughtform"
+    definition: "In QIP, a pure-state experiencing system lacking reflexive identity and free agency."
+    operationalization: "Track claims about this theoretical distinction."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A speaker describes Faggin's view of an ideal quantum computer."
+    not_sufficient: "Any digital image or LLM response is a thoughtform."
+    related: ["qip.seity","qip.pure_state","qip.consciousness"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.identity
+    label: "Identity (QIP)"
+    aliases: {fi: "Itseys"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "10; Glossary: Identity"
+    definition: "Awareness that one's experience belongs to oneself, enabling self-directed experience in the theory."
+    operationalization: "Code explicit self-awareness reports or arguments; distinguish political identity."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A speaker discusses ownership of experience."
+    not_sufficient: "A verified username proves reflexive identity."
+    related: ["qip.seity","qip.free_will"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.agentivity
+    label: "Agentivity"
+    aliases: {fi: "Toimijuus"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "10; Glossary: Agentivity"
+    definition: "A seity's proposed power to act freely and interact in pursuit of deeper knowing."
+    operationalization: "Distinguish observable action, attributed intention and metaphysical agency."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A participant argues that choosing is more than computation."
+    not_sufficient: "A button click proves free agency."
+    related: ["qip.free_will","qip.identity"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.free_will
+    label: "Free will"
+    aliases: {fi: "Vapaa tahto"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "8–9; Glossary: Free will"
+    definition: "The theorized capacity to choose a creative manifestation not algorithmically fixed in advance."
+    operationalization: "Code arguments and explicit claims only."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A speaker contrasts choice with determinism."
+    not_sufficient: "Random output proves freedom."
+    related: ["qip.agentivity","qip.creative_principle"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.cip
+    label: "CIP framework"
+    aliases: {fi: "CIP-viitekehys"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "Preface; 11; Glossary: CIP framework"
+    definition: "A consciousness-first framework distinguishing private experiential C-space, public symbolic I-space and embodied physical P-space."
+    operationalization: "Use as theory-level framing, not a sensor model."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A lecture contrasts experience and public signs."
+    not_sufficient: "Treat three spaces as physical coordinates."
+    related: ["qip.c_space","qip.i_space","qip.p_space"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.c_space
+    label: "C-space"
+    aliases: {fi: "Kokemuksellinen tila"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "11; Glossary: CIP framework"
+    definition: "Private semantic realm of experience in CIP, not physical spacetime."
+    operationalization: "Record reports about it, not contents of private experience."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A speaker describes inaccessible inner experience."
+    not_sufficient: "A database stores C-space itself."
+    related: ["qip.consciousness","qip.qualia","qip.i_space"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.i_space
+    label: "I-space"
+    aliases: {fi: "Symbolinen tila"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "11; Glossary: CIP framework"
+    definition: "CIP's shared symbolic domain, including live symbols and their classical aggregates."
+    operationalization: "Model public symbols as recorded traces, not proof of underlying ontology."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A video discusses the shared symbolic world."
+    not_sufficient: "Equate a digital database with the whole I-space."
+    related: ["qip.symbol","qip.live_information","qip.c_space"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.p_space
+    label: "P-space"
+    aliases: {fi: "Fyysinen kokemustila"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "11; Glossary: CIP framework"
+    definition: "The physical world as experienced through an embodied subject's information-processing organism in CIP."
+    operationalization: "Describe depicted sensory environment and attributed perception separately."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A lecturer describes how a body mediates perceived reality."
+    not_sufficient: "GPS measures the subject's private P-space."
+    related: ["qip.cip","qip.embodiment"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.embodiment
+    label: "Embodiment / ego"
+    aliases: {fi: "Ruumiillistuminen; ego"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "Preface; 11; Glossary: CIP framework"
+    definition: "In CIP, an embodied self relates to its environment through a living organism that mediates experience and action."
+    operationalization: "Describe observable bodily mediation and expressed accounts of selfhood."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "Speaker contrasts self and body."
+    not_sufficient: "Infer a seity controls a depicted body."
+    related: ["qip.p_space","qip.seity"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.meaning
+    label: "Meaning"
+    aliases: {fi: "Merkitys"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "5; 12–13; Glossary: Meaning"
+    definition: "Experienced significance in Faggin's theory, only partly communicable via symbols."
+    operationalization: "Separate expressed/attributed meanings from inaccessible private meaning."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "Two speakers interpret the same slogan differently."
+    not_sufficient: "Identical words guarantee identical felt meaning."
+    related: ["qip.symbol","qip.knowing","qip.qualia"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.symbol
+    label: "Symbol"
+    aliases: {fi: "Symboli"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "5; Glossary: Symbol"
+    definition: "A recognizable form used to convey a significance beyond its immediately perceived form."
+    operationalization: "Identify mode, trace, context and attributed reading."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A heart icon conveys affection in context."
+    not_sufficient: "Every occurrence of the icon proves love."
+    related: ["qip.meaning","qip.classical_information","qip.live_information"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.knowing
+    label: "Knowing"
+    aliases: {fi: "Kokemuksellinen tietäminen"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "Preface; 12–13; Glossary: Knowing"
+    definition: "Conscious comprehension, distinct from stored or mechanically processed knowledge."
+    operationalization: "Record people's descriptions or arguments about comprehension."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A speaker distinguishes experiencing from memorizing."
+    not_sufficient: "A correct answer establishes lived knowing."
+    related: ["qip.knowledge","qip.direct_knowing","qip.indirect_knowing","qip.conventional_knowing"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.knowledge
+    label: "Knowledge (symbolic/mechanical)"
+    aliases: {fi: "Symbolinen tieto"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "12–13; Glossary: Knowledge"
+    definition: "Stored patterns, data or learned procedures that need not involve conscious comprehension in Faggin's distinction."
+    operationalization: "Describe evidence of data processing without claiming an inner state."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A chatbot retrieves a correct stored fact."
+    not_sufficient: "Retrieval proves subjective comprehension."
+    related: ["qip.knowing","qip.classical_information"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.conventional_knowing
+    label: "Conventional knowing"
+    aliases: {fi: "Konventionaalinen tietäminen"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "Glossary: Knowing; 12–13"
+    definition: "Conscious understanding of socially agreed signs or of mechanically acquired patterns."
+    operationalization: "Identify conventional meanings as contextual interpretations."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A traffic sign is recognized by convention."
+    not_sufficient: "A convention proves identical subjective experience."
+    related: ["qip.knowing","qip.symbol"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.indirect_knowing
+    label: "Indirect knowing"
+    aliases: {fi: "Epäsuora tietäminen"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "Glossary: Knowing; 12–13"
+    definition: "Comprehension prompted by another entity's expression using the recipient's own prior knowing."
+    operationalization: "Record attributed reception when evidence is available."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "Viewer explains what a speech meant to them."
+    not_sufficient: "Infer every viewer's reading from the video."
+    related: ["qip.knowing","qip.meaning"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.direct_knowing
+    label: "Direct knowing"
+    aliases: {fi: "Suora tietäminen"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "Glossary: Knowing; 12–13"
+    definition: "Endogenous comprehension arising through lived experience in Faggin's theory."
+    operationalization: "Code self-reported insight as a report, not independent proof."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "Speaker describes an experiential realization."
+    not_sufficient: "An analyst infers awakening from facial expression."
+    related: ["qip.knowing","qip.qualia"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.comprehension
+    label: "Comprehension"
+    aliases: {fi: "Ymmärtäminen"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "7; 13; Glossary: Knowing"
+    definition: "Conscious grasp of significance contrasted with formal recognition or processing."
+    operationalization: "Separate claims of understanding from demonstrated task performance."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "Speaker attributes understanding to a chatbot."
+    not_sufficient: "A benchmark score verifies inner understanding."
+    related: ["qip.knowing","qip.knowledge"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.classical_information
+    label: "Classical information"
+    aliases: {fi: "Klassinen informaatio"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "4; 12; Glossary: Classical information"
+    definition: "Shareable discriminable symbolic states; Shannon measures uncertainty, not semantic meaning."
+    operationalization: "Describe encoded data and communication channels."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A transcript is storable and copyable."
+    not_sufficient: "Entropy measures consciousness."
+    related: ["qip.symbol","qip.meaning"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.live_information
+    label: "Live information"
+    aliases: {fi: "Elävä informaatio"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "5; 12–13; Glossary: Live information"
+    definition: "Faggin's proposed quantum-correlated symbolic organization mediating seities and living systems."
+    operationalization: "Use as a theory claim only; require independent physical evidence for mechanisms."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A lecture asserts live information mediates embodiment."
+    not_sufficient: "A livestream is live information in QIP's sense."
+    related: ["qip.i_space","qip.quantum_information"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.quantum_information
+    label: "Quantum information"
+    aliases: {fi: "Kvantti-informaatio"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "8–9; Glossary: Quantum information"
+    definition: "Information represented by quantum states; QIP proposes pure states as representations of private experience."
+    operationalization: "Distinguish technical quantum claims from QIP bridge hypothesis."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A speaker describes a qubit."
+    not_sufficient: "A video emotion measures a quantum state."
+    related: ["qip.pure_state","qip.qip"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.pure_state
+    label: "Pure quantum state"
+    aliases: {fi: "Puhdas kvanttitila"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "8–9; Glossary: State of a system, QIP"
+    definition: "A quantum state represented by a normalized vector ray or rank-one density operator; QIP links experience to such states."
+    operationalization: "No inference from media; code explicit discussion only."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A physicist explains Tr(rho²)=1."
+    not_sufficient: "A coherent narrative proves physical purity."
+    related: ["qip.quantum_information","qip.qip"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.entanglement
+    label: "Quantum entanglement"
+    aliases: {fi: "Kvanttilomittuminen"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "11; Glossary: Quantum entanglement"
+    definition: "Nonseparable quantum correlations between subsystems; not a social tie or usable superluminal signal."
+    operationalization: "Distinguish literal physics claims from metaphors."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A speaker discusses Bell correlations."
+    not_sufficient: "Two people agreeing are quantum-entangled."
+    related: ["qip.quantum_information","qip.combination"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.combination
+    label: "Combination of seities"
+    aliases: {fi: "Seityjen yhdistyminen"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "11, The Solution of the Combination Problem"
+    definition: "Proposed emergence of higher-order seities through quantum combination while constituent fields persist."
+    operationalization: "Represent as theory hypothesis only, not inferred assemblage membership."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A lecture presents a field-combination hypothesis."
+    not_sufficient: "A political movement is automatically a collective consciousness."
+    related: ["qip.seity","qip.entanglement"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.part_whole
+    label: "Part-whole"
+    aliases: {fi: "Osa-kokonaisuus"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "9–11; Glossary: Part-whole"
+    definition: "A part understood as carrying the fundamental nature of the whole in Faggin's ontology."
+    operationalization: "Mark as metaphysical relationship, not arbitrary graph containment."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "Speaker discusses a CU as an aspect of One."
+    not_sufficient: "Any dataset subset is a part-whole in this sense."
+    related: ["qip.one","qip.consciousness_unit"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.ontic
+    label: "Ontic"
+    aliases: {fi: "Onttinen"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "9; Glossary: Ontic"
+    definition: "Pertaining to what exists; QIP places lived experience rather than its mathematical representation at the ontological level."
+    operationalization: "Distinguish theoretical reality claims from observation."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A philosopher argues experience is ontic."
+    not_sufficient: "A database node establishes what exists."
+    related: ["qip.epistemic","qip.consciousness"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.epistemic
+    label: "Epistemic"
+    aliases: {fi: "Episteeminen"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "8–9; Glossary: Epistemic"
+    definition: "Pertaining to what can be known; in QIP an outside observer has probabilistic access to observable outcomes."
+    operationalization: "Distinguish evidence and uncertainty from theoretical reality."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "Analyst reports uncertainty about a speaker's intended meaning."
+    not_sufficient: "Unknown consciousness means absent consciousness."
+    related: ["qip.ontic","qip.quantum_information"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.qip
+    label: "Quantum Information-based Panpsychism"
+    aliases: {fi: "Kvantti-informaatioon perustuva panpsykismi"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "8–11; Glossary: QIP"
+    definition: "D'Ariano and Faggin's proposed bridge between pure quantum states, experience and free agency; not established empirical consensus."
+    operationalization: "Code theory references or claims with explicit hypothesis status."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A lecturer defends QIP."
+    not_sufficient: "Apply QIP as an automatic consciousness detector."
+    related: ["qip.consciousness","qip.pure_state","qip.seity"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.opt
+    label: "Operational Probabilistic Theory"
+    aliases: {fi: "Operationaalinen probabilistinen teoria"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "8; 9; Glossary: OPT"
+    definition: "Framework reconstructing physical theories from informational/operational principles; distinct from QIP's metaphysical interpretation."
+    operationalization: "Code technical references separately from QIP."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "Speaker discusses informational principles for quantum theory."
+    not_sufficient: "OPT alone proves panpsychism."
+    related: ["qip.qip","qip.quantum_information"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.panpsychism
+    label: "Panpsychism"
+    aliases: {fi: "Panpsykismi"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "Glossary: Panpsychism; 8–11"
+    definition: "Family of views treating mental or experiential aspects as fundamental; QIP is one particular version."
+    operationalization: "Attribute philosophical position only when expressed."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "Speaker argues experience is fundamental."
+    not_sufficient: "All panpsychists endorse QIP."
+    related: ["qip.qip","qip.consciousness"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.monism
+    label: "Monism"
+    aliases: {fi: "Monismi"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "2; 9; Glossary: Monism"
+    definition: "The view that reality has one fundamental principle or substance; Faggin's model emphasizes One and complementary aspects."
+    operationalization: "Code explicit ontological positions, not infer them from political identity."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "Speaker argues mind and matter are aspects of one reality."
+    not_sufficient: "An assemblage graph proves monism."
+    related: ["qip.one","qip.cip"]
+    status: proposed
+    version: 0.1.0
+  - id: qip.pattern_recognition
+    label: "Pattern recognition"
+    aliases: {fi: "Hahmontunnistus"}
+    theory: "Faggin CIP/QIP (or background concept as indicated)"
+    source_locator: "7, Pattern Recognition versus Comprehension"
+    definition: "Identification of learned regularities, contrasted by Faggin with lived comprehension."
+    operationalization: "Record evidence of recognition or computational performance separately."
+    evidence_required: "Attributed source span or timestamp and canonical source/evidence ID for empirical coding; theory-only claims remain separately attributed."
+    positive_example: "A model classifies a picture."
+    not_sufficient: "A successful classification proves comprehension."
+    related: ["qip.comprehension","qip.knowledge"]
+    status: proposed
+    version: 0.1.0

@@ -1,6 +1,11 @@
-**Publication policy (2026-11-30): The former phases 1–4 are retired and irrelevant to current planning.** Tomi will write a new manuscript soon, potentially combining theory, methodology and preliminary results formerly assigned to phases 1–3. Do not plan, prioritize or organize current research by phase. Existing phase-labelled documents and identifiers are historical or compatibility material only. Collection, Analysis and Visualization evolve continuously on `develop`, with validated releases on `main`; preserve scientific, privacy, provenance and module-boundary constraints.
+---
+name: laclaugpt
+description: Use for LaclauGPT umbrella work: scientific coordination, literature, theory, methodology, paper support and cross-module contracts.
+---
 
-**Tomi-owned manuscript:** [PAPER_DRAFT.md](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md) is read-only for agents on every branch. Tomi alone rewrites it. Do not edit, regenerate, merge proposals into, or otherwise change the manuscript without explicit authorization for the exact edit. Put evidence-backed suggestions in [research/drafts/](https://github.com/TomiToivio/LaclauGPT/tree/main/research/drafts); proposals are not adopted merely by merging them.
+**Publication policy (2026-12-08, #210):** Four distinct Tomi-owned manuscripts are listed in [the publication plan](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/PUBLICATION_PLAN.md). Only the AI26 project plan is due 31 December 2026; the other three deadlines are TBD. These manuscripts are not numbered publication phases or software milestones. Archived phase-labelled material remains historical. Software evolves continuously within the existing core and optional Stage 3 boundaries.
+
+**TOMI-LOCKED manuscripts:** All four drafts in the [publication plan](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/PUBLICATION_PLAN.md) are read-only for agents on every branch. Tomi alone writes them. Submit evidence-backed proposals separately in `research/drafts/`; never merge proposals into manuscripts without explicit authorization.
 
 # LaclauGPT umbrella agent skill
 
@@ -10,11 +15,11 @@ Use this skill when an agent operates the LaclauGPT umbrella/meta repository. Th
 
 For AI26/project-level work, inspect:
 
-1. `PAPER_DRAFT.md`
-2. `docs/AI26_REFERENCE_CASE.md`
+1. `LaclauGPT_Ideological_Contestation_Over_AI.md` and the relevant drafts listed in `docs/PUBLICATION_PLAN.md` (read-only)
+2. `docs/AI26_REFERENCE_CASE.md` and `docs/AI26_ARENA_CONTRACT.md` (arena roles, grassroots relevance and privacy)
 3. `docs/CANONICAL_DATA_CONTRACT.md` and architecture/runtime docs
 4. the owning module's current public codebooks/configuration
-5. `sources/` and situation reports where relevant
+5. situation reports and the private literature archive (`LaclauGPT-Private/literature/`) where relevant
 6. legacy repositories only as archaeology for missing public-safe material
 
 Current canonical files outrank model memory.
@@ -44,21 +49,41 @@ Storage (MongoDB, Redis, S3-compatible object storage) is deployment infrastruct
 
 For the current public four-repository operational surface, Hermes must know and inspect `TomiToivio/LaclauGPT`, `TomiToivio/LaclauGPT-Data-Collection`, `TomiToivio/LaclauGPT-Data-Analysis`, and `TomiToivio/LaclauGPT-Data-Visualization` while still routing implementation to the owning repository.
 
+## Repositories, shared text and public examples (#244)
+
+- `docs/REPOSITORY_ROLES.md` is the inventory: which repository owns a task, what it hands to whom, and which repositories are active, supporting or archival. Route the change; do not reimplement a module here.
+- `docs/PROJECT_DESCRIPTION.md` holds the one shared description of the project. The hub and module READMEs carry the same block between `shared-description` markers; `scripts/sync_shared_description.py --check README.md` proves a copy has not drifted. Edit the canonical block, then re-sync.
+- `docs/OPEN_WRITING_AND_PUBLICATION.md` governs manuscripts and venues: agents propose, Tomi decides and submits. A proposal is not an edit, and no results section is ever drafted from plausible numbers.
+- `docs/SCHEMA_EXAMPLES.md` indexes every public example with the RDF, MongoDB, FalkorDB or Pydantic specification it follows. `scripts/verify_schema_examples.py` fails when the index names a missing file or the synthetic trace no longer validates.
+- `sources/BIBLIOGRAPHY.md` is public bibliographic metadata only; the reading notes stay in `LaclauGPT-Private/literature/`.
+
 ## Hermes operations and schedules
 
-When Hermes is asked to perform repository operations, installation health checks, scheduled maintenance, or the daily public report, also load the specialized skills:
+**NooPunk AI26 Data Analysis uses Qwen Cloud for text and authorized multimodal inputs.** It is user-started, not an always-on worker. Do not select or fall back to Ollama or another provider on NooPunk; report an unavailable Qwen Cloud configuration. Laskin remains the always-on Analysis worker.
 
-- `skills/hermes-operations/SKILL.md`
-- `skills/hermes-cron/SKILL.md`
-- `skills/laclaugpt-daily-report/SKILL.md`
+When Hermes is asked to perform repository operations, installation health checks, scheduled maintenance, or the daily public report, read the matching reference document instead of a separate skill:
+
+| Task | Reference |
+|---|---|
+| Repository health, issue triage, installation checks, restart/repair boundaries, private state | [`references/hermes-operations.md`](references/hermes-operations.md) |
+| User-approved recurring cron/systemd/Slurm/agent jobs and their narrow standing authority | [`references/cron-and-schedules.md`](references/cron-and-schedules.md) |
+| Live AI26 Collection -> storage -> Analysis -> Visualization verification | [`references/ai26-operations.md`](references/ai26-operations.md) |
+| Daily report structure, inputs and public-safety rules | [`references/daily-report.md`](references/daily-report.md) |
+
+`skills/cross-module-contracts/SKILL.md` stays a separate skill: it is the only umbrella guidance that two sibling repositories and a private conformance note point at by name, and it verifies contracts rather than describing operation.
+`skills/laclaugpt-daily-report/SKILL.md` is a thin compatibility alias for the daily-report reference; do not schedule a second job for it.
 
 Hermes may mutate state only when explicitly instructed by the user or when the exact mutation is authorized by a user-approved schedule. A scheduled check is not blanket autonomy.
 
 Private research/operational material must live outside public working trees under `LACLAUGPT_PRIVATE_ROOT`. Run `python tools/hermes/private_root.py check` before tasks that require private state. Never publish private research data, row-level records, researcher notes, operational source/watch lists, credentials, private endpoints, host-specific deployment details, `.env` values, or confidential installation state.
 
+## Interactive research assistance (Cyborg Theorist)
+
+For evidence-linked scientific questions, load [`references/research-assistant.md`](references/research-assistant.md). This is an interactive mode, not a separate daily job. Visualization owns the interface, Collection owns source discovery, and Analysis owns analytical outputs. Preserve the current TOMI-LOCKED rules and authorize any delegated action separately.
+
 ## Literature workflow
 
-Use `sources/` for publication-safe bibliographic indexing, analytical summaries and reading suggestions. Do not commit PDFs/full extracted text. Verify bibliographic details and keep source claims distinct from project interpretation.
+Literature indexing, summaries and reading suggestions live in the private repository, not here: `LaclauGPT-Private/literature/`, one note per source with the file hash and a private-store pointer. Never commit PDFs or extracted full text. Verify bibliographic details and keep source claims distinct from project interpretation. This repository's `sources/` is a stub pointing at that archive.
 
 ## Privacy and quality
 
@@ -66,12 +91,38 @@ Never publish credentials, private endpoints, source/watch lists, row-level rese
 
 When a change touches a shared contract, or when you need to establish whether the modules still agree with each other, load `skills/cross-module-contracts/SKILL.md`. A green per-module test suite is not evidence of cross-module conformance: run the repository verifier (`python scripts/verify_cross_module_fixture.py`) and each affected module's `python tools/verify_contracts.py`.
 
-## Stable main and development workflow (2026-12-01)
+## Modes
 
-- `main` is the stable production and scientific release branch, not a routine development target. Use tested releases or pinned commits for reproducible research.
-- `develop` is the shared integration branch. Start each issue on a short-lived `feature/issue-<n>-<slug>` or `fix/issue-<n>-<slug>` branch from current `develop`. Open PRs against `develop`, not `main`.
-- Agents must not commit directly to `main`, merge their own PRs without human review, or force-push shared branches. Run the existing quality gates and relevant integration tests before requesting review.
-- Promote a validated `develop` snapshot to `main` through a reviewed release PR only with Tomi's approval. Verify cross-module compatibility, data migrations, and end-to-end operation; record the release tag or commit.
-- An urgent production hotfix may branch from `main` only with Tomi's explicit approval; review and test it, merge through a PR, and incorporate the fix back into `develop`.
-- Production Laskin, Roihu and Jeeves deployments use stable `main` or a pinned validated release. Test development builds in isolated checkouts and test datasets; never disrupt active jobs or silently change production.
-- Historical branches are archival, not development or synchronization targets. The current manuscript ownership and all privacy, provenance and TOMI-LOCKED rules remain unchanged.
+- **Daily report mode** (the daily project-wide job): follow
+  [`references/daily-report.md`](references/daily-report.md) for report structure,
+  inputs, the research/news scan, paper review and public-safety rules.
+- **Interactive repository work:** use the sections below plus the owning module's
+  canonical skill when the task crosses into Collection, Analysis or Visualization.
+
+## Branch and daily-agent workflow (2026-12-11)
+
+- `main` is the up-to-date development and integration branch, until Tomi declares a stable version. Start each issue from current `main` on the branch `issue-<n>` (repository-local issue number) and open a reviewed PR against `main`.
+- **One shared branch per issue:** every agent working issue #n commits to that same `issue-<n>` branch. Fetch it before your first commit, check the issue comments before starting and before pushing, state which files you are touching, push early and pull before you push. Do not create a per-agent or per-task branch for an issue that already has one; work that needs its own branch needs its own issue.
+- `develop`/`development` are retired; preserve their history, never advance or synchronize them, and never target them with a pull request.
+- `stable` is reserved for a version Tomi explicitly declares. Production uses a validated release or a pinned commit; current `main` is not automatically stable.
+- Agents must not commit directly to `main`, merge their own PRs without human review, or force-push shared branches. Run the existing gates and relevant tests before requesting review.
+- One daily agent job per repository loads the repository-local canonical skill (`skills/laclaugpt/SKILL.md`) and the applicable `AGENTS.md` rules, runs bounded tasks with independent error handling, locks and idempotent run IDs, and reports outcomes without altering TOMI-LOCKED material.
+
+## Shared research practice (#247)
+
+Load [the versioned research practice reference](references/research-practice.md) for research, attribution, AI26 comparative design and authorized private review tasks. Preserve all existing locks, publication and runtime boundaries. This does not authorize new jobs or collection restarts.
+
+LaclauGPT
+
+## AC/DT stewardship (#244)
+
+Read [the shared methodology and data stewardship guide](../../docs/ACDT_RESEARCH_STEWARDSHIP.md) for research lifecycle responsibilities, publication boundaries and synthetic cross-module acceptance. Keep the private literature index authoritative.
+
+LaclauGPT
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT.

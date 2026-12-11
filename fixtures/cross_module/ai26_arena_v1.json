@@ -1,0 +1,118 @@
+{
+  "fixture_version": "1.0.0",
+  "contract": "ai26-arena",
+  "contract_version": "1.0.0",
+  "note": "Synthetic cases only. They exercise the assignment rules and safeguards of schemas/ai26_arena_v1.json; they are not source evidence and contain no real persons.",
+  "cases": [
+    {
+      "id": "overlapping-roles",
+      "description": "A researcher speaks at a parliamentary hearing: the contribution is parliamentary and the speaker is also an elite voice.",
+      "record": {
+        "arena": ["parliamentary", "elite"],
+        "actor_type": ["researcher", "expert_witness"],
+        "geography": "fi",
+        "language": "fi",
+        "ai_relevance": "relevant",
+        "assignment_evidence": "committee hearing transcript, 2026-12-04, witness statement on AI liability"
+      },
+      "expect": {
+        "arena_count": 2,
+        "evidence_required": true,
+        "derived_from_identity": false
+      }
+    },
+    {
+      "id": "organization-account-and-participant",
+      "description": "A protest organization's official account and an ordinary participant in the same thread are not the same arena by default.",
+      "record": {
+        "arena": ["grassroots", "elite"],
+        "contributions": [
+          {
+            "role": "organization_official_account",
+            "arena": "elite",
+            "rationale": "named national campaign leadership speaking in an institutional voice"
+          },
+          {
+            "role": "ordinary_participant",
+            "arena": "grassroots",
+            "anonymised": true
+          }
+        ],
+        "assignment_evidence": "campaign homepage and thread context, 2026-12-05"
+      },
+      "expect": {
+        "blanket_rule_applied": false,
+        "participant_anonymised": true,
+        "organizational_role_differs": true
+      }
+    },
+    {
+      "id": "unknown-arena",
+      "description": "A record whose context is not established keeps arena unknown instead of defaulting to the platform's typical arena.",
+      "record": {
+        "arena": ["unknown"],
+        "actor_type": ["unknown"],
+        "geography": "unknown",
+        "language": "unknown",
+        "ai_relevance": "relevant",
+        "assignment_evidence": null
+      },
+      "expect": {
+        "defaulted": false,
+        "counted_separately": true
+      }
+    },
+    {
+      "id": "grassroots-relevance-gate",
+      "description": "An off-topic grassroots post is excluded by the relevance gate before analysis; the arena and the exclusion reason are still recorded.",
+      "record": {
+        "arena": ["grassroots"],
+        "ai_relevance": "not_relevant",
+        "excluded_before_analysis": true,
+        "exclusion_reason": "no AI-related claim in the post; unrelated municipal topic",
+        "analysis_performed": false
+      },
+      "expect": {
+        "gate_before_analysis": true,
+        "reason_recorded": true,
+        "arena_retained": true
+      }
+    },
+    {
+      "id": "privacy-safe-presentation",
+      "description": "The published view of a participant record carries no handle, name or URL; the restricted record keeps a raw reference for justified retention.",
+      "record": {
+        "arena": ["grassroots"],
+        "role": "ordinary_participant",
+        "published_view": {
+          "author": null,
+          "source_url": null,
+          "quote": "synthetic anonymised quotation"
+        },
+        "restricted_view": {
+          "raw_ref": "fixture://ai26-arena-v1/case-5/raw",
+          "author_handle": "synthetic_participant_5"
+        }
+      },
+      "expect": {
+        "published_identifiers": 0,
+        "restricted_ref_present": true
+      }
+    },
+    {
+      "id": "hashtag-is-not-ideology",
+      "description": "A hashtag in a grassroots post is a discovery cue, not a formation label.",
+      "record": {
+        "arena": ["grassroots"],
+        "hashtags": ["#stopAI"],
+        "formation": null,
+        "ideology": null,
+        "assignment_evidence": "post text, 2026-12-06"
+      },
+      "expect": {
+        "formation_assigned": false,
+        "ideology_assigned": false
+      }
+    }
+  ]
+}

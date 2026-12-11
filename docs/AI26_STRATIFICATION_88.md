@@ -1,6 +1,6 @@
 # #88 — the AI26 frame, measured, as the evidence behind the §4.2 rule
 
-The rule itself was decided and merged in #89 (`docs/VALIDATION_PROTOCOL.md` §3, `PAPER_DRAFT.md`
+The rule itself was decided and merged in #89 (`docs/VALIDATION_PROTOCOL.md` §3, `LaclauGPT_Ideological_Contestation_Over_AI.md`
 §4.2): a **minimum reportable subgroup of 30 independently double-coded eligible documents**, below
 which no subgroup-specific chance-corrected agreement estimate is published, with pooling allowed
 only when preregistered and theoretically justified. This file records the measurement that makes
@@ -63,5 +63,5 @@ ready frame against analysed results per platform. Neither writes to the store.
 
 ## What this file does not do
 
-It does not edit `PAPER_DRAFT.md`. §4.2 is the author's text; #89 already carries the
+It does not edit `LaclauGPT_Ideological_Contestation_Over_AI.md` (the file renamed from `PAPER_DRAFT.md`; the table above records the historical blob). §4.2 is the author's text; #89 already carries the
 wording, and any further change to the claim is the author's decision.

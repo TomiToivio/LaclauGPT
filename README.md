@@ -13,7 +13,57 @@ LaclauGPT releases are archived in Zenodo.
 - Software DOI: https://doi.org/10.5281/zenodo.24714838
 - Citation metadata: [CITATION.cff](CITATION.cff)
 
-Open-source social data science infrastructure for LLM-assisted computational discourse analysis of textual and multimodal corpora, grounded in Ernesto Laclau’s discourse theory. Developed by [Tomi Toivio](https://orcid.org/0000-0002-1335-0478) at the University of Helsinki since 2023.
+<!-- shared-description:start -->
+**LaclauGPT** is the research hub of **Discourse Machine** — the Anarcho-Computational/Discourse-Theoretical
+Machine (AC/DT) — an open-source pipeline for collecting, analysing and visualising research data.
+[Tomi Toivio](https://orcid.org/0000-0002-1335-0478) created it in
+[HEPP at the University of Helsinki](https://www.helsinki.fi/en/conferences/emotions-populism-and-polarised-politics-media-and-culture)
+for the 2024 European Parliament election study (EP24). It brings social science and social data science
+together through multimodality, Laclau and Mouffe's discourse theory, and large language models.
+
+Credit the collective research design separately from software authorship. [Palonen et al.](https://doi.org/10.20901/an.23.06)
+describe AC/DT as an interpretive practice. Drawing on Feyerabend, researchers choose and revise methods as the
+material and research question demand. In EP24, researchers observed what curated feeds showed during a
+common collection period, kept field notes and used computational annotation to revisit the videos. A feed
+observation, an LLM annotation and a researcher's interpretation each have a different evidential status.
+Preserve those distinctions when documenting how a political claim was inferred from speech, images or sound.
+The paper credits researchers from [CO3](https://www.co3socialcontract.eu/), [PLEDGE](https://www.pledgeproject.eu/),
+[MORES](https://mores-horizon.eu/about) and [ENDURE](https://www.endure-project.org/project/index.html). See
+[Palonen et al., pp. 168–171](https://hrcak.srce.hr/file/508014) and the
+[Helka record](https://helka.helsinki.fi/permalink/358UOH_INST/1ict7no/cdi_crossref_primary_10_20901_an_23_06).
+<!-- shared-description:end -->
+
+The canonical copy of this description, with the credit rules that follow from it, is
+[docs/PROJECT_DESCRIPTION.md](docs/PROJECT_DESCRIPTION.md). The module repositories carry the same block.
+For methodology, repository roles and research-data stewardship in one page, see
+[AC/DT research stewardship](docs/ACDT_RESEARCH_STEWARDSHIP.md); the routing table and inventory are in
+[docs/REPOSITORY_ROLES.md](docs/REPOSITORY_ROLES.md).
+
+### The name: Discourse Machine
+
+**AC/DT is Discourse Machine** — properly the *Anarcho-Computational/Discourse-Theoretical Machine* — and
+this repository is its research hub. The name was decided by Tomi Toivio on 2026-12-11 and is recorded with
+its rationale in [Discourse-Machine](https://github.com/TomiToivio/Discourse-Machine) ([#1](https://github.com/TomiToivio/Discourse-Machine/issues/1),
+[`docs/NAMING.md`](https://github.com/TomiToivio/Discourse-Machine/blob/main/docs/NAMING.md)); the parallel
+documentation change here is [#325](https://github.com/TomiToivio/LaclauGPT/issues/325).
+
+It is a **tribute to Simon Lindgren's** forthcoming *Discourse Machines: Power and Knowledge in the Age of
+Large Language Models* (Polity, 2026) and **a question, not a claim**: nobody here has read the book, so
+whether this apparatus is a discourse machine in his sense stays open until someone does.
+
+The name is also deliberately wider than one author. Discourse Theory is **Laclau and Mouffe** —
+*Hegemony and Socialist Strategy* (1985) is co-authored — and our reading runs through their post-Marxist
+and post-structuralist ancestors (Saussure, Althusser, Lacan, Foucault), their disagreements (Butler,
+Negri, Žižek), later work in the tradition (Stavrakakis, Howarth, Glynos, Palonen, HEPP/HSSH, the AC/DT
+team), the parallel lineage of Critical Discourse Analysis (Kress, van Leeuwen, van Dijk), Carpentier's
+discourse-theoretical knot, and new materialism (DeLanda, Latour, Barad, Braidotti, Haraway, Bennett).
+Collapsing that into "Laclau's theory" is an error, not a shorthand.
+
+Renaming **documents and prose**. It does not rename repositories, packages, modules, environment
+variables, Mongo collections, dashboard fields or data fields: those need a separate, authorised migration
+with a data-steward record, and the four manuscripts are human-written and untouched by naming.
+
+Project-wide research practice and agent attribution are defined in [`docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md`](docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md); implementation coverage is in [`docs/AGENT_POLICY_COVERAGE.md`](docs/AGENT_POLICY_COVERAGE.md).
 
 ## Current project repositories
 
@@ -27,6 +77,11 @@ LaclauGPT is a distributed research infrastructure. Its components have differen
 | [LaclauGPT-Data-Visualization](https://github.com/TomiToivio/LaclauGPT-Data-Visualization) | Dashboards, exploration and human review | Web server |
 
 `Collection → Analysis → Visualization` · Shared [canonical data contract](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/CANONICAL_DATA_CONTRACT.md).
+
+The four rows above are the working surface. [Repository roles and handoff](docs/REPOSITORY_ROLES.md) adds the
+supporting and archival repositories, states what each one owns, and gives the rule for deciding where a
+change goes. Two EP24 repositories are archival: they produced the published results and are not developed
+further.
 
 ## December 2026 release
 
@@ -44,6 +99,10 @@ The following repositories contain the original 2024 European Parliament electio
 
 ## Research projects
 
+**AI26 — Global first-order observation, local second-order observation.**
+
+AI26 observes global paradigm shifts and how Finnish society and politics observe, interpret and respond to them. Over time, discourse trends can be compared with mainstream news, opinion polls and socioeconomic indicators to contextualize discursive change without assuming causation.
+
 | Project | Status | Focus |
 | --- | --- | --- |
 | AI26 | Active | Ideological contestation over AI; longitudinal research |
@@ -52,13 +111,24 @@ The following repositories contain the original 2024 European Parliament electio
 
 One generic pipeline is the approved direction: projects are versioned configurations and research views, not software forks. Multi-project support is being introduced incrementally; AI26 remains the active runtime. FI27 is not yet activated and restricted EP24 data remain separate. [Multi-project architecture](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/architecture/MULTI_PROJECT_RESEARCH.md).
 
-zation`. Their outputs must remain visibly separate from observed research data.
+Separate from the empirical pipeline, agent-society and ideological-formation experiments are exploratory: they are labelled as simulations wherever they appear, and their outputs stay visibly separate from observed research data.
 
 ## Research and methodology
 
-- [Current paper draft](https://github.com/TomiToivio/LaclauGPT/blob/main/PAPER_DRAFT.md) — unpublished, written and edited only by Tomi Toivio.
+[Public demo](https://laclaugpt.site/) · [Public bibliography](sources/README.md)
+
+
+- [AI26 project plan](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI.md) — unpublished, written and edited only by Tomi Toivio.
+- [Four-manuscript publication plan](docs/PUBLICATION_PLAN.md) — scopes and deadlines.
+- [Author-led open writing and publication](docs/OPEN_WRITING_AND_PUBLICATION.md) — who writes, how agents propose changes, and how preprints and venues are decided.
 - [Theory and methodology](https://github.com/TomiToivio/LaclauGPT/blob/main/THEORY.md) — Ernesto Laclau and Chantal Mouffe, supported by computational social science.
-- [Research website](https://tomitoivio.github.io/LaclauGPT/) · [Roadmap](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/ROADMAP.md).
+- [Public bibliography](sources/BIBLIOGRAPHY.md) — metadata and DOIs only; the reading notes are private.
+- [Research website](https://tomitoivio.github.io/LaclauGPT/) · [Public demo](https://laclaugpt.site/) · [Roadmap](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/ROADMAP.md).
+
+The [public demo](https://laclaugpt.site/) is the AI26 dashboard reading an approved, disclosure-reviewed
+extract: AI26 records only, an explicit field allowlist, no EP24, no row-level research data and no private
+operational fields. It is a demonstration of the visualization layer, not a data release, and publishing it
+does not authorise an AI26 dataset deposit. See [data publication policy](docs/DATA_PUBLICATION_POLICY.md).
 
 Software evolves continuously on `main`; historical phase labels are archival, not milestones. Model outputs are provisional evidence-linked interpretations for human review, not autonomous scientific conclusions. Keep research data, credentials and private operational configuration outside public Git.
 
@@ -112,10 +182,14 @@ See [`docs/installation/FULL_SYSTEM.md`](docs/installation/FULL_SYSTEM.md) for t
 
 ## Documentation
 
+- [Shared project description](docs/PROJECT_DESCRIPTION.md) · [Repository roles and handoff](docs/REPOSITORY_ROLES.md)
+- [Research-data lifecycle](docs/DATA_LIFECYCLE.md) · [Data publication policy](docs/DATA_PUBLICATION_POLICY.md)
+- [Public examples and schemas](docs/SCHEMA_EXAMPLES.md) — with the RDF, MongoDB, FalkorDB and Pydantic specifications they follow
+- [Author-led open writing and publication](docs/OPEN_WRITING_AND_PUBLICATION.md) · [Public bibliography](sources/BIBLIOGRAPHY.md)
 - [Full-system installation](docs/installation/FULL_SYSTEM.md)
 - [Architecture](docs/architecture/MODULAR_ARCHITECTURE.md) · [Plugin architecture](docs/architecture/PLUGIN_PLATFORM_ARCHITECTURE.md)
 - [AI26 execution architecture](docs/AI26_EXECUTION_ARCHITECTURE.md) · [Deployment profiles](docs/DEPLOYMENT_PROFILES.md)
-- [Runtime data](docs/RUNTIME_DATA.md) · [Data publication policy](docs/DATA_PUBLICATION_POLICY.md)
+- [Runtime data](docs/RUNTIME_DATA.md) · [Canonical data contract](docs/CANONICAL_DATA_CONTRACT.md)
 - [Historical research](docs/LEGACY_RESEARCH.md) · [Research archive](research/README.md)
 
 <!-- project-background:start -->
@@ -151,12 +225,22 @@ The original LaclauGPT pipeline was used in the **2024 European Parliament elect
 
 <!-- project-background:end -->
 
-## Stable main and development workflow (2026-12-01)
+## Branch model: main is the development branch until a stable version (2026-12-11)
 
-- `main` is the stable production and scientific release branch, not a routine development target. Use tested releases or pinned commits for reproducible research.
-- `develop` is the shared integration branch. Start each issue on a short-lived `feature/issue-<n>-<slug>` or `fix/issue-<n>-<slug>` branch from current `develop`. Open PRs against `develop`, not `main`.
+- **`main` is the up-to-date development and integration branch.** There is no separate integration branch: reviewed pull requests land on `main`, and `main` is the state every agent reads before starting work.
+- **`main` becomes stable only when Tomi declares a stable version.** Until then `main` is development; production and reproducible research use a pinned, validated commit or release. Do not treat current `main` as a stable release, and do not deploy it automatically.
+- **Development branches are named after the issue: `issue-<n>`** (for example `issue-177`), cut from current `main` with one reviewed pull request against `main`. Do not invent another naming scheme for ordinary work, and do not open a second branch for an issue that already has one — work that needs its own branch needs its own issue.
+- **All agents working an issue collaborate in that same `issue-<n>` branch.** Fetch it before your first commit, continue on it instead of creating a parallel branch, and push early; check the issue comments before starting and before pushing, say which files you are touching, and pull before you push. Two branches for one issue are two half-answers the reviewer has to join by hand.
+- **`develop` and `development` are retired.** Their history is preserved; they are not advanced, synchronized, branched from or merged into, and no pull request targets them.
+- **`stable` is reserved** for a version Tomi explicitly declares after validation. It is a decision, not a rename of `main`.
 - Agents must not commit directly to `main`, merge their own PRs without human review, or force-push shared branches. Run the existing quality gates and relevant integration tests before requesting review.
-- Promote a validated `develop` snapshot to `main` through a reviewed release PR only with Tomi's approval. Verify cross-module compatibility, data migrations, and end-to-end operation; record the release tag or commit.
-- An urgent production hotfix may branch from `main` only with Tomi's explicit approval; review and test it, merge through a PR, and incorporate the fix back into `develop`.
-- Production Laskin, Roihu and Jeeves deployments use stable `main` or a pinned validated release. Test development builds in isolated checkouts and test datasets; never disrupt active jobs or silently change production.
-- Historical branches are archival, not development or synchronization targets. The current manuscript ownership and all privacy, provenance and TOMI-LOCKED rules remain unchanged.
+- Historical `phase-*`, `feature/*` and legacy branches are archival: read them for history, never develop on them. Manuscript ownership and all privacy, provenance and TOMI-LOCKED rules remain unchanged.
+
+LaclauGPT
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT.

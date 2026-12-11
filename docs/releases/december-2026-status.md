@@ -13,12 +13,12 @@
 | Area | Evidence | Status |
 | --- | --- | --- |
 | Core release tags | 0.1.0 tag in 4/4 repositories | pre-release present; not a final year-end freeze
-| Paper | `PAPER_DRAFT.md` present, last changed 2026-11-30 | draft only; no submission evidence in this report |
+| AI26 project plan | `LaclauGPT_Ideological_Contestation_Over_AI.md` present, last changed 2026-11-30 | draft only; no submission evidence in this report |
 | EP24 reprocessing | 10 cleaned country files; status note present | partial; full-country reprocessing not verified here |
 | Zenodo dataset deposit | no dataset-deposit evidence is probed by this report | unverified / not started |
 | KISS trackers | none open | open |
 
-The 0.1.0 releases are explicitly marked **pre-release**; they are not evidence that the final core scope is frozen. The paper draft is Tomi's; this report only records its existence and last commit date.
+The 0.1.0 releases are explicitly marked **pre-release**; they are not evidence that the final core scope is frozen. The AI26 project plan is Tomi's; this report only records its existence and last commit date. The other three manuscripts are TBD.
 
 ## Checklist
 
@@ -45,7 +45,7 @@ The 0.1.0 releases are explicitly marked **pre-release**; they are not evidence 
 
 - [ ] Finish the first AI26 paper as a simple, clear, academically defensible account of the research question, method, data, findings, evaluation and limitations.
 - [ ] Align the implemented core and documented methodology with the actual paper; do not invent methods or expand theoretical scope just to accommodate experimental features.
-- [ ] Prepare the submission before year-end. **PAPER_DRAFT.md is Tomi's to edit**; agents may provide evidence, checks, suggestions and supporting documentation but must not overwrite his manuscript.
+- [ ] Prepare the submission before year-end. **LaclauGPT_Ideological_Contestation_Over_AI.md is Tomi's to edit**; agents may provide evidence, checks, suggestions and supporting documentation but must not overwrite it. The other three manuscripts are TBD.
 
 ### 4. Datasets
 
@@ -57,7 +57,7 @@ The 0.1.0 releases are explicitly marked **pre-release**; they are not evidence 
 ## Blockers and next actions
 
 - Final release gate: verify the generic AI26/EP24 path, tag and document a stable core, then freeze scope/API/schema.
-- Paper gate: Tomi's manuscript must be submission-ready; agents may not edit `PAPER_DRAFT.md`.
+- AI26 plan gate: Tomi's project plan must be submission-ready; agents may not edit `LaclauGPT_Ideological_Contestation_Over_AI.md`. The other three manuscripts are TBD.
 - Dataset gate: complete full-country EP24 reprocessing and verify exports before any Zenodo deposit.
 - Keep the issue open until the deadline work is actually ready; do not close it from a status run.
 
@@ -94,7 +94,7 @@ The 0.1.0 releases are explicitly marked **pre-release**; they are not evidence 
   "paper": {
     "bytes": 44446,
     "last_commit_date": "2026-11-30",
-    "path": "/mnt/workspace/LaclauGPT/PAPER_DRAFT.md",
+    "path": "/mnt/workspace/LaclauGPT/LaclauGPT_Ideological_Contestation_Over_AI.md",
     "present": true
   },
   "releases": [

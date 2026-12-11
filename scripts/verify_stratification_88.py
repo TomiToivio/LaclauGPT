@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PROTOCOL = ROOT / "docs" / "VALIDATION_PROTOCOL.md"
-PAPER = ROOT / "PAPER_DRAFT.md"
+PAPER = ROOT / "LaclauGPT_Ideological_Contestation_Over_AI.md"
 RECORD = ROOT / "docs" / "AI26_STRATIFICATION_88.md"
 
 #: The merged guardrail. Changing the number is a research decision, not a refactor.
@@ -72,7 +72,7 @@ def main() -> int:
         for phrase in ("289", "elites × fi", "286", "30"):
             if phrase not in record:
                 problems.append(f"the #88 measurement record lost its '{phrase}' evidence")
-        if "does not edit `PAPER_DRAFT.md`" not in record:
+        if "does not edit `LaclauGPT_Ideological_Contestation_Over_AI.md`" not in record:
             problems.append("the record no longer states that §4.2 is the author's text")
 
     if problems:

@@ -1,0 +1,234 @@
+# Snapshot: LaclauGPT/schemas/laclaugpt-rdf-profile.ttl blob ac88f4ed1fa08f92ee600a4e120998947cf11d07
+@prefix laclaugpt: <https://w3id.org/laclaugpt/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+laclaugpt: a owl:Ontology ;
+    rdfs:label "LaclauGPT minimal discourse-analysis vocabulary"@en ;
+    rdfs:comment "A deliberately small vocabulary for LaclauGPT-specific discourse-theoretical semantics. Generic metadata, provenance, annotations, lexical semantics, datasets, people, organizations, places and time should use established external vocabularies."@en .
+
+laclaugpt:Articulation a owl:Class ; rdfs:label "Articulation"@en .
+laclaugpt:DiscourseFormation a owl:Class ; rdfs:label "Discourse formation"@en .
+laclaugpt:Signifier a owl:Class ; rdfs:label "Signifier"@en .
+laclaugpt:Statement a owl:Class ; rdfs:label "Analytical statement"@en .
+laclaugpt:DiscursiveRoleAssignment a owl:Class ;
+    rdfs:label "Discursive role assignment"@en ;
+    rdfs:comment "A contextual analytical assignment of a role to a signifier in a discourse or empirical context."@en .
+laclaugpt:NodalPointRole a owl:Class ; rdfs:label "Nodal point role"@en .
+laclaugpt:FloatingSignifierRole a owl:Class ; rdfs:label "Floating signifier role"@en .
+laclaugpt:EmptySignifierRole a owl:Class ; rdfs:label "Empty signifier role"@en .
+laclaugpt:ChainOfEquivalence a owl:Class ; rdfs:label "Chain of equivalence"@en .
+laclaugpt:Antagonism a owl:Class ; rdfs:label "Antagonism"@en .
+laclaugpt:DiscursiveFrontier a owl:Class ; rdfs:label "Discursive frontier"@en .
+
+laclaugpt:articulates a owl:ObjectProperty ;
+    rdfs:domain laclaugpt:Articulation ;
+    rdfs:label "articulates"@en .
+
+laclaugpt:participatesInFormation a owl:ObjectProperty ;
+    rdfs:range laclaugpt:DiscourseFormation ;
+    rdfs:label "participates in formation"@en .
+
+laclaugpt:hasDiscursiveRole a owl:ObjectProperty ;
+    rdfs:range laclaugpt:DiscursiveRoleAssignment ;
+    rdfs:label "has discursive role"@en .
+
+laclaugpt:role a owl:ObjectProperty ;
+    rdfs:domain laclaugpt:DiscursiveRoleAssignment ;
+    rdfs:label "role"@en .
+
+laclaugpt:concept a owl:ObjectProperty ;
+    rdfs:domain laclaugpt:DiscursiveRoleAssignment ;
+    rdfs:label "concept/signifier"@en .
+
+laclaugpt:actor a owl:ObjectProperty ; rdfs:label "actor"@en .
+laclaugpt:statement a owl:ObjectProperty ; rdfs:label "statement"@en .
+laclaugpt:sourceNode a owl:ObjectProperty ; rdfs:label "source node"@en .
+laclaugpt:targetNode a owl:ObjectProperty ; rdfs:label "target node"@en .
+
+laclaugpt:hasEquivalentMoment a owl:ObjectProperty ;
+    rdfs:label "has equivalent moment"@en .
+
+laclaugpt:constructsAntagonism a owl:ObjectProperty ;
+    rdfs:range laclaugpt:Antagonism ;
+    rdfs:label "constructs antagonism"@en .
+
+laclaugpt:constructsFrontier a owl:ObjectProperty ;
+    rdfs:range laclaugpt:DiscursiveFrontier ;
+    rdfs:label "constructs frontier"@en .
+
+laclaugpt:hasEvidence a owl:ObjectProperty ;
+    rdfs:label "has evidence"@en ;
+    rdfs:comment "Points from a LaclauGPT-specific analytical object to an evidence resource, normally represented with Web Annotation semantics."@en .
+
+laclaugpt:project a owl:ObjectProperty ; rdfs:label "project"@en .
+laclaugpt:edgeType a owl:DatatypeProperty ; rdfs:range xsd:string ; rdfs:label "edge type"@en .
+laclaugpt:directed a owl:DatatypeProperty ; rdfs:range xsd:boolean ; rdfs:label "directed"@en .
+laclaugpt:weight a owl:DatatypeProperty ; rdfs:range xsd:decimal ; rdfs:label "weight"@en .
+
+laclaugpt:reviewState a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:label "review state"@en .
+
+laclaugpt:confidence a owl:DatatypeProperty ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "confidence"@en .
+
+# ---- Stage 1 (issue #783) and Stage 2 (issue #782) additions -------------------------------
+# Nothing external covers these: the Web Annotation model supplies the annotation structure (see
+# oa:Annotation in schemas/ontology_crosswalk.v1.yaml) but not the observational or interpretive
+# levels of the method, and social semiotics has no standard ontology.
+
+laclaugpt:Evidence a owl:Class ;
+    rdfs:label "Evidence"@en ;
+    rdfs:comment "A located item in a source: speech, sound, writing, a video interval, an image region or a frame. Carries a locator and a timing status; subsumed by the Web Annotation model."@en .
+
+laclaugpt:Observation a owl:Class ;
+    rdfs:label "Observation"@en ;
+    rdfs:comment "A descriptive statement bound to at least one evidence item. An observation asserts what is available to a reader, never what it means."@en ;
+    rdfs:subClassOf laclaugpt:Statement .
+
+laclaugpt:Reading a owl:Class ;
+    rdfs:label "Reading"@en ;
+    rdfs:comment "An interpretation bound to observations, carrying an alternative and a limitation where they exist. The unit the project's method is about; deliberately not a claim of fact."@en .
+
+laclaugpt:SemioticResource a owl:Class ;
+    rdfs:label "Semiotic resource"@en ;
+    rdfs:comment "An available action, material or form whose affordance a social-semiotic analysis describes (Kress 2010; van Leeuwen 2005). Local because no standard ontology formalises the concept."@en .
+
+laclaugpt:Mode a owl:Class ;
+    rdfs:label "Semiotic mode"@en ;
+    rdfs:comment "One socially organised means of meaning-making: speech, writing, image, gesture, music. A closed analytical list, not an open class."@en .
+
+laclaugpt:Claim a owl:Class ;
+    rdfs:label "Discourse-analytical claim"@en ;
+    rdfs:comment "A provisional interpretation with a memo span and a review state. NOT a Discourse Graphs claim, which is a scholarly synthesis statement; the shared word is a false friend."@en .
+
+laclaugpt:Candidate a owl:Class ;
+    rdfs:label "Analysis candidate"@en ;
+    rdfs:comment "A participant proposed by the analysis and awaiting resolution. Deliberately not owl:sameAs any resolved entity."@en .
+
+laclaugpt:hasObservation a owl:ObjectProperty ;
+    rdfs:domain laclaugpt:Reading ;
+    rdfs:range laclaugpt:Observation ;
+    rdfs:label "has observation"@en .
+
+laclaugpt:supportedBy a owl:ObjectProperty ;
+    rdfs:domain laclaugpt:Observation ;
+    rdfs:range laclaugpt:Evidence ;
+    rdfs:label "supported by"@en .
+
+
+# Snapshot: LaclauGPT-Data-Analysis/ontology/laclaugpt.ttl blob e0b102c01e995c2186a7187b37013e4fc8e44e41
+@prefix lg: <https://laclaugpt.org/ontology/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+lg:Document a rdfs:Class .
+lg:Actor a rdfs:Class .
+lg:Concept a rdfs:Class .
+lg:Signifier a rdfs:Class .
+lg:EmptySignifier a rdfs:Class ; rdfs:subClassOf lg:Signifier .
+lg:FloatingSignifier a rdfs:Class ; rdfs:subClassOf lg:Signifier .
+lg:NodalPoint a rdfs:Class ; rdfs:subClassOf lg:Signifier .
+lg:Articulation a rdfs:Class .
+lg:Equivalence a rdfs:Class .
+lg:Difference a rdfs:Class .
+lg:Antagonism a rdfs:Class .
+lg:Frontier a rdfs:Class .
+lg:Affect a rdfs:Class .
+lg:AnalysisAssertion a rdfs:Class .
+lg:AnalysisRun a rdfs:Class ; rdfs:subClassOf prov:Activity .
+
+lg:sourceDocument a rdf:Property .
+lg:subject a rdf:Property .
+lg:object a rdf:Property .
+lg:relation a rdf:Property .
+lg:articulates a rdf:Property .
+lg:equivalentTo a rdf:Property .
+lg:differentFrom a rdf:Property .
+lg:antagonisticTo a rdf:Property .
+lg:constructsFrontier a rdf:Property .
+lg:expressesAffect a rdf:Property .
+lg:surfaceForm a rdf:Property .
+lg:confidence a rdf:Property .
+lg:analysisMethod a rdf:Property .
+lg:model a rdf:Property .
+lg:modelVersion a rdf:Property .
+lg:promptVersion a rdf:Property .
+lg:validated a rdf:Property .
+
+
+# Snapshot: LaclauGPT-Data-Analysis/schemas/knowledge-graph.ttl blob 8f400a3b5c3264a164a6584d84282f660aaa2868
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix lg: <https://w3id.org/laclaugpt/> .
+
+<https://w3id.org/laclaugpt/>
+    a owl:Ontology ;
+    owl:versionInfo "1.0.0" ;
+    rdfs:label "LaclauGPT analytical knowledge graph vocabulary" .
+
+lg:GraphRelation a owl:Class ;
+    rdfs:label "Graph relation" ;
+    rdfs:comment "Reified relation used by the storage-neutral analytical graph contract." .
+
+lg:source a owl:ObjectProperty ;
+    rdfs:domain lg:GraphRelation ;
+    rdfs:label "source" .
+
+lg:target a owl:ObjectProperty ;
+    rdfs:domain lg:GraphRelation ;
+    rdfs:label "target" .
+
+lg:relationType a owl:DatatypeProperty ;
+    rdfs:domain lg:GraphRelation ;
+    rdfs:range xsd:string .
+
+lg:layer a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:comment "Analytical layer: source, laclau, dna, sna, or cross-layer." .
+
+lg:assertionKind a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:comment "Epistemic/provenance class: empirical, coded, model-derived, or graph-statistical." .
+
+lg:directed a owl:DatatypeProperty ;
+    rdfs:domain lg:GraphRelation ;
+    rdfs:range xsd:boolean .
+
+lg:weight a owl:DatatypeProperty ;
+    rdfs:domain lg:GraphRelation ;
+    rdfs:range xsd:double .
+
+lg:hasEvidence a owl:ObjectProperty ;
+    rdfs:label "has evidence" .
+
+
+# Snapshot: LaclauGPT-Data-Collection/schemas/collection-shapes.ttl blob 5198b06934bde5fbc6560a8943619ba67a0667a0
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix schema: <https://schema.org/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix laclau: <https://laclaugpt.org/ns/> .
+
+laclau:CollectedDocumentShape
+    a sh:NodeShape ;
+    sh:targetClass schema:DigitalDocument ;
+    sh:property [
+        sh:path schema:url ;
+        sh:minCount 1 ;
+        sh:maxCount 1
+    ]
+    .
+
+laclau:CollectionActivityShape
+    a sh:NodeShape ;
+    sh:targetClass prov:Activity ;
+    sh:property [
+        sh:path laclau:collector ;
+        sh:minCount 1
+    ] .

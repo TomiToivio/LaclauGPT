@@ -4,10 +4,10 @@ This directory stores concise daily research-and-development briefs for the **La
 
 ## Source of truth
 
-- [`PAPER_DRAFT.md`](../../PAPER_DRAFT.md) is the latest working manuscript, edited only by Tomi. Agents submit separate proposals under `research/drafts/`.
+- [`LaclauGPT_Ideological_Contestation_Over_AI.md`](../../LaclauGPT_Ideological_Contestation_Over_AI.md) is the AI26 project plan, edited only by Tomi; see [all four manuscripts](../PUBLICATION_PLAN.md). Agents submit separate proposals under `research/drafts/`.
 - The numbered publication phases are retired. Organize new reports by research questions, evidence, methods, validation and continuous software development. Older daily reports retain their historical terminology.
 - Reports are secondary working notes and recommendations. They do not override the paper, theory documentation, validation protocol, issues, or code.
-- There is no implied paper deadline or countdown unless one is explicitly established in the repository.
+- Only the AI26 project plan has a manuscript deadline (31 December 2026); the other three are TBD.
 
 ## Scope
 
@@ -31,6 +31,10 @@ Newest reports should be listed first below.
 
 ## Reports
 
+- [2026-12-07](2026-12-07.md)
+- [2026-12-06](2026-12-06.md)
+- [2026-12-05](2026-12-05.md)
+- [2026-12-04](2026-12-04.md)
 - [2026-12-03](2026-12-03.md)
 - [2026-12-02](2026-12-02.md)
 - [2026-12-01](2026-12-01.md)
@@ -109,3 +113,10 @@ Newest reports should be listed first below.
 - [2026-09-16](2026-09-16.md)
 - [2026-09-15](2026-09-15.md)
 - [2026-09-14](2026-09-14.md)
+
+---
+
+**Human-in-the-loop editing note.** This Markdown is written collaboratively by the collective
+intelligence assemblage **Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet**.
+Tomi Toivio remains responsible for scientific decisions and final text; agent contributions are
+proposals subject to human review.

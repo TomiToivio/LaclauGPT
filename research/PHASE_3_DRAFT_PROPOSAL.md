@@ -647,7 +647,7 @@ Before final synthesis:
 - Luhmann, N. (1995). *Social Systems*. Stanford University Press.
 - Esposito, E. (2022). *Artificial Communication: How Algorithms Produce Social Intelligence*. MIT Press. https://doi.org/10.7551/mitpress/14189.001.0001
 
-Reading leads only: Kim & Mitchell (2026), *How AI Coders Discuss, Disagree, and Reach Consensus*, https://arxiv.org/abs/2609.11109; Tamme, Hantel & Scheppers (2026), *Who Writes the Codebook?*, https://arxiv.org/abs/2611.19872. Preprints, abstract/metadata level, no independent full-text validation in this session. See [reading index](../sources/READING_SUGGESTIONS.md); no new Phase 1 citation adoption.
+Reading leads only: Kim & Mitchell (2026), *How AI Coders Discuss, Disagree, and Reach Consensus*, https://arxiv.org/abs/2609.11109; Tamme, Hantel & Scheppers (2026), *Who Writes the Codebook?*, https://arxiv.org/abs/2611.19872. Preprints, abstract/metadata level, no independent full-text validation in this session. See reading index (private archive, #153); no new Phase 1 citation adoption.
 
 ### Primary materials
 

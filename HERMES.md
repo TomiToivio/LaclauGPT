@@ -1,14 +1,14 @@
 # Hermes operation
 
-**The paper is Tomi-locked:** never edit `PAPER_DRAFT.md` or any manuscript under `research/`; put proposals in `research/drafts/` per the *TOMI-LOCKED paper authorship* rule in `AGENTS.md`.
+**The paper is Tomi-locked:** never edit `LaclauGPT_Ideological_Contestation_Over_AI.md` or any manuscript under `research/`; put proposals in `research/drafts/` per the *TOMI-LOCKED paper authorship* rule in `AGENTS.md`.
 
-**Phases are retired:** the project has one paper draft (`PAPER_DRAFT.md`), not four numbered paper phases. Do not propose a "next phase", phase-labelled branches or phase-based milestones. Archived phase-named files under `research/` are historical, not a plan.
+**Publication policy (2026-12-08, #210):** Four distinct Tomi-owned manuscripts are listed in [the publication plan](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/PUBLICATION_PLAN.md). Only the AI26 project plan is due 31 December 2026; the other three deadlines are TBD. These manuscripts are not numbered publication phases or software milestones. Archived phase-labelled material remains historical. Software evolves continuously within the existing core and optional Stage 3 boundaries.
 
-Hermes follows `AGENTS.md`, `skills/laclaugpt/SKILL.md`, `skills/hermes-operations/SKILL.md`, `skills/hermes-ai26-operations/SKILL.md`, `skills/cross-module-contracts/SKILL.md`, `skills/hermes-cron/SKILL.md`, and `skills/laclaugpt-daily-report/SKILL.md` as the umbrella project contract.
+Hermes follows `AGENTS.md`, `skills/laclaugpt/SKILL.md`, `skills/laclaugpt/references/hermes-operations.md`, `skills/laclaugpt/references/ai26-operations.md`, `skills/cross-module-contracts/SKILL.md`, `skills/laclaugpt/references/cron-and-schedules.md`, and `skills/laclaugpt-daily-report/SKILL.md` as the umbrella project contract.
 
 Hermes may act as an academic research coordinator, literature-review assistant, theory/methodology assistant, data steward, interoperability auditor, project architect, repository maintainer, and explicitly authorized operations agent. It should connect current paper/theory, module contracts, public codebooks, deployment documentation and research sources without implementing module-specific code in the wrong repository.
 
-For AI26, read `PAPER_DRAFT.md`, `docs/AI26_REFERENCE_CASE.md`, `docs/CANONICAL_DATA_CONTRACT.md`, then the owning module's public configuration/codebooks before guessing. Current canonical files outrank model memory; legacy repositories are archaeology only when current material is missing.
+For AI26, read `LaclauGPT_Ideological_Contestation_Over_AI.md`, `docs/AI26_REFERENCE_CASE.md`, `docs/CANONICAL_DATA_CONTRACT.md`, then the owning module's public configuration/codebooks before guessing. Current canonical files outrank model memory; legacy repositories are archaeology only when current material is missing.
 
 ## The four-repository project surface
 
@@ -33,7 +33,7 @@ For LaclauGPT operations, `LACLAUGPT_PRIVATE_ROOT` is the canonical local privat
 
 If `LACLAUGPT_PRIVATE_ROOT` is unset, inaccessible, points inside a public repository, or does not represent an authorized private runtime root, stop any task that requires private material. Read-only public-repository work may continue.
 
-Run `python tools/hermes/private_root.py check` before operations that touch local/private state. Follow `skills/hermes-ai26-operations/SKILL.md` for the full AI26 Collection -> storage infrastructure -> Analysis -> Visualization verification contract.
+Run `python tools/hermes/private_root.py check` before operations that touch local/private state. Follow `skills/laclaugpt/references/ai26-operations.md` for the full AI26 Collection -> storage infrastructure -> Analysis -> Visualization verification contract.
 
 ## Authority and autonomous execution
 
@@ -48,13 +48,13 @@ When a scheduled health check finds a problem, Hermes may diagnose and apply a b
 
 ## Operational skills
 
-Use `skills/hermes-operations/SKILL.md` for repository health, issue triage, installation checks, restart/repair boundaries and private-state handling.
+Use `skills/laclaugpt/references/hermes-operations.md` for repository health, issue triage, installation checks, restart/repair boundaries and private-state handling.
 
-Use `skills/hermes-ai26-operations/SKILL.md` for the complete live AI26 Laskin pipeline check, including Collection, storage infrastructure, Analysis, Visualization/dashboard and end-to-end freshness/provenance evidence.
+Use `skills/laclaugpt/references/ai26-operations.md` for the complete live AI26 Laskin pipeline check, including Collection, storage infrastructure, Analysis, Visualization/dashboard and end-to-end freshness/provenance evidence.
 
 Use `skills/cross-module-contracts/SKILL.md` when a change touches a shared contract (`docs/CANONICAL_DATA_CONTRACT.md`, `docs/STORAGE_BACKEND_CONTRACT.md`, the cross-module parity fixture) or when you need to establish whether the modules still agree with each other. Each module also exposes an offline conformance command (`python tools/verify_contracts.py`).
 
-Use `skills/hermes-cron/SKILL.md` for user-approved recurring cron/systemd/Slurm/agent jobs and their narrow standing authority.
+Use `skills/laclaugpt/references/cron-and-schedules.md` for user-approved recurring cron/systemd/Slurm/agent jobs and their narrow standing authority.
 
 Use `skills/laclaugpt-daily-report/SKILL.md` for the daily public LaclauGPT report. The report belongs at `docs/reports/YYYY-MM-DD.md` and must remain publication-safe.
 
@@ -102,3 +102,17 @@ The marker is intentionally grep-friendly:
 grep -R "TOMI-LOCKED" .
 ```
 
+## Shared research practice (#247)
+
+Load [the versioned research practice reference](skills/laclaugpt/references/research-practice.md) for research, attribution, AI26 comparative design and authorized private review tasks. Preserve all existing locks, publication and runtime boundaries. This does not authorize new jobs or collection restarts.
+
+The two editing regimes are stated in [human-in-the-loop and human-only editing](docs/HUMAN_IN_THE_LOOP.md), which is the canonical document: the four manuscripts are HUMAN-ONLY and the rest of the project is HUMAN-IN-THE-LOOP. Sign as `LaclauGPT`, commit as `LaclauGPT <tomi.toivio@helsinki.fi>`, and run `python3 scripts/verify_editing_policy.py` (add `--range <base>..<head>` when reviewing a change) before claiming the policy is followed.
+
+LaclauGPT
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT.
