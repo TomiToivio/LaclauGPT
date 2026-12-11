@@ -80,7 +80,7 @@ operational layer beneath them.
 | check | command | fails when |
 |---|---|---|
 | codebook entry shape | `python tools/codebook_audit.py --codebook <file>` | an entry lacks a definition, a scope, an authority id or a reviewer, or loses signed share against its baseline |
-| entity resolution behaviour | `python -m pytest tests/test_entity_resolution.py` | a veto stops firing, or the cascade starts resolving by similarity |
+| entity resolution behaviour | `python -m pytest tools/entity_resolution/test_entity_resolution.py` | a veto stops firing, or the cascade starts resolving by similarity |
 | derived-offset validity | Stage 0 tests | a claimed span falls outside the retained source length |
 
 LaclauGPT
