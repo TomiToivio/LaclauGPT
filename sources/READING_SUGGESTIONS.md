@@ -274,3 +274,42 @@ Selected from daily reports and checked against primary records where available.
 ## Phase 3 preliminary-results validation reading
 
 - Halterman, A., & Keith, K. A. (2026). *Codebook LLMs: Evaluating LLMs as measurement tools for political science concepts*. Political Analysis, 34(2), 188–204. https://doi.org/10.1017/pan.2025.10017 — Publisher metadata checked by independent methodology agent. Codebook operationalization and controlled measurement tests; not evidence of AI26 validity.
+
+## Semantic Web / Linked Data sources and tools (SeCo, Aalto — 11 December 2026 scrape)
+
+Scraped from https://seco.cs.aalto.fi/ (Semantic Computing Research Group: Eero Hyvönen, Jouni Tuominen, Matias Frosterus and colleagues; Aalto CS + HELDIG/University of Helsinki). SeCo builds the Finnish national Semantic Web/Linked Data infrastructure (FinnONTO 2003–2012, Linked Data Finland, LODI4DH, FIN-CLARIAH). High general relevance to LaclauGPT's ontology/entity-normalization flank (Wikidata enrichment, #293): these are the Finnish national-standard ontologies, vocabularies, and a mature publishing toolchain for exactly that kind of machine-readable semantics.
+
+### Key papers
+
+- Hyvönen, E., et al. (2025). *Publishing and Using Parliamentary Linked Data on the Semantic Web*. Semantic Web Journal. https://doi.org/10.3233/SW-243683 (also https://seco.cs.aalto.fi/projects/semparl/) — ParliamentSampo: Finnish parliamentary speeches, MPs, committees and legislative activity as Linked Data with a faceted semantic portal. **Directly relevant** to LaclauGPT's parliamentary arena work (plenary speeches as data with speaker/party/committee structure; see #321 layers). Portal live: https://parlamenttisampo.fi/
+- Hyvönen, E. (2021). *How to Create a National Cross-domain Ontology and Linked Data Infrastructure and Use It on the Semantic Web*. DCMI 2021 keynote. https://seco.cs.aalto.fi/publications/2021/hyvonen-dcmi-2021.pdf — The national infrastructure story (FinnONTO → Finto/Skosmos → DH portals); a compact design case for open ontology/entity infrastructure.
+- Ahola, A., Hyvönen, E., Rantala, H., & Six, J. (2026). *Interfacing SPARQL endpoints on the Semantic Web easily for semantic search, browsing, and data analyses: Sampo-UI framework upgrades 2022–2026*. SeCo publications list. https://seco.cs.aalto.fi/publications/ — Sampo-UI framework paper: the reusable full-stack JS toolkit behind the Sampo portals (faceted search, data analysis, SPARQL-endpoint browsing).
+- Frosterus, M. (2023). *Building Ontology and Data Infrastructure for Semantic Web Applications*. Dissertation, Aalto. http://urn.fi/URN:ISBN:978-952-64-1169-9 — End-to-end ontology/data infrastructure methodology.
+
+### Tools and frameworks
+
+- **Sampo-UI** — full-stack JavaScript framework for semantic portal UIs (faceted search + data analysis over SPARQL endpoints). https://seco.cs.aalto.fi/tools/sampo-ui — **Strong candidate for the Discourse-Machine/visualization-side portal layer**: clickable SPARQL-driven faceted browsing over our exported graphs (Stage 3 exports), no new server required; deliberately reuses semantic-web standards.
+- **Skosmos** — open-source (MIT) web-based SKOS vocabulary browser/publishing tool, National Library of Finland; the engine behind Finto.fi. https://skosmos.org/ · https://github.com/NatLibFi/skosmos — **Candidate ontology-browsing UI** for the codebook/entity vocabularies; SKOS native, REST API, multilingual.
+- **ONKI / ONKI Light / Finto** — Finnish ontology library service (national service; YSO etc.). https://seco.cs.aalto.fi/services/onki · https://finto.fi — For checking/aligning Finnish-language concepts (entity resolution support, #833).
+- **HAKO** — lightweight multifaceted search engine for RDF data. https://seco.cs.aalto.fi/tools/hako — Small faceted RDF search alternative to heavier engines.
+- **SAHA** — browser-based semantic annotation tool. https://seco.cs.aalto.fi/services/saha — Candidate annotation UI; older but demonstrates the pattern for human-in-the-loop semantic annotation.
+- **Skosify** — converts RDFS/OWL/SKOS vocabularies into proper SKOS. https://seco.cs.aalto.fi/tools/skosify — Utility for normalizing external vocabularies into our SKOS-based codebook format.
+- **Harava** — aggregation and validation system for semantic-web metadata. https://seco.cs.aalto.fi/tools/harava
+- **LDF.fi (Linked Data Finland)** — national Linked Data portal / publishing service with "7-star" dataset rating. http://www.ldf.fi/ — Hosting pattern for publishing processed datasets with FAIR-grade metadata.
+- (Historical, noted for lineage only: Ontogator, Ontodella, OntoViews, SWeHG, Poka, Airo — former SeCo portal/extraction tools.)
+
+### Ontologies (national Finnish standard vocabularies, all SKOS/RDFS)
+
+- **YSO — Yleinen suomalainen ontologia** (Finnish General Upper Ontology, ~26 000 concepts): the top ontology of the KOKO cloud. https://seco.cs.aalto.fi/ontologies/yso — **Relevant to entity normalization** for Finnish-language corpus: general-concept taxonomy aligned across many domain ontologies; published in Finto.
+- **TOIMO — Actor Ontology** (Toimijaontologia): persons, organizations, roles. https://seco.cs.aalto.fi/ontologies/toimo — **Directly relevant to actor/entity resolution** (canonical actor registry, #313): Finnish actor categories for politics, media, government.
+- **SAPO — Finnish Spatio-Temporal Ontology** and **SUO — Finnish Geo-ontology** (places/time). https://seco.cs.aalto.fi/ontologies/sapo · /suo — Place/time normalization for geo- and event-linked political discourse.
+- **HISTO — Finnish History Ontology**; **AMMO — Historical Occupations**. https://seco.cs.aalto.fi/ontologies/histo · /ammo — Historical context enrichment (e.g., EP24-era actors).
+- **KOKO ontology cloud** (YSO top + ~15 domain ontologies: KAUNO, KITO, KTO, KULO, LIITO, PUHO, TERO, etc.). https://seco.cs.aalto.fi/ontologies/koko/ — The Finnish "semantic wikipedia" pattern: interlinked domain ontologies under one top ontology; a model for how codebook concepts could link across arenas/domains.
+- Domain ontologies from the KOKO cloud are **published in Finto** (finto.fi) — usable as SKOS endpoints without hosting anything.
+
+### Infrastructure programmes
+
+- **LODI4DH — Linked Open Data Infrastructure for Digital Humanities** (SeCo initiative). https://seco.cs.aalto.fi/projects/lodi4dh/ — Ontologies + datasets + DH application focus; umbrella for the DH-side dataset work.
+- **FIN-CLARIAH — national research infrastructure** (HELDIG-coordinated, Academy of Finland roadmap) linking to pan-European **DARIAH**. https://seco.cs.aalto.fi/news/ · https://heldig.fi/ — The Finnish DH research-infrastructure umbrella; a natural interlocutor/partner context for DH-facing methods and data hosting.
+
+**Curation note:** As with the earlier Aalto/Helsinki scrape entries (CSS, social data science, digital humanities), these are verified links + tool descriptions from the SeCo site and its linked publications (identification verified; full-text reading not performed). Inclusion is a reading/tooling suggestion, not an endorsement or a decision to integrate; any adoption (e.g. Skosmos or Sampo-UI in the visualization stack, TOIMO/YSO in entity resolution) needs a normal issue + review.
