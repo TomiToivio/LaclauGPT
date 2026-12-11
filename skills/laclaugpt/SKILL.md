@@ -49,6 +49,10 @@ Storage (MongoDB, Redis, S3-compatible object storage) is deployment infrastruct
 
 For the current public four-repository operational surface, Hermes must know and inspect `TomiToivio/LaclauGPT`, `TomiToivio/LaclauGPT-Data-Collection`, `TomiToivio/LaclauGPT-Data-Analysis`, and `TomiToivio/LaclauGPT-Data-Visualization` while still routing implementation to the owning repository.
 
+## Artifact locations (#337)
+
+`docs/ARTIFACT_LOCATIONS.md` in the hub repository is the shared rule set for where artifacts live. Do not invent a path: datasets and runtime state belong under a module's gitignored `data/` or the storage backends, private material under `LACLAUGPT_PRIVATE_ROOT`, and public artifacts in their one canonical root (`fixtures/`, `schemas/`, `codebooks/`, `sources/BIBLIOGRAPHY.md`). `scripts/verify_artifact_locations.py` enforces it in CI.
+
 ## Repositories, shared text and public examples (#244)
 
 - `docs/REPOSITORY_ROLES.md` is the inventory: which repository owns a task, what it hands to whom, and which repositories are active, supporting or archival. Route the change; do not reimplement a module here.

@@ -31,6 +31,46 @@ def tracked_files() -> list[Path]:
     return [ROOT / p for p in out if p]
 
 
+CONTRACT = "docs/ARTIFACT_LOCATIONS.md"
+
+#: Tokens that are references to something other than a path in this repository.
+#: Each needs a reason, because a silent allowlist is how a real break hides.
+CONTRACT_REFERENCE_EXEMPTIONS = {
+    "TomiToivio/": "another repository, cited by name",
+    "LaclauGPT-Private/": "the private repository, which is not this tree",
+    "archive/SOURCES.md": "a path inside the private repository",
+    "data": "gitignored by design: the contract says it must not be tracked",
+    "config": "module-local, gitignored by design",
+    "config/secrets": "forbidden by design",
+    "sources/pdfs": "gitignored by design",
+    "docs/fixtures": "retired by rule 1, so it must not exist",
+}
+
+
+def broken_contract_references() -> list[str]:
+    """Backticked repo paths in the contract that do not exist."""
+    import re
+
+    text = (ROOT / CONTRACT).read_text(encoding="utf-8")
+    broken = []
+    for token in sorted(set(re.findall(r"`([^`\n]+)`", text))):
+        if "/" not in token:
+            continue
+        # Patterns and placeholders are not paths.
+        if any(ch in token for ch in "*<>{}#|…") or token.startswith(("http", "git@")):
+            continue
+        # Date and version placeholders are patterns, not paths.
+        if "YYYY" in token or token.endswith(".v<N>.yaml"):
+            continue
+        # A trailing command is not part of the path (`tools/… check`).
+        token = token.split()[0]
+        if any(token.startswith(prefix) or token == prefix for prefix in CONTRACT_REFERENCE_EXEMPTIONS):
+            continue
+        if not (ROOT / token.rstrip("/")).exists():
+            broken.append(token)
+    return broken
+
+
 def main() -> int:
     files = tracked_files()
 
@@ -126,6 +166,16 @@ def main() -> int:
     for d in required_dirs:
         if not (ROOT / d).is_dir():
             fail("required canonical directory missing: " + d)
+
+    # 8. The contract's own references resolve.
+    #
+    # A location contract that names a path nobody created, or one that was
+    # deleted, is worse than silence: an agent follows it and creates the wrong
+    # thing in the wrong place. Two such references were already present when
+    # this rule was added (`codes/AGENTS.md`, `scripts/verify_entity_resolution.py`),
+    # which is why the check is mechanical rather than a review habit.
+    for ref in broken_contract_references():
+        fail(f"docs/ARTIFACT_LOCATIONS.md names a path that does not exist: {ref}")
 
     if FAILURES:
         print("ARTIFACT-LOCATION VIOLATIONS:")

@@ -45,8 +45,8 @@ Analysis + Visualization) and to private runtime roots. It says where an artifac
 
 | Artifact | Canonical location | Never | Authority |
 |---|---|---|---|
-| Public shared codebooks (hub) | `codebooks/<study>/<name>.v<N>.yaml` with `codebooks/audit/<name>.v<N>.audit.json` beside them | unversioned `codebooks/…/latest.yaml`; codebook files inside `data/` | `codebooks/README.md`, `docs/CODEBOOK_CONTRACT.md` (if present), `scripts/verify_codebooks.py`, `tools/codebook_audit.py` |
-| Study-overlay/private codebooks | private runtime root / `LACLAUGPT_PRIVATE_ROOT` | public Git | `docs/RUNTIME_DATA.md`, `codes/AGENTS.md` of owning module |
+| Public shared codebooks (hub) | `codebooks/<study>/<name>.v<N>.yaml` with `codebooks/audit/<name>.v<N>.audit.json` beside them | unversioned `codebooks/…/latest.yaml`; codebook files inside `data/` | `codebooks/README.md`, `scripts/verify_codebooks.py`, `tools/codebook_audit.py` |
+| Study-overlay/private codebooks | private runtime root / `LACLAUGPT_PRIVATE_ROOT` | public Git | `docs/RUNTIME_DATA.md`, the owning module's own `AGENTS.md` |
 | Empty/example codebook template | `codebooks/examples/empty.codebook.yaml` | — | `scripts/verify_codebooks.py` |
 
 ## 3. Knowledge bases, ontology and topic notes
@@ -81,7 +81,7 @@ Analysis + Visualization) and to private runtime roots. It says where an artifac
 
 | Artifact | Canonical location | Never | Authority |
 |---|---|---|---|
-| Entity-normalization rules, cascade, codebook matcher | `tools/entity_resolution/` (`rules.py`, `normalise.py`, `cascade.py`, `codebook.py` + tests) | logic duplicated in another repo path | `scripts/verify_entity_resolution.py` (CI), `tools/entity_resolution/test_entity_resolution.py`, `docs/DATA_STEWARD_PROTOCOL.md` |
+| Entity-normalization rules, cascade, codebook matcher | `tools/entity_resolution/` (`rules.py`, `normalise.py`, `cascade.py`, `codebook.py` + tests) | logic duplicated in another repo path | `tools/entity_resolution/test_entity_resolution.py` (run by CI), `docs/DATA_STEWARD_PROTOCOL.md` |
 | Entity-layer validation/measurement checklists | `docs/validation/ENTITY_LAYER.md`, `docs/validation/ENTITY_LAYER_MEASUREMENT.md` | — | `docs/DATA_STEWARD_PROTOCOL.md` |
 
 ## 7. Schemas, scripts, proposals, reports, skills
