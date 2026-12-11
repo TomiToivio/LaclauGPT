@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/TomiToivio/LaclauGPT/schemas/codebook-entry.v2.schema.json",
+  "title": "Codebook entry v2",
+  "description": "One codebook entry whose aliases carry language, scope and validity, and whose provenance and review state are explicit. Extends the v1 bare-alias shape, which could not record any of those.",
+  "type": "object",
+  "required": ["id", "kind", "label", "definition", "status", "version"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "minLength": 1, "description": "Stable identifier; never reused for a different meaning."},
+    "kind": {
+      "type": "string",
+      "enum": ["person", "organisation", "party", "place", "country", "role", "topic", "signifier", "emotion"]
+    },
+    "label": {"type": "string", "minLength": 1},
+    "definition": {"type": "string", "description": "What the entry covers, in the register of the codebook."},
+    "inclusion": {"type": "string"},
+    "exclusion": {"type": "string", "description": "What it deliberately does not cover; the unmarked side."},
+    "scope": {"type": "string", "description": "Where the entry is valid. Empty means unchecked, not global."},
+    "provenance_class": {"type": "string", "enum": ["public", "restricted", "synthetic"]},
+    "sources": {"type": "array", "items": {"type": "string"}},
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["label"],
+        "additionalProperties": false,
+        "properties": {
+          "label": {"type": "string", "minLength": 1},
+          "language": {"type": "string", "description": "ISO 639-1 where known."},
+          "scope": {"type": "string", "description": "Country, arena or register the form is valid in."},
+          "valid_from": {"type": "string", "format": "date"},
+          "valid_to": {"type": "string", "format": "date"},
+          "reviewed_by": {"type": "string"}
+        }
+      }
+    },
+    "authority_ids": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Published identifiers that outrank string matching (ORCID, party register, roster id)."
+    },
+    "synthetic_examples": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Invented examples. Real examples belong in the private repository."
+    },
+    "ambiguity_flags": {"type": "array", "items": {"type": "string"}},
+    "version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "status": {"type": "string", "enum": ["proposed", "reviewed", "superseded"]},
+    "reviewed_by": {"type": "string"},
+    "reviewed_on": {"type": "string", "format": "date"},
+    "superseded_by": {"type": "string"},
+    "migrated_from": {"type": "string"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"status": {"const": "reviewed"}}, "required": ["status"]},
+      "then": {"required": ["reviewed_by"]}
+    }
+  ]
+}
