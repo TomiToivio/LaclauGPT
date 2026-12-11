@@ -473,6 +473,35 @@ with spans; the frontier is not asserted on a single negative remark.
 
 ---
 
+## lg.affect — Affect (umbrella; affective investment)
+
+**Definition.** "Naming and affect: naming helps constitute collective unity; affective investment in a
+representative object is constitutive" — **OPR**, Ch. 4. Affect is the umbrella; the typed subcategories
+Emotion, Sentiment and DisplayedAffect stay distinct (owner extension, 2026-12-10) because sentiment is
+targeted evaluation, emotion may be expressed or reported, and Laclau's affect is reducible to neither.
+
+**Scope.** A proposal-carrying concept that connects Stage 1 observation (displayed affect tied to
+observable cues) with Stage 2 assertion (affective investment in a representative object). It is not a
+sentiment score, and it is not an inference about private inner states.
+
+**Operational criteria.** For displayed affect: observable cues only (face, voice, gesture, text), each
+with modality and span. For affective investment: evidence that a representative object carries the
+collective unity of a chain — never a single emotion word, and never a polarity label.
+
+**Example.** A speaker's visible enthusiasm while naming "the people" is displayed affect; a movement's
+repeated, invested naming of one emblem as the bearer of its chain is affective investment.
+
+**Counterexample.** A sentiment score computed from a hashtag, or a claim that a smiling speaker "feels
+hope" — the first cites no observable cue, the second infers a private inner state.
+
+**Evidence.** Modality-anchored observable cues with spans for displayed affect; articulation evidence
+(the equivalential links to the representative object) for affective investment.
+
+**Mapping.** none yet; proposed fields `displayed_affect` / `affective_investment`, RDF none yet — draft
+pending review.
+
+---
+
 ## Coverage and gaps
 
 | Term | Source verified | RDF term | Analysis field |
@@ -494,13 +523,15 @@ with spans; the frontier is not asserted on a single negative remark.
 | social heterogeneity | OPR Ch. 5 | — | none |
 | populism | OPR Ch. 5 | — | none |
 | political frontier | OPR Ch. 4 | — | none |
+| affect (umbrella) | OPR Ch. 4 | — | none (proposed: displayed_affect / affective_investment) |
 | subordination / oppression / domination | HSS Ch. 4 | — | none |
 
-**What the gaps say.** Eight of the twenty-two terms have an RDF class; only three have an Analysis field. The
-remaining nineteen have no representation, and the **demand** — the minimal unit of the whole theory — has none
+**What the gaps say.** Eight of the twenty-three terms have an RDF class; only three have an Analysis field. The
+remaining twenty have no representation, and the **demand** — the minimal unit of the whole theory — has none
 anywhere. That is the finding of this pass, and it is why the demand record should be the first schema change,
 not the last. `scripts/verify_ontology_glossary.py` prints these counts on every run, so the gap cannot quietly
-stop being mentioned.
+stop being mentioned. (lg.affect is registered with a proposed field mapping but no deployed field, so it does
+not move the with-field count.)
 
 ## Editing note
 

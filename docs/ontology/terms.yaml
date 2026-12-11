@@ -220,3 +220,17 @@ terms:
     rdf: ""
     field: ""
     counterexample: required
+  - id: lg.affect
+    label: Affect (umbrella; affective investment)
+    stage: 1
+    source: OPR
+    locator: "Ch. 4"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+    note: >-
+      User-facing umbrella; typed subcategories Emotion, Sentiment and DisplayedAffect stay distinct
+      (owner extension 2026-12-10) because sentiment is targeted evaluation, emotion may be expressed or
+      reported, and Laclau's affective investment is reducible to neither. Proposed fields
+      displayed_affect / affective_investment; nothing deployed yet.
