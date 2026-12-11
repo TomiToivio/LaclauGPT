@@ -1,0 +1,59 @@
+# Entity-layer acceptance specification (proposal, #313)
+
+Status: proposed, not a runtime contract change. Applies to AI26 and future authorized studies. Existing canonical record and codebook v1 remain authoritative.
+
+## Architecture and decision rules
+
+1. Preserve mention ID, literal form, source_url, source unit, language, attribution and time. Never replace source wording. Distinguish source, mention, actor identity, role, lexical signifier and situated articulation.
+2. Maintain a separate versioned actor registry, not a replacement for the existing bilingual conceptual codebook. Registry IDs are immutable and independent of normalized labels. Authority IDs are namespace-qualified and type checked. A role is a time-bound relation, not an alias by default.
+3. Candidate lookup may use Unicode normalization, morphology, transliteration, diacritic folding and fuzzy/semantic similarity. Lossy keys are candidate-only; never mint IDs from them. Preserve original script.
+4. Automatic resolution requires either a verified authority ID tied to this mention or a reviewed alias uniquely applicable to its kind, scope, language and time, with no contradictory evidence. Public fact lookup supplies candidate evidence; unsupported model assertions never resolve identity. Unknown scope/time blocks an alias where that dimension is required. Conflicting evidence blocks all lower tiers. Review decisions supersede prior decisions with history, not destructive rewriting.
+5. Result states: resolved, review_required, unresolved, privacy_restricted. Record reason, method, registry/rule version, evidence references, candidate IDs (restricted if necessary), and review reference. Only resolved has a chosen entity ID. Distinguish candidate score from probability of correctness and from theoretical confidence.
+6. Source identity remains source_url. Identity links use canonical evidence/provenance and object-level review semantics; similarity is not same_as. A resolved actor does not confer an ideology, arena, affect or discursive role. Unknown public role fails closed for disclosure.
+7. For signifiers, keep lexical grouping and translation links distinct from reference identity and from interpretive equivalence/difference. A signifier can perform multiple context-dependent functions. No normalization rule establishes floating/empty/nodal status, antagonism or hegemony.
+
+## Synthetic acceptance cases
+
+All names below are invented; examples are not findings.
+
+| Case | Expected |
+| --- | --- |
+| Two organizations share acronym ZYX, country unknown | review_required; no chosen ID |
+| ZYX with a verified scoped alias and correct country/date | resolved, if unique and no conflict |
+| Verified authority ID conflicts with reviewed alias | review_required; no fallback |
+| Alias valid until 2024, mention in 2026 | no automatic link via that alias |
+| Alias needs date, mention date missing | no automatic link |
+| Fictional surname Neral belongs to two people | review_required |
+| Néral / Neral, accent-fold collision | candidate only |
+| Transliteration with reviewed cross-script alias | resolved if scope and identity evidence sufficient |
+| Fictional person Varo and Varo Institute | separate identity kinds |
+| “the minister” without context | unresolved or review_required, never guessed |
+| “AI protects jobs” vs “AI destroys jobs” | same lexical cue possible; retain different propositions |
+| Private participant with exact match | privacy restriction enforced for disclosure; no public identifying output |
+| Registry label renamed | same stable ID; old forms versioned |
+| Human rejects a prior link | preserve old decision and supersession; reconstruct graph |
+| Legacy alias string without scope/review | provisional candidate; never promote on migration |
+
+## Evaluation
+
+Define the unit as one annotated mention in a frozen evaluation set. Record total gold mentions, detected mentions, candidate lists, accepted links, gold links and adjudicated NIL. Report:
+- mention detection precision/recall/F1 with span policy;
+- candidate recall@k among detected linkable mentions; also end-to-end recall with missed mentions counted;
+- link precision = correct accepted links / all accepted links (including incorrect links on NIL); coverage = accepted links / all evaluated detected mentions; end-to-end link recall = correct links / all gold linkable mentions;
+- NIL precision/recall and unresolved reason counts; undefined ratios are NA, not zero;
+- pairwise clustering precision and recall on a declared set of gold mention pairs; false merge = predicted same but gold distinct, false split = predicted distinct but gold same. Report treatment of abstentions explicitly, with a resolved-only and end-to-end view where meaningful.
+- report automatic and reviewed outputs separately, plus stratification by language, arena, kind, and method when disclosure-safe. Report uncertainty intervals with source/actor clustering if appropriate. Record disagreement before adjudication, including NIL and ambiguity; never silently drop difficult cases.
+
+Freeze registry, rules, normalization, model/prompt versions and evaluation protocol before held-out evaluation. Avoid duplicate or near-duplicate leakage; distinguish known-actor resolution from unseen-actor generalization and cross-study transfer. Use independent annotations and adjudication. Synthetic acceptance cases test invariants, not empirical accuracy.
+
+## Codebook quality and implementation routing
+
+Existing codebook v1 and scripts/verify_codebooks.py remain in force. Do not mix actor entries with concept/sign/formation/topic/actor_role entries or force authority IDs/validity windows onto abstract concepts. A separate registry schema proposal should define stable ID, kind, multilingual labels, scoped aliases, validity bounds, authority references, evidence and review events. Legacy conversion must be lossless, idempotent and conservative; retain unknowns and provisional state. Audit absolute counts and eligible denominators by kind, missingness and changed entries; do not use a single signed-entry percentage as a release gate. Fail on schema violations, conflicting canonical IDs, unauthorized promotion, lost provenance or unreviewed regressions; legitimate additions may lower the reviewed share.
+
+Umbrella owns proposed semantics and public synthetic examples. Analysis owns resolver implementation and tests; Collection owns source provenance; Visualization owns review and disclosure behavior. No core prompt, stage, persisted contract or live deployment changes are authorized by this proposal. Extend existing AC/DT stewardship rather than creating a competing protocol. Preserve separate preservation, secondary-use and release decisions privately.
+
+Before implementation approval: inspect exact private implementation revision and tests in authorized environment; perform publication review; verify module compatibility; run synthetic acceptance and cross-module fixture/adapter tests. No claim that these tests ran here.
+
+Collaboratively edited by the collective-intelligence assemblage Tomi Toivio + LaclauGPT + Language + Internet. Human researchers retain editorial authority.
+
+LaclauGPT
