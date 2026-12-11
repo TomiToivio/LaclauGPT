@@ -310,6 +310,25 @@ a disabled-by-default experimental layer that must not alter Stage 1/2 outputs.
 | `dmk.dma` | discourse-material analysis: primary, secondary and tertiary sensitizing concepts | a coding manual |
 | `dmk.sensitizing_concept` | a concept that suggests directions along which to look | a classifier |
 
+## 3e Cyborg and situated knowledge (proposed, Stage 3 only)
+
+Source: Haraway, D. J. (1991). *Simians, Cyborgs, and Women: The Reinvention of Nature*. Free Association Books
+(ch. 8 "A Cyborg Manifesto", ch. 9 "Situated Knowledges"). Reading note: `docs/HARAWAY_CYBORG.md`. None of these
+is a codebook entry, a classifier or a Stage 1/2 field; each is a candidate interpretive frame for the optional
+Stage 3 layer, for the owner to edit or reject.
+
+| Proposed id | Definition | Must not become |
+|---|---|---|
+| `har.informatics_of_domination` | a record that presents a rearrangement of power in informatic terms — actors becoming components, decisions becoming optimisation, consequences becoming system effects — as a neutral technical advance | a "technological framing" keyword; a sentiment score; a claim that the author intended domination |
+| `har.cyborg_figure` | the cyborg as an ironic political myth: a lived coupling of organism and machine, invoked in the record itself | a prediction about technological merger; a label for any post mentioning AI |
+| `har.situated_claim` | an explicit statement of where a knowledge claim speaks from — whose position, which instrument, which corpus | a provenance field (provenance is already mandatory on every observation) |
+| `har.contradiction_held` | a record that holds two incompatible positions at once, where the tension is the finding | a data-quality defect to be "cleaned"; a forced single label |
+
+Why `har.contradiction_held` is listed although it looks like method rather than concept: the pipeline's
+temptation is to make a table tidy by resolving a contradictory record into one label. Naming the pattern is what
+makes the temptation visible in review, and the reason is Haraway's irony — contradictions "do not resolve into
+larger wholes, even dialectically" (ch. 8) — not a preference for messy data.
+
 ## Compatibility limits to state whenever Stage 3 is used
 
 - Carpentier keeps a **broadly anthropocentric definition of discourse**. Non-humans invite, disrupt
