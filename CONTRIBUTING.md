@@ -50,3 +50,7 @@ Do not place normal executable Collection, Analysis, or Visualization implementa
 - **`stable` is reserved** for a version Tomi explicitly declares after validation.
 - Agents must not commit directly to `main`, merge their own PRs without human review, or force-push shared branches. Run the existing quality gates and relevant integration tests before requesting review.
 - Historical `phase-*`, `feature/*` and legacy branches are archival: read them for history, never develop on them. Manuscript ownership and all privacy, provenance and TOMI-LOCKED rules remain unchanged.
+
+These contribution guidelines are edited collaboratively by the collective intelligence: an assemblage of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet. Scientific decisions and manuscript authorship stay with the human researchers.
+
+LaclauGPT
