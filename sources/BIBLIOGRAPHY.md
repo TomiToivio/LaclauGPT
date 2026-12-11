@@ -162,6 +162,52 @@ Relevant to optional Political Science strategy (Analysis #833): circuits of pow
 
 LaclauGPT
 
+## 6e. Systems theory, cybernetics and Finnish social computation (#284)
+
+Offline registrations from the owner research agenda (2026-12-10). Metadata only: no book contents are stored or
+summarised here, and none of these is an adopted method.
+
+| Reference | Stable identifier |
+| --- | --- |
+| Ahmavaara, Yrjö (1976). *Yhteiskuntakybernetiikka*. Helsinki: Weilin & Göös. | no DOI issued; title, author and 1976 date confirmed via Open Library |
+| Beer, Stafford (1972). *Brain of the Firm*. London: Allen Lane. | ISBN not verified in this session; title, author and 1972 edition confirmed via Open Library |
+| Honkela, Timo (2017). *Rauhankone: Tekoälytutkijan testamentti*. Edited from the manuscript in collaboration with the author by Jani Kaaro. Helsinki: Gaudeamus. | ISBN not verified; title, author and 2017 date supplied by the owner (Gaudeamus) |
+| Lehdonvirta, Vili (2022). *Cloud Empires: How Digital Platforms Are Overtaking the State and How We Can Regain Control*. Cambridge, MA: MIT Press. | <https://doi.org/10.7551/mitpress/14219.001.0001> |
+| Luhmann, Niklas (1995). *Social Systems*. Stanford, CA: Stanford University Press. | ISBN not verified; title, author and 1995 edition confirmed via Open Library |
+| Mustonen, Seppo (1996). *Survo ja minä*. Helsinki: Survo Systems. | no DOI issued; project site <https://www.survo.fi/muste/index.html> |
+| Spencer-Brown, George (1969). *Laws of Form*. London: George Allen and Unwin. | ISBN 0-525-47544-3 (Dutton paperback) |
+| Wiener, Norbert (1948). *Cybernetics, or Control and Communication in the Animal and the Machine*. Cambridge, MA: MIT Press. | ISBN not verified; title, author and 1948 first edition confirmed via Open Library |
+
+Role: candidate vocabulary and comparison frames for optional Stage 3 strategies (neuro-symbolic extraction,
+social cybernetics, second-order observation). The author caution that applies to all of them: a formal apparatus
+supplies a way of describing a system, not evidence that the social system *is* that apparatus. Spencer-Brown's
+calculus is a notation, Luhmann's systems theory is a theoretical appropriation of it, and neither entails anything
+about AI26's corpus.
+
+LaclauGPT
+
+## 6f. Quantum social science shelf (metadata only, #284 A.3)
+
+Registered so that a quantum claim can be judged against the field rather than against popular writing. **No
+chapter summaries are published**; reading notes live in the private library.
+
+| Reference | Stable identifier |
+| --- | --- |
+| Atmanspacher, Harald, and Rickles, Dean (2022). *Dual-Aspect Monism and the Deep Structure of Meaning*. London: Routledge. | ISBN 978-1-032-21264-7 |
+| Bagarello, Fabio (2019). *Quantum Concepts in the Social, Ecological and Biological Sciences*. Cambridge: Cambridge University Press. | <https://doi.org/10.1017/9781108684781> |
+| Haven, Emmanuel, and Khrennikov, Andrei, eds. (2017). *The Palgrave Handbook of Quantum Models in Social Science: Applications and Grand Challenges*. London: Palgrave Macmillan. | ISBN 978-1-137-49275-3 |
+| Khrennikov, Andrei Y. (2023). *Open Quantum Systems in Biology, Cognitive and Social Sciences*. Cham: Springer. | ISBN 978-3-031-29023-7 |
+| Murphy, Michael P. A. (2021). *Quantum Social Theory for Critical International Relations Theorists: Quantizing Critique*. Cham: Palgrave Macmillan. | ISBN 978-3-030-60110-2 |
+| Pylkkänen, Paavo (2007). *Mind, Matter and the Implicate Order*. Berlin: Springer. | [10.1007/978-3-540-48058-7](https://doi.org/10.1007/978-3-540-48058-7) |
+| Wendt, Alexander (2015). *Quantum Mind and Social Science: Unifying Physical and Social Ontology*. Cambridge: Cambridge University Press. | [10.1017/cbo9781316005163](https://doi.org/10.1017/cbo9781316005163) |
+| Wojciechowski, Bartosz W. (2024). *Quantum Probability Theory, Psychology and Law*. London: Routledge. | <https://doi.org/10.4324/9781003402480> |
+
+Two sentences that must accompany any citation of this shelf: quantum-like models earn their place only by
+out-predicting a classical baseline on the same data, and a metaphysical thesis (the project's Ψ) is never
+supported by citing a modelling toolkit.
+
+LaclauGPT
+
 ## 6c. Structural linguistics and signification
 
 | Reference | Edition |
@@ -199,6 +245,44 @@ Publications and project resources (bibliographic registration, not a claim of c
 Scope: scholarly knowledge synthesis and evidence/claim provenance; not a substitute for Laclauian discourse theory. No runtime imports or manuscript changes.
 
 Collaboratively edited by Tomi Toivio + LaclauGPT + Language + Internet.
+
+LaclauGPT
+
+## 6g. AI-empire, political-economy and singularitarian shelf (supplied 2026-12-10, #284)
+
+Registration-only: the edition stated is the edition held as the source file. Reading notes live in
+the private library (rows 107–117); none of these is an adopted method and none is endorsed as a
+finding about AI.
+
+| Reference | Edition used as source |
+| --- | --- |
+| Zuboff, Shoshana (2019). *The Age of Surveillance Capitalism*. PublicAffairs. | EPUB, © 2019 PublicAffairs; ISBN 978-1-61039-569-4 (print) |
+| Srnicek, Nick (2025). *Silicon Empires: The Fight for the Future of AI*. Cambridge: Polity Press. | EPUB, Polity 2025; ISBN 978-1-5095-5049-4 (Open Library) |
+| Tacheva, Jasmina & Srividya Ramasubramanian (2023). "AI Empire: Unraveling the Interlocking Systems of Oppression in Generative AI's Global Order." *Big Data & Society* 10(2). | PDF, 13 pp; [10.1177/20539517231219241](https://doi.org/10.1177/20539517231219241) |
+| Varoufakis, Yanis (2023). *Technofeudalism: What Killed Capitalism*. London: The Bodley Head. | PDF, 259 pp; first published 2023 (copyright page) |
+| Bostrom, Nick (2014). *Superintelligence: Paths, Dangers, Strategies*. Oxford University Press. | EPUB, OUP 2014 |
+| Bender, Emily M. & Alex Hanna (2025). *The AI Con: How to Fight Big Tech's Hype and Create the Future We Want*. HarperCollins. | EPUB, © 2025 Bender and Hanna (copyright page); ISBN 978-0-06-341856-1 (Open Library) |
+| Mollick, Ethan (2024). *Co-Intelligence: Living and Working with AI*. Portfolio/Penguin. | EPUB, Penguin 2024 |
+| Kurzweil, Ray (2024). *The Singularity Is Nearer: When We Merge with AI*. Viking. | EPUB, 2024; ISBN 978-0-399-56276-1 (Open Library) |
+| Kurzweil, Ray (1999). *The Age of Spiritual Machines: When Computers Exceed Human Intelligence*. Viking. | EPUB, 1999 |
+| Rothblatt, Martine (2014). *Virtually Human: The Promise—and the Peril—of Digital Immortality*. New York: St. Martin's Press. | EPUB, St. Martin's Press 2014; ISBN 978-1-250-04663-5 (Open Library) |
+| Becker, Adam (2025). *More Everything Forever: AI Overlords, Tech Bros, and the Singularity*. New York: Basic Books. | EPUB, Basic Books 2025; ISBN 978-1-5416-1959-3 (Open Library) |
+
+LaclauGPT
+
+## 6h. Discourse-analysis and digital-media method shelf (supplied 2026-12-10–11, #284)
+
+Registration-only: the edition stated is the edition held as the source file, per the owner's
+instruction to record the edition used. Reading notes live in the private library (rows 118–121).
+Lindgren is the computational pillar of the project's AC/DT reading (Anarcho = Feyerabend,
+Computational = Lindgren, Discourse-Theoretical = Mouffe & Laclau).
+
+| Reference | Edition used as source |
+| --- | --- |
+| Lindgren, Simon (2017). *Digital Media and Society*. London: SAGE. | 1st edition; PDF, 391 pp; © Simon Lindgren 2017, first published 2017 (copyright page) |
+| Gee, James Paul (2014). *How to Do Discourse Analysis: A Toolkit*. Abingdon: Routledge. | 2nd edition (first published 2011); PDF, 217 pp; © 2011, 2014 (copyright page) |
+| Tannen, Deborah, Heidi E. Hamilton & Deborah Schiffrin, eds. (2015). *The Handbook of Discourse Analysis*, 2nd ed. Chichester: Wiley Blackwell. | 2nd edition; PDF, 983 pp; this second edition first published 2015 (copyright page) |
+| van Leeuwen, Theo (2008). *Discourse and Practice: New Tools for Critical Discourse Analysis*. Oxford: Oxford University Press. | PDF, 192 pp; © 2008 Oxford University Press (copyright page); ISBN 978-0-19-532331-3 |
 
 LaclauGPT
 
