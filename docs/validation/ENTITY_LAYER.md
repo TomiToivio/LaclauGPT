@@ -54,6 +54,32 @@ Umbrella owns proposed semantics and public synthetic examples. Analysis owns re
 
 Before implementation approval: inspect exact private implementation revision and tests in authorized environment; perform publication review; verify module compatibility; run synthetic acceptance and cross-module fixture/adapter tests. No claim that these tests ran here.
 
+## Second-pass review: operational acceptance gates
+
+- Separate referential decisions from disclosure permission. A restricted internal link may be correct yet not releasable; public output must suppress identifiers, candidates and evidence enabling reidentification. Privacy suppression is not gold NIL.
+- Distinguish out-of-registry referents (NIL), ambiguous gold annotations, missing context and resolver abstention. Never score all unresolved outputs as correct NIL predictions.
+- Record literal alias matches separately from lossy lookup keys. Only reviewed literal aliases or independently verified mention-level evidence can authorize automatic linking. Registry uniqueness alone is insufficient.
+- Referent jurisdiction is not necessarily source country or language. Distinguish publication time from the referenced event time.
+- Record authority namespace, retrieval date/version, referent type and verification status. Never equate an account with its operator without evidence.
+- Keep registry snapshots and decision history immutable; corrections invalidate dependent materializations rather than silently changing historical graphs.
+- Count accepted links on spurious detections as false positives; align predicted and gold spans one-to-one. Report detection-conditional and end-to-end coverage/recall. Report NIL on adjudicated cases, with ambiguous and restricted cases separately enumerated. For clustering, report pair counts and abstentions without inventing singleton clusters.
+- Sample random accepted links, rejected candidates and unresolved cases, not only low-score cases. Freeze sampling rules and report sample sizes.
+
+Additional invented acceptance cases:
+
+| Case | Expected |
+| --- | --- |
+| Unique folded key but no reviewed literal alias | candidate only |
+| Article refers to same-named institution abroad | source country alone cannot resolve |
+| Present-day article describes historical office holder | use referenced event time if evidenced |
+| Account name resembles a named person | no operator identity without verification |
+| Correct internal link to restricted participant | no identifying public output; not NIL |
+| Gold NIL versus ambiguous gold mention | separate evaluation categories |
+| Spurious detected mention receives accepted link | end-to-end false positive |
+| A-B and B-C candidate similarities but contradictory A-C evidence | no transitive automatic cluster merge |
+
+Implementation evidence gate: require exact revision, changed paths, reproducible test command, test output, fixture provenance and reviewer decision. A prose table is not an executable test suite. Do not copy private codebooks or derive public examples from restricted records. Empirical acceptance thresholds remain provisional until the researcher defines error costs and evaluation design.
+
 Collaboratively edited by the collective-intelligence assemblage Tomi Toivio + LaclauGPT + Language + Internet. Human researchers retain editorial authority.
 
 LaclauGPT
