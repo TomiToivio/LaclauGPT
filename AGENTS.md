@@ -195,6 +195,12 @@ Historically those summaries lived at `sources/` here; they were moved, with the
 
 Canonical paths are `modules/data-collection`, `modules/data-analysis`, and `modules/data-visualization` plus any explicitly documented newer modules. Update gitlinks deliberately; do not copy module source trees into this repository.
 
+## Where artifacts live (#337)
+
+`docs/ARTIFACT_LOCATIONS.md` is the shared rule set: one canonical location per artifact family, what may never be tracked, and which document is the authority for the shape. Read it before creating a directory, moving a file, or deciding where a new artifact belongs. Where it disagrees with prose elsewhere, it wins.
+
+In brief: runtime data and settings live under the module's gitignored `data/` or in MongoDB/Redis/object storage, never in Git; private material lives in `TomiToivio/LaclauGPT-Private` behind `LACLAUGPT_PRIVATE_ROOT`, never in a public working tree; public artifacts have exactly one home (`fixtures/` for synthetic data, `schemas/` for contracts, `codebooks/` for versioned codebooks, `sources/BIBLIOGRAPHY.md` for metadata only). `scripts/verify_artifact_locations.py` runs in CI, so a violation fails the merge rather than being corrected later by hand.
+
 ## Mandatory runtime data contract
 
 Read `docs/RUNTIME_DATA.md`. Every module uses its repository-local `data/` directory as the private runtime root, and the entire `data/` tree stays outside Git.

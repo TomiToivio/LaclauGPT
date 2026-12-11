@@ -35,6 +35,7 @@ All three live in this repository and outrank module-local conventions.
 | Canonical data contract | `docs/CANONICAL_DATA_CONTRACT.md` | the record shape and `source_url` as semantic identity |
 | Storage backend contract | `docs/STORAGE_BACKEND_CONTRACT.md` | `auto | mongodb | csv` selection, local-first fallback, fail-closed rules |
 | Cross-module parity fixture | `fixtures/cross_module/canonical_parity_v1.json` + its `README.md` | the versioned schema-drift tripwire |
+| Artifact-location contract (`#337`) | `docs/ARTIFACT_LOCATIONS.md` | where every artifact family lives, what may never be tracked, and which document owns each shape |
 
 Related but narrower: `docs/DATA_LIFECYCLE.md`, `docs/MESSAGING_TASK_QUEUE.md`, `schemas/*.json`.
 
@@ -108,3 +109,9 @@ When a contract defect is found, report it in the **owning** repository with san
 - Never use real research data, private corpora, credentials or machine paths to demonstrate a contract failure. The fixture exists precisely so the check can be public and offline.
 - Never weaken an assertion to make a red gate green. If the fixture and the module disagree, one of them is wrong and the difference is the finding.
 - This skill does not authorize merging, deploying or restarting anything. See `skills/laclaugpt/references/hermes-operations.md` for the authority gate.
+
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
+Language + Internet. Human participants retain agency, editorial authority and responsibility.
+AI-assisted contributions are attributed to LaclauGPT.

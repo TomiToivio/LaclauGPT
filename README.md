@@ -190,6 +190,7 @@ See [`docs/installation/FULL_SYSTEM.md`](docs/installation/FULL_SYSTEM.md) for t
 - [Architecture](docs/architecture/MODULAR_ARCHITECTURE.md) · [Plugin architecture](docs/architecture/PLUGIN_PLATFORM_ARCHITECTURE.md)
 - [AI26 execution architecture](docs/AI26_EXECUTION_ARCHITECTURE.md) · [Deployment profiles](docs/DEPLOYMENT_PROFILES.md)
 - [Runtime data](docs/RUNTIME_DATA.md) · [Canonical data contract](docs/CANONICAL_DATA_CONTRACT.md)
+- [Artifact locations](docs/ARTIFACT_LOCATIONS.md) — where datasets, codebooks, knowledge, sources, settings and entity rules live, and what may never be tracked
 - [Historical research](docs/LEGACY_RESEARCH.md) · [Research archive](research/README.md)
 
 <!-- project-background:start -->
