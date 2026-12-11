@@ -52,11 +52,13 @@ The marker is intentionally grep-friendly:
 grep -R "TOMI-LOCKED" .
 ```
 
-## Main-first branch policy (2026-12-07; owner directive)
+## Main-first branch policy (2026-12-11; owner directive)
 
-- `main` is the active development/integration branch. Start each tracked task from current `main` on the shared repository-local branch `issue-<n>`; push and open a reviewed PR targeting `main`. Retarget existing active issue PRs from former development branches when appropriate; preserve their history and review requirements.
-- `develop` and `development` are retired integration branches; preserve history, do not advance or synchronize them. Historical phase/legacy branches remain untouched.
-- Reserve `stable` for a future tested release explicitly approved by Tomi. Until then use pinned validated commits/releases for production; do not treat current `main` as a stable release or automatically deploy it. No stable branch creation until validation and approval.
+- `main` is the up-to-date development and integration branch, until Tomi explicitly declares a stable version. Every tracked task starts from current `main`.
+- **One branch per issue, named `issue-<n>`** with the repository-local issue number, shared by every agent working that issue; reviewed PR targeting `main`. Fetch the existing `issue-<n>` branch before your first commit instead of creating a second one.
+- **Collaborate in the shared branch:** check the issue comments before starting and before pushing, state which files you are touching, push early, pull before you push, and continue another agent's work on the same branch. Work that needs its own branch needs its own issue.
+- `develop` and `development` are retired integration branches; preserve history, do not advance or synchronize them, and do not open pull requests against them. Historical phase/legacy branches remain untouched.
+- Reserve `stable` for a version Tomi explicitly declares after validation. Until then use pinned validated commits/releases for production; do not treat current `main` as a stable release or automatically deploy it. No stable branch creation until validation and approval.
 - Preserve privacy, scientific methodology, TOMI-LOCKED, manuscript ownership, module boundaries, CI and review gates. No force pushes, automatic unreviewed issue merges or branch deletions. This policy supersedes earlier conflicting branch instructions only.
 
 ## Research practice and attribution (issue #247)

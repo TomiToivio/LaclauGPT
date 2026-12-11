@@ -83,11 +83,13 @@ Put substantive proposals in a separate Markdown file under **`research/drafts/`
 The four manuscripts are provisional. Do not restructure or rewrite them; see the publication plan.
 
 
-## Main-first branch policy (2026-12-07; owner directive)
+## Main-first branch policy (2026-12-11; owner directive)
 
-- `main` is the active development/integration branch. Start each tracked task from current `main` on the shared repository-local branch `issue-<n>`; push and open a reviewed PR targeting `main`. Retarget existing active issue PRs from former development branches when appropriate; preserve their history and review requirements.
-- `develop` and `development` are retired integration branches; preserve history, do not advance or synchronize them. Historical phase/legacy branches remain untouched.
-- Reserve `stable` for a future tested release explicitly approved by Tomi. Until then use pinned validated commits/releases for production; do not treat current `main` as a stable release or automatically deploy it. No stable branch creation until validation and approval.
+- `main` is the up-to-date development and integration branch, until Tomi explicitly declares a stable version. Every tracked task starts from current `main`, so `main` is what an agent reads to know the project's real state.
+- **One branch per issue, named `issue-<n>`** with the repository-local issue number, shared by every agent working that issue. Cut it from current `main`, push and open a reviewed PR targeting `main`. Fetch the existing `issue-<n>` branch before your first commit instead of creating a second one; work that needs its own branch needs its own issue.
+- **Collaborate in the shared branch:** check the issue comments before starting and before pushing, state which files you are touching, push early, pull before you push, and continue another agent's work on the same branch rather than duplicating it. Two branches for one issue are two half-answers the reviewer has to join by hand.
+- `develop` and `development` are retired integration branches; preserve history, do not advance or synchronize them, and do not open pull requests against them. Historical phase/legacy branches remain untouched.
+- Reserve `stable` for a version Tomi explicitly declares after validation. Until then use pinned validated commits/releases for production; do not treat current `main` as a stable release or automatically deploy it. No stable branch creation until validation and approval.
 - Preserve privacy, scientific methodology, TOMI-LOCKED, manuscript ownership, module boundaries, CI and review gates. No force pushes, automatic unreviewed issue merges or branch deletions. This policy supersedes earlier conflicting branch instructions only.
 
 
@@ -301,7 +303,7 @@ Source: https://github.com/TomiToivio/LaclauGPT/issues/156. These are shared agr
 
 - **Collective autonomy:** one assigned issue at a time; use judgment, propose alternatives, challenge assumptions and make relevant improvements within the agreed scope. Discuss major architecture or scientific-method changes before implementing them. Keep core analysis inputs, outputs, prompts, ordering and semantics stable unless specifically authorized. Respect TOMI-LOCKED, manuscript ownership, privacy, provenance and module boundaries.
 - **Tomi's role:** project management, software architecture and careful human PR review. Maintain manual coding skills (approximately 10% of time); occasional vibe coding for LULZ is fine, not the normal workflow. Scope drift is a management and architecture problem, not an agent's personal failure.
-- **One assigned agent and one shared branch per issue:** use `issue-XXX` with the repository-local issue number. Use the repository's current integration branch as base; preserve its release gates. Check issue comments before starting and before pushing; comment progress, commit, pull and push frequently, avoid duplicate work. Other agents may review or take over by agreement. Work needing another branch needs its own issue.
+- **One assigned agent and one shared branch per issue:** use `issue-XXX` with the repository-local issue number. Use the repository's current integration branch (`main`) as base; preserve its release gates. Check issue comments before starting and before pushing; comment progress, commit, pull and push frequently, avoid duplicate work. Other agents may review or take over by agreement. Work needing another branch needs its own issue.
 - **Testing:** organize tests by important functionality (including each analysis step), not issue number. Update existing tests when behavior changes; add coverage for genuinely new functionality and remove redundant or obsolete tests only after verifying coverage remains adequate.
 - **Code:** clean, simple, human-readable code and useful human-readable comments; avoid overengineering and unrelated refactoring. Optional methods remain separate and switchable.
 - **Social science first:** agents are social science and social data science collaborators, not merely coders. Explain the theory and method behind each analysis step, citing relevant scientific sources or Tomi's draft papers without disclosing unpublished content. Aim for 50% social science (mostly text) and 50% social data science (mostly code). Preserve scientific rigor and distinguish hypotheses from evidence.
