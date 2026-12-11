@@ -15,8 +15,9 @@ Copy everything between the markers, markers included. Do not paraphrase it insi
 wrong, change it here first and re-sync every copy.
 
 <!-- shared-description:start -->
-**LaclauGPT** is an open-source AC/DT (Anarcho-Computational/Discourse-Theoretical) pipeline for collecting,
-analysing and visualising research data. [Tomi Toivio](https://orcid.org/0000-0002-1335-0478) created it in
+**LaclauGPT** is the research hub of **Discourse Machine** — the Anarcho-Computational/Discourse-Theoretical
+Machine (AC/DT) — an open-source pipeline for collecting, analysing and visualising research data.
+[Tomi Toivio](https://orcid.org/0000-0002-1335-0478) created it in
 [HEPP at the University of Helsinki](https://www.helsinki.fi/en/conferences/emotions-populism-and-polarised-politics-media-and-culture)
 for the 2024 European Parliament election study (EP24). It brings social science and social data science
 together through multimodality, Laclau and Mouffe's discourse theory, and large language models.
@@ -40,7 +41,8 @@ bind code and documentation alike.
 
 | Statement in the block | What it does **not** licence |
 | --- | --- |
-| "AC/DT … pipeline for collecting, analysing and visualising research data" | A claim that the pipeline produces findings by itself. Outputs are provisional, evidence-linked interpretations for human review. |
+| "Discourse Machine … an open-source pipeline for collecting, analysing and visualising research data" | A claim that the pipeline produces findings by itself. Outputs are provisional, evidence-linked interpretations for human review. |
+| "LaclauGPT is the research hub of Discourse Machine" | A claim about Simon Lindgren's forthcoming *Discourse Machines* (Polity, 2026). The name is a tribute and an open question — is this apparatus a discourse machine in his sense? — and nobody here has read the book. Do not answer it from the title. |
 | "researchers choose and revise methods as the material and research question demand" | Method pluralism inside the locked core. Optional methods stay separate, switchable and secondary; the core analysis steps are TOMI-LOCKED. |
 | "A feed observation, an LLM annotation and a researcher's interpretation each have a different evidential status" | Treating a model label as an observation, or a researcher's reading as a measurement. Every claim keeps its stage of origin in the record. |
 | "Credit the collective research design separately from software authorship" | Listing software contributors as the authors of the research design, or the reverse. They are two credits with two objects. |
