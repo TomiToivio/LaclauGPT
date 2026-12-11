@@ -274,6 +274,27 @@ The marker is intentionally grep-friendly:
 grep -R "TOMI-LOCKED" .
 ```
 
+## The name: Discourse Machine (2026-12-11; owner decision)
+
+AC/DT is now called **Discourse Machine**, properly the **Anarcho-Computational/Discourse-Theoretical
+Machine**. The acronym is unchanged and the referent widens. The decision, its rationale and its scope are
+in [Discourse-Machine#1](https://github.com/TomiToivio/Discourse-Machine/issues/1) and
+[`docs/NAMING.md`](https://github.com/TomiToivio/Discourse-Machine/blob/main/docs/NAMING.md); this
+repository's parallel documentation change is [#325](https://github.com/TomiToivio/LaclauGPT/issues/325).
+
+- Write **Discourse Machine** in prose; `AC/DT` is the acronym (never `ACDT` alone, never `AC-DT`).
+- The name is a **tribute to Simon Lindgren's** *Discourse Machines* (Polity, 2026) and **a question, not a
+  claim**. Do not assert what that book argues, and do not call this apparatus the machine it describes
+  without having read it and saying so.
+- The theory half is **Laclau and Mouffe** and the wider tradition — ancestors, disagreements, later work,
+  CDA, new materialism. Never collapse it into "Laclau's theory"; a co-authored book is not a Laclau book.
+- **Naming renames documents and prose only.** Do not rename repositories, packages, Python modules,
+  environment variables, Mongo collections, dashboard or data fields to follow the name without a separate,
+  authorised migration issue carrying a data-steward record. Historical "LaclauGPT" references stay as
+  history and are not rewritten.
+- Naming is not evidence. No naming change alters a codebook, metric, prompt, pipeline step or manuscript;
+  the four manuscripts are human-written and are not touched by this decision.
+
 ## Shared working principles (LaclauGPT #156)
 
 Source: https://github.com/TomiToivio/LaclauGPT/issues/156. These are shared agreements, not party directives. Work continues from the existing implementation; no reset, wholesale rewrite, branch-default change or data migration.

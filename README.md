@@ -14,8 +14,9 @@ LaclauGPT releases are archived in Zenodo.
 - Citation metadata: [CITATION.cff](CITATION.cff)
 
 <!-- shared-description:start -->
-**LaclauGPT** is an open-source AC/DT (Anarcho-Computational/Discourse-Theoretical) pipeline for collecting,
-analysing and visualising research data. [Tomi Toivio](https://orcid.org/0000-0002-1335-0478) created it in
+**LaclauGPT** is the research hub of **Discourse Machine** — the Anarcho-Computational/Discourse-Theoretical
+Machine (AC/DT) — an open-source pipeline for collecting, analysing and visualising research data.
+[Tomi Toivio](https://orcid.org/0000-0002-1335-0478) created it in
 [HEPP at the University of Helsinki](https://www.helsinki.fi/en/conferences/emotions-populism-and-polarised-politics-media-and-culture)
 for the 2024 European Parliament election study (EP24). It brings social science and social data science
 together through multimodality, Laclau and Mouffe's discourse theory, and large language models.
@@ -37,6 +38,30 @@ The canonical copy of this description, with the credit rules that follow from i
 For methodology, repository roles and research-data stewardship in one page, see
 [AC/DT research stewardship](docs/ACDT_RESEARCH_STEWARDSHIP.md); the routing table and inventory are in
 [docs/REPOSITORY_ROLES.md](docs/REPOSITORY_ROLES.md).
+
+### The name: Discourse Machine
+
+**AC/DT is Discourse Machine** — properly the *Anarcho-Computational/Discourse-Theoretical Machine* — and
+this repository is its research hub. The name was decided by Tomi Toivio on 2026-12-11 and is recorded with
+its rationale in [Discourse-Machine](https://github.com/TomiToivio/Discourse-Machine) ([#1](https://github.com/TomiToivio/Discourse-Machine/issues/1),
+[`docs/NAMING.md`](https://github.com/TomiToivio/Discourse-Machine/blob/main/docs/NAMING.md)); the parallel
+documentation change here is [#325](https://github.com/TomiToivio/LaclauGPT/issues/325).
+
+It is a **tribute to Simon Lindgren's** forthcoming *Discourse Machines: Power and Knowledge in the Age of
+Large Language Models* (Polity, 2026) and **a question, not a claim**: nobody here has read the book, so
+whether this apparatus is a discourse machine in his sense stays open until someone does.
+
+The name is also deliberately wider than one author. Discourse Theory is **Laclau and Mouffe** —
+*Hegemony and Socialist Strategy* (1985) is co-authored — and our reading runs through their post-Marxist
+and post-structuralist ancestors (Saussure, Althusser, Lacan, Foucault), their disagreements (Butler,
+Negri, Žižek), later work in the tradition (Stavrakakis, Howarth, Glynos, Palonen, HEPP/HSSH, the AC/DT
+team), the parallel lineage of Critical Discourse Analysis (Kress, van Leeuwen, van Dijk), Carpentier's
+discourse-theoretical knot, and new materialism (DeLanda, Latour, Barad, Braidotti, Haraway, Bennett).
+Collapsing that into "Laclau's theory" is an error, not a shorthand.
+
+Renaming **documents and prose**. It does not rename repositories, packages, modules, environment
+variables, Mongo collections, dashboard fields or data fields: those need a separate, authorised migration
+with a data-steward record, and the four manuscripts are human-written and untouched by naming.
 
 Project-wide research practice and agent attribution are defined in [`docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md`](docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md); implementation coverage is in [`docs/AGENT_POLICY_COVERAGE.md`](docs/AGENT_POLICY_COVERAGE.md).
 
