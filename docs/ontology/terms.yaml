@@ -98,6 +98,15 @@ terms:
     rdf: "laclaugpt:ChainOfEquivalence"
     field: ""
     counterexample: required
+  - id: lg.chain_of_equivalence
+    label: Chain of equivalence
+    stage: 2
+    source: OPR
+    locator: "Ch. 4"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
   - id: lg.difference
     label: Difference (logic of)
     stage: 2
