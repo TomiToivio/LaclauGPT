@@ -53,6 +53,15 @@ terms:
     rdf: ""
     field: ""
     counterexample: required
+  - id: lg.signifier
+    label: Signifier
+    stage: 2
+    source: HSS
+    locator: "Ch. 3"
+    status: draft
+    rdf: "laclaugpt:Signifier"
+    field: ""
+    counterexample: required
   - id: lg.field_of_discursivity
     label: Field of discursivity
     stage: 2
