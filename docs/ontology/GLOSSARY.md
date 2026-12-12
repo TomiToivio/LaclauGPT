@@ -331,6 +331,36 @@ that results.
 
 ---
 
+## lg.political_frontier — Political frontier
+
+**Definition.** The internal division a popular discourse constructs: "the political frontier" is an
+equivalential division between a popular camp and power/the adversary, not a pre-given social cleavage —
+**OPR**, Ch. 4 (and Ch. 5 for its dependence on floating signifiers and social heterogeneity).
+
+**Scope.** A frontier is a *constructed relation* between two poles (popular camp / power or adversary), each
+pole internally held together by equivalence. It is not a census category, not an administrative boundary,
+and not a synonym for "polarisation" in the survey sense. Keep the frontier distinct from the mere presence of
+conflict or disagreement.
+
+**Operational criteria.** Record both poles, the signifiers that name them, and the equivalential links that
+constitute each pole; evidence must show an internal unity (equivalence) and an external exclusion
+(antagonism). A frontier without an evidenced camp-and-adversary structure is not codeable as a frontier.
+
+**Example.** "The people" versus "the elite" named as such, with heterogeneous demands linked to the popular
+pole and a common obstruction attributed to the adversary — a frontier constituted by the discourse itself.
+
+**Counterexample.** A statistical split in voter opinion, a party-political disagreement within one bloc, or
+an administrative boundary. A frequent opposition word pair without evidenced equivalential camps is not a
+frontier.
+
+**Evidence.** Spans naming each pole, spans linking demands to the popular camp, and spans attributing
+obstruction to the adversary; at least two poles must be evidenced.
+
+**Mapping.** none yet; a frontier is a candidate grouping node (two poles + relations), but no schema field
+carries it today.
+
+---
+
 ## lg.empty_signifier — Empty signifier
 
 **Definition.** The particular that comes to stand for the chain as a totality: "any popular identity needs to
@@ -495,6 +525,7 @@ material articulates it as an antagonism.
 | hegemony | HSS Ch. 1 | — | none |
 | demand | OPR Ch. 4 | — | **none — largest gap** |
 | democratic / popular demand | OPR Ch. 4 | — | none |
+| political frontier | OPR Ch. 4 | — | none |
 | empty signifier | OPR Ch. 4 | `laclaugpt:EmptySignifierRole` | `empty_signifier_candidate` |
 | floating signifier | OPR Ch. 5 | `laclaugpt:FloatingSignifierRole` | `role_candidate=floating` |
 | social heterogeneity | OPR Ch. 5 | — | none |
