@@ -421,6 +421,37 @@ a lower score.
 
 ---
 
+## lg.the_people — The people
+
+**Definition.** "The 'people' is not a given, but a construction" — the collective political subject produced
+through the equivalential articulation of a plurality of demands (OPR, Ch. 4). It is a *constructed* unity,
+not a pre-existing social or demographic group.
+
+**Source.** OPR, Ch. 4, "The 'People' and the Discursive Production of Emptiness".
+
+**Scope.** The people is an **analytical construction of a political subject position**, not a census category,
+an electorate, a nation, or a class. It names the side of the popular camp produced by an equivalential chain
+and represented through empty signifiers, in opposition to a constructed power bloc.
+
+**Operational criteria.** Record where the material constructs a collective subject ("we", "the people",
+"us") through equivalential links among demands and an internal frontier against an adversary. The construction
+is evidenced by the articulation, not by any single mention of the word "people". Where the material only
+quantifies a population, the term is not in play.
+
+**Example.** A movement chain that links housing, wages and democracy into one "people" against "the
+establishment".
+
+**Counterexample.** Coding "the Finnish people" in a census table or a market-segmentation report as the
+Laclauian people — no equivalential articulation is present.
+
+**Evidence.** The demands linked, the frontier constructed and the signifier that represents the chain, each
+with spans; a corpus query for "people" alone is not evidence.
+
+**Mapping.** none yet; the people is a constructed aggregate, so it is a candidate for a derived graph node
+(equivalential chain memberships), not a per-record code.
+
+---
+
 ## lg.subordination / lg.oppression / lg.domination — the three relations
 
 **Definition.** HSS sets the task as identifying "the conditions in which a relation of subordination becomes
@@ -464,10 +495,11 @@ material articulates it as an antagonism.
 | floating signifier | OPR Ch. 5 | `laclaugpt:FloatingSignifierRole` | `role_candidate=floating` |
 | social heterogeneity | OPR Ch. 5 | — | none |
 | populism | OPR Ch. 5 | — | none |
+| the people | OPR Ch. 4 | — | none |
 | subordination / oppression / domination | HSS Ch. 4 | — | none |
 
-**What the gaps say.** Eight of the twenty-one terms have an RDF class; only three have an Analysis field. The
-remaining eighteen have no representation, and the **demand** — the minimal unit of the whole theory — has none
+**What the gaps say.** Eight of the twenty-two terms have an RDF class; only three have an Analysis field. The
+remaining nineteen have no representation, and the **demand** — the minimal unit of the whole theory — has none
 anywhere. That is the finding of this pass, and it is why the demand record should be the first schema change,
 not the last. `scripts/verify_ontology_glossary.py` prints these counts on every run, so the gap cannot quietly
 stop being mentioned.
