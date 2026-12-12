@@ -224,6 +224,36 @@ differences among them are retained. Equivalence is not identity: `lg.sameAs` is
 
 ---
 
+## lg.chain_of_equivalence — Chain of equivalence
+
+**Definition.** The concrete grouping node formed when a plurality of demands is equivalentially articulated
+into a broader subjectivity: "the chain of equivalence" through which popular identities are produced. —
+**OPR**, Ch. 4 (Demands and popular identities; Naming and affect). The chain is the operational node of the
+equivalence logic: `lg.equivalence` is the logic, the chain is the identifiable relational assertion that
+binds the demands together.
+
+**Scope.** Not every set of related demands, and not a conceptual synonym for "equivalence". A chain exists
+only where several demands (or positions) are linked through a shared opposition while their differences are
+retained, and where the linking is claimed or evidenced as such — an articulation, not a co-occurrence.
+
+**Operational criteria.** At least three elements, a shared opposition, and evidence of the linking claim;
+the chain is recorded as a grouping node with the demand identities it binds. Absence of the shared opposition
+means no chain regardless of thematic similarity.
+
+**Example.** Housing, wages and healthcare demands articulated as "all blocked by the same government",
+together forming a popular chain.
+
+**Counterexample.** A topic-model cluster of three grievances that co-occur in the corpus but are never
+linked by any actor. Thematic closeness is not articulation.
+
+**Evidence.** Spans for each linked demand, for the shared opposition, and for the claim that links them; a
+single mention or a corpus-level co-occurrence cannot establish a chain.
+
+**Mapping.** none yet beyond `lg.equivalence`'s `laclaugpt:ChainOfEquivalence`; whether the chain as a reified
+grouping node needs its own class (e.g. `laclaugpt:EquivalentialChain`) is a schema decision for review.
+
+---
+
 ## lg.difference — Difference (logic of)
 
 **Definition.** As above: "a logic of its expansion and increasing complexity." — **HSS**, Ch. 3
@@ -555,6 +585,7 @@ material articulates it as an antagonism.
 | subject position | HSS Ch. 1 | `laclaugpt:DiscursiveRoleAssignment` (partial) | none |
 | antagonism | HSS Ch. 3 | `laclaugpt:Antagonism` | none |
 | equivalence | HSS Ch. 3 | `laclaugpt:ChainOfEquivalence` | none |
+| chain of equivalence | OPR Ch. 4 | — (reify decision pending review) | none |
 | difference | HSS Ch. 3 | — | none |
 | hegemony | HSS Ch. 1 | — | none |
 | contingency | HSS Ch. 3 | — | none |
