@@ -183,6 +183,18 @@ terms:
     field: ""
     counterexample: required
     note: "Three variables, each separately evidenced. Never a per-item score or an ideology label."
+  - id: lg.collective_identity
+    label: Collective identity
+    stage: 2
+    source: OPR
+    locator: "Ch. 4"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+    note: >-
+      Constructed through articulation and identification, not a pre-existing attribute group; the people is
+      its specifically populist case. Attribute sets and audiences are counterexamples.
   - id: lg.subordination
     label: Subordination
     stage: 2
