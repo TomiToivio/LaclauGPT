@@ -421,6 +421,41 @@ a lower score.
 
 ---
 
+## lg.naming_and_affect — Naming and affect
+
+**Definition.** Naming helps constitute collective unity: it is through a name that a heterogeneous chain of
+demands acquires a common identity, and the name's own materiality becomes part of the political operation —
+"if the name becomes the ground of the thing, its own materiality" participates in the constitution of the
+unity (paraphrase of the **Naming and affect** passage, **OPR**, Ch. 4; the constitutive role of affective
+investment in an object of representation is developed further in Ch. 6 on representation).
+
+**Scope.** A constitutive relation, not an observed feeling. Naming and affect describe how a representative
+object comes to stand for a chain and attracts investment; they are not a sentiment score, not an emotion
+label, and not a measure of popular mood. Keep this term distinct from the `lg.affect` umbrella
+(Emotion/Sentiment/DisplayedAffect): that umbrella describes typed affect evidence; naming and affect names
+the *political-constitutive* role a name-plus-investment plays (OPR Chs. 4–6).
+
+**Operational criteria.** Requires (a) an evidenced naming operation — a signifier/name explicitly attached to
+a chain of demands or a collective subject; and (b) evidence of investment — the name being treated as the
+representative of the unity (e.g., demanding in its name, rallying around it, defending its integrity), not
+merely a word used frequently. The affective attachment must be tied to the name's representative function,
+not to a general emotional tone of the text.
+
+**Example.** A heterogeneous set of grievances named as "the people" and rallied around as though the name
+itself held the movement together; demands are voiced in the name's name.
+
+**Counterexample.** A hashtag that appears often without organizing any demand (affect without representation);
+or an opinion poll reporting "mood" (sentiment without constitutive naming). A single emotive word or a
+sentiment score is not naming and affect.
+
+**Evidence.** Spans showing the name attached to a chain (naming), and spans showing collective action or
+identification conducted under that name (investment). Both are required.
+
+**Mapping.** none yet; candidate for a future named-relation edge from `laclaugpt:Name`/chain to a collective
+subject, but no schema field carries it today.
+
+---
+
 ## lg.subordination / lg.oppression / lg.domination — the three relations
 
 **Definition.** HSS sets the task as identifying "the conditions in which a relation of subordination becomes
@@ -464,10 +499,11 @@ material articulates it as an antagonism.
 | floating signifier | OPR Ch. 5 | `laclaugpt:FloatingSignifierRole` | `role_candidate=floating` |
 | social heterogeneity | OPR Ch. 5 | — | none |
 | populism | OPR Ch. 5 | — | none |
+| naming and affect | OPR Ch. 4–6 | — | none |
 | subordination / oppression / domination | HSS Ch. 4 | — | none |
 
-**What the gaps say.** Eight of the twenty-one terms have an RDF class; only three have an Analysis field. The
-remaining eighteen have no representation, and the **demand** — the minimal unit of the whole theory — has none
+**What the gaps say.** Eight of the twenty-two terms have an RDF class; only three have an Analysis field. The
+remaining nineteen have no representation, and the **demand** — the minimal unit of the whole theory — has none
 anywhere. That is the finding of this pass, and it is why the demand record should be the first schema change,
 not the last. `scripts/verify_ontology_glossary.py` prints these counts on every run, so the gap cannot quietly
 stop being mentioned.
