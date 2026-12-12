@@ -143,6 +143,15 @@ terms:
     rdf: ""
     field: ""
     counterexample: required
+  - id: lg.political_frontier
+    label: Political frontier
+    stage: 2
+    source: OPR
+    locator: "Ch. 4"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
   - id: lg.empty_signifier
     label: Empty signifier
     stage: 2
