@@ -21,232 +21,238 @@ terms:
     label: Articulation
     stage: 2
     source: HSS
-    locator: "Ch. 3"
+    locator: Ch. 3
     status: draft
-    rdf: "laclaugpt:Articulation"
-    field: ""
+    rdf: laclaugpt:Articulation
+    field: 
     counterexample: required
   - id: lg.discourse
     label: Discourse
     stage: 2
     source: HSS
-    locator: "Ch. 3"
+    locator: Ch. 3
     status: draft
-    rdf: "laclaugpt:DiscourseFormation"
-    field: ""
+    rdf: laclaugpt:DiscourseFormation
+    field: 
     counterexample: required
   - id: lg.element
     label: Element
     stage: 2
     source: HSS
-    locator: "Ch. 3"
+    locator: Ch. 3
     status: draft
-    rdf: ""
-    field: ""
+    rdf: 
+    field: 
     counterexample: required
   - id: lg.moment
     label: Moment
     stage: 2
     source: HSS
-    locator: "Ch. 3"
+    locator: Ch. 3
     status: draft
-    rdf: ""
-    field: ""
+    rdf: 
+    field: 
     counterexample: required
   - id: lg.field_of_discursivity
     label: Field of discursivity
     stage: 2
     source: HSS
-    locator: "Ch. 3"
+    locator: Ch. 3
     status: draft
-    rdf: ""
-    field: ""
+    rdf: 
+    field: 
     counterexample: required
   - id: lg.nodal_point
     label: Nodal point
     stage: 2
     source: HSS
-    locator: "Ch. 3"
+    locator: Ch. 3
     status: draft
-    rdf: "laclaugpt:NodalPointRole"
-    field: "role_candidate=nodal"
+    rdf: laclaugpt:NodalPointRole
+    field: role_candidate=nodal
     counterexample: required
   - id: lg.subject_position
     label: Subject position
     stage: 2
     source: HSS
-    locator: "Ch. 1"
+    locator: Ch. 1
     status: draft
-    rdf: "laclaugpt:DiscursiveRoleAssignment"
-    field: ""
+    rdf: laclaugpt:DiscursiveRoleAssignment
+    field: 
     counterexample: required
   - id: lg.antagonism
     label: Antagonism
     stage: 2
     source: HSS
-    locator: "Ch. 3"
+    locator: Ch. 3
     status: draft
-    rdf: "laclaugpt:Antagonism"
-    field: ""
+    rdf: laclaugpt:Antagonism
+    field: 
     counterexample: required
   - id: lg.equivalence
     label: Equivalence (logic of)
     stage: 2
     source: HSS
-    locator: "Ch. 3"
+    locator: Ch. 3
     status: draft
-    rdf: "laclaugpt:ChainOfEquivalence"
-    field: ""
+    rdf: laclaugpt:ChainOfEquivalence
+    field: 
     counterexample: required
   - id: lg.chain_of_equivalence
     label: Chain of equivalence
     stage: 2
     source: OPR
-    locator: "Ch. 4"
+    locator: Ch. 4
     status: draft
-    rdf: ""
-    field: ""
+    rdf: 
+    field: 
     counterexample: required
   - id: lg.difference
     label: Difference (logic of)
     stage: 2
     source: HSS
-    locator: "Ch. 3"
+    locator: Ch. 3
     status: draft
-    rdf: ""
-    field: ""
+    rdf: 
+    field: 
     counterexample: required
   - id: lg.hegemony
     label: Hegemony
     stage: 2
     source: HSS
-    locator: "Ch. 1"
+    locator: Ch. 1
     status: draft
-    rdf: ""
-    field: ""
+    rdf: 
+    field: 
     counterexample: required
   - id: lg.contingency
     label: Contingency
     stage: 2
     source: HSS
-    locator: "Ch. 3"
+    locator: Ch. 3
     status: draft
-    rdf: ""
-    field: ""
+    rdf: 
+    field: 
     counterexample: required
   - id: lg.demand
     label: Demand
     stage: 2
     source: OPR
-    locator: "Ch. 4"
+    locator: Ch. 4
     status: draft
-    rdf: ""
-    field: ""
+    rdf: 
+    field: 
     counterexample: required
   - id: lg.democratic_demand
     label: Democratic demand
     stage: 2
     source: OPR
-    locator: "Ch. 4"
+    locator: Ch. 4
     status: draft
-    rdf: ""
-    field: ""
+    rdf: 
+    field: 
     counterexample: required
   - id: lg.popular_demand
     label: Popular demand
     stage: 2
     source: OPR
-    locator: "Ch. 4"
+    locator: Ch. 4
     status: draft
-    rdf: ""
-    field: ""
+    rdf: 
+    field: 
     counterexample: required
   - id: lg.political_frontier
     label: Political frontier
     stage: 2
     source: OPR
-    locator: "Ch. 4"
+    locator: Ch. 4
     status: draft
-    rdf: ""
-    field: ""
+    rdf: 
+    field: 
     counterexample: required
+    note: 'Formation-level assessment like hegemony; requires two camps, an equivalential link, and an excluded adversary. Wording to be verified against the edition before approval.'
   - id: lg.empty_signifier
     label: Empty signifier
     stage: 2
     source: OPR
-    locator: "Ch. 4"
+    locator: Ch. 4
     status: draft
-    rdf: "laclaugpt:EmptySignifierRole"
-    field: "empty_signifier_candidate"
+    rdf: laclaugpt:EmptySignifierRole
+    field: empty_signifier_candidate
     counterexample: required
   - id: lg.floating_signifier
     label: Floating signifier
     stage: 2
     source: OPR
-    locator: "Ch. 5"
+    locator: Ch. 5
     status: draft
-    rdf: "laclaugpt:FloatingSignifierRole"
-    field: "role_candidate=floating"
+    rdf: laclaugpt:FloatingSignifierRole
+    field: role_candidate=floating
     counterexample: required
-    note: >-
-      Structurally different from the empty signifier, and the referents largely overlap (OPR Ch. 5). The two
-      roles must not be modelled as mutually exclusive.
+    note: 'Structurally different from the empty signifier, and the referents largely overlap (OPR Ch. 5). The two roles must not be modelled as mutually exclusive.'
   - id: lg.heterogeneity
     label: Social heterogeneity
     stage: 2
     source: OPR
-    locator: "Ch. 5"
+    locator: Ch. 5
     status: draft
-    rdf: ""
-    field: ""
+    rdf: 
+    field: 
     counterexample: required
   - id: lg.populism
     label: Populism
     stage: 2
     source: OPR
-    locator: "Ch. 5"
+    locator: Ch. 5
     status: draft
-    rdf: ""
-    field: ""
+    rdf: 
+    field: 
     counterexample: required
-    note: "Three variables, each separately evidenced. Never a per-item score or an ideology label."
+    note: 'Three variables, each separately evidenced. Never a per-item score or an ideology label.'
   - id: lg.naming_and_affect
     label: Naming and affect
     stage: 2
     source: OPR
-    locator: "Ch. 4–6"
+    locator: Ch. 4–6
     status: draft
-    rdf: ""
-    field: ""
+    rdf: 
+    field: 
     counterexample: required
-    note: >-
-      Naming helps constitute collective unity; affective investment in a representative object is
-      constitutive, not equivalent to observed emotion or sentiment score. Complements the lg.affect
-      umbrella (Emotion/Sentiment/DisplayedAffect) rather than duplicating it.
+    note: 'Naming helps constitute collective unity; affective investment in a representative object is constitutive, not equivalent to observed emotion or sentiment score. Complements the lg.affect umbrella (Emotion/Sentiment/DisplayedAffect) rather than duplicating it.'
   - id: lg.subordination
     label: Subordination
     stage: 2
     source: HSS
-    locator: "Ch. 4"
+    locator: Ch. 4
     status: draft
-    rdf: ""
-    field: ""
+    rdf: 
+    field: 
     counterexample: required
   - id: lg.oppression
     label: Oppression
     stage: 2
     source: HSS
-    locator: "Ch. 4"
+    locator: Ch. 4
     status: draft
-    rdf: ""
-    field: ""
+    rdf: 
+    field: 
     counterexample: required
   - id: lg.domination
     label: Domination
     stage: 2
     source: HSS
-    locator: "Ch. 4"
+    locator: Ch. 4
     status: draft
-    rdf: ""
-    field: ""
+    rdf: 
+    field: 
     counterexample: required
+  - id: lg.affect
+    label: Affect (umbrella; affective investment)
+    stage: 1
+    source: OPR
+    locator: Ch. 4
+    status: draft
+    rdf: 
+    field: 
+    counterexample: required
+    note: "User-facing umbrella; typed subcategories Emotion, Sentiment and DisplayedAffect stay distinct (owner extension 2026-12-10) because sentiment is targeted evaluation, emotion may be expressed or reported, and Laclau's affective investment is reducible to neither. Proposed fields displayed_affect / affective_investment; nothing deployed yet."

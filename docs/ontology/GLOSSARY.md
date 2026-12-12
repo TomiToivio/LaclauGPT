@@ -573,6 +573,64 @@ material articulates it as an antagonism.
 
 ---
 
+## lg.political_frontier — Political frontier
+
+**Definition.** The division a discourse constructs between a popular camp and the power or adversary that
+blocks it: the line that equivalential articulation draws around an "other". Draft source-grounded
+paraphrase for review; the issue's initial definitions give "division constructed between a popular camp and
+power/adversary" — **OPR**, Ch. 4. The exact wording must be verified against the edition before approval;
+this entry is a draft like every other in this file.
+
+**Scope.** A construction, not a pre-existing demographic or institutional boundary. It is constitutive of
+the people/other relation, and it is drawn *by* articulation, so it belongs to a formation-level assertion,
+not to a single utterance.
+
+**Operational criteria.** Requires (a) two camps, (b) an equivalential relation binding one camp, and
+(c) an excluded adversary. An ordinary electoral left/right opposition is not automatically a frontier; a
+frontier has to be evidenced as constructed in the material.
+
+**Example.** A movement equates heterogeneous demands as "us" against a governmental bloc described as
+blocking them; the line between the two, as the material draws it, is the frontier.
+
+**Counterexample.** A poll's party divide, or any two-sided disagreement. There the camps may exist, but
+nothing shows an equivalentially constructed popular camp confronting an excluded other.
+
+**Evidence.** The equivalential links that form the popular camp and the exclusion of the adversary, each
+with spans; the frontier is not asserted on a single negative remark.
+
+**Mapping.** none yet; frontier is a formation-level assessment like hegemony, not a per-item code.
+
+---
+
+## lg.affect — Affect (umbrella; affective investment)
+
+**Definition.** "Naming and affect: naming helps constitute collective unity; affective investment in a
+representative object is constitutive" — **OPR**, Ch. 4. Affect is the umbrella; the typed subcategories
+Emotion, Sentiment and DisplayedAffect stay distinct (owner extension, 2026-12-10) because sentiment is
+targeted evaluation, emotion may be expressed or reported, and Laclau's affect is reducible to neither.
+
+**Scope.** A proposal-carrying concept that connects Stage 1 observation (displayed affect tied to
+observable cues) with Stage 2 assertion (affective investment in a representative object). It is not a
+sentiment score, and it is not an inference about private inner states.
+
+**Operational criteria.** For displayed affect: observable cues only (face, voice, gesture, text), each
+with modality and span. For affective investment: evidence that a representative object carries the
+collective unity of a chain — never a single emotion word, and never a polarity label.
+
+**Example.** A speaker's visible enthusiasm while naming "the people" is displayed affect; a movement's
+repeated, invested naming of one emblem as the bearer of its chain is affective investment.
+
+**Counterexample.** A sentiment score computed from a hashtag, or a claim that a smiling speaker "feels
+hope" — the first cites no observable cue, the second infers a private inner state.
+
+**Evidence.** Modality-anchored observable cues with spans for displayed affect; articulation evidence
+(the equivalential links to the representative object) for affective investment.
+
+**Mapping.** none yet; proposed fields `displayed_affect` / `affective_investment`, RDF none yet — draft
+pending review.
+
+---
+
 ## Coverage and gaps
 
 | Term | Source verified | RDF term | Analysis field |
@@ -596,14 +654,22 @@ material articulates it as an antagonism.
 | floating signifier | OPR Ch. 5 | `laclaugpt:FloatingSignifierRole` | `role_candidate=floating` |
 | social heterogeneity | OPR Ch. 5 | — | none |
 | populism | OPR Ch. 5 | — | none |
+| political frontier | OPR Ch. 4 | — | none |
+| affect (umbrella) | OPR Ch. 4 | — | none (proposed: displayed_affect / affective_investment) |
 | naming and affect | OPR Ch. 4–6 | — | none |
 | subordination / oppression / domination | HSS Ch. 4 | — | none |
 
-**What the gaps say.** Eight of the twenty-two terms have an RDF class; only three have an Analysis field. The
-remaining nineteen have no representation, and the **demand** — the minimal unit of the whole theory — has none
+**What the gaps say.** Nine of the twenty-six terms have an RDF class; only three have an Analysis field. The
+remaining twenty-three have no representation, and the **demand** — the minimal unit of the whole theory — has none
 anywhere. That is the finding of this pass, and it is why the demand record should be the first schema change,
 not the last. `scripts/verify_ontology_glossary.py` prints these counts on every run, so the gap cannot quietly
-stop being mentioned.
+stop being mentioned. (lg.affect is registered with a proposed field mapping but no deployed field, so it does
+not move the with-field count.)
+
+anywhere. That is the finding of this pass, and it is why the demand record should be the first schema change,
+not the last. `scripts/verify_ontology_glossary.py` prints these counts on every run, so the gap cannot quietly
+stop being mentioned. (lg.affect is registered with a proposed field mapping but no deployed field, so it does
+not move the with-field count.)
 
 ## Editing note
 
