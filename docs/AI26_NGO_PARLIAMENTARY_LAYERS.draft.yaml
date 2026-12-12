@@ -1,0 +1,152 @@
+# Draft: AI26 NGO arena and layered parliamentary context (#321)
+#
+# Status: DRAFT-PROPOSAL for review. Not wired into any deployed validation,
+# launcher, schema or dashboard. No code change, no deployment, no EP24 data.
+# The frozen arena contract remains schemas/ai26_arena_v1.json (v1.0.0, #214);
+# this file proposes the shape of the v1.1-draft extension only.
+#
+# Conventions reused from the existing contract:
+#   - arena id is singular and stable; collection maps plural values.
+#   - multiple arenas per contribution allowed; unknown is a value.
+#   - context-and-role assignment, never from actor identity/platform/hashtag.
+#
+# Coordinates: #313 (entity resolution), #309 (research topics),
+#              #293 (ontology layer 5 parliamentary vocabularies).
+
+contract: ai26-arena-extension-draft
+version: 1.1.0-draft
+issued: 2026-12-12
+issue: TomiToivio/LaclauGPT#321
+summary: >
+  Draft extension of the AI26 arena vocabulary with a fourth arena (ngo),
+  common processing budgets across arenas, and a layered parliamentary
+  context (UN global / European Parliament EU / national). Draft only.
+
+arena_extensions:
+  ngo:
+    id: ngo
+    display_name: NGO / organised civil-society institutions
+    definition: >
+      Institutional discourse of non-governmental organisations, universities,
+      scientific organisations, other research institutions, think tanks and
+      mass media. An analytical umbrella — not a claim that every institution
+      is legally an NGO.
+    fields_to_retain:
+      - organization_subtype
+      - ownership_public_status
+    source_priority:
+      - rss_feeds
+      - permitted_full_article_text
+      - manually_curated_papers_and_reports_pdf
+    pdf_metadata:
+      - bibliographic_metadata
+      - doi
+      - publisher
+      - page_provenance
+      - extracted_text
+    attribution:
+      primary_source_identity: publishing_organization
+      individual_authors: optional
+      author_resolution_required: false
+      quote_attribution_rule: attributed_quotations_and_guest_contributions_distinguished_from_institutional_positions
+    topic_filter: reuse_existing_multilingual_ai26_codebooks
+    dedupe_scope: rss_url_pdf_versions
+    inclusion_criteria: documented_per_source
+    topic_filter_decisions: documented_per_source
+
+processing_budgets:
+  text_tokens_per_item_default: 8000
+  cap_rule: >
+    effective cap = min(configured cap, model context minus instructions,
+    retrieved context, image tokens, output reserve, safety margin)
+  tokenizer: model_tokenizer_where_available
+  audio_video_seconds_default: 300
+  audio_video_recording: total_duration_and_actual_analyzed_interval
+  images_per_post: 1
+  image_selection: deterministic_representative_nonblank_frame_or_one_post_image
+  image_selection_recorded: timestamp_or_index_and_selection_policy
+  truncation_honesty:
+    record_original_length: true
+    record_selected_ranges: true
+    record_extraction_errors: true
+    record_coverage_flags: true
+    never_claim_full_document_coverage: true
+  test_fixtures:
+    - short_pdf
+    - long_pdf
+    - empty_pdf
+    - scanned_pdf
+    - long_transcript
+    - missing_media
+    - multiple_images
+    - context_overflow
+
+parliamentary_context:
+  arena_id: parliamentary
+  layers:
+    - id: global
+      name: United Nations (global parliamentary context)
+      scope: all countries and parliamentary actors, incl. countries without dedicated national collection
+      initial_sources:
+        - un_general_assembly
+        - relevant_un_agencies_and_documents
+        - security_council_as_additional_institutional_source
+      actor_notes:
+        - id: bernie_sanders
+          classification: US_congressional_actor
+          context_layer: global
+          national_arena_required: false
+    - id: eu
+      name: European Parliament / European Union
+      scope: EU-level politics and supplementary context for EU member states
+      initial_sources:
+        - ep_official_sources
+        - ep24_politicians (authorized private reuse only)
+        - parliamentary_groups_committees_parties_elections
+        - member_state_national_contexts
+    - id: national
+      name: National parliaments
+      scope: country-specific parliamentary politics
+      initial_countries: [fi, se, pt, pl, de, hu, hr, bg, es, fr, br]
+      note: >
+        FI first for AI26; EP24 ten-country scopes remain private and not
+        activated for collection by this draft.
+  resolution:
+    order: [global, eu, national, project_specific]
+    provenance_required: true
+    conflict_handling: deterministic_overrides_with_provenance
+    entity_merge: by_canonical_entity_id_only
+    people_duplication: never_duplicate_people_across_layers
+    separate_fields: [jurisdiction, actual_institution, collection_arena, contextual_layer]
+  examples:
+    - scope: fi27
+      layers: [global, eu, finland]
+    - scope: hungary26
+      layers: [global, eu, hungary]
+    - scope: brasil26
+      layers: [global, brazil]
+      note: no EU inheritance
+    - scope: ep24
+      layers: [global, eu, relevant_country_context]
+      note: authorized private reprocessing only
+  actor_rules:
+    li_andersson:
+      canonical_person: true
+      roles_time_valid: true
+      national_and_eu_roles: distinguished_by_date
+      un_membership_inference: forbidden
+      party_group_affiliations: time_valid
+    bernie_sanders:
+      canonical_person: true
+      jurisdiction: us
+      actual_institution: us_congress
+      un_membership_inference: forbidden
+      security_council_not_a_legislature: true
+
+constraints:
+  no_ep24_data_in_public_repos: true
+  no_deployment: true
+  no_schema_change_to_deployed_ai26_arena_v1: true
+  source_verification_before_activation: true
+  not_a_claim_un_is_a_world_parliament: true
+  not_a_claim_security_council_is_a_legislature: true
