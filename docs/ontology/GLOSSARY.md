@@ -421,6 +421,36 @@ a lower score.
 
 ---
 
+## lg.collective_identity — Collective identity
+
+**Definition.** An identity constituted through discursive articulation and identification, not through a
+pre-existing attribute. OPR Ch. 4 develops "demands and popular identities": collective identities are the
+forms into which a plurality of demands coalesces, and the "people" is their specifically populist case.
+
+**Source.** OPR, Ch. 4, "The 'People' and the Discursive Production of Emptiness".
+
+**Scope.** Wider than the people: a movement, a democratic camp or a public is a collective identity only where
+the material shows construction — equivalential links among demands, shared identification or a representative
+signifier. Attribute groups, institutions and audiences are not identities by themselves.
+
+**Operational criteria.** Record where the material constructs a "we" through linked demands, shared
+identification or a naming signifier, with the articulation evidenced. A group label without identification
+work is not a collective identity.
+
+**Example.** A petition campaign that constitutes "teachers, parents and students" as one "we" against school
+cuts.
+
+**Counterexample.** Coding "Generation Z" in a demographic report, or a company's "community" of customers, as
+a Laclauian collective identity — no equivalential articulation is present.
+
+**Evidence.** The demands or identifications linked and the signifier(s) that name the identity, each with
+spans; a corpus query for "we" alone is not evidence.
+
+**Mapping.** none yet; like the people, a candidate for a derived graph node over equivalential chain
+memberships, not a per-record code.
+
+---
+
 ## lg.subordination / lg.oppression / lg.domination — the three relations
 
 **Definition.** HSS sets the task as identifying "the conditions in which a relation of subordination becomes
@@ -464,10 +494,11 @@ material articulates it as an antagonism.
 | floating signifier | OPR Ch. 5 | `laclaugpt:FloatingSignifierRole` | `role_candidate=floating` |
 | social heterogeneity | OPR Ch. 5 | — | none |
 | populism | OPR Ch. 5 | — | none |
+| collective identity | OPR Ch. 4 | — | none |
 | subordination / oppression / domination | HSS Ch. 4 | — | none |
 
-**What the gaps say.** Eight of the twenty-one terms have an RDF class; only three have an Analysis field. The
-remaining eighteen have no representation, and the **demand** — the minimal unit of the whole theory — has none
+**What the gaps say.** Eight of the twenty-two terms have an RDF class; only three have an Analysis field. The
+remaining nineteen have no representation, and the **demand** — the minimal unit of the whole theory — has none
 anywhere. That is the finding of this pass, and it is why the demand record should be the first schema change,
 not the last. `scripts/verify_ontology_glossary.py` prints these counts on every run, so the gap cannot quietly
 stop being mentioned.
