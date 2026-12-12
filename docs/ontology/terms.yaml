@@ -183,6 +183,19 @@ terms:
     field: ""
     counterexample: required
     note: "Three variables, each separately evidenced. Never a per-item score or an ideology label."
+  - id: lg.naming_and_affect
+    label: Naming and affect
+    stage: 2
+    source: OPR
+    locator: "Ch. 4–6"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+    note: >-
+      Naming helps constitute collective unity; affective investment in a representative object is
+      constitutive, not equivalent to observed emotion or sentiment score. Complements the lg.affect
+      umbrella (Emotion/Sentiment/DisplayedAffect) rather than duplicating it.
   - id: lg.subordination
     label: Subordination
     stage: 2
