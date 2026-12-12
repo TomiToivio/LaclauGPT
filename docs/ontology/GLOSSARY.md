@@ -573,6 +573,35 @@ material articulates it as an antagonism.
 
 ---
 
+## lg.political_frontier — Political frontier
+
+**Definition.** The division a discourse constructs between a popular camp and the power or adversary that
+blocks it: the line that equivalential articulation draws around an "other". Draft source-grounded
+paraphrase for review; the issue's initial definitions give "division constructed between a popular camp and
+power/adversary" — **OPR**, Ch. 4. The exact wording must be verified against the edition before approval;
+this entry is a draft like every other in this file.
+
+**Scope.** A construction, not a pre-existing demographic or institutional boundary. It is constitutive of
+the people/other relation, and it is drawn *by* articulation, so it belongs to a formation-level assertion,
+not to a single utterance.
+
+**Operational criteria.** Requires (a) two camps, (b) an equivalential relation binding one camp, and
+(c) an excluded adversary. An ordinary electoral left/right opposition is not automatically a frontier; a
+frontier has to be evidenced as constructed in the material.
+
+**Example.** A movement equates heterogeneous demands as "us" against a governmental bloc described as
+blocking them; the line between the two, as the material draws it, is the frontier.
+
+**Counterexample.** A poll's party divide, or any two-sided disagreement. There the camps may exist, but
+nothing shows an equivalentially constructed popular camp confronting an excluded other.
+
+**Evidence.** The equivalential links that form the popular camp and the exclusion of the adversary, each
+with spans; the frontier is not asserted on a single negative remark.
+
+**Mapping.** none yet; frontier is a formation-level assessment like hegemony, not a per-item code.
+
+---
+
 ## Coverage and gaps
 
 | Term | Source verified | RDF term | Analysis field |
@@ -596,6 +625,7 @@ material articulates it as an antagonism.
 | floating signifier | OPR Ch. 5 | `laclaugpt:FloatingSignifierRole` | `role_candidate=floating` |
 | social heterogeneity | OPR Ch. 5 | — | none |
 | populism | OPR Ch. 5 | — | none |
+| political frontier | OPR Ch. 4 | — | none |
 | naming and affect | OPR Ch. 4–6 | — | none |
 | subordination / oppression / domination | HSS Ch. 4 | — | none |
 
