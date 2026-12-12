@@ -421,6 +421,47 @@ a lower score.
 
 ---
 
+## lg.representation — Representation
+
+**Definition.** The two-way constitutive relation between a representative and those represented: the
+representative does not simply transmit pre-existing demands, and the represented are not passive
+objects of a mandate. Representation is performative — it helps constitute the represented as a
+collective (the "people") through naming, affect and demand articulation — without thereby making the
+representative's actions merely arbitrary. Grounded in **OPR**, Ch. 6 ("Populism, Representation and
+Democracy"), where populism is described as a specific way of constructing the political link between
+leader or movement and the popular subject.
+
+**Scope.** A Stage 2 relational assertion about how a collective political subject is constituted and
+held together, not a description of any single delegate or MP as a person. It is distinct from
+descriptive attribution (who appears to speak for whom), from electoral delegation alone (a vote is not
+yet a represented chain), and from the parliamentary "representation" of districts, which is an
+institutional grid — the Laclauian term operates at the level of the popular chain.
+
+**Operational criteria.** For a candidate representative relationship, ask whether there is evidence of
+both directions: the representative names or speaks for a chain of demands, and the represented invest
+in that representative object (affective investment, recognition, address). Record the chain links,
+the naming/affect evidence and the direction of investment separately; identity between representative
+and represented is asserted only where the material shows mutual constitution, never assumed from a
+title or office.
+
+**Example.** A movement names "the people" and its leader as the bearer of a chain of unmet demands, and
+supporters address and recognise that leader as the one who will carry the chain — the two-way relation
+is the representation. A parliamentary speech that borrows the same signifiers as a movement can be
+evidence of an attempted representative relationship, not an automatic one.
+
+**Counterexample.** A ministry's official correspondence "representing" a country, or any MP factually
+representing a district, is not Laclauian representation without the constitutive popular link; and a
+leader who merely repeats the crowd's slogans is not representing unless the crowd invests in that
+leader as the bearer of its chain.
+
+**Evidence.** Chain links plus naming and affective-investment evidence, with spans; absence of the
+constitutive link is absence of evidence for representation, not evidence of its failure.
+
+**Mapping.** none yet; parliamentary/arena layer 5 (UN/EU/national) reuses this term for context
+assertions without duplicating a second "representation" class.
+
+---
+
 ## lg.subordination / lg.oppression / lg.domination — the three relations
 
 **Definition.** HSS sets the task as identifying "the conditions in which a relation of subordination becomes
@@ -464,10 +505,11 @@ material articulates it as an antagonism.
 | floating signifier | OPR Ch. 5 | `laclaugpt:FloatingSignifierRole` | `role_candidate=floating` |
 | social heterogeneity | OPR Ch. 5 | — | none |
 | populism | OPR Ch. 5 | — | none |
+| representation | OPR Ch. 6 | — | none |
 | subordination / oppression / domination | HSS Ch. 4 | — | none |
 
-**What the gaps say.** Eight of the twenty-one terms have an RDF class; only three have an Analysis field. The
-remaining eighteen have no representation, and the **demand** — the minimal unit of the whole theory — has none
+**What the gaps say.** Eight of the twenty-two terms have an RDF class; only three have an Analysis field. The
+remaining nineteen have no representation, and the **demand** — the minimal unit of the whole theory — has none
 anywhere. That is the finding of this pass, and it is why the demand record should be the first schema change,
 not the last. `scripts/verify_ontology_glossary.py` prints these counts on every run, so the gap cannot quietly
 stop being mentioned.

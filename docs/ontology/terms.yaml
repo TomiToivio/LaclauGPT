@@ -183,6 +183,19 @@ terms:
     field: ""
     counterexample: required
     note: "Three variables, each separately evidenced. Never a per-item score or an ideology label."
+  - id: lg.representation
+    label: Representation
+    stage: 2
+    source: OPR
+    locator: "Ch. 6"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+    note: >-
+      Two-way constitutive relation between representative and represented, not transmission (baseline,
+      OPR chs. 4-6). Not electoral delegation or descriptive attribution; parliamentary layer-5 context
+      reuses this term instead of a second 'representation' class.
   - id: lg.subordination
     label: Subordination
     stage: 2
