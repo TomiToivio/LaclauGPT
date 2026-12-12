@@ -224,6 +224,36 @@ differences among them are retained. Equivalence is not identity: `lg.sameAs` is
 
 ---
 
+## lg.chain_of_equivalence — Chain of equivalence
+
+**Definition.** The concrete grouping node formed when a plurality of demands is equivalentially articulated
+into a broader subjectivity: "the chain of equivalence" through which popular identities are produced. —
+**OPR**, Ch. 4 (Demands and popular identities; Naming and affect). The chain is the operational node of the
+equivalence logic: `lg.equivalence` is the logic, the chain is the identifiable relational assertion that
+binds the demands together.
+
+**Scope.** Not every set of related demands, and not a conceptual synonym for "equivalence". A chain exists
+only where several demands (or positions) are linked through a shared opposition while their differences are
+retained, and where the linking is claimed or evidenced as such — an articulation, not a co-occurrence.
+
+**Operational criteria.** At least three elements, a shared opposition, and evidence of the linking claim;
+the chain is recorded as a grouping node with the demand identities it binds. Absence of the shared opposition
+means no chain regardless of thematic similarity.
+
+**Example.** Housing, wages and healthcare demands articulated as "all blocked by the same government",
+together forming a popular chain.
+
+**Counterexample.** A topic-model cluster of three grievances that co-occur in the corpus but are never
+linked by any actor. Thematic closeness is not articulation.
+
+**Evidence.** Spans for each linked demand, for the shared opposition, and for the claim that links them; a
+single mention or a corpus-level co-occurrence cannot establish a chain.
+
+**Mapping.** none yet beyond `lg.equivalence`'s `laclaugpt:ChainOfEquivalence`; whether the chain as a reified
+grouping node needs its own class (e.g. `laclaugpt:EquivalentialChain`) is a schema decision for review.
+
+---
+
 ## lg.difference — Difference (logic of)
 
 **Definition.** As above: "a logic of its expansion and increasing complexity." — **HSS**, Ch. 3
@@ -263,6 +293,40 @@ had to be abandoned.
 **Evidence.** The articulation, the alternative foreclosed, and the frontier — three separate things.
 
 **Mapping.** none yet; hegemony is an assessment over a corpus, not a per-item code.
+
+---
+
+## lg.contingency — Contingency
+
+**Definition.** The non-necessity of any particular articulation, order or identity: that things are
+articulated this way but could have been otherwise. Laclau and Mouffe's premise that the social is open
+and never finally sutured — no element's identity is guaranteed by an underlying necessity, so every
+articulation is contingent (**HSS**, Ch. 3). The non-necessary character of articulations is what makes
+hegemony possible at all: hegemony is the contingent articulatory practice that fills a hiatus in
+necessity.
+
+**Scope.** A property of articulations, orders and identities — not of events in a probabilistic sense.
+Do not conflate contingency with randomness, chance or unpredictability, and do not treat a frequent or
+observed regularity as necessary.
+
+**Operational criteria.** For a candidate order or articulation, ask whether the material shows it was
+constructed rather than given: alternatives existed, the link required work, or it could have been
+otherwise. Record the evidence of non-necessity (competing articulations, failed alternatives,
+dislocations) separately from evidence of mere co-occurrence or frequency.
+
+**Example.** Two demands linked by a common adversary could have been linked differently or not at all;
+the link is an articulation whose contingency is shown by the presence of alternative equivalential
+projects in the field.
+
+**Counterexample.** "The petition got 10 000 signatures, so the demand is necessary" — volume is not
+necessity; a frequent demand may be thoroughly contingent. Equally, an unpredictable event is not thereby
+a contingent **articulation**; contingency here is about the constructedness of social relations, not
+about prediction.
+
+**Evidence.** The alternatives or foreclosures that establish non-necessity, each with spans; absence of
+evidence of alternatives is not itself evidence of necessity.
+
+**Mapping.** none yet; like hegemony, contingency is evaluated at formation level, not per item.
 
 ---
 
@@ -328,6 +392,36 @@ that results.
 **Evidence.** The chain, with spans for each link.
 
 **Mapping.** none yet.
+
+---
+
+## lg.political_frontier — Political frontier
+
+**Definition.** The internal division a popular discourse constructs: "the political frontier" is an
+equivalential division between a popular camp and power/the adversary, not a pre-given social cleavage —
+**OPR**, Ch. 4 (and Ch. 5 for its dependence on floating signifiers and social heterogeneity).
+
+**Scope.** A frontier is a *constructed relation* between two poles (popular camp / power or adversary), each
+pole internally held together by equivalence. It is not a census category, not an administrative boundary,
+and not a synonym for "polarisation" in the survey sense. Keep the frontier distinct from the mere presence of
+conflict or disagreement.
+
+**Operational criteria.** Record both poles, the signifiers that name them, and the equivalential links that
+constitute each pole; evidence must show an internal unity (equivalence) and an external exclusion
+(antagonism). A frontier without an evidenced camp-and-adversary structure is not codeable as a frontier.
+
+**Example.** "The people" versus "the elite" named as such, with heterogeneous demands linked to the popular
+pole and a common obstruction attributed to the adversary — a frontier constituted by the discourse itself.
+
+**Counterexample.** A statistical split in voter opinion, a party-political disagreement within one bloc, or
+an administrative boundary. A frequent opposition word pair without evidenced equivalential camps is not a
+frontier.
+
+**Evidence.** Spans naming each pole, spans linking demands to the popular camp, and spans attributing
+obstruction to the adversary; at least two poles must be evidenced.
+
+**Mapping.** none yet; a frontier is a candidate grouping node (two poles + relations), but no schema field
+carries it today.
 
 ---
 
@@ -421,6 +515,41 @@ a lower score.
 
 ---
 
+## lg.naming_and_affect — Naming and affect
+
+**Definition.** Naming helps constitute collective unity: it is through a name that a heterogeneous chain of
+demands acquires a common identity, and the name's own materiality becomes part of the political operation —
+"if the name becomes the ground of the thing, its own materiality" participates in the constitution of the
+unity (paraphrase of the **Naming and affect** passage, **OPR**, Ch. 4; the constitutive role of affective
+investment in an object of representation is developed further in Ch. 6 on representation).
+
+**Scope.** A constitutive relation, not an observed feeling. Naming and affect describe how a representative
+object comes to stand for a chain and attracts investment; they are not a sentiment score, not an emotion
+label, and not a measure of popular mood. Keep this term distinct from the `lg.affect` umbrella
+(Emotion/Sentiment/DisplayedAffect): that umbrella describes typed affect evidence; naming and affect names
+the *political-constitutive* role a name-plus-investment plays (OPR Chs. 4–6).
+
+**Operational criteria.** Requires (a) an evidenced naming operation — a signifier/name explicitly attached to
+a chain of demands or a collective subject; and (b) evidence of investment — the name being treated as the
+representative of the unity (e.g., demanding in its name, rallying around it, defending its integrity), not
+merely a word used frequently. The affective attachment must be tied to the name's representative function,
+not to a general emotional tone of the text.
+
+**Example.** A heterogeneous set of grievances named as "the people" and rallied around as though the name
+itself held the movement together; demands are voiced in the name's name.
+
+**Counterexample.** A hashtag that appears often without organizing any demand (affect without representation);
+or an opinion poll reporting "mood" (sentiment without constitutive naming). A single emotive word or a
+sentiment score is not naming and affect.
+
+**Evidence.** Spans showing the name attached to a chain (naming), and spans showing collective action or
+identification conducted under that name (investment). Both are required.
+
+**Mapping.** none yet; candidate for a future named-relation edge from `laclaugpt:Name`/chain to a collective
+subject, but no schema field carries it today.
+
+---
+
 ## lg.subordination / lg.oppression / lg.domination — the three relations
 
 **Definition.** HSS sets the task as identifying "the conditions in which a relation of subordination becomes
@@ -485,15 +614,19 @@ with spans; the frontier is not asserted on a single negative remark.
 | subject position | HSS Ch. 1 | `laclaugpt:DiscursiveRoleAssignment` (partial) | none |
 | antagonism | HSS Ch. 3 | `laclaugpt:Antagonism` | none |
 | equivalence | HSS Ch. 3 | `laclaugpt:ChainOfEquivalence` | none |
+| chain of equivalence | OPR Ch. 4 | — (reify decision pending review) | none |
 | difference | HSS Ch. 3 | — | none |
 | hegemony | HSS Ch. 1 | — | none |
+| contingency | HSS Ch. 3 | — | none |
 | demand | OPR Ch. 4 | — | **none — largest gap** |
 | democratic / popular demand | OPR Ch. 4 | — | none |
+| political frontier | OPR Ch. 4 | — | none |
 | empty signifier | OPR Ch. 4 | `laclaugpt:EmptySignifierRole` | `empty_signifier_candidate` |
 | floating signifier | OPR Ch. 5 | `laclaugpt:FloatingSignifierRole` | `role_candidate=floating` |
 | social heterogeneity | OPR Ch. 5 | — | none |
 | populism | OPR Ch. 5 | — | none |
 | political frontier | OPR Ch. 4 | — | none |
+| naming and affect | OPR Ch. 4–6 | — | none |
 | subordination / oppression / domination | HSS Ch. 4 | — | none |
 
 **What the gaps say.** Eight of the twenty-two terms have an RDF class; only three have an Analysis field. The
