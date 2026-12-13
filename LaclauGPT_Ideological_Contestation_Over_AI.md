@@ -225,7 +225,7 @@ Braidotti, R. (2013). *The posthuman*. Polity Press.
 
 Carpentier, N. (2017). *The discursive-material knot: Cyprus in conflict and community media participation*. Peter Lang. [https://doi.org/10.3726/978-1-4331-3754-9](https://doi.org/10.3726/978-1-4331-3754-9)
 
-Carrilho, K., Fontolan, M., Hernández, E., Silva, G., Horsmanheimo, L., Linnamäki, K., Political Science, & Helsinki Hub on Emotions, P. and P. (2024). *Polarisation* *and* *Disinformation* *in* *Brazil&apos;s* *COVID19* *Vaccination* *Onset* *on X (former* *Twitter)*.
+Carrilho, K., Fontolan, M., Hernández, E., Silva, G., Horsmanheimo, L., Linnamäki, K., Political Science, & Helsinki Hub on Emotions, P. and P. (2024). *Polarisation and Disinformation in Brazil's COVID19 Vaccination Onset on X (former Twitter)*.
 
 DeLanda, M. (2016). Assemblage theory. Edinburgh University Press.
 
@@ -363,7 +363,7 @@ Vaihe 3 on kokeellinen yhdistelmä teorioita ja metodologioita. Tavoitteena on m
 
 Assemblaasiteorian kanoninen versio on esitetty Manuel DeLandan kirjassa Assemblage Theory. Se sopii hyvin yhteen laskennallisten menetelmien kanssa, koska graafien käsittelyyn ja visualisointiin on erittäin kehittyneitä työkaluja. Yleisin graafeja käyttävä menetelmä on sosiaalinen verkostoanalyysi (SNA). Manuel DeLandan assemblaasiteoriassa sosiaaliset verkostot ovat vain yksi assemblaasin muoto.
 
-Näen assemblaasiteorian jatkumona joka perustuu Benedictus de Spinozan panteistisesta filosofiasta, jossa koko maailmankaikkeus kuvataan assemblaasiksi. Teorian moderni syntypiste on Gilles Deleuzen ja Felix Guattarin Anti-Oidipus ja A Thousand Plateaus. Antonio Negrin ja Michael Hardtin Empire on teorian poliittinen huippupiste. Assemblaasiteoria on näkyvillä posthumanismissa ja uusmaterialismissa: Jane Bennett, N.Katherine Hayles ja Karen Barad esittävät mielenkiintoisia assemblaaseja.  
+Näen assemblaasiteorian jatkumona joka perustuu Benedictus de Spinozan panteistisesta filosofiasta, jossa koko maailmankaikkeus kuvataan assemblaasiksi. Teorian moderni syntypiste on Gilles Deleuzen ja Felix Guattarin Anti-Oidipus ja A Thousand Plateaus. Antonio Negrin ja Michael Hardtin Empire on teorian poliittinen huippupiste. Assemblaasiteoria on näkyvillä posthumanismissa ja uusmaterialismissa: Jane Bennett, N. Katherine Hayles ja Karen Barad esittävät mielenkiintoisia assemblaaseja.  
 
 ### Lähteet
 
