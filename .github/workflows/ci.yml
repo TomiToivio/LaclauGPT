@@ -21,7 +21,7 @@ jobs:
       - name: Verify meta-repo boundaries
         run: |
           test -f LaclauGPT_Ideological_Contestation_Over_AI.md
-          test -f LaclauGPT_AC_DT_Discourse_Engine.md
+          test -f LaclauGPT_AC_DT_Discourse_Machine.md
           test -f LaclauGPT_AC_DT_Assemblages_and_Graphs.md
           test -f LaclauGPT_Ideological_Contestation_Over_AI_Preliminary_Results.md
           test -d research

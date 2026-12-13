@@ -1,3 +1,9 @@
+## TOMI-LOCKED owner directive (2026-12-13): manuscripts strictly read-only
+
+This rule supersedes all earlier manuscript-edit permissions below. Tomi alone edits scientific manuscripts. Agents may read, proofread, verify references, suggest formatting and translations on request, and comment in separate private notes only. Never modify a manuscript file, even for mechanical corrections or inline comments; no manuscript patches, commits, PRs or agent merges on any branch or copy. Existing PR #359 is reserved for Tomi's decision. See #360 and #361. Prior one-off authorization is not standing permission.
+
+LaclauGPT
+
 ## Editing regimes: human-only papers, human-in-the-loop everything else (issue #247)
 
 **The four scientific manuscripts are human-only.** They are written by Tomi Toivio (tomi.toivio@helsinki.fi).

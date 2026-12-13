@@ -1,0 +1,100 @@
+# AI26 layered parliamentary context and common processing budgets - draft config (v0.1)
+#
+# Status: draft proposal for TomiToivio/LaclauGPT#321.
+# Coordination: #313 (entity resolution), #309 (research topics), #293 (ontology layer 5).
+# Not deployed: no pipeline consumes this file yet. This captures the agreed design as a
+# machine-readable artifact so codebooks, prompts and tests can be validated against one surface
+# instead of issue text. It is not a mandate to change any running schedule, schema or prompt.
+#
+# Edited collaboratively by the collective intelligence: an assemblage of Tomi Toivio
+# (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet.
+version: ai26-parliamentary-layers.v0.1-draft
+issue: TomiToivio/LaclauGPT#321
+status: draft
+
+arena:
+  ngo:
+    id: ngo
+    display_name: NGO
+    scope: >-
+      Analytical umbrella for non-governmental organizations, universities, scientific organizations,
+      other research institutions, think tanks and mass media. An umbrella, not a legal claim: the
+      institution's own subtype and ownership/public status are retained as separate fields.
+    source_priority:
+      - rss_feed
+      - permitted_full_text
+      - pdf_manually_curated_with_bibliographic_metadata
+    primary_source_identity: publishing_organization
+    byline: retain_individual_authors_when_available_not_required
+    quotation_rule: distinguish_attributed_quotations_and_guest_contributions_from_institutional_positions
+    deduplication: rss_url_pdf_versions_merged_with_evidence
+    topic_filter: existing_multilingual_ai26_research_topics_codebooks
+
+parliamentary_context:
+  one_arena: true
+  layers: [un_global, eu, national]
+  resolution_order: global_to_eu_to_national_to_project_override
+  provenance_required: true
+  conflict_handling: deterministic_with_recorded_provenance
+
+  layers_detail:
+    un_global:
+      label: United Nations (global parliamentary context)
+      scope: >-
+        All countries and parliamentary actors, including countries without a dedicated national
+        collection. UN General Assembly, relevant UN agencies and documents; Security Council as an
+        additional institutional source (not a legislature claim).
+      actors:
+        bernie_sanders:
+          jurisdiction: US
+          institutional_role: US congressional actor
+          layer: un_global
+          note: No US national collection arena is created; global-layer context only.
+    eu:
+      label: European Parliament / European Union
+      scope: >-
+        EU-level politics and supplementary context for EU member states. EP official sources, EP24
+        politicians, parliamentary groups, committees, parties and elections.
+      note: >-
+        MEPs are linked into national contexts for context only; an MEP mandate is not a national MP
+        mandate and the two must not be conflated.
+    national:
+      label: National Parliaments
+      scope: >-
+        Country-specific parliamentary politics. Finland first (AI26/FI27 stream); EP24 country scopes
+        FI, SE, PT, PL, DE, HU, HR, BG, ES, FR; Brazil for Brasil26.
+      actors:
+        li_andersson:
+          canonical_entity: single_canonical_person
+          layers: [national_fi, eu, un_global]
+          roles: time_valid_national_and_european_distinguished_by_date
+          note: Never infer UN membership from context inheritance.
+
+common_processing_budgets:
+  source_text_tokens_per_item: 8000
+  audio_video_seconds: 300
+  images_per_post: 1
+  configurable: true
+  modality_notes:
+    text: >-
+      Applied equally to web text, PDF extracted text, posts and transcripts. PDFs processed as
+      extracted text in a single prompt with page references; over-limit uses a deterministic bounded
+      extract and records original length, selected ranges, extraction errors and truncation.
+    audio_video: >-
+      Analyze first interval by default (300 s max). Record total duration and actual analyzed interval;
+      never silently treat an excerpt as a full item.
+    image: >-
+      At most one representative nonblank image per post/video, selected deterministically from the
+      analyzed interval; record timestamp/index and selection policy; text-only fallback when necessary.
+  effective_cap: >-
+    min(configured cap, model context minus instructions, retrieved context, image tokens, output
+    reserve, safety margin); validated on deployed Ollama profiles.
+  retention_note: limits_apply_to_analysis_not_archival_retention
+  logging: truncation_and_coverage_flags_recorded_honestly
+
+knowledge_and_registry:
+  entity_merge: by_canonical_id_only_never_display_name_or_embedding_neighbor_alone
+  alias_registry: one_generic_registry_skos_preflabel_altlabel_schema_alternatename
+  source_registry: per_layer_and_national_scope_machine_readable_with_evidence_and_review_status
+  time_aware_mappings: role_dates_provenance_confidence_aliases_disambiguation_unknowns_supported
+  project_isolation: shared_memory_must_not_leak_between_projects_or_contaminate_evaluation
