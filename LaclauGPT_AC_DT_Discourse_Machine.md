@@ -1,6 +1,8 @@
 # LaclauGPT: AC/DT Discourse Machine
 
-## Introduction
+> **Author: Tomi Toivio (tomi.toivio@helsinki.fi).** This manuscript is human-written. Agents may proof-read, translate, format reference lists and add comments proposing improvements; they may not change the content. See [human-in-the-loop and human-only editing](docs/HUMAN_IN_THE_LOOP.md).
+
+ 
 
 This paper covers the AC/DT theory and method as it is used in the LaclauGPT data processing pipeline. The goal is to cover both social science theory and social data science method without going too deep into technical detail or theoretical subleties.
 

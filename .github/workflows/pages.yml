@@ -1,17 +1,7 @@
 name: Deploy GitHub Pages
 
+# December 2026: no automatic public deployment. Owner-triggered only after disclosure review.
 on:
-  push:
-    branches: [main]
-    paths:
-      - "docs/**"
-      - "research/**"
-      - "LaclauGPT_Ideological_Contestation_Over_AI.md"
-      - "LaclauGPT_AC_DT_Discourse_Machine.md"
-      - "LaclauGPT_AC_DT_Assemblages_and_Graphs.md"
-      - "LaclauGPT_Ideological_Contestation_Over_AI_Preliminary_Results.md"
-      - "THEORY.md"
-      - ".github/workflows/pages.yml"
   workflow_dispatch:
 
 permissions:
@@ -37,7 +27,7 @@ jobs:
         run: |
           mkdir -p docs/research
           cp research/*.md docs/research/
-          cp LaclauGPT_Ideological_Contestation_Over_AI.md LaclauGPT_AC_DT_Discourse_Machine.md LaclauGPT_AC_DT_Assemblages_and_Graphs.md LaclauGPT_Ideological_Contestation_Over_AI_Preliminary_Results.md docs/
+          cp LaclauGPT_Ideological_Contestation_Over_AI.md LaclauGPT_AC_DT_Discourse_Machine.md docs/
           cp THEORY.md docs/THEORY.md
 
       - name: Build with Jekyll
