@@ -4,10 +4,7 @@
 The policy is written once in `docs/HUMAN_IN_THE_LOOP.md`, and every repository points at it. What prose
 cannot do is fail. This guard is the part that can:
 
-* **manuscripts are human-only** — each of the four carries its authorship statement, the publication plan
-  lists exactly those four, and no agent commit changed one without declaring the specific task it was
-  asked to perform (`LaclauGPT-Task: proofreading|translation|references|editorial-comment` plus
-  `Authorized-By:`);
+* **manuscripts are human-only** — the publication plan lists the two existing author-owned files, and no agent commit may modify either manuscript (even formatting or citations);
 * **everything else is human-in-the-loop** — a Markdown file an agent touched in the reviewed range carries
   the collaborative-assemblage note, so a later reader can tell whose working material the text is;
 * **the name is the name** — an agent commit is authored *and* committed by
@@ -46,12 +43,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-#: The four Tomi-owned manuscripts (docs/PUBLICATION_PLAN.md is the authority; parity is checked below).
+#: The two existing, strictly author-owned manuscripts (PUBLICATION_PLAN is authoritative).
 MANUSCRIPTS = (
     "LaclauGPT_Ideological_Contestation_Over_AI.md",
     "LaclauGPT_AC_DT_Discourse_Machine.md",
-    "LaclauGPT_AC_DT_Assemblages_and_Graphs.md",
-    "LaclauGPT_Ideological_Contestation_Over_AI_Preliminary_Results.md",
 )
 
 #: What makes a manuscript file self-describing when it travels alone.
@@ -131,12 +126,8 @@ def check_static(root: Path = ROOT) -> list[Finding]:
             findings.append(Finding("manuscript-missing", name))
             continue
         text = _normalise(_read(path))
-        if MANUSCRIPT_STATEMENT not in text:
-            findings.append(Finding("manuscript-statement-missing", name))
-        if AGENT_EMAIL not in text:
-            findings.append(Finding("manuscript-author-missing", name))
-        if POLICY_DOC not in _read(path):
-            findings.append(Finding("manuscript-policy-link-missing", name))
+        # Owner-controlled manuscripts may be unfinished and must never be edited
+        # merely to satisfy CI metadata checks. Policy is external and canonical.
         if NOTICE_HUMAN_IN_THE_LOOP in text:
             findings.append(Finding("manuscript-claims-collaborative-regime", name))
 
@@ -263,23 +254,12 @@ def check_range(base: str, head: str, root: Path = ROOT) -> list[Finding]:
             path for _status, path in changed_paths(commit.sha, root) if path in MANUSCRIPTS
         ]
         if manuscripts:
-            task = TASK_TRAILER.search(commit.message)
-            authorizer = AUTHORIZER_TRAILER.search(commit.message)
-            if task is None or task.group("task") not in ALLOWED_TASKS:
-                findings.append(
-                    Finding(
-                        "manuscript-change-unauthorized",
-                        f"{short}: {', '.join(manuscripts)} without a LaclauGPT-Task trailer "
-                        f"({', '.join(ALLOWED_TASKS)})",
-                    )
+            findings.append(
+                Finding(
+                    "manuscript-change-by-agent",
+                    f"{short}: {', '.join(manuscripts)}; all manuscript edits are owner-only",
                 )
-            if authorizer is None:
-                findings.append(
-                    Finding(
-                        "manuscript-change-without-authorizer",
-                        f"{short}: {', '.join(manuscripts)} without an Authorized-By trailer",
-                    )
-                )
+            )
 
         for _status, path in changed_paths(commit.sha, root):
             if path.endswith(".md") and path not in MANUSCRIPTS:
