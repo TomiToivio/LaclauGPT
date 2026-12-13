@@ -673,6 +673,37 @@ of the system of differences is a gap, not evidence.
 
 ---
 
+## lg.the_people — The people
+
+**Definition.** "The 'people' is not a given, but a construction" — the collective political subject produced
+through the equivalential articulation of a plurality of demands (OPR, Ch. 4). It is a *constructed* unity,
+not a pre-existing social or demographic group.
+
+**Source.** OPR, Ch. 4, "The 'People' and the Discursive Production of Emptiness".
+
+**Scope.** The people is an **analytical construction of a political subject position**, not a census category,
+an electorate, a nation, or a class. It names the side of the popular camp produced by an equivalential chain
+and represented through empty signifiers, in opposition to a constructed power bloc.
+
+**Operational criteria.** Record where the material constructs a collective subject ("we", "the people",
+"us") through equivalential links among demands and an internal frontier against an adversary. The construction
+is evidenced by the articulation, not by any single mention of the word "people". Where the material only
+quantifies a population, the term is not in play.
+
+**Example.** A movement chain that links housing, wages and democracy into one "people" against "the
+establishment".
+
+**Counterexample.** Coding "the Finnish people" in a census table or a market-segmentation report as the
+Laclauian people — no equivalential articulation is present.
+
+**Evidence.** The demands linked, the frontier constructed and the signifier that represents the chain, each
+with spans; a corpus query for "people" alone is not evidence.
+
+**Mapping.** none yet; the people is a constructed aggregate, so it is a candidate for a derived graph node
+(equivalential chain memberships), not a per-record code.
+
+---
+
 ## Coverage and gaps
 
 | Term | Source verified | RDF term | Analysis field |
@@ -701,8 +732,9 @@ of the system of differences is a gap, not evidence.
 | affect (umbrella) | OPR Ch. 4 | — | none (proposed: displayed_affect / affective_investment) |
 | representation | OPR Ch. 6 | — | none |
 | signifier | HSS Ch. 3 | `laclaugpt:Signifier` | none |
+| the people | OPR Ch. 4 | — | none |
 
-**What the gaps say.** 9 of 28 registry terms have an RDF mapping; 3 have an Analysis field. 25 have no Analysis field. The demand remains unmapped. `scripts/verify_ontology_glossary.py` reports these counts on every run. Draft entries are not approved for production use.
+**What the gaps say.** 9 of 29 registry terms have an RDF mapping; 3 have an Analysis field. 26 have no Analysis field. The demand remains unmapped. `scripts/verify_ontology_glossary.py` reports these counts on every run. Draft entries are not approved for production use.
 
 ## Editing note
 

@@ -283,3 +283,15 @@ terms:
     rdf: "laclaugpt:Signifier"
     field: ""
     counterexample: required
+  - id: lg.the_people
+    label: The people
+    stage: 2
+    source: OPR
+    locator: "Ch. 4"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+    note: >-
+      A constructed collective political subject produced by equivalential articulation, not a census or
+      demographic category; "the people" as a quantified aggregate is a counterexample, not the concept.
