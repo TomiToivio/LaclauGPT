@@ -1,4 +1,4 @@
-# LaclauGPT: AC/DT Discourse Engine
+# LaclauGPT: AC/DT Discourse Machine
 
 > **Author: Tomi Toivio (tomi.toivio@helsinki.fi).** This manuscript is human-written. Agents may proof-read,
 > translate, format reference lists and add comments proposing improvements; they may not change the content.
