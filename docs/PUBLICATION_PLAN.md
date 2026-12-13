@@ -5,7 +5,7 @@ Owner decision, 8 December 2026 ([#210](https://github.com/TomiToivio/LaclauGPT/
 | Manuscript | Scope | Deadline |
 |---|---|---|
 | [LaclauGPT: Ideological Contestation Over AI](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI.md) | AI26 research project plan; small targeted updates only | 31 December 2026 |
-| [LaclauGPT: AC/DT Discourse Machine](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_AC_DT_Discourse_Engine.md) | General AC/DT theory and methodology; existing Discourse Engine draft path retained | TBD |
+| [LaclauGPT: AC/DT Discourse Machine](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_AC_DT_Discourse_Machine.md) | General AC/DT theory and methodology | TBD |
 | [LaclauGPT: AC/DT Assemblages and Graphs](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_AC_DT_Assemblages_and_Graphs.md) | Expanded theory and method; optional Stage 3 Assemblage Theory and Graph Theory | TBD |
 | [LaclauGPT: Ideological Contestation Over AI - Preliminary Results](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI_Preliminary_Results.md) | Evidence-linked preliminary AI26 data-analysis results | TBD |
 
