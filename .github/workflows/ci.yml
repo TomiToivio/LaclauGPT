@@ -22,8 +22,6 @@ jobs:
         run: |
           test -f LaclauGPT_Ideological_Contestation_Over_AI.md
           test -f LaclauGPT_AC_DT_Discourse_Machine.md
-          test -f LaclauGPT_AC_DT_Assemblages_and_Graphs.md
-          test -f LaclauGPT_Ideological_Contestation_Over_AI_Preliminary_Results.md
           test -d research
           test -f THEORY.md
           test -f docs/architecture/MODULAR_ARCHITECTURE.md

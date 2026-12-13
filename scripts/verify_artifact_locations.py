@@ -146,8 +146,6 @@ def main() -> int:
         "fixtures", "research", "schemas", "scripts", "skills", "sources",
         "tools", "LaclauGPT_Ideological_Contestation_Over_AI.md",
         "LaclauGPT_AC_DT_Discourse_Machine.md",
-        "LaclauGPT_AC_DT_Assemblages_and_Graphs.md",
-        "LaclauGPT_Ideological_Contestation_Over_AI_Preliminary_Results.md",
     }
     root_entries = sorted({p.relative_to(ROOT).parts[0] for p in files})
     stray = sorted(set(root_entries) - root_ok)

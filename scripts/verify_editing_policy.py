@@ -4,7 +4,7 @@
 The policy is written once in `docs/HUMAN_IN_THE_LOOP.md`, and every repository points at it. What prose
 cannot do is fail. This guard is the part that can:
 
-* **manuscripts are human-only** — each of the four carries its authorship statement, the publication plan
+* **manuscripts are human-only** — each active manuscript file carries its authorship statement, the publication plan
   lists exactly those four, and no agent commit changed one without declaring the specific task it was
   asked to perform (`LaclauGPT-Task: proofreading|translation|references|editorial-comment` plus
   `Authorized-By:`);
@@ -46,12 +46,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-#: The four Tomi-owned manuscripts (docs/PUBLICATION_PLAN.md is the authority; parity is checked below).
+#: The two active Tomi-owned manuscript files (docs/PUBLICATION_PLAN.md is the authority; parity is
+#: checked below). The two planned later manuscripts (AC/DT Assemblages and Graphs; AI26 Preliminary
+#: Results) are listed in the plan as TBD without placeholder files after the owner's 2026-12-13
+#: decision (LaclauGPT#149) — repair CI/Pages for the existing manuscripts, do not restore placeholders.
 MANUSCRIPTS = (
     "LaclauGPT_Ideological_Contestation_Over_AI.md",
     "LaclauGPT_AC_DT_Discourse_Machine.md",
-    "LaclauGPT_AC_DT_Assemblages_and_Graphs.md",
-    "LaclauGPT_Ideological_Contestation_Over_AI_Preliminary_Results.md",
 )
 
 #: What makes a manuscript file self-describing when it travels alone.
