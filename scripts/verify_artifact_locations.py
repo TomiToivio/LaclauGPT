@@ -145,7 +145,7 @@ def main() -> int:
         "README.md", "THEORY.md", "assets", "codebooks", "deploy", "docs",
         "fixtures", "research", "schemas", "scripts", "skills", "sources",
         "tools", "LaclauGPT_Ideological_Contestation_Over_AI.md",
-        "LaclauGPT_AC_DT_Discourse_Engine.md",
+        "LaclauGPT_AC_DT_Discourse_Machine.md",
         "LaclauGPT_AC_DT_Assemblages_and_Graphs.md",
         "LaclauGPT_Ideological_Contestation_Over_AI_Preliminary_Results.md",
     }
