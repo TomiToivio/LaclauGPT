@@ -573,35 +573,6 @@ material articulates it as an antagonism.
 
 ---
 
-## lg.political_frontier — Political frontier
-
-**Definition.** The division a discourse constructs between a popular camp and the power or adversary that
-blocks it: the line that equivalential articulation draws around an "other". Draft source-grounded
-paraphrase for review; the issue's initial definitions give "division constructed between a popular camp and
-power/adversary" — **OPR**, Ch. 4. The exact wording must be verified against the edition before approval;
-this entry is a draft like every other in this file.
-
-**Scope.** A construction, not a pre-existing demographic or institutional boundary. It is constitutive of
-the people/other relation, and it is drawn *by* articulation, so it belongs to a formation-level assertion,
-not to a single utterance.
-
-**Operational criteria.** Requires (a) two camps, (b) an equivalential relation binding one camp, and
-(c) an excluded adversary. An ordinary electoral left/right opposition is not automatically a frontier; a
-frontier has to be evidenced as constructed in the material.
-
-**Example.** A movement equates heterogeneous demands as "us" against a governmental bloc described as
-blocking them; the line between the two, as the material draws it, is the frontier.
-
-**Counterexample.** A poll's party divide, or any two-sided disagreement. There the camps may exist, but
-nothing shows an equivalentially constructed popular camp confronting an excluded other.
-
-**Evidence.** The equivalential links that form the popular camp and the exclusion of the adversary, each
-with spans; the frontier is not asserted on a single negative remark.
-
-**Mapping.** none yet; frontier is a formation-level assessment like hegemony, not a per-item code.
-
----
-
 ## lg.affect — Affect (umbrella; affective investment)
 
 **Definition.** "Naming and affect: naming helps constitute collective unity; affective investment in a
@@ -654,22 +625,11 @@ pending review.
 | floating signifier | OPR Ch. 5 | `laclaugpt:FloatingSignifierRole` | `role_candidate=floating` |
 | social heterogeneity | OPR Ch. 5 | — | none |
 | populism | OPR Ch. 5 | — | none |
-| political frontier | OPR Ch. 4 | — | none |
-| affect (umbrella) | OPR Ch. 4 | — | none (proposed: displayed_affect / affective_investment) |
 | naming and affect | OPR Ch. 4–6 | — | none |
 | subordination / oppression / domination | HSS Ch. 4 | — | none |
+| affect (umbrella) | OPR Ch. 4 | — | none (proposed: displayed_affect / affective_investment) |
 
-**What the gaps say.** Nine of the twenty-six terms have an RDF class; only three have an Analysis field. The
-remaining twenty-three have no representation, and the **demand** — the minimal unit of the whole theory — has none
-anywhere. That is the finding of this pass, and it is why the demand record should be the first schema change,
-not the last. `scripts/verify_ontology_glossary.py` prints these counts on every run, so the gap cannot quietly
-stop being mentioned. (lg.affect is registered with a proposed field mapping but no deployed field, so it does
-not move the with-field count.)
-
-anywhere. That is the finding of this pass, and it is why the demand record should be the first schema change,
-not the last. `scripts/verify_ontology_glossary.py` prints these counts on every run, so the gap cannot quietly
-stop being mentioned. (lg.affect is registered with a proposed field mapping but no deployed field, so it does
-not move the with-field count.)
+**What the gaps say.** 8 of 26 registry terms have an RDF mapping; 3 have an Analysis field. 23 have no Analysis field. The demand remains unmapped. `scripts/verify_ontology_glossary.py` reports these counts on every run. Draft entries are not approved for production use.
 
 ## Editing note
 

@@ -49,7 +49,7 @@ ROOT = Path(__file__).resolve().parent.parent
 #: The four Tomi-owned manuscripts (docs/PUBLICATION_PLAN.md is the authority; parity is checked below).
 MANUSCRIPTS = (
     "LaclauGPT_Ideological_Contestation_Over_AI.md",
-    "LaclauGPT_AC_DT_Discourse_Engine.md",
+    "LaclauGPT_AC_DT_Discourse_Machine.md",
     "LaclauGPT_AC_DT_Assemblages_and_Graphs.md",
     "LaclauGPT_Ideological_Contestation_Over_AI_Preliminary_Results.md",
 )
