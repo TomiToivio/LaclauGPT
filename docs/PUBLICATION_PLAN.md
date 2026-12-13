@@ -14,3 +14,5 @@ All manuscripts are TOMI-LOCKED: Tomi alone writes them; agents submit separate 
 ## Scope decision, 12 December 2026
 
 The two immediate writing tracks are the existing AI26 project plan (small updates only, December deadline unchanged) and AC/DT Discourse Machine (general theory and methodology, deadline TBD). Move extensive theoretical development to the latter; keep advanced assemblage/graph work and preliminary results as later distinct manuscripts. The existing Discourse Engine filename is retained to avoid altering author-owned files. The author writes first in Finnish and prepares English versions when ready. Agents provide evidence, references and separate private commentary only. This publication decision does not change the parallel AI26/EP24 operational priorities or authorize pipeline or manuscript edits.
+
+*This document is edited collaboratively by the collective intelligence: an assemblage of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet.*
