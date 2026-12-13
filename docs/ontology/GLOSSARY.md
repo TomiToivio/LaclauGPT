@@ -704,6 +704,36 @@ with spans; a corpus query for "people" alone is not evidence.
 
 ---
 
+## lg.collective_identity — Collective identity
+
+**Definition.** An identity constituted through discursive articulation and identification, not through a
+pre-existing attribute. OPR Ch. 4 develops "demands and popular identities": collective identities are the
+forms into which a plurality of demands coalesces, and the "people" is their specifically populist case.
+
+**Source.** OPR, Ch. 4, "The 'People' and the Discursive Production of Emptiness".
+
+**Scope.** Wider than the people: a movement, a democratic camp or a public is a collective identity only where
+the material shows construction — equivalential links among demands, shared identification or a representative
+signifier. Attribute groups, institutions and audiences are not identities by themselves.
+
+**Operational criteria.** Record where the material constructs a "we" through linked demands, shared
+identification or a naming signifier, with the articulation evidenced. A group label without identification
+work is not a collective identity.
+
+**Example.** A petition campaign that constitutes "teachers, parents and students" as one "we" against school
+cuts.
+
+**Counterexample.** Coding "Generation Z" in a demographic report, or a company's "community" of customers, as
+a Laclauian collective identity — no equivalential articulation is present.
+
+**Evidence.** The demands or identifications linked and the signifier(s) that name the identity, each with
+spans; a corpus query for "we" alone is not evidence.
+
+**Mapping.** none yet; like the people, a candidate for a derived graph node over equivalential chain
+memberships, not a per-record code.
+
+---
+
 ## Coverage and gaps
 
 | Term | Source verified | RDF term | Analysis field |
@@ -733,8 +763,9 @@ with spans; a corpus query for "people" alone is not evidence.
 | representation | OPR Ch. 6 | — | none |
 | signifier | HSS Ch. 3 | `laclaugpt:Signifier` | none |
 | the people | OPR Ch. 4 | — | none |
+| collective identity | OPR Ch. 4 | — | none |
 
-**What the gaps say.** 9 of 29 registry terms have an RDF mapping; 3 have an Analysis field. 26 have no Analysis field. The demand remains unmapped. `scripts/verify_ontology_glossary.py` reports these counts on every run. Draft entries are not approved for production use.
+**What the gaps say.** 9 of 30 registry terms have an RDF mapping; 3 have an Analysis field. 27 have no Analysis field. The demand remains unmapped. `scripts/verify_ontology_glossary.py` reports these counts on every run. Draft entries are not approved for production use.
 
 ## Editing note
 

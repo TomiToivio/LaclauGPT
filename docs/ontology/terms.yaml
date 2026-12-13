@@ -295,3 +295,15 @@ terms:
     note: >-
       A constructed collective political subject produced by equivalential articulation, not a census or
       demographic category; "the people" as a quantified aggregate is a counterexample, not the concept.
+  - id: lg.collective_identity
+    label: Collective identity
+    stage: 2
+    source: OPR
+    locator: "Ch. 4"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+    note: >-
+      Constructed through articulation and identification, not a pre-existing attribute group; the people is
+      its specifically populist case. Attribute sets and audiences are counterexamples.
