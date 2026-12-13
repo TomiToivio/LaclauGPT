@@ -108,11 +108,11 @@ def test_a_clean_repository_has_no_findings() -> None:
     assert policy.check_static(root) == []
 
 
-def test_a_manuscript_without_its_statement_is_reported() -> None:
+def test_an_unfinished_manuscript_needs_no_agent_metadata() -> None:
     root = _repo()
     _canon(root, manuscript="")
     rules = {finding.rule for finding in policy.check_static(root)}
-    assert {"manuscript-statement-missing", "manuscript-author-missing"} <= rules
+    assert "manuscript-statement-missing" not in rules and "manuscript-author-missing" not in rules
 
 
 def test_plan_parity_is_checked_in_both_directions() -> None:
@@ -169,16 +169,16 @@ def test_an_agent_commit_with_the_wrong_committer_is_reported() -> None:
     assert "agent-commit-committer" in {f.rule for f in policy.check_range(base, "HEAD", root)}
 
 
-def test_an_agent_commit_touching_a_manuscript_needs_a_declared_task() -> None:
+def test_an_agent_commit_touching_a_manuscript_is_forbidden() -> None:
     root = _repo()
     _canon(root)
     base = _git(root, "rev-parse", "HEAD").strip()
     _commit(root, "typo fix\n", {MANUSCRIPT: "# Manuscript\n\n" + STATEMENT + "\nfixed\n"})
     rules = {finding.rule for finding in policy.check_range(base, "HEAD", root)}
-    assert {"manuscript-change-unauthorized", "manuscript-change-without-authorizer"} <= rules
+    assert "manuscript-change-by-agent" in rules
 
 
-def test_declared_and_authorized_manuscript_assistance_is_accepted() -> None:
+def test_declared_manuscript_assistance_does_not_override_author_only_policy() -> None:
     root = _repo()
     _canon(root)
     base = _git(root, "rev-parse", "HEAD").strip()
@@ -187,7 +187,7 @@ def test_declared_and_authorized_manuscript_assistance_is_accepted() -> None:
         "proofread the abstract\n\nLaclauGPT-Task: proofreading\nAuthorized-By: Tomi Toivio\n",
         {MANUSCRIPT: "# Manuscript\n\n" + STATEMENT + "\ncorrected typo\n"},
     )
-    assert policy.check_range(base, "HEAD", root) == []
+    assert "manuscript-change-by-agent" in {f.rule for f in policy.check_range(base, "HEAD", root)}
 
 
 def test_an_undeclared_task_name_is_not_an_authorization() -> None:
@@ -199,7 +199,7 @@ def test_an_undeclared_task_name_is_not_an_authorization() -> None:
         "improve the argument\n\nLaclauGPT-Task: rewrite\nAuthorized-By: Tomi Toivio\n",
         {MANUSCRIPT: "# Manuscript\n\n" + STATEMENT + "\nrewritten\n"},
     )
-    assert "manuscript-change-unauthorized" in {f.rule for f in policy.check_range(base, "HEAD", root)}
+    assert "manuscript-change-by-agent" in {f.rule for f in policy.check_range(base, "HEAD", root)}
 
 
 def test_a_human_commit_may_touch_a_manuscript_without_any_trailer() -> None:
