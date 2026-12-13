@@ -2,7 +2,7 @@
 """Check that the glossary and the term registry agree, and that every term can be coded (#287).
 
 The issue asks for one machine-readable registry *and* a human-readable glossary, with no parallel competing
-registries. Two files describing the same 22 terms will drift unless something checks them, so this does — and
+registries. Two files describing the same terms will drift unless something checks them, so this does — and
 it checks the properties that make a term usable rather than merely present:
 
 * every registry term has a glossary entry, and every glossary entry has a registry row;

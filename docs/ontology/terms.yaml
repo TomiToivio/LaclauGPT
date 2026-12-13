@@ -53,15 +53,6 @@ terms:
     rdf: ""
     field: ""
     counterexample: required
-  - id: lg.signifier
-    label: Signifier
-    stage: 2
-    source: HSS
-    locator: "Ch. 3"
-    status: draft
-    rdf: "laclaugpt:Signifier"
-    field: ""
-    counterexample: required
   - id: lg.field_of_discursivity
     label: Field of discursivity
     stage: 2
@@ -107,6 +98,15 @@ terms:
     rdf: "laclaugpt:ChainOfEquivalence"
     field: ""
     counterexample: required
+  - id: lg.chain_of_equivalence
+    label: Chain of equivalence
+    stage: 2
+    source: OPR
+    locator: "Ch. 4"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
   - id: lg.difference
     label: Difference (logic of)
     stage: 2
@@ -121,6 +121,15 @@ terms:
     stage: 2
     source: HSS
     locator: "Ch. 1"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+  - id: lg.contingency
+    label: Contingency
+    stage: 2
+    source: HSS
+    locator: "Ch. 3"
     status: draft
     rdf: ""
     field: ""
@@ -152,6 +161,16 @@ terms:
     rdf: ""
     field: ""
     counterexample: required
+  - id: lg.political_frontier
+    label: Political frontier
+    stage: 2
+    source: OPR
+    locator: "Ch. 4"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+    note: 'Formation-level assessment like hegemony; requires two camps, an equivalential link, and an excluded adversary. Wording to be verified against the edition before approval.'
   - id: lg.empty_signifier
     label: Empty signifier
     stage: 2
@@ -192,6 +211,19 @@ terms:
     field: ""
     counterexample: required
     note: "Three variables, each separately evidenced. Never a per-item score or an ideology label."
+  - id: lg.naming_and_affect
+    label: Naming and affect
+    stage: 2
+    source: OPR
+    locator: "Ch. 4–6"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+    note: >-
+      Naming helps constitute collective unity; affective investment in a representative object is
+      constitutive, not equivalent to observed emotion or sentiment score. Complements the lg.affect
+      umbrella (Emotion/Sentiment/DisplayedAffect) rather than duplicating it.
   - id: lg.subordination
     label: Subordination
     stage: 2
@@ -217,5 +249,37 @@ terms:
     locator: "Ch. 4"
     status: draft
     rdf: ""
+    field: ""
+    counterexample: required
+  - id: lg.affect
+    label: Affect (umbrella; affective investment)
+    stage: 1
+    source: OPR
+    locator: Ch. 4
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+    note: "User-facing umbrella; typed subcategories Emotion, Sentiment and DisplayedAffect stay distinct (owner extension 2026-12-10) because sentiment is targeted evaluation, emotion may be expressed or reported, and Laclau's affective investment is reducible to neither. Proposed fields displayed_affect / affective_investment; nothing deployed yet."
+  - id: lg.representation
+    label: Representation
+    stage: 2
+    source: OPR
+    locator: "Ch. 6"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+    note: >-
+      Two-way constitutive relation between representative and represented, not transmission (baseline,
+      OPR chs. 4-6). Not electoral delegation or descriptive attribution; parliamentary layer-5 context
+      reuses this term instead of a second 'representation' class.
+  - id: lg.signifier
+    label: Signifier
+    stage: 2
+    source: HSS
+    locator: "Ch. 3"
+    status: draft
+    rdf: "laclaugpt:Signifier"
     field: ""
     counterexample: required
