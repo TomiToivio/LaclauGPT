@@ -1,15 +1,7 @@
 name: Deploy GitHub Pages
 
+# December 2026: no automatic public deployment. Owner-triggered only after disclosure review.
 on:
-  push:
-    branches: [main]
-    paths:
-      - "docs/**"
-      - "research/**"
-      - "LaclauGPT_Ideological_Contestation_Over_AI.md"
-      - "LaclauGPT_AC_DT_Discourse_Machine.md"
-      - "THEORY.md"
-      - ".github/workflows/pages.yml"
   workflow_dispatch:
 
 permissions:
