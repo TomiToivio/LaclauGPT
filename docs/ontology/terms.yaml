@@ -261,3 +261,16 @@ terms:
     field: ""
     counterexample: required
     note: "User-facing umbrella; typed subcategories Emotion, Sentiment and DisplayedAffect stay distinct (owner extension 2026-12-10) because sentiment is targeted evaluation, emotion may be expressed or reported, and Laclau's affective investment is reducible to neither. Proposed fields displayed_affect / affective_investment; nothing deployed yet."
+  - id: lg.representation
+    label: Representation
+    stage: 2
+    source: OPR
+    locator: "Ch. 6"
+    status: draft
+    rdf: ""
+    field: ""
+    counterexample: required
+    note: >-
+      Two-way constitutive relation between representative and represented, not transmission (baseline,
+      OPR chs. 4-6). Not electoral delegation or descriptive attribution; parliamentary layer-5 context
+      reuses this term instead of a second 'representation' class.

@@ -602,6 +602,47 @@ pending review.
 
 ---
 
+## lg.representation — Representation
+
+**Definition.** The two-way constitutive relation between a representative and those represented: the
+representative does not simply transmit pre-existing demands, and the represented are not passive
+objects of a mandate. Representation is performative — it helps constitute the represented as a
+collective (the "people") through naming, affect and demand articulation — without thereby making the
+representative's actions merely arbitrary. Grounded in **OPR**, Ch. 6 ("Populism, Representation and
+Democracy"), where populism is described as a specific way of constructing the political link between
+leader or movement and the popular subject.
+
+**Scope.** A Stage 2 relational assertion about how a collective political subject is constituted and
+held together, not a description of any single delegate or MP as a person. It is distinct from
+descriptive attribution (who appears to speak for whom), from electoral delegation alone (a vote is not
+yet a represented chain), and from the parliamentary "representation" of districts, which is an
+institutional grid — the Laclauian term operates at the level of the popular chain.
+
+**Operational criteria.** For a candidate representative relationship, ask whether there is evidence of
+both directions: the representative names or speaks for a chain of demands, and the represented invest
+in that representative object (affective investment, recognition, address). Record the chain links,
+the naming/affect evidence and the direction of investment separately; identity between representative
+and represented is asserted only where the material shows mutual constitution, never assumed from a
+title or office.
+
+**Example.** A movement names "the people" and its leader as the bearer of a chain of unmet demands, and
+supporters address and recognise that leader as the one who will carry the chain — the two-way relation
+is the representation. A parliamentary speech that borrows the same signifiers as a movement can be
+evidence of an attempted representative relationship, not an automatic one.
+
+**Counterexample.** A ministry's official correspondence "representing" a country, or any MP factually
+representing a district, is not Laclauian representation without the constitutive popular link; and a
+leader who merely repeats the crowd's slogans is not representing unless the crowd invests in that
+leader as the bearer of its chain.
+
+**Evidence.** Chain links plus naming and affective-investment evidence, with spans; absence of the
+constitutive link is absence of evidence for representation, not evidence of its failure.
+
+**Mapping.** none yet; parliamentary/arena layer 5 (UN/EU/national) reuses this term for context
+assertions without duplicating a second "representation" class.
+
+---
+
 ## Coverage and gaps
 
 | Term | Source verified | RDF term | Analysis field |
@@ -628,8 +669,9 @@ pending review.
 | naming and affect | OPR Ch. 4–6 | — | none |
 | subordination / oppression / domination | HSS Ch. 4 | — | none |
 | affect (umbrella) | OPR Ch. 4 | — | none (proposed: displayed_affect / affective_investment) |
+| representation | OPR Ch. 6 | — | none |
 
-**What the gaps say.** 8 of 26 registry terms have an RDF mapping; 3 have an Analysis field. 23 have no Analysis field. The demand remains unmapped. `scripts/verify_ontology_glossary.py` reports these counts on every run. Draft entries are not approved for production use.
+**What the gaps say.** 8 of 27 registry terms have an RDF mapping; 3 have an Analysis field. 24 have no Analysis field. The demand remains unmapped. `scripts/verify_ontology_glossary.py` reports these counts on every run. Draft entries are not approved for production use.
 
 ## Editing note
 
