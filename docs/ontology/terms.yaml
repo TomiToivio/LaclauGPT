@@ -170,6 +170,7 @@ terms:
     rdf: ""
     field: ""
     counterexample: required
+    note: 'Formation-level assessment like hegemony; requires two camps, an equivalential link, and an excluded adversary. Wording to be verified against the edition before approval.'
   - id: lg.empty_signifier
     label: Empty signifier
     stage: 2

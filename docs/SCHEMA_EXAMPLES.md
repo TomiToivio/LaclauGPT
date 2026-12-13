@@ -56,6 +56,8 @@ publishes the profile and the examples, not a second implementation.
 | `schemas/laskin-service-ports.json` | Declared service ports for a deployment (no hosts, no credentials) | `scripts/verify_reported_ports.py` |
 | `schemas/codebook-entry.v2.schema.json` | One codebook entry whose aliases carry language, scope and validity, with explicit provenance and review state; validated by `tools/entity_resolution/codebook.py` | `docs/DATA_STEWARD_PROTOCOL.md` |
 
+| `schemas/ai26_parliamentary_layers.v1.yaml` | Draft machine-readable layered parliamentary-context and NGO-arena configuration (AI26); captures the agreed #321 design so codebooks, prompts and tests validate against one surface | `docs/LAYERED_CONFIGURATION_AND_IMAGINARIES.md` |
+
 ### The fixture set is two-sided on purpose
 
 A compatibility contract has an input side and an output side, and the fixtures have to cover both. Two of the
