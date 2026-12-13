@@ -1,5 +1,8 @@
 LaclauGPT: Ideological Contestation Over AI
 
+ https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI.md
+
+**Author: Tomi Toivio ([tomi.toivio@helsinki.fi](mailto:tomi.toivio@helsinki.fi)).** This manuscript is human-written. Agents may proof-read, translate, format reference lists and add comments proposing improvements; they may not change the content. See [human-in-the-loop and human-only editing](https://euc-word-edit.officeapps.live.com/we/docs/HUMAN_IN_THE_LOOP.md).
 ## **Abstract**
 Artificial intelligence (AI) is both a heterogeneous set of sociotechnical arrangements and a contested political signifier. This paper develops a framework for analysing how competing political projects articulate AI in relation to social demands, collective identities, and imagined futures. Situated within Critical AI Studies, it combines Ernesto Laclau and Chantal Mouffe’s discourse theory with Emilia Palonen’s Formula of Populism and the concept of sociotechnical imaginaries. Accelerationism, existential-risk discourse, critical perspectives, opposition to AI, and left-wing techno-optimism provide starting points for inquiry rather than a fixed ideological typology. The paper also develops LaclauGPT as an LLM-assisted methodology for identifying and comparing candidate discursive articulations in large textual datasets. Its central methodological principle is traceability: proposed interpretations must remain connected to source evidence, uncertainty, and human review. A prospective research design covers AI elites, grassroots mobilisation, and parliamentary and electoral politics. The paper contributes a conceptual framework and a validation-oriented research protocol; it does not report an empirical mapping of AI ideologies or establish the validity of the revised pipeline. Its broader aim is to make computational discourse analysis scalable without treating political meaning as a set of self-evident labels.
 
@@ -29,13 +32,13 @@ The research questions are:
 
 Questions 1–3 guide the prospective empirical programme. Question 4 structures the methodological contribution of this paper, which specifies an approach and an evaluation protocol rather than reporting completed validation. 
 ## 2. Anarcho-Computational/Discourse-Theoretical (AC/DT) Approach
-The Anarcho-Computational/Discourse-Theoretical (AC/DT) platform was developed for study of 2024 European Parliament elections by Palonen et al. (2026). The social data science platform is available as open source software on GitHub (Toivio 2026).
+The Anarcho-Computational/Discourse-Theoretical (AC/DT) platform was developed for study of 2024 European Parliament elections by Palonen et al. (2026). The sofware implementation is available as open source software on GitHub (Toivio 2026). It consists of data collection, data analysis and data visualization modules, this paper focuses mostly on high-level description of the data analysis module.
 
-The LLM-assisted Social Data Science software is originally developed in HEPP and HSSH for Pledge, CO3 and Endure projects. Endure and CO3 studied the 2024 European Parliament Elections while Endure focused on post-pandemic resilience and had older data from 2019 European Parliament elections. HEPP is the root in political science, HSSH is the root for social data science. 
+The AC/DT methodology and LaclauGPT software was originally developed in HEPP and HSSH for Pledge, CO3 and Endure projects. Endure and CO3 studied the 2024 European Parliament Elections while Endure focused on post-pandemic resilience and had older data from 2019 European Parliament elections. HEPP is the root in political science, HSSH is the root for social data science. 
 
 The platform is called LaclauGPT as it uses the Discourse Theory (DT) developed by Ernesto Laclau and Chantal Mouffe as the core theory: Other theories and methods come from Data Science, Multimodal Social Semiotics, Critical Discourse Analysis. 
 
-is a part of the AC/DT project 
+LaclauGPT keeps the parliamentary arena of the earlier research projects. This project adds the elite and grassroots arenas: elite is generating the ideology, parliamentary and grassroots arenas react to it. 
 
 The earlier application of LaclauGPT to the 2024 European Parliament elections provides development context, not evidence that the revised methodology is valid for analysing AI discourse.
 
