@@ -643,6 +643,36 @@ assertions without duplicating a second "representation" class.
 
 ---
 
+## lg.signifier — Signifier
+
+**Definition.** The signifying unit whose identity is purely differential: it carries no positive content of
+its own and means only through its position in a system of differences. HSS takes over the Saussurean
+premise that "in language there are only differences" and radicalizes it — because the signifier has no
+determined signified outside articulation, meaning is fixed only partially and contingently, through the
+articulatory practice (**HSS**, Ch. 3). It is the same unit that, under specific operations, becomes an
+empty or floating signifier (OPR, Chs. 4–5).
+
+**Scope.** A unit of analysis, not a role and not a word class. It is not synonymous with "keyword" or
+"token": a string functions as a signifier only within a system of differences, and its identity changes
+with the discourse in which it is articulated.
+
+**Operational criteria.** Record the signifier string, the language/script, and the system of differences
+in which its identity is judged. Do not assign meaning from a dictionary or from the analyst's own usage; a
+claim that something is a signifier is analytic only when the differential position can be evidenced.
+
+**Example.** "Border" as a signifier in a national-popular discourse: its meaning is fixed by its
+articulations to crime, the economy and sovereignty — not by the dictionary entry.
+
+**Counterexample.** Coding a keyword list as "the signifiers" of a corpus without showing the system of
+differences that gives the terms identity. A bag of frequent words is not a set of signifiers.
+
+**Evidence.** Spans where the signifier appears, plus the articulations that fix its meaning; the absence
+of the system of differences is a gap, not evidence.
+
+**Mapping.** `laclaugpt:Signifier` (RDF); no Analysis field yet.
+
+---
+
 ## Coverage and gaps
 
 | Term | Source verified | RDF term | Analysis field |
@@ -670,8 +700,9 @@ assertions without duplicating a second "representation" class.
 | subordination / oppression / domination | HSS Ch. 4 | — | none |
 | affect (umbrella) | OPR Ch. 4 | — | none (proposed: displayed_affect / affective_investment) |
 | representation | OPR Ch. 6 | — | none |
+| signifier | HSS Ch. 3 | `laclaugpt:Signifier` | none |
 
-**What the gaps say.** 8 of 27 registry terms have an RDF mapping; 3 have an Analysis field. 24 have no Analysis field. The demand remains unmapped. `scripts/verify_ontology_glossary.py` reports these counts on every run. Draft entries are not approved for production use.
+**What the gaps say.** 9 of 28 registry terms have an RDF mapping; 3 have an Analysis field. 25 have no Analysis field. The demand remains unmapped. `scripts/verify_ontology_glossary.py` reports these counts on every run. Draft entries are not approved for production use.
 
 ## Editing note
 

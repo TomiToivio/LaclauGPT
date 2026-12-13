@@ -274,3 +274,12 @@ terms:
       Two-way constitutive relation between representative and represented, not transmission (baseline,
       OPR chs. 4-6). Not electoral delegation or descriptive attribution; parliamentary layer-5 context
       reuses this term instead of a second 'representation' class.
+  - id: lg.signifier
+    label: Signifier
+    stage: 2
+    source: HSS
+    locator: "Ch. 3"
+    status: draft
+    rdf: "laclaugpt:Signifier"
+    field: ""
+    counterexample: required
