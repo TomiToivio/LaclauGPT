@@ -1,167 +1,158 @@
-LaclauGPT: AC/DT Discourse Machine 
+# LaclauGPT: AC/DT Discourse Machine
 
- 
+## Introduction
 
-Introduction 
+This paper covers the AC/DT theory and method as it is used in the LaclauGPT data processing pipeline. The goal is to cover both social science theory and social data science method without going too deep into technical detail or theoretical subleties.
 
-This paper covers the AC/DT theory and method as it is used in the LaclauGPT data processing pipeline. The goal is to cover both social science theory and social data science method without going too deep into technical detail or theoretical subleties.  
+In terms of research data lifecycle this paper concentrates only on the processing phase. The planning stage of the research project is covered in *LaclauGPT: Ideological Contestation Over AI*.
 
-In terms of research data lifecycle this paper concentrates only on the processing phase. The planning stage of the research project is covered in LaclauGPT: Ideological Contestation Over AI. 
+1. Plan
+2. Collect
 
-Plan 
+3. Process
+4. Analyse
 
-Collect 
+5. Preserve
+6. Share
 
-Process 
+7. Recycle
 
-Analyse 
+It is important to notice that LaclauGPT is used for the processing phase: the analysis phase is where human researchers validate the results of the machine reading and conduct the actual human analysis. The results of this machine reading of the dataset should not be treated as final results: humans have to validate the results and provide the final analysis.
 
-Preserve 
+## Four theories of Artificial Intelligence
 
-Share 
+AI is used as a tool in a project which researches the ideology of AI. So we consider four proposals to connect AI with theories of society.
 
-Recycle 
+1. AI as an empty signifier
+2. AI as an assemblage
 
-It is important to notice that LaclauGPT is used for the processing phase: the analysis phase is where human researchers validate the results of the machine reading and conduct the actual human analysis. The results of this machine reading of the dataset should not be treated as final results: humans have to validate the results and provide the final analysis.  
+3. AI as a language machine
+4. AI as artificial communication
 
-Four theories of Artificial Intelligence 
+These theories are described briefly below.
 
-AI is used as a tool in a project which researches the ideology of AI. So we consider four proposals to connect AI with theories of society.  
+### AI as an empty signifier
 
-AI as an empty signifier 
+Simon Lindgren (2024) shows how AI can be called an empty signifier. This is core AC/DT theory.
 
-AI as an assemblage 
+### AI as an assemblage
 
-AI as a language machine 
+Simon Lindgren (2024) also shows how AI can be seen as an assemblage. Andersen (2003) suggests the use of several analytical strategies with discourse theory. Manuel DeLanda’s (2006/2019) assemblage theory can be connected to discourse theory using Nico Carpentier’s (2017) Discursive-Material Knot. The result is an assemblage with two dimensions: Discursive – Material dimension and Agency – Structure dimension. Methodologies like Discourse Network Analysis, Controversy Mapping and Social Network Analysis are converted to this  ontology to provide analytical strategies. These analytical strategies are experimental and outside the scope of this paper.
 
-AI as artificial communication  
+### AI as a language machine
 
-These theories are described briefly below. 
+Leif Weatherby's *Language Machines* (2025) presents a theory of LLMs as validation of Ferdinand de Saussure's (1916/1959) structuralist linguistics. The view of LLMs as Saussurean structuralist machines is supported by Kozlowski (2026), Gastaldi (2021) and Arif (2026). This is encouraging the use of discourse theory, as it in the continuum of the structuralism of Saussure, Althusser, Lacan and Foucault. Heiskala's (2022) neostructuralist sociology also aligns with this view. (Neo)structuralism provides a second analytical strategy and Andersen (2003) suggests the use of Foucault's structuralist theories with discourse theory.
 
-AI as an empty signifier 
+### AI as artificial communication
 
-Simon Lindgren (2024) shows how AI can be called an empty signifier. This is core AC/DT theory. 
+Elena Esposito's *Artificial Communication* (2022) is a theory of AI as communication in the social systems framework of Niklas Luhmann. In Luhmann's cybernetic theory the social systems consist of communication and only communication. So the AI can be seen as participating in communication even if it is not embodied or conscious. As Luhmann's theory social systems consist of communication and is separate from biological embodiment (living systems) and consciousness (psychic systems). Andersen (2003) provides examples for the use of Luhmannian Systems Theory with Discourse Theory.
 
-AI as an assemblage 
+## Multimodality
 
-Simon Lindgren (2024) also shows how AI can be seen as an assemblage. Andersen (2003) suggests the use of several analytical strategies with discourse theory. Manuel DeLanda’s (2006/2019) assemblage theory can be connected to discourse theory using Nico Carpentier’s (2017) Discursive-Material Knot. The result is an assemblage with two dimensions: Discursive – Material dimension and Agency – Structure dimension. Methodologies like Discourse Network Analysis, Controversy Mapping and Social Network Analysis are converted to this  ontology to provide analytical strategies. These analytical strategies are experimental and outside the scope of this paper. 
+LaclauGPT is designed to process multimodal data such as political videos collected from TikTok. The first task of the data processing pipeline is to convert multimodal content to text for further processing.
 
-AI as a language machine 
+Jørgensen and Phillips (2002) advice researchers to combine Discourse Theory (DT) with Critical Discourse Analysis (CDA) since CDA has more developed methodologies. Günther Kress and Theo van Leeuwen (Kress, 2010; Kress & van Leeuwen, 2001, 2006; van Leeuwen, 2005) provide the multimodal methodology for analysis of videos and images. The multimodal methodologies include Social Semiotics and CDA. Multimodal Social Semiotics are connected to Discourse Theory using Moreno Barreneche (2023) as a source. So the second task of the multimodal phase is to provide a reading using social semiotics and CDA.
 
-Leif Weatherby's Language Machines (2025) presents a theory of LLMs as validation of Ferdinand de Saussure's (1916/1959) structuralist linguistics. The view of LLMs as Saussurean structuralist machines is supported by Kozlowski (2026), Gastaldi (2021) and Arif (2026). This is encouraging the use of discourse theory, as it in the continuum of the structuralism of Saussure, Althusser, Lacan and Foucault. Heiskala's (2022) neostructuralist sociology also aligns with this view. (Neo)structuralism provides a second analytical strategy and Andersen (2003) suggests the use of Foucault's structuralist theories with discourse theory. 
+If we consider a TikTok video, what we get from the data collection phase is a video file and metadata. The metadata consists of text description of the video as well as useful fields like author's name, hashtags and publication date. Author's name will be anonymized if the person doesn't have a public role in politics.
 
-AI as artificial communication 
+The pipeline processes multimodal content like TikTok video in steps:
 
-Elena Esposito's Artificial Communication (2022) is a theory of AI as communication in the social systems framework of Niklas Luhmann. In Luhmann's cybernetic theory the social systems consist of communication and only communication. So the AI can be seen as participating in communication even if it is not embodied or conscious. As Luhmann's theory social systems consist of communication and is separate from biological embodiment (living systems) and consciousness (psychic systems). Andersen (2003) provides examples for the use of Luhmannian Systems Theory with Discourse Theory. 
+1. Preprosessing
+2. Process video
 
-Multimodality 
+3. Process keyframe(s)
+4. Process combined data
 
-LaclauGPT is designed to process multimodal data such as political videos collected from TikTok. The first task of the data processing pipeline is to convert multimodal content to text for further processing.  
+5. Postprocessing
 
-Jørgensen and Phillips (2002) advice researchers to combine Discourse Theory (DT) with Critical Discourse Analysis (CDA) since CDA has more developed methodologies. Günther Kress and Theo van Leeuwen (Kress, 2010; Kress & van Leeuwen, 2001, 2006; van Leeuwen, 2005) provide the multimodal methodology for analysis of videos and images. The multimodal methodologies include Social Semiotics and CDA. Multimodal Social Semiotics are connected to Discourse Theory using Moreno Barreneche (2023) as a source. So the second task of the multimodal phase is to provide a reading using social semiotics and CDA. 
+Next we will cover each step of the multimodal stage.
 
-If we consider a TikTok video, what we get from the data collection phase is a video file and metadata. The metadata consists of text description of the video as well as useful fields like author's name, hashtags and publication date. Author's name will be anonymized if the person doesn't have a public role in politics. 
+### Multimodal Step 1: Preprocessing
 
-The pipeline processes multimodal content like TikTok video in steps: 
+...
 
-Preprosessing  
+### Multimodal Step 2: Process video
 
-Process video  
+...
 
-Process keyframe(s)  
+### Multimodal Step 3: Process keyframe(s)
 
-Process combined data 
+...
 
-Postprocessing 
+### Multimodal Step 4: Process combined data
 
-Next we will cover each step of the multimodal stage. 
+...
 
-Multimodal Step 1: Preprocessing 
+### Multimodal Step 5: Postprocessing
 
-... 
+...
 
-Multimodal Step 2: Process video 
+## Discourse Theory
 
-... 
+Description of the actual analysis phase.
 
-Multimodal Step 3: Process keyframe(s) 
+## Analytical Strategies
 
-... 
+This describes the additional analytical strategies used with discourse theory.
 
-Multimodal Step 4: Process combined data 
+## Terminology
 
-... 
+It is important to define an unified terminology. This has to be readable and understandable to both humans and machines.
 
-Multimodal Step 5: Postprocessing 
+## Ontology
 
-... 
+Ontology is defined using RDF.
 
-Discourse Theory 
+## Sources
 
-Description of the actual analysis phase. 
+Andersen, N. Å. (2003). *Discursive analytical strategies: Understanding Foucault, Koselleck, Laclau, Luhmann*. Policy Press.
 
-Analytical Strategies 
+Arif, Y. (2026). What language do machines speak? LLMs and the simulated social. *AI & Society, 41*, 9363–9377. https://doi.org/10.1007/s00146-026-03104-8
 
-This describes the additional analytical strategies used with discourse theory. 
+Carpentier, N. (2017). *The discursive-material knot: Cyprus in conflict and community media participation*. Peter Lang. https://doi.org/10.3726/978-1-4331-3754-9
 
-Terminology 
+DeLanda, M. (2016). *Assemblage theory*. Edinburgh University Press.
 
-It is important to define an unified terminology. This has to be readable and understandable to both humans and machines. 
+DeLanda, M. (2019). *A new philosophy of society: Assemblage theory and social complexity*. Bloomsbury Academic. (Original work published 2006)
 
-Ontology 
+Esposito, E. (2022). *Artificial communication: How algorithms produce social intelligence*. MIT Press.
 
-Ontology is defined using RDF. 
+Gastaldi, J. L. (2021). Why can computers understand natural language? The structuralist image of language behind word embeddings. *Philosophy & Technology, 34*. https://doi.org/10.1007/s13347-020-00393-9
 
-Sources 
+Gunkel, D. J. (2026). The différance engine: Large language models and poststructuralism. *AI & Society, 41*, 1991–2001. https://doi.org/10.1007/s00146-025-02640-z
 
-Andersen, N. Å. (2003). Discursive analytical strategies: Understanding Foucault, Koselleck, Laclau, Luhmann. Policy Press. 
+Heiskala, R. (2021). *Semiotic sociology*. Palgrave Macmillan. https://doi.org/10.1007/978-3-030-79367-8
 
-Arif, Y. (2026). What language do machines speak? LLMs and the simulated social. AI & Society, 41, 9363–9377. https://doi.org/10.1007/s00146-026-03104-8 
+Jørgensen, M. W., & Phillips, L. J. (2002). *Discourse analysis as theory and method*. SAGE Publications.
 
-Carpentier, N. (2017). The discursive-material knot: Cyprus in conflict and community media participation. Peter Lang. https://doi.org/10.3726/978-1-4331-3754-9 
+Kozlowski, A. C. (2026). Computational structuralism: Toward a formal theory of meaning in the age of digital intelligence. *Theory and Society, 55*, Article 35. https://doi.org/10.1007/s11186-026-09685-z
 
-DeLanda, M. (2016). Assemblage theory. Edinburgh University Press. 
+Kress, G. (2010). *Multimodality: A social semiotic approach to contemporary communication*. Routledge. Multimodality(2).pdf
 
-DeLanda, M. (2019). A new philosophy of society: Assemblage theory and social complexity. Bloomsbury Academic. (Original work published 2006) 
+Kress, G., & van Leeuwen, T. (2001). *Multimodal discourse: The modes and media of contemporary communication*. Arnold. Multimodal Discourse The Modes.pdf
 
-Esposito, E. (2022). Artificial communication: How algorithms produce social intelligence. MIT Press. 
+Kress, G., & van Leeuwen, T. (2006). *Reading images: The grammar of visual design (2nd ed.)*. Routledge.
 
-Gastaldi, J. L. (2021). Why can computers understand natural language? The structuralist image of language behind word embeddings. Philosophy & Technology, 34. https://doi.org/10.1007/s13347-020-00393-9 
+Laclau, E. (2005). *On populist reason*. Verso.
 
-Gunkel, D. J. (2026). The différance engine: Large language models and poststructuralism. AI & Society, 41, 1991–2001. https://doi.org/10.1007/s00146-025-02640-z 
+Laclau, E., & Mouffe, C. (2001). *Hegemony and socialist strategy: Towards a radical democratic politics (2nd ed.)*. Verso.
 
-Heiskala, R. (2021). Semiotic sociology. Palgrave Macmillan. https://doi.org/10.1007/978-3-030-79367-8 
+Lindgren, S. (2024). *Critical theory of AI*. Polity Press.
 
-Jørgensen, M. W., & Phillips, L. J. (2002). Discourse analysis as theory and method. SAGE Publications. 
+Lindgren, S. (2020). *Data theory: Interpretive sociology and computational methods*. Polity.
 
-Kozlowski, A. C. (2026). Computational structuralism: Toward a formal theory of meaning in the age of digital intelligence. Theory and Society, 55, Article 35. https://doi.org/10.1007/s11186-026-09685-z 
+Lindgren, S. (2023). Introducing critical studies of artificial intelligence. In S. Lindgren (Ed.), *Handbook of critical studies of artificial intelligence* (pp. 1–19). Edward Elgar Publishing. https://doi.org/10.4337/9781803928562
 
-Kress, G. (2010). Multimodality: A social semiotic approach to contemporary communication. Routledge. Multimodality(2).pdf 
+Moreno Barreneche, S. (2023). *The social semiotics of populism*. Bloomsbury Academic.
 
-Kress, G., & van Leeuwen, T. (2001). Multimodal discourse: The modes and media of contemporary communication. Arnold. Multimodal Discourse The Modes.pdf 
+Palonen, E. (2025). *The birth and death of liberal democracy in Hungary: The populist logic of polarisation as hegemony*. Helsinki University Press. https://doi.org/10.33134/pro-et-contra-4
 
-Kress, G., & van Leeuwen, T. (2006). Reading images: The grammar of visual design (2nd ed.). Routledge. 
+Palonen, E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarwal, V. (2026). Studying the 2024 European elections through short videos: An AC/DT approach. *Anali Hrvatskog politološkog društva, 23*(1), 167–198. https://doi.org/10.20901/an.23.06
 
-Laclau, E. (2005). On populist reason. Verso. 
+Saussure, F. de. (1959). *Course in general linguistics (C. Bally & A. Sechehaye, Eds.; W. Baskin, Trans.)*. Philosophical Library. (Original work published 1916)
 
-Laclau, E., & Mouffe, C. (2001). Hegemony and socialist strategy: Towards a radical democratic politics (2nd ed.). Verso. 
- 
-Lindgren, S. (2024). Critical theory of AI. Polity Press. 
+Toivio, T. (2026). *LaclauGPT: A Computational Discourse Analysis Framework* (Version 0.1.0) [Computer software]. https://doi.org/10.5281/zenodo.24714838
 
-Lindgren, S. (2020). Data theory: Interpretive sociology and computational methods. Polity. 
+Weatherby, L. (2025). *Language machines: Cultural AI and the end of remainder humanism*. University of Minnesota Press.
 
-Lindgren, S. (2023). Introducing critical studies of artificial intelligence. In S. Lindgren (Ed.), Handbook of critical studies of artificial intelligence (pp. 1–19). Edward Elgar Publishing. https://doi.org/10.4337/9781803928562 
-
-Moreno Barreneche, S. (2023). The social semiotics of populism. Bloomsbury Academic. 
-
-Palonen, E. (2025). The birth and death of liberal democracy in Hungary: The populist logic of polarisation as hegemony. Helsinki University Press. https://doi.org/10.33134/pro-et-contra-4 
-
-Palonen, E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarwal, V. (2026). Studying the 2024 European elections through short videos: An AC/DT approach. Anali Hrvatskog politološkog društva, 23(1), 167–198. https://doi.org/10.20901/an.23.06 
-
-Saussure, F. de. (1959). Course in general linguistics (C. Bally & A. Sechehaye, Eds.; W. Baskin, Trans.). Philosophical Library. (Original work published 1916) 
-
-Toivio, T. (2026). LaclauGPT: A Computational Discourse Analysis Framework (Version 0.1.0) [Computer software]. https://doi.org/10.5281/zenodo.24714838 
-
-Weatherby, L. (2025). Language machines: Cultural AI and the end of remainder humanism. University of Minnesota Press. 
-
-van Leeuwen, T. (2005). Introducing social semiotics. Routledge. 
+van Leeuwen, T. (2005). *Introducing social semiotics*. Routledge.
