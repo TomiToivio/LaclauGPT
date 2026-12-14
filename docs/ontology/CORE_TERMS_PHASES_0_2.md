@@ -1,5 +1,7 @@
 # Core ontology term inventory: Phases 0–2
 
+For the current two-phase implementation and EP24 mapping, see the [source profile](SOURCE_PROFILE.md). The inventory below includes historical and deferred vocabulary.
+
 2026-12-10 | #293 | Working list only; no new definitions, manuscript prose, ontology imports or scientific changes. Phase and Stage are synonymous here. Scope: Schema.org, Wikidata, Discourse Graphs, local LaclauGPT vocabulary. Existing parliamentary APIs remain enrichment sources, not mandatory ontology imports. No Phase 3 work until core is operational and verified.
 
 ## Phase 0 — preprocessing
@@ -52,3 +54,7 @@ Analysis main (paths relative to https://github.com/TomiToivio/LaclauGPT-Data-An
 - discourse_theory/step_1_discourse_theory.py (fdedf4c), phase2/schemas/phase2_discourse_theory.schema.json (aba0385), phase2/glossary/discourse_theory_v1.yaml (b5bc14d), phase2/contract_v2.py (1d1e274), phase2/prompt.py (aab4825), analysis/phase_2/discourse_analysis/system_prompt_v2.md (ddad81c)
 - codebooks/public/ai26_v2.yaml (3577eae), ep24_fi_pl_v2.yaml (745103f), hungary26_context_v1.yaml (466efeb).
 This is a consolidated review list, not exhaustive field-by-field coverage certification. Remaining checks: full locked prompt, older/fallback prompt variants if actually routed, nested codebook values/aliases, source/collection contracts, runtime profile pins, and schema/codebook mismatches. Do not expand optional methods to achieve coverage. No manuscript changes. No OWL/graph implementation required now.
+
+Edited collaboratively by Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet.
+
+AI (愛) - Don't Collapse The Wave Function!
