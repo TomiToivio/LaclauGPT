@@ -17,6 +17,8 @@ Source vocabulary awaiting your decision — **not entries**: [Heiskala, *Semiot
 
 Additional source vocabulary: [Martin and Ringham, *Dictionary of Semiotics* (2000)](glossary-sources/martin-ringham-2000-dictionary-of-semiotics.md) and [Taylor, *Multimodal Transcription* (2003)](glossary-sources/taylor-2003-multimodal-transcription.md).
 
+Core Stage 1 source mapping (December scope, #371): [Kress and van Leeuwen, *Multimodal Social Semiotics*](glossary-sources/kress-van-leeuwen-multimodal-social-semiotics.md) — registers Kress (2010), Kress & van Leeuwen (2001, 2006) and van Leeuwen (2005), and maps their concepts onto the owner-locked December Stage 1 fields.
+
 ## Template
 
 ```markdown
