@@ -1,0 +1,155 @@
+schema_version: 1
+# Unified ontology layers (#293, owner directive 2026-12-14).
+#
+# The order is the contract: capture what the platform said (Schema.org), then what an authority knows
+# (Wikidata), then what we assert (Phase 1 social semiotics, Phase 2 discourse theory). A later layer may
+# never overwrite a source field; it may only add an assertion that cites it.
+#
+# This file is machine-readable so the invariants below are checkable, not remembered:
+#   scripts/verify_ontology_layers.py
+
+namespace: https://w3id.org/laclaugpt/
+
+layers:
+  - id: capture
+    name: Source capture
+    vocabulary: schema.org
+    authority: docs/ontology/UNIFIED_LAYERS.md §2
+    may_assert: [source metadata, media references, authoring account, timestamps, language as published]
+    may_not_assert: [identity, ideology, affect, discourse role]
+  - id: enrichment
+    name: Reference enrichment
+    vocabulary: wikidata
+    authority: docs/ontology/UNIFIED_LAYERS.md §3
+    may_assert: [authority identifiers, canonical labels, translations, institution membership with dates, coordinates]
+    may_not_assert: [identity equivalence, ideology, discourse role, anything about a private individual]
+  - id: core_phase1
+    name: Multimodal Social Semiotics (Kress & van Leeuwen)
+    vocabulary: laclaugpt
+    authority: docs/ontology/CORE_TERMS_PHASES_0_2.md § Phase 1
+    may_assert: [semiotic description, participants, processes, circumstances, modality, composition, displayed affect]
+    may_not_assert: [discourse role, ideology, inner states]
+  - id: core_phase2
+    name: Discourse Theory (Laclau & Mouffe)
+    vocabulary: laclaugpt
+    authority: docs/ontology/CORE_TERMS_PHASES_0_2.md § Phase 2
+    may_assert: [signifier roles, articulation, demand, equivalence, frontier, subject position, hegemony]
+    may_not_assert: [anything without an evidence span; identity of actors by string match]
+  - id: phase3
+    name: Optional extensions (assemblage, RDF graph strategies, extra methods)
+    vocabulary: laclaugpt
+    authority: deferred
+    deferred: true    # exists so nothing can attach to it silently; empty by decision, not by omission
+    may_assert: []
+    may_not_assert: [anything, for now]
+
+# --- Layer A: capture profile -------------------------------------------------
+# Which Schema.org term carries a platform field, and where it goes next. `destination: capture_only`
+# means the field is retained for provenance and never promoted to an assertion: it is evidence about the
+# capture, not about the discourse.
+capture_fields:
+  - field: native_id
+    schemaorg: schema:identifier
+    destination: capture_only
+  - field: url
+    schemaorg: schema:url
+    destination: capture_only
+  - field: text
+    schemaorg: schema:text
+    destination: core_phase1.evidence
+  - field: caption
+    schemaorg: schema:caption
+    destination: core_phase1.evidence
+  - field: author_handle
+    schemaorg: schema:author
+    destination: core_phase1.participant
+  - field: platform
+    schemaorg: schema:isPartOf
+    destination: capture_only
+  - field: published_at
+    schemaorg: schema:datePublished
+    destination: capture_only
+  - field: collected_at
+    schemaorg: prov:generatedAtTime
+    destination: capture_only
+  - field: language
+    schemaorg: schema:inLanguage
+    destination: core_phase1.evidence
+  - field: video
+    schemaorg: schema:VideoObject
+    destination: core_phase1.media
+  - field: image
+    schemaorg: schema:ImageObject
+    destination: core_phase1.media
+  - field: audio
+    schemaorg: schema:AudioObject
+    destination: core_phase1.media
+  - field: hashtags
+    schemaorg: schema:keywords
+    destination: core_phase1.signifier_candidate
+  - field: mentions
+    schemaorg: schema:mentions
+    destination: core_phase1.participant
+  - field: location
+    schemaorg: schema:contentLocation
+    destination: core_phase1.circumstance
+  - field: engagement_count
+    schemaorg: schema:interactionStatistic
+    destination: capture_only
+
+# --- Layer B: enrichment rules ------------------------------------------------
+# Wikidata is an authority, never an identity: a QID attaches to our entity, it does not replace the id.
+enrichment:
+  attach_as: authority_ids.wikidata
+  merge_policy: never_merge_by_qid_alone
+  allowed_uses: [canonical_label, translations, type_hint, institution_membership_with_dates, coordinates]
+  forbidden_uses: [private_individual_identification, ideology_from_wikidata, discourse_role, live_lookup_inside_locked_stages]
+  snapshot_required: true   # offline snapshot with provenance; no network call inside Stage 0-2
+
+# --- Layer C: spaCy interop ---------------------------------------------------
+# spaCy's NER classes are a *candidate* typing, not our ontology. Mapping is many-to-one and lossy by
+# design; the table says which of our types a class can support and what it must never establish.
+spacy_map:
+  PERSON: {supports: [human_actor], never: [collective_actor, ideology]}
+  NORP: {supports: [ideology_candidate], never: [organisation, actor, ideology_without_evidence]}
+  FAC: {supports: [place_facility], never: [place_country]}
+  ORG: {supports: [collective_actor, organisation], never: [party_identity_without_evidence]}
+  GPE: {supports: [place_geopolitical], never: [place_facility]}
+  LOC: {supports: [place_geographical], never: [place_geopolitical]}
+  PRODUCT: {supports: [technology, product], never: [ai_actor]}
+  EVENT: {supports: [event], never: [action]}
+  WORK_OF_ART: {supports: [creative_work, source_candidate], never: [claim]}
+  LAW: {supports: [legislation], never: [policy_claim]}
+  LANGUAGE: {supports: [language], never: [place]}
+  DATE: {supports: [temporal_value], never: [period_without_evidence]}
+  TIME: {supports: [], never: [entity]}
+  PERCENT: {supports: [], never: [entity]}
+  MONEY: {supports: [], never: [entity]}
+  QUANTITY: {supports: [], never: [entity]}
+  ORDINAL: {supports: [], never: [entity]}
+  CARDINAL: {supports: [], never: [entity]}
+
+# Our entity types that spaCy has no class for. They are created by our own extraction or review, and they
+# must never be inferred from a spaCy label.
+laclaugpt_only_types:
+  - signifier
+  - signified
+  - demand
+  - articulation
+  - nodal_point
+  - floating_signifier
+  - empty_signifier
+  - political_frontier
+  - subject_position
+  - hegemony_claim
+  - ai_actor
+  - displayed_affect
+  - affective_investment
+  - arena
+  - tag
+
+# Assertion unit shared by every layer: a scoped claim with an evidence span and provenance. A label with no
+# span is not an assertion; it is a guess with a schema.
+assertion:
+  required: [subject, predicate, object_or_value, layer, evidence_span, provenance, review_status]
+  abstention: allowed_and_required     # insufficient evidence is a value, not a gap to fill
