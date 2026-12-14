@@ -1,3 +1,15 @@
+## Owner directive 2026-12-14: ontology lock gate and parallel enrichment
+
+**DO NOT CLOSE #293 until Tomi explicitly approves and locks BOTH Phase 1 (Kress/van Leeuwen Multimodal Social Semiotics) and Phase 2 (Laclau/Mouffe Discourse Theory) ontologies.** Merged PRs, successful tests, draft terms or a paper submission are not owner approval. Agents must keep it open and report separately the two phase statuses, unresolved terms, review requests and evidence. Use the existing glossary, terms.yaml, canonical data contract and two-phase application profile; no parallel registry. Work term by term: source/definition, positive and negative examples, evidence/uncertainty, prompt and structured field mapping, legacy compatibility, tests and owner decision. Record approved version/hash and explicit sign-off per phase before proposing closure. No Phase 3 work now.
+
+The AI26 Ideological Contestation Over AI manuscript is deliberately generic and is not an exhaustive ontology specification; missing detailed terms in that paper are not reasons to remove or reject them. The AC/DT Discourse Machine manuscript will provide a more detailed account later; it is unfinished and must not block core operation or ontology review. Repository glossary and reviewed schemas carry technical detail. Both manuscripts remain human-only.
+
+In parallel, continuously improve context enrichment from authorized legacy datasets and current AI project using existing entity resolver, Schema.org metadata, spaCy, Wikidata/public authority snapshots, multilingual aliases, country profiles, codebooks and cited KB facts. Keep factual context separate from scientific interpretations, retain provenance and review, never pool cohorts or permissions. Private dataset evidence stays on approved infrastructure; no external restricted queries or Zenodo actions. Use #342 for comparison/replay and private stewardship trackers for data inventory, preservation and KB promotion. Enrichment does not require waiting for ontology lock and does not authorize changing locked science. Agents must acknowledge this rule in their next relevant status report and report actual receipts or blockers, not pretend completion.
+
+AI (愛) - Don't Collapse The Wave Function!
+
+---
+
 # Unified two-phase ontology application profile (2026-12-14)
 
 Normative design clarification for #293 under #372; implementation and term approvals remain subject to existing review gates. This is an application profile of the existing [canonical contract](../CANONICAL_DATA_CONTRACT.md) and [term registry](terms.yaml), not a second registry or new storage schema. Where old planning language conflicts, this scope takes precedence. Existing data and approved features are preserved.
