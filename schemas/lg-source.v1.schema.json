@@ -1,0 +1,433 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Private evidence view for the two scientific phases",
+  "type": "object",
+  "required": [
+    "version",
+    "access",
+    "schema",
+    "account",
+    "provenance",
+    "tags",
+    "context",
+    "legacy",
+    "multimodality",
+    "discourse_theory"
+  ],
+  "properties": {
+    "version": {
+      "const": "lg-source/1"
+    },
+    "access": {
+      "const": "private"
+    },
+    "schema": {
+      "type": "object",
+      "required": [
+        "@context",
+        "@type"
+      ],
+      "properties": {
+        "@context": {
+          "const": "https://schema.org"
+        },
+        "@type": {
+          "enum": [
+            "SocialMediaPosting",
+            "DiscussionForumPosting",
+            "Article",
+            "CreativeWork"
+          ]
+        }
+      }
+    },
+    "account": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "string",
+          "minLength": 1
+        }
+      ]
+    },
+    "provenance": {
+      "type": "object"
+    },
+    "tags": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "AI",
+          "HU",
+          "BR",
+          "KE",
+          "VE",
+          "FI",
+          "EU"
+        ]
+      }
+    },
+    "context": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "mention",
+          "schema_hint",
+          "wikidata"
+        ],
+        "properties": {
+          "mention": {
+            "type": "object",
+            "required": [
+              "surface",
+              "span",
+              "native_label",
+              "resolution",
+              "type_id"
+            ]
+          },
+          "schema_hint": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "string",
+                "minLength": 1
+              }
+            ]
+          },
+          "wikidata": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "required": [
+                  "qid",
+                  "revision",
+                  "registry_version",
+                  "claims",
+                  "labels",
+                  "aliases",
+                  "descriptions"
+                ],
+                "properties": {
+                  "qid": {
+                    "pattern": "^Q[1-9][0-9]*$"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "legacy": {
+      "type": "object",
+      "required": [
+        "observations",
+        "mentions",
+        "topics",
+        "sentiment",
+        "interpretations",
+        "classifiers"
+      ],
+      "properties": {
+        "observations": {
+          "type": "object"
+        },
+        "mentions": {
+          "type": "object"
+        },
+        "topics": {
+          "type": "object"
+        },
+        "sentiment": {
+          "type": "object"
+        },
+        "interpretations": {
+          "type": "object"
+        },
+        "classifiers": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": false
+    },
+    "multimodality": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "schema_version",
+            "prompt_version",
+            "prompt_sha256",
+            "review_status",
+            "analysis",
+            "structured"
+          ],
+          "properties": {
+            "schema_version": {
+              "const": "december-core-v1"
+            },
+            "prompt_version": {
+              "type": "string",
+              "minLength": 1
+            },
+            "prompt_sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "review_status": {
+              "const": "provisional"
+            },
+            "analysis": {
+              "type": "string",
+              "minLength": 1
+            },
+            "structured": {
+              "type": "object",
+              "required": [
+                "limitations",
+                "representation",
+                "interaction",
+                "composition",
+                "language",
+                "intermodal_relations",
+                "narrative_affect",
+                "actors_signifiers"
+              ],
+              "properties": {
+                "limitations": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "representation": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "interaction": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "composition": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "language": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "intermodal_relations": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "narrative_affect": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "actors_signifiers": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "additionalProperties": false
+            },
+            "language": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "analysis_language": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "discourse_theory": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "schema_version",
+            "prompt_version",
+            "prompt_sha256",
+            "review_status",
+            "analysis",
+            "structured"
+          ],
+          "properties": {
+            "schema_version": {
+              "const": "december-core-v1"
+            },
+            "prompt_version": {
+              "type": "string",
+              "minLength": 1
+            },
+            "prompt_sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "review_status": {
+              "const": "provisional"
+            },
+            "analysis": {
+              "type": "string",
+              "minLength": 1
+            },
+            "structured": {
+              "type": "object",
+              "required": [
+                "limitations",
+                "signifiers",
+                "demands",
+                "identities",
+                "articulations",
+                "equivalence_difference",
+                "nodal_points",
+                "antagonism_frontiers",
+                "empty_floating_signifiers",
+                "hegemony_populism"
+              ],
+              "properties": {
+                "limitations": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "signifiers": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "demands": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "identities": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "articulations": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "equivalence_difference": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "nodal_points": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "antagonism_frontiers": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "empty_floating_signifiers": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "hegemony_populism": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "additionalProperties": false
+            },
+            "evidence_modes": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "if": {
+    "properties": {
+      "multimodality": {
+        "type": "null"
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "discourse_theory": {
+        "type": "null"
+      }
+    }
+  }
+}
