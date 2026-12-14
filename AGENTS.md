@@ -6,7 +6,7 @@
 
 AI26 and EP24 operational work continues concurrently. Preserve existing functionality; no removals, regressions or destructive migration without explicit owner approval. Add versioned adapters, regression tests and requirement-to-paper-section traceability. Keep original EP24 datasets restricted and unchanged; no Zenodo actions. Manuscripts remain human-only, read-only to agents.
 
-Theory priorities: #370 Laclau/Mouffe core, Helsinki HEPP/Palonen/AC/DT, Rorty, Wittgenstein and Žižek; #371 Kress/van Leeuwen minimal Phase 1; #373 lower-priority Carpentier/DeLanda, Weatherby/structuralism and Esposito/Luhmann. Rebalance background toward classical and contemporary Marxism and structuralism/neostructuralism; theoretical orientation is not a predetermined empirical result. Sources and terminology first, only required features, no wholesale implementation. Existing research watch checks Helsinki publications regularly. Preserve TOMI-LOCKED scoped authorization, privacy, CI and review gates. This directive supersedes conflicting older publication counts and priority descriptions, not safeguards.
+Theory priorities: #370 Laclau/Mouffe core, Helsinki HEPP/Palonen/AC/DT, Rorty, Wittgenstein and Žižek; #371 Multimodal Social Semiotics alone for description (Kress and van Leeuwen). Under #372, Laclau’s Discourse Theory is the second stage and theoretical centre. Use Weatherby’s *Language Machines* as methodological support for relational reading. Preserve evidence and uncertainty. Keep filtering, translation, retrieval and enrichment configurable. Run optional strategies only on explicit selection after core processing. Defer the Discursive-Material Knot (#373) and set Esposito/Luhmann aside pending reconsideration. Rebalance background toward classical and contemporary Marxism and structuralism/neostructuralism; theoretical orientation is not a predetermined empirical result. Sources and terminology first, only required features, no wholesale implementation. Existing research watch checks Helsinki publications regularly. Preserve TOMI-LOCKED scoped authorization, privacy, CI and review gates. This directive supersedes conflicting older publication counts and priority descriptions, not safeguards.
 
 LaclauGPT
 
@@ -313,7 +313,7 @@ repository's parallel documentation change is [#325](https://github.com/TomiToiv
   claim**. Do not assert what that book argues, and do not call this apparatus the machine it describes
   without having read it and saying so.
 - The theory half is **Laclau and Mouffe** and the wider tradition — ancestors, disagreements, later work,
-  CDA, new materialism. Never collapse it into "Laclau's theory"; a co-authored book is not a Laclau book.
+  multimodal social semiotics and later debates about materiality. Never collapse it into "Laclau's theory"; a co-authored book is not a Laclau book.
 - **Naming renames documents and prose only.** Do not rename repositories, packages, Python modules,
   environment variables, Mongo collections, dashboard or data fields to follow the name without a separate,
   authorised migration issue carrying a data-steward record. Historical "LaclauGPT" references stay as
