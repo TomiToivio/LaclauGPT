@@ -55,9 +55,10 @@ The name is also deliberately wider than one author. Discourse Theory is **Lacla
 *Hegemony and Socialist Strategy* (1985) is co-authored — and our reading runs through their post-Marxist
 and post-structuralist ancestors (Saussure, Althusser, Lacan, Foucault), their disagreements (Butler,
 Negri, Žižek), later work in the tradition (Stavrakakis, Howarth, Glynos, Palonen, HEPP/HSSH, the AC/DT
-team), the parallel lineage of Critical Discourse Analysis (Kress, van Leeuwen, van Dijk), Carpentier's
-discourse-theoretical knot, and new materialism (DeLanda, Latour, Barad, Braidotti, Haraway, Bennett).
-Collapsing that into "Laclau's theory" is an error, not a shorthand.
+team). The [two-stage core](docs/THREE_PAPER_REQUIREMENTS.md) uses Kress and van Leeuwen’s
+Multimodal Social Semiotics for description, followed by Laclau’s Discourse Theory for interpretation.
+Leif Weatherby’s *Language Machines* supports the methodological discussion of relational meaning.
+The Discursive-Material Knot remains a future extension.
 
 Renaming **documents and prose**. It does not rename repositories, packages, modules, environment
 variables, Mongo collections, dashboard fields or data fields: those need a separate, authorised migration
