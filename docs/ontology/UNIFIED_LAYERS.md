@@ -187,4 +187,10 @@ EP24 permission; the entity resolver's vetoes; the tag model's semantics. No dat
 
 ---
 
+---
+
+**Human-in-the-loop editing note.** This Markdown is written collaboratively by the collective intelligence
+assemblage **Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet**. Tomi Toivio remains
+responsible for scientific decisions and final text; agent contributions are proposals subject to human review.
+
 LaclauGPT
