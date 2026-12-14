@@ -1,3 +1,15 @@
+## Owner directive 2026-12-14: three sources of truth and additive implementation
+
+1. AI26 [Ideological Contestation Over AI](LaclauGPT_Ideological_Contestation_Over_AI.md): high priority, December 31; implement minimum missing requirements.
+2. Published EP24 [Studying the 2024 European elections through short videos](https://hrcak.srce.hr/352155): high priority, December; backward compatibility baseline for legacy data, processing and dashboard, never a reason to undo improved features.
+3. [AC/DT Discourse Machine](LaclauGPT_AC_DT_Discourse_Machine.md): lower priority, no deadline; implement new owner-specified features incrementally without blocking December.
+
+AI26 and EP24 operational work continues concurrently. Preserve existing functionality; no removals, regressions or destructive migration without explicit owner approval. Add versioned adapters, regression tests and requirement-to-paper-section traceability. Keep original EP24 datasets restricted and unchanged; no Zenodo actions. Manuscripts remain human-only, read-only to agents.
+
+Theory priorities: #370 Laclau/Mouffe core, Helsinki HEPP/Palonen/AC/DT, Rorty, Wittgenstein and Žižek; #371 Kress/van Leeuwen minimal Phase 1; #373 lower-priority Carpentier/DeLanda, Weatherby/structuralism and Esposito/Luhmann. Rebalance background toward classical and contemporary Marxism and structuralism/neostructuralism; theoretical orientation is not a predetermined empirical result. Sources and terminology first, only required features, no wholesale implementation. Existing research watch checks Helsinki publications regularly. Preserve TOMI-LOCKED scoped authorization, privacy, CI and review gates. This directive supersedes conflicting older publication counts and priority descriptions, not safeguards.
+
+LaclauGPT
+
 # LaclauGPT publication plan
 
 Owner decision, 8 December 2026 ([#210](https://github.com/TomiToivio/LaclauGPT/issues/210)).
