@@ -86,4 +86,10 @@ No repository renamed, deleted, rewritten or relocated. No dataset, credential, 
 restricted EP24 material imported. Nothing in the legacy repositories was edited by this audit; the notices
 belong to the two PRs named above.
 
+---
+
+**Human-in-the-loop editing note.** This Markdown is written collaboratively by the collective intelligence
+assemblage **Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet**. Tomi Toivio remains
+responsible for scientific decisions and final text; agent contributions are proposals subject to human review.
+
 LaclauGPT
