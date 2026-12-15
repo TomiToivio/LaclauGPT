@@ -4,7 +4,7 @@
 The policy is written once in `docs/HUMAN_IN_THE_LOOP.md`, and every repository points at it. What prose
 cannot do is fail. This guard is the part that can:
 
-* **manuscripts are human-only** — the publication plan lists the two existing author-owned files, and no agent commit may modify either manuscript (even formatting or citations);
+* **manuscripts are human-only** — the publication plan lists the public author-owned file, and no agent commit may modify either manuscript (even formatting or citations);
 * **everything else is human-in-the-loop** — a Markdown file an agent touched in the reviewed range carries
   the collaborative-assemblage note, so a later reader can tell whose working material the text is;
 * **the name is the name** — an agent commit is authored *and* committed by
@@ -43,11 +43,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-#: The two existing, strictly author-owned manuscripts (PUBLICATION_PLAN is authoritative).
+#: Public owner-authored manuscripts (PUBLICATION_PLAN is authoritative).
 MANUSCRIPTS = (
     "LaclauGPT_Ideological_Contestation_Over_AI.md",
-    "LaclauGPT_AC_DT_Discourse_Machine.md",
 )
+PRIVATE_ONLY_MANUSCRIPTS = ("LaclauGPT_AC_DT_Discourse_Machine.md",)
 
 #: What makes a manuscript file self-describing when it travels alone.
 MANUSCRIPT_STATEMENT = "This manuscript is human-written"
@@ -119,6 +119,11 @@ def _git(*args: str, root: Path = ROOT) -> str:
 def check_static(root: Path = ROOT) -> list[Finding]:
     """The canon itself: manuscripts, plan parity, policy documents, instruction pointers."""
     findings: list[Finding] = []
+
+    for name in PRIVATE_ONLY_MANUSCRIPTS:
+        for path in (root / name, root / "docs" / name):
+            if path.exists():
+                findings.append(Finding("private-manuscript-in-public-tree", str(path)))
 
     for name in MANUSCRIPTS:
         path = root / name
@@ -251,7 +256,7 @@ def check_range(base: str, head: str, root: Path = ROOT) -> list[Finding]:
             )
 
         manuscripts = [
-            path for _status, path in changed_paths(commit.sha, root) if path in MANUSCRIPTS
+            path for _status, path in changed_paths(commit.sha, root) if path in (*MANUSCRIPTS, *PRIVATE_ONLY_MANUSCRIPTS)
         ]
         if manuscripts:
             findings.append(
