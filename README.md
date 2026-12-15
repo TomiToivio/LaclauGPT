@@ -103,8 +103,8 @@ The tracker measures status; it does not edit the issue, the manuscript or a rel
 
 The following repositories contain the original 2024 European Parliament election (EP24) implementation. They are retained for historical reference and reproducibility, rather than forming part of the current modular pipeline.
 
-- [LaclauGPT-Multimodal-Analysis](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis) — original multimodal analysis pipeline.
-- [LaclauGPT-TikTok-Scraper](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper) — original TikTok data collection tooling.
+- [LaclauGPT-Multimodal-Analysis](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis) — **archived**: the original multimodal pipeline, kept for paper reproducibility; its successor is Data Analysis `multimodality/`.
+- [LaclauGPT-TikTok-Scraper](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper) — **archived**: the original TikTok capture tooling; Data Collection owns acquisition and already carries the extension and collector.
 
 ## Research projects
 

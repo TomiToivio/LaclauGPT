@@ -35,8 +35,10 @@ boundaries are also the permission boundaries.
 
 | Repository | Role | Why it still exists |
 | --- | --- | --- |
-| [LaclauGPT-Multimodal-Analysis](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis) | Archival (read-only) | The original EP24 multimodal pipeline, run as batch jobs on CSC Roihu. Active development was paused when Stage 1 social semiotics was consolidated into Data Analysis; the repository remains the record of how the published EP24 results were produced. |
-| [LaclauGPT-TikTok-Scraper](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper) | Archival (read-only) | The EP24 TikTok collector, published for research documentation. Platform changes have made it unreliable; Data Collection owns acquisition now. |
+| [LaclauGPT-Multimodal-Analysis](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis) | Archival (paused) | The original EP24 multimodal pipeline, run as batch jobs on CSC Roihu. Active development was paused when Stage 1 social semiotics was consolidated into Data Analysis; the repository remains the record of how the published EP24 results were produced. |
+| [LaclauGPT-TikTok-Scraper](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper) | Archival (unmaintained) | The EP24 TikTok collector, published for research documentation. Platform changes have made it unreliable; Data Collection owns acquisition now. |
+
+Harvest status for both archival repositories — what was ported with per-file provenance, the eleven unported modules and a decision for each, and what remains: [`LEGACY_HARVEST_382.md`](LEGACY_HARVEST_382.md).
 | [ACDT](https://github.com/TomiToivio/ACDT) | Archival (placeholder) | A reserved name with a one-line description and no content. It exists so the acronym is not claimed by someone else; it is not a codebase and nothing should be built there without an owner decision. |
 
 Neither archival repository accepts code changes. Authorized reproduction runs do not authorize changes to archival code. All fixes belong in active destinations.
