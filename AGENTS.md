@@ -176,6 +176,22 @@ Before guessing project semantics, read current canonical material. For AI26 use
 
 Canonical current files outrank model memory. Never reconstruct authoritative project/codebook/deployment settings from recollection when a source of truth exists.
 
+## Public repositories are open source, private repositories are the research (2026-12-15)
+
+Binding owner rule, for issues exactly as for code and documents:
+
+> Public repos are for open-source work anyone could participate in. Actual university and research
+> projects (EP24, AI26, FI27, HU26, …), their manuscripts, codebooks, results and coordination live in
+> `TomiToivio/LaclauGPT-Private`.
+
+Before placing any issue, file, test, configuration or result, read
+[docs/PUBLIC_PRIVATE_BOUNDARY.md](docs/PUBLIC_PRIVATE_BOUNDARY.md) and apply its three questions. In short:
+if it names a study, dataset, manuscript, person or result it is **private**; if a stranger could build and
+test it from synthetic fixtures and public docs it is **public**; if a published paper depends on it, it is
+**public and frozen**. A defect in a public component is a public issue even when it was found during a
+study run; a coordination task for a study is private even when it feels administrative. New study-specific
+code is not added to this repository.
+
 ## Scope
 
 This repository is the LaclauGPT project / paper meta-repository. Keep it focused on scientific and project-level material, project architecture, interoperability, literature/source curation, and git submodule coordination.
