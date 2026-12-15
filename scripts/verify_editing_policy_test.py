@@ -118,7 +118,16 @@ def test_an_unfinished_manuscript_needs_no_agent_metadata() -> None:
 def test_plan_parity_is_checked_in_both_directions() -> None:
     root = _repo()
     _canon(root)
-    _write(root, policy.PUBLICATION_PLAN, "https://github.com/x/blob/main/%s" % MANUSCRIPT)
+    _write(root, policy.PUBLICATION_PLAN, "No public manuscript listed.")
+    assert "publication-plan-parity" in {f.rule for f in policy.check_static(root)}
+    _write(
+        root,
+        policy.PUBLICATION_PLAN,
+        "\n".join(
+            f"https://github.com/x/blob/main/{name}"
+            for name in (*policy.MANUSCRIPTS, *policy.PRIVATE_ONLY_MANUSCRIPTS)
+        ),
+    )
     assert "publication-plan-parity" in {f.rule for f in policy.check_static(root)}
 
 
@@ -235,6 +244,13 @@ def test_the_note_is_matched_across_line_wrapping_and_bold_markers() -> None:
     wrapped = "\n**Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +\nLanguage + Internet**\n"
     _commit(root, "docs: wrapped note\n", {"docs/wrapped.md": "# Wrapped\n" + wrapped})
     assert policy.check_range(base, "HEAD", root) == []
+
+
+def test_private_manuscript_must_not_return_to_public_tree() -> None:
+    with tempfile.TemporaryDirectory() as directory:
+        root = Path(directory)
+        _write(root, policy.PRIVATE_ONLY_MANUSCRIPTS[0], "synthetic content")
+        assert "private-manuscript-in-public-tree" in {f.rule for f in policy.check_static(root)}
 
 
 def main() -> int:

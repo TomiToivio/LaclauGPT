@@ -35,7 +35,7 @@ AI (愛) - Don't Collapse The Wave Function!
 
 1. AI26 [Ideological Contestation Over AI](LaclauGPT_Ideological_Contestation_Over_AI.md): high priority, December 31; implement minimum missing requirements.
 2. Published EP24 [Studying the 2024 European elections through short videos](https://hrcak.srce.hr/352155): high priority, December; backward compatibility baseline for legacy data, processing and dashboard, never a reason to undo improved features.
-3. [AC/DT Discourse Machine](LaclauGPT_AC_DT_Discourse_Machine.md): lower priority, no deadline; implement new owner-specified features incrementally without blocking December.
+3. AC/DT Discourse Machine (private author draft): lower priority, no deadline; implement new owner-specified features incrementally without blocking December.
 
 AI26 and EP24 operational work continues concurrently. Preserve existing functionality; no removals, regressions or destructive migration without explicit owner approval. Add versioned adapters, regression tests and requirement-to-paper-section traceability. Keep original EP24 datasets restricted and unchanged; no Zenodo actions. Manuscripts remain human-only, read-only to agents.
 
