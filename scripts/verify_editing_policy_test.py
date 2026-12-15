@@ -237,6 +237,13 @@ def test_the_note_is_matched_across_line_wrapping_and_bold_markers() -> None:
     assert policy.check_range(base, "HEAD", root) == []
 
 
+def test_private_manuscript_must_not_return_to_public_tree() -> None:
+    with tempfile.TemporaryDirectory() as directory:
+        root = Path(directory)
+        _write(root, policy.PRIVATE_ONLY_MANUSCRIPTS[0], "synthetic content")
+        assert "private-manuscript-in-public-tree" in {f.rule for f in policy.check_static(root)}
+
+
 def main() -> int:
     tests = [(name, value) for name, value in sorted(globals().items()) if name.startswith("test_")]
     failures = 0
@@ -254,10 +261,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-
-
-def test_private_manuscript_must_not_return_to_public_tree() -> None:
-    with tempfile.TemporaryDirectory() as directory:
-        root = Path(directory)
-        _write(root, policy.PRIVATE_ONLY_MANUSCRIPTS[0], "synthetic content")
-        assert "private-manuscript-in-public-tree" in {f.rule for f in policy.check_static(root)}
