@@ -174,11 +174,12 @@ This repository is the LaclauGPT project / paper meta-repository. Keep it focuse
 
 Implementation belongs in the owning modules:
 
-- main TikTok collection, simple efficient scraper -> `TomiToivio/LaclauGPT-TikTok-Scraper`
-- other collection/acquisition/storage methods -> `TomiToivio/LaclauGPT-Data-Collection`
-- multimodal social semiotics only, for video-bearing sources (e.g. TikTok and Instagram) -> `TomiToivio/LaclauGPT-Multimodal-Analysis`
+- all collection, acquisition and storage methods, including TikTok -> `TomiToivio/LaclauGPT-Data-Collection` (it owns the canonical capture and remote-API contracts, and already carries the Firefox capture extension and the TikTok collector)
+- multimodal social semiotics, for video-bearing sources (e.g. TikTok and Instagram) -> `TomiToivio/LaclauGPT-Data-Analysis`, `multimodality/`
 - Laclauian discourse analysis, directly for text-only sources and after multimodal processing for video sources; other methods are secondary and optional -> `TomiToivio/LaclauGPT-Data-Analysis`
 - dashboards/plots/maps/network visualization -> `TomiToivio/LaclauGPT-Data-Visualization`
+
+**Retired legacy repositories (#382).** `LaclauGPT-Multimodal-Analysis` and `LaclauGPT-TikTok-Scraper` are read-only paper-cited archives. Do not develop, refactor, fix or deploy there; the only permitted edits are their archival notices. Harvest status, the eleven unported modules with a decision each, and what remains: [`docs/LEGACY_HARVEST_382.md`](docs/LEGACY_HARVEST_382.md).
 
 Storage is deployment infrastructure rather than a module boundary: MongoDB, Redis and S3-compatible object storage may run wherever a deployment requires them, behind each owning module's storage abstraction and the project-wide contract in `docs/STORAGE_BACKEND_CONTRACT.md`. There is no separate storage repository.
 
