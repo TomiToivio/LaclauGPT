@@ -1,3 +1,19 @@
+## Repository scope: public = open source, private = university research (owner directive 2026-12-15)
+
+This repository is the **public open-source project**. Anybody may participate: issues, discussions and
+pull requests are open to outside contributors. Keep them open-source-shaped — generic code, contracts,
+schemas, documentation, synthetic fixtures and reproducible examples.
+
+**University research work belongs in the private repository.** Actual research projects — EP24 and every
+other study with real collected data, sampling frames, source lists, researcher notes, restricted material,
+project-specific codebooks, deadlines and internal coordination — live in
+[TomiToivio/LaclauGPT-Private](https://github.com/TomiToivio/LaclauGPT-Private). Do not open, move or
+discuss them here, and do not copy their data, feeds, identifiers or operational configuration into this
+repository, its issues or its PRs.
+
+Applies to everything: issues, code, documentation, data and discussion. When in doubt, ask which side of
+the boundary the material is on before writing it here — a public issue is a publication.
+
 ## Legacy repository lifecycle — 15 December 2026
 
 Under [umbrella #382](https://github.com/TomiToivio/LaclauGPT/issues/382), [Multimodal-Analysis](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis) and [TikTok-Scraper](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper) are read-only historical research archives, not active development targets. Route all analysis changes to [Data Analysis](https://github.com/TomiToivio/LaclauGPT-Data-Analysis) and collection changes to [Data Collection](https://github.com/TomiToivio/LaclauGPT-Data-Collection). Harvest only missing useful behavior from pinned historical revisions with attribution, license and tests; never write code or schedule maintenance in the archives. Preserve citations and history. EP24 compatibility remains optional; generic core and privacy gates unchanged. Formal archive settings are tracked separately in #382.
