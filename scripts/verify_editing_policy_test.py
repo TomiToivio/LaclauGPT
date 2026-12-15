@@ -254,3 +254,10 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+
+def test_private_manuscript_must_not_return_to_public_tree() -> None:
+    with tempfile.TemporaryDirectory() as directory:
+        root = Path(directory)
+        _write(root, policy.PRIVATE_ONLY_MANUSCRIPTS[0], "synthetic content")
+        assert "private-manuscript-in-public-tree" in {f.rule for f in policy.check_static(root)}
