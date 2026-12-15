@@ -41,8 +41,7 @@ boundaries are also the permission boundaries.
 Harvest status for both archival repositories — what was ported with per-file provenance, the eleven unported modules and a decision for each, and what remains: [`LEGACY_HARVEST_382.md`](LEGACY_HARVEST_382.md).
 | [ACDT](https://github.com/TomiToivio/ACDT) | Archival (placeholder) | A reserved name with a one-line description and no content. It exists so the acronym is not claimed by someone else; it is not a codebase and nothing should be built there without an owner decision. |
 
-Neither archival repository accepts feature work. A bug that affects only archival code is documented, not
-fixed, unless Tomi asks for a reproduction run.
+Neither archival repository accepts code changes. Authorized reproduction runs do not authorize changes to archival code. All fixes belong in active destinations.
 
 ## 4. Private and adjacent surfaces
 
@@ -102,3 +101,9 @@ LaclauGPT
 collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT +
 Language + Internet. Human participants retain agency, editorial authority and responsibility.
 AI-assisted contributions are attributed to LaclauGPT.
+
+## Owner directive #382 (2026-12-15)
+
+[Multimodal-Analysis](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis) and [TikTok-Scraper](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper) are read-only paper-cited archives. All fixes and useful ports belong in Data Analysis and Data Collection respectively. No code changes or routine maintenance in the archives. Preserve citations, privacy and optional EP24 compatibility; formal archival is tracked in [#382](https://github.com/TomiToivio/LaclauGPT/issues/382).
+
+AI (愛) - Don't Collapse The Wave Function!
