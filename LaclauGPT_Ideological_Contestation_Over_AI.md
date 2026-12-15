@@ -1,7 +1,9 @@
 # LaclauGPT: Ideological Contestation Over AI
-> **Author: Tomi Toivio (tomi.toivio@helsinki.fi).** This manuscript is human-written. Agents may proof-read, translate, format reference lists and add comments proposing improvements; they may not change the content. See [human-in-the-loop and human-only editing](https://docs/HUMAN_IN_THE_LOOP.md).
+
+> **Author: Tomi Toivio (tomi.toivio@helsinki.fi).** This manuscript is human-written. Agents may proof-read, translate, format reference lists and add comments proposing improvements; they may not change the content. See [human-in-the-loop and human-only editing](docs/HUMAN_IN_THE_LOOP.md).
 
 ## Abstract
+
 Artificial intelligence (AI) is both a heterogeneous set of sociotechnical arrangements and a contested political signifier. This paper develops a framework for analysing how competing political projects articulate AI in relation to social demands, collective identities, and imagined futures. Situated between Political Science, Social Data Science and the emerging field of Critical AI Studies, it uses the Anarcho-Computational/Discourse-Theoretical (AC/DT) approach which combines experimental computational methods and discourse theory.
 
 Accelerationism, existential-risk discourse, and critical perspectives provide starting points for inquiry rather than a fixed ideological typology. The paper also develops LaclauGPT as an LLM-assisted methodology for identifying and comparing candidate discursive articulations in large textual datasets. Its central methodological principle is traceability: proposed interpretations must remain connected to source evidence, uncertainty, and human review.
@@ -13,7 +15,9 @@ A prospective research design covers AI elites, grassroots mobilisation, and par
 **Author:** Tomi Toivio, Helsinki Hub on Emotions, Populism and Polarisation (HEPPsinki), University of Helsinki. ORCID: 0000-0002-1335-0478.
 
 **Funding acknowledgement:** LaclauGPT has been developed in connection with CO3, ENDURE, and PLEDGE, supported by the European Union and the Research Council of Finland.
+
 ## 1. Introduction
+
 Discourse about Artificial Intelligence has become increasingly important in parliamentary politics. The increasing technological capabilities of AI as a tool are undeniable, but there is debate about environmental and social costs, as well as questions about the long-term opportunities and threats of AI.
 
 Who should control technological development, whose interests it should serve, is it an opportunity or threat? AI can be articulated as a source of prosperity, an existential threat, an instrument of extraction, or a replacement for human labor. These descriptions connect technological change to competing political projects. They help establish which futures appear desirable, which risks deserve attention, and which actors participate in decision-making.
@@ -37,29 +41,35 @@ The research questions are:
 4. How can LLM-assisted analysis operationalise discourse theoretical concepts, and how should its reliability, validity, and characteristic errors be evaluated?
 
 Questions 1–3 guide the prospective empirical programme. Question 4 structures the methodological contribution of this paper, which specifies an approach and an evaluation protocol rather than reporting completed validation.
-## 2. Anarcho-Computational/Discourse-Theoretical (AC/DT) Appro
-## 3. AI as a sociotechnical and ideological object
-### 3.1 Critical AI Studies, assemblage, and ideology
+
+## 2. Ideological contestation over AI
+
+### 2.1 Critical AI Studies and ideology
+
 Critical AI Studies (Lindgren 2023) brings together research on the social and political constitution of AI, including its relationships with labour, discrimination, surveillance, political economy, and governance.
 
 Lindgren’s introduction to the Handbook of Critical Studies of Artificial Intelligence emphasises that AI technologies are socially shaped and that their apparently technical objectives embody choices about power and social priorities (Lindgren, 2023, pp. 17–18). Critical inquiry consequently extends beyond evaluating technical performance to examining how particular definitions of progress, intelligence, and efficiency become authoritative.
 
 An assemblage perspective helps establish the breadth of this object. DeLanda (2016, pp. 10–11) describes assemblages as emergent wholes whose components retain relative autonomy through relations of exteriority: components can participate in a whole without their identities being exhausted by it. Applied here as an analytical orientation, this perspective directs attention to the relationships among models, data, computational infrastructure, human labour, organisations, and users. AI is produced through these arrangements and cannot be adequately understood as an isolated algorithm.
 
-Assemblage theory and Laclaudian discourse theory are not treated as interchangeable ontologies. The former helps specify the heterogeneous sociotechnical object under investigation; the latter provides the principal concepts for analysing its political articulation. This division of analytical labour keeps material conditions in view without requiring a comprehensive synthesis of the two theories. It also avoids reducing AI either to discourse alone or to a technology whose political meaning is already settled by its technical properties. This theoretical extension is provided by Nico 
+Assemblage theory and Laclaudian discourse theory are not treated as interchangeable ontologies. The former helps specify the heterogeneous sociotechnical object under investigation; the latter provides the principal concepts for analysing its political articulation. This division of analytical labour keeps material conditions in view without requiring a comprehensive synthesis of the two theories. It also avoids reducing AI either to discourse alone or to a technology whose political meaning is already settled by its technical properties. This theoretical extension is provided by Nico
 
 Building on Lindgren’s account of the reciprocal relationship between AI and ideology, the paper distinguishes three analytical dimensions. Ideologies shaping AI concern the priorities and assumptions informing its development and deployment. Ideologies reproduced through AI concern the social classifications and perspectives carried by AI systems and their outputs. Ideological contestation over AI concerns struggles to define what AI is, whom it should serve, and how it should be governed. The present study concentrates on the third dimension while recognising its connections to the first two.
 
 Here, ideological formations are understood as provisional configurations of meanings, demands, identities, and political projects. Their ideological significance lies partly in how they legitimise particular social arrangements and make contingent choices appear necessary or self-evident. This does not require assuming that participants are insincere or that ideology can be reduced to factual error. A technologically plausible forecast can still perform ideological work by presenting one distribution of power as the natural consequence of innovation.
 
 The study’s location within Critical AI Studies also requires reflexivity. Critical scholarship provides its analytical orientation, but critical interventions may themselves become objects of discourse analysis. The methodological task is to examine their articulations with the same evidentiary care applied to industry manifestos or existential-risk arguments, without assuming that these actors occupy equivalent positions of institutional power.
-### 3.2 Sociotechnical imaginaries
+
+### 2.2 Sociotechnical imaginaries
+
 Sociotechnical imaginaries connect visions of technological development to desirable forms of social life and social order (Jasanoff, 2015). Richter et al. (2023) show why this perspective is useful for AI: the term encompasses heterogeneous technologies, its public meaning remains negotiable, and substantial resources are committed to its anticipated consequences. Imagined futures matter because they can orient present investment, institutional priorities, and political action.
 
 This concept complements discourse theory by focusing attention on the social orders projected through accounts of technological change. An imaginary of abundance, for example, raises questions about who owns productive resources, how benefits are distributed, and whose agency is expanded. A discourse organised around catastrophic risk raises questions about who may define acceptable risk and exercise authority over development.
 
 The concepts should nevertheless remain distinct. A prediction or personal hope is not sufficient evidence of a collectively held, institutionally stabilised imaginary. Document-level analysis can identify candidate future visions, including diagnoses of the present, desirable outcomes, feared alternatives, and authorised agents of change. Their collective circulation and institutional expression require comparison across sources. Feared futures are examined in relation to the desirable orders they threaten, rather than automatically being equated with sociotechnical imaginaries in Jasanoff’s sense.
-### 3.3 An open field of competing formations
+
+### 2.3 Competing ideological formations
+
 The literature and the source texts suggest several useful starting points for examining AI contestation. Oldenburg and Papyshev (2025) examine accelerationist, existential-risk, and critical imaginaries. These are used as the basis for collection and analysis of ideological discourse.
 
 Accelerationist and techno-optimist discourse connects technological development to desirable social transformation. Andreessen’s (2023) The Techno-Optimist Manifesto provides a prominent source for studying articulations among technology, markets, growth, and human flourishing.
@@ -68,7 +78,7 @@ Singularitarian visions, such as those advanced by Kurzweil (2005, 2024), likewi
 
 Existential-risk discourse centres the possibility that increasingly capable AI could threaten human survival. Yudkowsky and Soares (2025) provide an explicit statement of this position. The relevant analytical questions concern how such arguments construct threats, responsibilities, and legitimate interventions. Concern about AI safety alone does not establish adherence to an existential-risk formation, and “doomer” is better analysed as a situated political label than adopted as an unqualified description of all safety-oriented positions.
 
-Critical perspectives foreground the distribution of power and harm. DAIR’s research philosophy offers a source for examining alternative accounts of how AI research should be organised and whom it should benefit (Distributed AI Research Institute, 2022). It should be noted that Critical AI Studies is also included in this category.  (ADD AI CON)
+Critical perspectives foreground the distribution of power and harm. DAIR’s research philosophy offers a source for examining alternative accounts of how AI research should be organised and whom it should benefit (Distributed AI Research Institute, 2022). It should be noted that Critical AI Studies is also included in this category.  (ADD AI CON)
 
 Gebru and Torres’s (2024) TESCREAL critique examines connections among transhumanism, extropianism, singularitarianism, cosmism, rationalism, effective altruism, and longtermism. TESCREAL is used here as their critical interpretation of overlapping intellectual traditions, not as a homogeneous identity shared by everyone associated with those traditions.
 
@@ -101,8 +111,11 @@ Collected data is divided into three arenas:
 The research design includes mobilisation around employment, cultural production, surveillance, and data-centre development. Whether these concerns form a broader anti-AI political identity is an empirical question. Opposition to a particular application, infrastructure project, or ownership arrangement does not necessarily imply opposition to AI in general. The analysis should identify when heterogeneous grievances become linked and when they remain distinct.
 
 These perspectives are sensitising concepts rather than a closed typology. Actors may combine them, change position, distinguish between technologies, or decline to organise their politics around AI. Initial analysis therefore prioritises claims and relations over formation labels. Broader classifications follow comparison of the articulations present in the material.
-## 4. From discourse theory to computational analysis
-### 4.1 Articulation and the political production of meaning
+
+## 3. Theoretical and methodological framework
+
+### 3.1 Discourse Theory and political hegemony
+
 Laclau and Mouffe (2001) understand articulation as a practice that establishes relations among elements and modifies their identities through those relations. A discourse is the structured totality produced through articulatory practice. Discourse in this sense is not limited to spoken or written language: it includes the meaningful organisation of social practices. Textual analysis can investigate aspects of that organisation, but cannot by itself exhaust the material and institutional processes through which it operates.
 
 For example, connecting AI to national competitiveness makes different political demands available than connecting it to labour exploitation. The analytical object is the relationship through which AI acquires a situated meaning. The co-occurrence of “AI” and “employment” is not sufficient: the text may promise job creation, anticipate displacement, dismiss such concerns, or quote someone else’s position. Coding must therefore identify the relation, its direction, and its attributed speaker.
@@ -117,19 +130,23 @@ Collective subjects are likewise investigated as effects of articulation. “Wor
 
 Palonen’s (2025) Formula of Populism provides a compact representation of collective identification, frontier construction, and affective investment. The notation is retained here as:
 
-$ \text{Populism} = \text{Us}^{\text{Affects}{1}} + \text{Frontier}^{\text{Affects}{2}}. $
+$
+\text{Populism} = \text{Us}^{\text{Affects}{1}} + \text{Frontier}^{\text{Affects}{2}}.
+$
 
 The formula is an interpretive device, not a numerical model. “Us” concerns the collective subject being constituted; “Frontier” concerns the boundary through which that subject is defined. The workflow examines these relations when they are evidenced, while allowing for absent, ambiguous, or non-populist configurations. Finding an in-group and an opponent initiates a theoretical assessment; it does not mechanically establish that every conflict is populist. Affects are not assigned fixed positive and negative polarities in advance.
 
 Finally, hegemony concerns the contingent establishment of a particular articulation as a wider organising principle. Frequency, prominence, and repetition can guide inquiry but do not establish hegemony. Claims about hegemonic influence require evidence of uptake, stabilisation, exclusion of alternatives, or institutional consequences. They also require attention to whose speech has access to decision-making power.
-### 4.3 LLM structuralism as a methodological bridge
-The Anarcho-Computational/Discourse-Theoretical (AC/DT) platform was developed for the study of the 2024 European Parliament elections by Palonen et al. (2026). The software implementation is called LaclauGPT and is available as open source software on GitHub (Toivio, 2026). It consists of data collection, data analysis and data visualization modules. 
 
-AC/DT combines the discourse theory of Laclau and Mouffe (1985) with methodological experimentation and computational social science (Koljonen et al., 2025). Its orientation draws on Feyerabend’s (1975) defence of methodological plurality and approaches to computational interpretation developed in Text as Data (Grimmer et al., 2022) and Data Theory (Lindgren, 2020). LaclauGPT extends this programme through the use of LLMs for multimodal preparation and theory-guided textual analysis.  Leif Weatherby’s Language Machines (2025) presents LLMs as validation and implementation of Ferdinand de Saussure’s (1916/2011)) structuralist theory of language. The meaning of a sign is determined by the relationships within a network of signifiers. **Gastaldi (2021)** **connects word embeddings used by LLMs to structuralist linguistics.** **Kozlowski (2026)** **argues** **that** **LLMs operationalize Saussure’s concept of** **langue.**  **Gunkel** **(2026)** **renames** **LLMs** **différance** **engines and** **argues** **they** **actualize** **Derrida’s poststructuralist** **concept.** **Vromen** **(2024)** **combines structuralism and poststructuralism to** **conceptualize** **LLMs as semiotic machines.**
+### 3.2 LLM Structuralism and the AC/DT approach
 
-Platonic Representation Hypothesis (Huh et al., 2024) shows LLMs are learning the same cultural patterns across modalities which can be interpreted as support for structuralism instead of Platonism. Elena Esposito’s Articial Communication (2022) uses Niklas Luhmann’s theory of Social Systems (Luhmann 1995) to show how LLMs do not have to be intelligent to participate in communication as communication consists only of information encoded in language and does not require biological embodiment or consciousness. 
+The Anarcho-Computational/Discourse-Theoretical (AC/DT) platform was developed for the study of the 2024 European Parliament elections by Palonen et al. (2026). The software implementation is called LaclauGPT and is available as open source software on GitHub (Toivio, 2026). It consists of data collection, data analysis and data visualization modules.
 
-These theories support the argument that LLMs are reliable models of human languages and can be used to analyze discourse. They also support the use of discourse theory which is based on poststructuralism’s relational theory of meaning.  Glynos and Howarth (2007) show how discourse theory relational theory of meaning with postmarxist theory to explain hegemony, ideology and antagonism.    
+AC/DT combines the discourse theory of Laclau and Mouffe (1985) with methodological experimentation and computational social science (Koljonen et al., 2025). Its orientation draws on Feyerabend’s (1975) defence of methodological plurality and approaches to computational interpretation developed in Text as Data (Grimmer et al., 2022) and Data Theory (Lindgren, 2020). LaclauGPT extends this programme through the use of LLMs for multimodal preparation and theory-guided textual analysis.  Leif Weatherby’s Language Machines (2025) presents LLMs as validation and implementation of Ferdinand de Saussure’s (1916/2011) structuralist theory of language. The meaning of a sign is determined by the relationships within a network of signifiers. **Gastaldi (2021) connects word embeddings used by LLMs to structuralist linguistics. Kozlowski (2026) argues that LLMs operationalize Saussure’s concept of langue.**  **Gunkel (2026) renames LLMs différance engines and argues they actualize Derrida’s poststructuralist concept. Vromen (2024) combines structuralism and poststructuralism to conceptualize LLMs as semiotic machines.**
+
+Platonic Representation Hypothesis (Huh et al., 2024) shows LLMs are learning the same cultural patterns across modalities which can be interpreted as support for structuralism instead of Platonism. Elena Esposito’s Articial Communication (2022) uses Niklas Luhmann’s theory of Social Systems (Luhmann 1995) to show how LLMs do not have to be intelligent to participate in communication as communication consists only of information encoded in language and does not require biological embodiment or consciousness.
+
+These theories support the argument that LLMs are reliable models of human languages and can be used to analyze discourse. They also support the use of discourse theory which is based on poststructuralism’s relational theory of meaning.  Glynos and Howarth (2007) show how discourse theory relational theory of meaning with postmarxist theory to explain hegemony, ideology and antagonism.
 
 LLMs are used to identify candidate relations because they process expressions in context and can propose connections among claims, identities, and evaluative language. This is a methodological affinity, not a claim that language modelling validates discourse theory. Statistical regularities in language do not, by themselves, establish political antagonism, affective attachment, or hegemony.
 
@@ -139,12 +156,16 @@ Nelimarkka’s (2026) MarxistLLM provides a related example of making a theoreti
 
 Jørgensen and Phillips (2002) advise researchers to combine discourse theory with methodologies developed for other branches of theory. Gunther Kress and Theo van Leeuwen (Kress, 2010; Kress & van Leeuwen, 2001, 2006; van Leeuwen, 2005) provide the methodology of multimodal social semiotics which is used  for analysis of videos and images. Multimodal Social Semiotics is connected to Discourse Theory using Moreno Barreneche (2023) as a source.
 
-Andersen (2003) suggests the use of several analytical strategies with discourse theory.  Simon Lindgren (2023) uses the assemblage theory of Manuel DeLanda (2006/2019).  Nico Carpentier’s (2017) Discursive-Material Knot enriches discourse theory by combining it with assemblage theory. Experimental analytical strategies will not be described in this paper. 
-### 4.5 Development context
+Andersen (2003) suggests the use of several analytical strategies with discourse theory.  Simon Lindgren (2023) uses the assemblage theory of Manuel DeLanda (2006/2019).  Nico Carpentier’s (2017) Discursive-Material Knot enriches discourse theory by combining it with assemblage theory. Experimental analytical strategies will not be described in this paper.
+
+### 3.3 Development context
+
 LaclauGPT was developed by the author for research conducted at HEPPsinki in connection with CO3, ENDURE, and PLEDGE. An earlier version supported the collection and analysis of TikTok and Instagram material concerning the 2024 European Parliament elections. Collection ran from 1 May to 9 June 2024 using candidate accounts, election-related hashtags, and search queries, covering Bulgaria, Croatia, Finland, France, Germany, Hungary, Portugal, Spain, and Sweden. The earlier analysis and collection code are available in separate repositories (Toivio, 2025a, 2025b).
 
 That work motivated the use of multimodal models to produce textual representations of audiovisual material and the subsequent use of LLMs for preliminary discourse analysis. It also exposed practical difficulties in consolidating repeated entities, topics, and sentiment targets. These development experiences motivate the revised design, but they do not demonstrate its accuracy on a new corpus or its validity for a new research question.
-### 4.6 An evidence-linked workflow
+
+### 3.4 Evidence-linked computational workflow
+
 The primary unit of analysis is a source document or a context-preserving segment: for example, a post, manifesto section, parliamentary intervention, interview turn, or podcast segment. Each unit retains its source identifier, date, language, available speaker information, collection method, and relationship to any larger document. Segmentation must preserve enough surrounding material to interpret quotation, negation, argument structure, and speaker position.
 
 The proposed workflow has six stages:
@@ -170,8 +191,11 @@ Persistent context should improve consistency without becoming a mechanism for r
 The design is independent of a particular model family or hardware configuration. A study-specific run manifest should record the model version or digest, prompts, context inputs, generation parameters, serving software, and source-processing steps. Local inference is a practical option for controlling data access and recording computational conditions, but is not itself a guarantee of either reproducibility or valid interpretation. A temperature setting of zero likewise does not establish deterministic or theoretically superior results across systems.
 
 The revised pipeline is presented here as a methodological design informed by existing development. Claims about completed features, performance, and reproducibility require a versioned software release and reported evaluation. Detailed hardware routing, interface development, and implementation status belong in the accompanying software documentation. The main publication home for the next version and related papers is the LaclauGPT Discourse Analysis repository.
-## 5. Research design and validation
-### 5.1 Three arenas of AI contestation
+
+## 4. Research design and validation
+
+### 4.1 Three arenas of AI contestation
+
 The empirical programme compares three arenas. The first is AI elite discourse, including entrepreneurs, researchers, and public intellectuals associated with influential companies, research organisations, and ideological movements. Sources include manifestos, blogs, interviews, podcasts, forums, and public social media posts. Actor selection should be justified through explicit criteria of institutional position, public visibility, or influence rather than assumed from ideological labels.
 
 The second is grassroots mobilisation around and against AI. This includes campaigns concerning safety, labour, surveillance, cultural production, infrastructure, and democratic control. The analysis asks whether and how particular demands become connected to broader political identities. Elite discourse and grassroots mobilisation are analytical arenas rather than mutually exclusive actor types: organisations and individuals may participate in both.
@@ -185,7 +209,9 @@ The initial scope is weighted towards the United States, the European Union, and
 Each arena requires a declared observation period, inclusion criteria, language scope, and record of access constraints. Source lists and queries should be versioned, with exploratory collection distinguished from the primary analytical corpus. Reports should document duplication, missing material, uneven actor visibility, and the proportions obtained through different collection methods. Engagement metrics indicate platform activity; they do not directly measure public opinion or ideological support.
 
 Comparison proceeds from passages to documents, actor trajectories, competing articulations, and movement across arenas. A shared word is not sufficient evidence that an imaginary has travelled from an industry manifesto into parliamentary politics. Stronger evidence includes temporal sequence, explicit attribution, repeated relational patterns, and institutional uptake, considered alongside competing explanations.
-### 5.2 Validation as part of the method
+
+### 4.2 Methodological validation
+
 Validation evaluates whether the operational protocol produces useful and defensible interpretations, and where it fails. It does not assume that all discourse-theoretical judgements have one uncontested correct answer. Bounded coding tasks can be evaluated for agreement, while broader interpretations require attention to the quality of evidence, contextual adequacy, and plausible alternatives.
 
 A development sample should be used to refine prompts and clarify the codebook. A separate evaluation sample should then be held apart from those revisions. Its size and sampling strategy must be specified before performance claims are made. The held-out sample should represent all three arenas and deliberately include diverse source types, languages, predicted formations, uncertain outputs, and abstentions, subject to eligible cell sizes. The sampling manifest must preregister a minimum reportable cell size, document sparse and empty intersections, and distinguish allocation strata from descriptive coverage dimensions. Records without an evidenced arena assignment must be counted separately rather than silently assigned. Small cells may be pooled only under a stated theoretical justification; otherwise they remain exploratory or qualitative checks without separate agreement estimates. Cross-language and arena-by-language agreement claims require sufficient independently double-coded cases in every reported subgroup. For the pooled evaluation, elite, grassroots, and parliamentary records may be sampled together without arena quotas. All three arenas contribute evidence about how actors articulate AI as a political signifier. The manifest retains arena labels so readers can inspect the composition of the sample. In the 30 November 2026 frame audit, ETLA supplied 41 of the 42 Finnish-language elite records. This cell supports exploratory description only. Its concentration precludes a separate agreement estimate or generalisation to Finnish elite discourse. Evaluation must include documents on which the model proposes few or no theoretical codes, so that missed articulations can be detected as well as false positives.
@@ -199,7 +225,9 @@ Abstention requires its own assessment. Reports should state how much material r
 Robustness checks should compare the primary configuration with at least one alternative model and with prompts that remove ideological seed labels. This tests whether formation assignments depend excessively on the categories supplied by the researcher. Errors should be examined for their causes, including invented evidence, unsupported inference, missed context, irony, mistranslation, mistaken speaker attribution, and excessive entity merging.
 
 Controls must be specific to the construct under examination. A political text unrelated to AI can still contain antagonism and should not automatically receive no discourse-theoretical codes. A policy disagreement without a constitutive frontier should not receive an antagonism code merely because it is contentious. A text quoting an ideology to reject it should not be assigned that ideology as the author’s position. These cases test distinct failure modes rather than requiring blanket abstention.
-### 5.3 Limitations and reflexivity
+
+### 4.3 Limitations and reflexivity
+
 Theory-guided prompting can make a model produce plausible interpretations even when the framework fits the material poorly. Wachinger et al. (2025) document this problem in qualitative analysis, along with the need to check apparently credible quotations. For LaclauGPT, the consequence is practical: prompts must permit non-detection, require evidence, and invite counter-evidence, while evaluation tests whether these provisions actually work.
 
 Other limitations include ideological assumptions embedded in model training, fabrication, sensitivity to prompt wording, uneven language coverage, and loss of meaning during transcription or translation. These are related but distinct problems. They should not be combined into an unsupported claim that hallucination, bias, alignment, and theoretical forcing are all unsolvable. The relevant research question is how they affect this analytical task, how often they occur, and whether the proposed safeguards reduce their impact.
@@ -209,17 +237,23 @@ Multimodal analysis introduces additional interpretive layers. A transcript, OCR
 Human review does not automatically resolve these problems. Researchers can share model assumptions, overlook systematic omissions, or accept fluent outputs too readily. Independent initial coding, examination of negative cases, explicit disagreement records, and return to full source context are intended to limit these risks. The researcher’s role as both developer and analyst should also be acknowledged when interpreting favourable assessments of the tool.
 
 The resulting findings remain situated within a theoretical framework and a sampling design. LaclauGPT cannot establish the truth of discourse theory by finding categories supplied in its own prompts. It can support an empirically accountable use of that theory by making proposed relations visible, contestable, and traceable. Researchers can then develop substantive corpus-level interpretations, including arguments about hegemony, where the combined evidence warrants them.
-### 5.4 Research ethics and data stewardship
+
+### 4.4 Research ethics and data stewardship
+
 Public accessibility does not remove the need for ethical judgement about collection, analysis, and publication. The study should document the purposes of processing, applicable permissions, sensitive-data risks, access arrangements, retention, and quotation practices. Searchable quotations can identify ordinary participants even when names are removed; reporting choices should take this risk into account.
 
 Data must be processed through infrastructure appropriate to the study’s data-management arrangements. Model selection or automatic routing should not override those arrangements. Reproducibility materials can include versioned code, prompts, schemas, and synthetic examples where source data cannot be shared. Synthetic examples can demonstrate software behaviour, but validation of political interpretation requires appropriately governed, naturally occurring material.
-## 6. Conclusion
+
+## 5. Conclusion
+
 AI is a site of ideological contestation because its social meaning, purposes, and governance remain objects of political struggle. Laclaudian discourse theory provides concepts for examining how actors connect it to demands, identities, antagonisms, and claims to represent a wider social good. Sociotechnical imaginaries complement this analysis by identifying the forms of social order projected through technological futures, while an assemblage perspective keeps the heterogeneous material and organisational conditions of AI in view.
 
 LaclauGPT translates part of this inquiry into an evidence-linked computational workflow. Its contribution is to support the identification and comparison of candidate articulations while preserving source context, uncertainty, and opportunities for revision. This requires distinguishing co-occurrence from articulation, difference from antagonism, ambiguity from emptiness, sentiment from affective investment, and visibility from hegemony.
 
 The next empirical task is to evaluate that workflow and apply it across elite discourse, grassroots mobilisation, and parliamentary and electoral politics. The value of the approach will depend on the quality of the resulting interpretations, the errors it makes visible, and the extent to which it helps researchers investigate patterns that would otherwise be difficult to compare. The aim is a computationally assisted discourse analysis whose interpretive commitments are explicit and whose claims remain open to challenge.
+
 ## References
+
 Andersen, N. Å. (2003). *Discursive analytical strategies: Understanding Foucault, Koselleck, Laclau, Luhmann*. Policy Press.
 
 Andreessen, M. (2023, October 16). The techno-optimist manifesto. Andreessen Horowitz. [https://a16z.com/the-techno-optimist-manifesto/](https://a16z.com/the-techno-optimist-manifesto/)
@@ -252,11 +286,13 @@ Esposito, E. (2022). *Artificial Communication: How Algorithms Produce Social In
 
 Feyerabend, P. (1975). *Against method: Outline of an anarchistic theory of knowledge*. New Left Books.
 
-**Gastaldi, J. L. (2021).** Why can computers understand natural language? The structuralist image of language behind word embeddings. *Philosophy & Technology, 34*(1), 149–214. [https://doi.org/10.1007/s13347-020-00393-9](https://doi.org/10.1007/s13347-020-00393-9)
+Gastaldi, J. L. (2021). Why can computers understand natural language? The structuralist image of language behind word embeddings. *Philosophy & Technology, 34*(1), 149–214. [https://doi.org/10.1007/s13347-020-00393-9](https://doi.org/10.1007/s13347-020-00393-9)
 
 Gebru, T., & Torres, É. P. (2024). The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence. *First Monday, 29*(4). [https://doi.org/10.5210/fm.v29i4.13636](https://doi.org/10.5210/fm.v29i4.13636)
 
-Grimmer, J., Roberts, M. E., & Stewart, B. M. (2022). *Text as data: A new framework for machine learning and the social sciences*. Princeton University Press.  Glynos, J., & Howarth, D. (2007). *Logics of critical explanation in social and political theory*. Routledge.
+Grimmer, J., Roberts, M. E., & Stewart, B. M. (2022). *Text as data: A new framework for machine learning and the social sciences*. Princeton University Press.
+
+Glynos, J., & Howarth, D. (2007). *Logics of critical explanation in social and political theory*. Routledge.
 
 Hayles, N. K. (1999). *How we became posthuman: Virtual bodies in cybernetics, literature, and informatics*. University of Chicago Press. How We Became Posthuman.pdf
 
@@ -264,9 +300,9 @@ Hayles, N. K. (2017). *Unthought: The power of the cognitive nonconscious*. Univ
 
 Hayles, N. K. (2025). *Bacteria to AI: Human futures with our nonhuman symbionts*. University of Chicago Press. [https://doi.org/10.7208/chicago/9780226837468.001.0001](https://doi.org/10.7208/chicago/9780226837468.001.0001)
 
-**Huh, Minyoung, Cheung, Brian, Wang,** **Tongzhou** **& Isola, Phillip (2024).** Position: The Platonic Representation Hypothesis. *Proceedings of the 41st International Conference on Machine Learning*, 20617–20642.
+Huh, Minyoung, Cheung, Brian, Wang, Tongzhou & Isola, Phillip (2024). Position: The Platonic Representation Hypothesis. *Proceedings of the 41st International Conference on Machine Learning*, 20617–20642.
 
- Jasanoff, S. (2015). Future imperfect: Science, technology, and the imaginations of modernity. In S. Jasanoff & S.-H. Kim (Eds.), *Dreamscapes of modernity: Sociotechnical imaginaries and the fabrication of power* (pp. 1–33). University of Chicago Press. [https://doi.org/10.7208/chicago/9780226276663.001.0001](https://doi.org/10.7208/chicago/9780226276663.001.0001)
+Jasanoff, S. (2015). Future imperfect: Science, technology, and the imaginations of modernity. In S. Jasanoff & S.-H. Kim (Eds.), *Dreamscapes of modernity: Sociotechnical imaginaries and the fabrication of power* (pp. 1–33). University of Chicago Press. [https://doi.org/10.7208/chicago/9780226276663.001.0001](https://doi.org/10.7208/chicago/9780226276663.001.0001)
 
 Jørgensen, M. W., & Phillips, L. J. (2002). *Discourse analysis as theory and method*. SAGE Publications.
 
@@ -310,7 +346,7 @@ Palonen, E. (2025). *The birth and death of liberal democracy in Hungary: The po
 
 Palonen, E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarwal, V. (2026). Studying the 2024 European elections through short videos: An AC/DT approach. *Anali Hrvatskog politološkog društva, 23*(1), 167–198. [https://doi.org/10.20901/an.23.06](https://doi.org/10.20901/an.23.06)
 
-**Pasquinelli, M. (2026).** Machine, organism and language: A comparative epistemology of AI models. *AI & Society, 41*, 7833–7845. [https://doi.org/10.1007/s00146-026-03094-7](https://doi.org/10.1007/s00146-026-03094-7)
+Pasquinelli, M. (2026). Machine, organism and language: A comparative epistemology of AI models. *AI & Society, 41*, 7833–7845. [https://doi.org/10.1007/s00146-026-03094-7](https://doi.org/10.1007/s00146-026-03094-7)
 
 Richter, V., Katzenbach, C., & Schäfer, M. S. (2023). Imaginaries of artificial intelligence. In S. Lindgren (Ed.), *Handbook of critical studies of artificial intelligence* (pp. 209–223). Edward Elgar Publishing. [https://doi.org/10.4337/9781803928562.00024](https://doi.org/10.4337/9781803928562.00024)
 
@@ -320,7 +356,7 @@ Toivio, T. (2026). *LaclauGPT: A Computational Discourse Analysis Framework (Ver
 
 van Leeuwen, T. (2005). *Introducing social semiotics*. Routledge.
 
-**Vromen, E. (2024).** *Language models as semiotic machines: Reconceptualizing AI language systems through structuralist and post-structuralist theories of language*. arXiv. [https://doi.org/10.48550/arXiv.2410.13065](https://doi.org/10.48550/arXiv.2410.13065)
+Vromen, E. (2024). *Language models as semiotic machines: Reconceptualizing AI language systems through structuralist and post-structuralist theories of language*. arXiv. [https://doi.org/10.48550/arXiv.2410.13065](https://doi.org/10.48550/arXiv.2410.13065)
 
 Wachinger, J., Bärnighausen, K., Schäfer, L. N., Scott, K., & McMahon, S. A. (2025). Prompts, pearls, imperfections: Comparing ChatGPT and a human researcher in qualitative data analysis. *Qualitative Health Research, 35*(9), 951–966. [https://doi.org/10.1177/10497323241244669](https://doi.org/10.1177/10497323241244669)
 
