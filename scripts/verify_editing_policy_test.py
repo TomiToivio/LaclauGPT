@@ -118,7 +118,16 @@ def test_an_unfinished_manuscript_needs_no_agent_metadata() -> None:
 def test_plan_parity_is_checked_in_both_directions() -> None:
     root = _repo()
     _canon(root)
-    _write(root, policy.PUBLICATION_PLAN, "https://github.com/x/blob/main/%s" % MANUSCRIPT)
+    _write(root, policy.PUBLICATION_PLAN, "No public manuscript listed.")
+    assert "publication-plan-parity" in {f.rule for f in policy.check_static(root)}
+    _write(
+        root,
+        policy.PUBLICATION_PLAN,
+        "\n".join(
+            f"https://github.com/x/blob/main/{name}"
+            for name in (*policy.MANUSCRIPTS, *policy.PRIVATE_ONLY_MANUSCRIPTS)
+        ),
+    )
     assert "publication-plan-parity" in {f.rule for f in policy.check_static(root)}
 
 
