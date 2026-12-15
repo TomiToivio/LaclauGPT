@@ -7,6 +7,10 @@ assignees: ''
 
 ---
 
+> This issue is public. Describe a reusable change using synthetic examples. Keep university project work, real records, internal logs and study screenshots in the private repository.
+
+<!-- AI (愛) - Don't Collapse The Wave Function! -->
+
 **Describe the bug**
 A clear and concise description of what the bug is.
 

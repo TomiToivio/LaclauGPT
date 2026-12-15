@@ -1,7 +1,16 @@
 ---
 name: laclaugpt
-description: Use for LaclauGPT umbrella work: scientific coordination, literature, theory, methodology, paper support and cross-module contracts.
+description: "Use for LaclauGPT umbrella work: scientific coordination, literature, theory, methodology, paper support and cross-module contracts."
 ---
+## Repository routing
+
+Apply [the routing guide](../../docs/PUBLIC_PRIVATE_BOUNDARY.md) before any publication.
+Public issues, code and reports must be useful to outside contributors without study access.
+Keep actual university work in `TomiToivio/LaclauGPT-Private`, including scheduled research
+reports and project-specific implementations. This overrides earlier reporting instructions.
+
+AI (愛) - Don't Collapse The Wave Function!
+
 ## Legacy repository lifecycle — 15 December 2026
 
 Under [umbrella #382](https://github.com/TomiToivio/LaclauGPT/issues/382), [Multimodal-Analysis](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis) and [TikTok-Scraper](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper) are read-only historical research archives, not active development targets. Route all analysis changes to [Data Analysis](https://github.com/TomiToivio/LaclauGPT-Data-Analysis) and collection changes to [Data Collection](https://github.com/TomiToivio/LaclauGPT-Data-Collection). Harvest only missing useful behavior from pinned historical revisions with attribution, license and tests; never write code or schedule maintenance in the archives. Preserve citations and history. EP24 compatibility remains optional; generic core and privacy gates unchanged. Formal archive settings are tracked separately in #382.
@@ -37,7 +46,7 @@ LaclauGPT
 
 **Publication policy (2026-12-08, #210):** Four distinct Tomi-owned manuscripts are listed in [the publication plan](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/PUBLICATION_PLAN.md). Only the AI26 project plan is due 31 December 2026; the other three deadlines are TBD. These manuscripts are not numbered publication phases or software milestones. Archived phase-labelled material remains historical. Software evolves continuously within the existing core and optional Stage 3 boundaries.
 
-**TOMI-LOCKED manuscripts:** All four drafts in the [publication plan](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/PUBLICATION_PLAN.md) are read-only for agents on every branch. Tomi alone writes them. Submit evidence-backed proposals separately in `research/drafts/`; never merge proposals into manuscripts without explicit authorization.
+**TOMI-LOCKED manuscripts:** All four drafts in the [publication plan](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/PUBLICATION_PLAN.md) are read-only for agents on every branch. Tomi alone writes them. Submit evidence-backed proposals separately in the private repository under `research/drafts/`; never merge proposals into manuscripts without explicit authorization.
 
 # LaclauGPT umbrella agent skill
 

@@ -11,18 +11,21 @@ issue has not followed it.
 
 ## The test to apply
 
-Three questions, in order. The first one that answers yes decides the location.
+Apply these questions to the work itself. A study name is a reason to check the content.
 
-1. **Does it name a study, dataset, manuscript, person or result?** → **private**
-   (a study code such as `EP24`/`AI26`/`FI27`/`HU26`, a paper or draft, a reviewer, a named individual, a
-   measured finding, a target list, a sampling frame, a codebook built from real documents).
-2. **Could an outside contributor build, run and test it with synthetic fixtures and public documentation —
-   without our data, our credentials, our infrastructure or our research question?** → **public**
-3. **Does a published paper depend on this exact code?** → **public and frozen**: it is a reproducibility
-   artefact, kept readable and unchanged, and it does not grow new features. Mark it as such.
+1. **Is this actual university work?** Keep study-specific issues, code, adapters, research decisions,
+   data collection plans, configurations, manuscripts and results in `TomiToivio/LaclauGPT-Private`.
+   Use approved research storage for protected records. Private GitHub access alone does not authorize
+   uploading data. Keep secrets out of Git everywhere.
+2. **Can anyone participate using public documentation and synthetic examples?** Keep reusable work in
+   the public repository that owns the component. A bug found during research can have a public fix.
+3. **Is the task mixed?** Write a self-contained public issue with invented inputs and expected behaviour.
+   Keep the real example, deployment, validation and research discussion private. Link from the private
+   tracker to the public change. Check titles, branch names, commits, reviews, attachments, logs,
+   automated reports and release artefacts before sharing. If unsure, start privately.
 
-If the answer is "private, but the framework needs a generic version", the split is: generic part public,
-study-specific part private. Do not compromise by publishing half a study pipeline.
+Preserve previously published reproducibility artefacts and citations. A citation does not authorize
+publishing additional study material. Review legacy paths individually before moving anything.
 
 ## What goes where
 
@@ -39,7 +42,7 @@ study-specific part private. Do not compromise by publishing half a study pipeli
 | Credentials, endpoints, machine state, operational settings | never in Git | 0600 local files |
 | Code a published paper depends on | frozen ✅ | |
 
-## Issues are code
+## Routing examples
 
 The rule fails most often here, because an issue feels like coordination rather than content. Both examples
 are from this project:
@@ -54,11 +57,11 @@ is a public defect if the code is public and the fixture is synthetic.
 
 ## Enforcement
 
-- The rule is binding in every repository's `AGENTS.md`. Where this document and a habit disagree, this
+- Apply this rule across all active repositories. Where this document and a habit disagree, this
   document wins.
 - **New study-specific code is not added to a public repository.** If a change is only meaningful for one
   study, it belongs in the private repository, even when it touches a public module.
-- A public issue that turns out to name a study is transferred, not relabelled.
+- Move active study work privately. Keep closed history in place. Escalate any exposure privately because closing an issue leaves it readable.
 - A public file that mixes both (a generic engine with a study adapter inside) is split when it is next
   touched — the generic half public, the adapter private — rather than left as a precedent.
 
@@ -73,7 +76,7 @@ The rule is new; the public trees predate it. Tracked files whose path names a s
 | `LaclauGPT-Data-Collection` | 763 | 185 |
 | `LaclauGPT-Data-Visualization` | 566 | 204 |
 
-**That is 768 paths on the wrong side of a rule written today.** They are not deleted and not moved in
+These 768 paths are candidates for review. A filename alone cannot establish a disclosure. They are not deleted and not moved in
 bulk: some of them are the reproducibility artefact of a published paper (the EP24 pipeline has a DOI), and
 deleting those would damage the record. The migration is tracked in the private repository and proceeds
 module by module, with the "published and frozen" exemption decided per artefact rather than assumed.
@@ -86,4 +89,4 @@ Until a path is migrated or exempted, it stays where it is and does not acquire 
 assemblage **Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet**. Tomi Toivio remains
 responsible for the rule and for every decision it defers; agent wording is a proposal subject to his review.
 
-LaclauGPT
+AI (愛) - Don't Collapse The Wave Function!

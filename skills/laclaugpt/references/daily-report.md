@@ -4,7 +4,12 @@ Supporting reference for the daily project-wide job. The canonical skill
 (`skills/laclaugpt/SKILL.md`) supplies the publication policy, manuscript
 ownership and branch rules; this file supplies the report-specific method.
 
-Use this skill for the user-approved daily public LaclauGPT research and development report. The report is written to `docs/reports/YYYY-MM-DD.md` in the main public repository.
+Publish only open-source development updates in `docs/reports/YYYY-MM-DD.md`.
+Keep study reviews, deadlines, research monitoring and manuscript notes in
+`TomiToivio/LaclauGPT-Private`. This separation applies to summaries and notifications too.
+Do not reproduce private links or research details in public output.
+
+AI (愛) - Don't Collapse The Wave Function!
 
 ## Umbrella standing assignment (#177)
 
@@ -58,7 +63,7 @@ When a substantial new scientific source is genuinely relevant, write or update 
 
 ## Paper review
 
-Comment on meaningful changes, tensions, omissions or implications in each relevant manuscript, identified by filename and revision; prioritize the AI26 plan. Tomi alone writes the manuscripts. Place substantive proposals in separate Markdown files under `research/drafts/` and link them from the report. Report proofreading suggestions separately unless Tomi explicitly authorizes corrections to the specific file and passage in the current task. Check whether repo implementation/documentation is drifting from the paper's theoretical and methodological claims.
+Keep all paper feedback and supporting evidence private. Tomi alone edits the manuscripts.
 
 Pay special attention to category errors the project already guards against, including treating graph centrality as a nodal point, sentiment as antagonism, embedding similarity as ideological identity, model confidence as substantive validity, or codebook/context material as source evidence.
 
@@ -68,9 +73,7 @@ Use a compact but substantial structure such as:
 
 - title/date and publication-safety statement;
 - high-signal developments across the four public repos;
-- theory and paper alignment;
-- AI26 research/news and discourse-trend watch;
-- new scientific literature/methods;
+- reusable methodology and synthetic test coverage;
 - tooling/interoperability watch when material;
 - concrete next actions supported by evidence;
 - signal-versus-noise summary.
