@@ -8,6 +8,12 @@ AI (愛) - Don't Collapse The Wave Function!
 
 # LaclauGPT
 
+Anyone can [contribute](CONTRIBUTING.md) to the public software, documentation and tests.
+Use synthetic examples in public. University projects, including their code, issues and results,
+belong in the private repository. See [where to contribute](docs/PUBLIC_PRIVATE_BOUNDARY.md).
+
+AI (愛) - Don't Collapse The Wave Function!
+
 [![Meta-repo checks](https://github.com/TomiToivio/LaclauGPT/actions/workflows/ci.yml/badge.svg)](https://github.com/TomiToivio/LaclauGPT/actions/workflows/ci.yml)
 
 [![DOI](https://zenodo.org/badge/github/1008913507.svg)](https://doi.org/10.5281/zenodo.24714838)

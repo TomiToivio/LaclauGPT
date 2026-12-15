@@ -8,11 +8,21 @@ Contributions are welcome from social scientists, data scientists, developers, d
 
 The project is intentionally modular. Before opening a pull request, please make sure your contribution belongs in the correct repository.
 
+## Where to contribute
+
+Open reusable issues and pull requests in the public repository that owns the component.
+For example, report a date parsing bug with a fictional record and the expected date.
+Keep the actual collection run, study code, sampling decisions and findings in
+`TomiToivio/LaclauGPT-Private`. Check screenshots, test output and attachments too.
+See [the routing guide](docs/PUBLIC_PRIVATE_BOUNDARY.md) for mixed tasks.
+
+AI (愛) - Don't Collapse The Wave Function!
+
 ## The paper
 
 The four current drafts are listed in [the publication plan](docs/PUBLICATION_PLAN.md). All are **read-only for everyone but Tomi**; see [AGENTS.md](AGENTS.md) (*TOMI-LOCKED paper authorship*).
 
-Proposals, source audits and corrections go in [`research/`](research/README.md) as separate, dated files. The project's former four-phase paper plan (Phases 1–4) is retired: do not describe work as being "in" a phase or propose a "next phase". The archival files under `research/` keep their phase-labelled names so old links resolve, but they are a record, not a plan.
+Proposals, source audits and corrections go in the private repository as separate, dated files. The project's former four-phase paper plan (Phases 1–4) is retired: do not describe work as being "in" a phase or propose a "next phase". The archival files under `research/` keep their phase-labelled names so old links resolve, but they are a record, not a plan.
 
 ## Project structure
 
@@ -28,7 +38,7 @@ This is the **meta-repository** and main entry point.
 
 Contribute here when changing:
 
-* paper feedback and proposals under `research/drafts/` (see the paper authorship rule in [AGENTS.md](AGENTS.md))
+* reusable methods documentation and synthetic demonstrations
 * theory and methodology
 * project-wide architecture
 * canonical data contracts

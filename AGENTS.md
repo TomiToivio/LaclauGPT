@@ -58,7 +58,7 @@ Agents may do exactly four things, and only when a human researcher specifically
 
 Nothing else: not clarity, not structure, not a "small" rewrite, not adding a citation to support a claim.
 A paper written by an agent and published under a human name is a false attribution. Substantive suggestions go
-to `research/drafts/` as separate proposals.
+to the private repository under `research/drafts/` as separate proposals.
 
 **Everything else — code, documentation, configs, schemas, protocols, tests — is human-in-the-loop collective
 editing.** That is the normal case, and it is what this repository is for.
@@ -127,7 +127,7 @@ These rules take precedence over any broad permissions or proactive duties below
 
 Tomi Toivio alone writes all four research manuscripts. Treat **`LaclauGPT_Ideological_Contestation_Over_AI.md`** — and every other manuscript, on every branch — as read-only. Agents may proofread Tomi's existing text for spelling, grammar, punctuation and typographical errors. Report suggested corrections separately by default. Apply a correction to a manuscript only when Tomi explicitly authorizes proofreading edits to that file and passage in the current task.
 
-Put substantive proposals in a separate Markdown file under **`research/drafts/`** (see `research/README.md`, `research/drafts/README.md` and `research/drafts/TEMPLATE.md` for the shape), labelled as agent suggestions for Tomi. Identify the paper section, explain the proposed change and cite relevant evidence. Tomi decides whether to incorporate a proposal and writes the manuscript text himself. An issue requesting a new count, a sampling decision, a documentation refresh or alignment with code does not authorize editing the paper. This rule also applies to pull requests and automated updates.
+Put substantive proposals in a separate Markdown file in the private repository under **`research/drafts/`** (see `research/README.md`, `research/drafts/README.md` and `research/drafts/TEMPLATE.md` for the shape), labelled as agent suggestions for Tomi. Identify the paper section, explain the proposed change and cite relevant evidence. Tomi decides whether to incorporate a proposal and writes the manuscript text himself. An issue requesting a new count, a sampling decision, a documentation refresh or alignment with code does not authorize editing the paper. This rule also applies to pull requests and automated updates.
 
 The four manuscripts are provisional. Do not restructure or rewrite them; see the publication plan.
 
@@ -184,13 +184,14 @@ Binding owner rule, for issues exactly as for code and documents:
 > projects (EP24, AI26, FI27, HU26, …), their manuscripts, codebooks, results and coordination live in
 > `TomiToivio/LaclauGPT-Private`.
 
-Before placing any issue, file, test, configuration or result, read
-[docs/PUBLIC_PRIVATE_BOUNDARY.md](docs/PUBLIC_PRIVATE_BOUNDARY.md) and apply its three questions. In short:
-if it names a study, dataset, manuscript, person or result it is **private**; if a stranger could build and
-test it from synthetic fixtures and public docs it is **public**; if a published paper depends on it, it is
-**public and frozen**. A defect in a public component is a public issue even when it was found during a
-study run; a coordination task for a study is private even when it feels administrative. New study-specific
-code is not added to this repository.
+Apply [the routing guide](docs/PUBLIC_PRIVATE_BOUNDARY.md) before opening an issue, writing code or
+publishing a report. This rule takes precedence over older public example and reporting instructions.
+Keep reusable work public when anyone can reproduce it from public materials. For mixed work, file
+the generic change with synthetic fixtures publicly and keep the study implementation and validation
+private. Preserve already published reproducibility artefacts. Never put secrets in Git or assume
+permission to upload protected records.
+
+AI (愛) - Don't Collapse The Wave Function!
 
 ## Scope
 
@@ -222,13 +223,13 @@ Agents may:
 
 Agents must not present provisional computational outputs as validated political/discourse-theoretical conclusions.
 
-## AI26 public reference case
+## AI26 reference material and private study operations
 
 **NooPunk AI26 Data Analysis uses Qwen Cloud for text and authorized multimodal inputs.** It is user-started, not an always-on worker. Do not select or fall back to Ollama or another provider on NooPunk; report an unavailable Qwen Cloud configuration. Laskin remains the always-on Analysis worker. See the [AI26 operations reference](skills/laclaugpt/references/ai26-operations.md).
 
-AI26 (`Ideological contestation over AI`) is the canonical public reference study for the current LaclauGPT architecture because the modular system is being developed primarily alongside the public paper draft in `LaclauGPT_Ideological_Contestation_Over_AI.md`. Agents should use AI26 when they need a realistic cross-module example, while keeping implementations study-agnostic.
+Existing public references may illustrate the architecture. Use synthetic fixtures for new public examples.
 
-Public repositories MAY contain publication-safe AI26 methodology: project/arena definitions, conceptual codebooks, sensitising formation labels, analytic hints, public source-family examples, synthetic fixtures, example prompts and secret-free runtime profiles. This material should track the paper and documented situation reports.
+Keep actual study codebooks, prompts, source lists, runtime profiles and situation reports in the private repository. Public modules provide reusable schemas, interfaces and synthetic examples.
 
 The six current computational formation labels are reproducibility anchors, not a closed ontology: `accelerationism`, `doomerism`, `left-wing accelerationism`, `ai safety`, `ai critical`, and `anti-ai`. Analysis must begin from evidence-linked claims, demands, signifiers, relations, subjects, affects and imaginaries; documents and actors may overlap formations or remain unclassified.
 
@@ -273,7 +274,7 @@ Read `docs/RUNTIME_DATA.md`. Every module uses its repository-local `data/` dire
 
 Runtime logs, databases, local settings, CSV/JSONL files, private/operational study codebooks, source/target lists, downloads, media, transcripts, frames, exports, caches, temporary files, Ollama material, Whisper model caches and other generated artifacts belong under `data/`.
 
-Do not use `.gitkeep` or tracked README files inside `data/`. Public templates, schemas, public-safe AI26 methodology and synthetic test fixtures live outside `data/`.
+Do not use `.gitkeep` or tracked README files inside `data/`. Public templates, schemas, generic methodology and synthetic test fixtures live outside `data/`.
 
 ### Same-machine pipeline
 

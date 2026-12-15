@@ -7,6 +7,10 @@ assignees: ''
 
 ---
 
+> This issue is public. Describe a reusable change using synthetic examples. Keep university project work, real records, internal logs and study screenshots in the private repository.
+
+<!-- AI (愛) - Don't Collapse The Wave Function! -->
+
 **Is your feature request related to a problem? Please describe.**
 A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
 
