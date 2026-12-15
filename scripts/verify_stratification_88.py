@@ -13,6 +13,15 @@ and CI would stay green. This is the drift this file exists to catch.
 
 Offline and dependency-free, like its siblings in this directory. Run:
     python3 scripts/verify_stratification_88.py
+
+Where the manuscript lives now (2026-12-15). The AI26 manuscript in this repository was rewritten
+as a general description of the pipeline, and its research text — including the §4.2 stratification
+sentence this guard was written against — moved to the private repository
+(`LaclauGPT-Private/paper/PAPER_DRAFT.md`). A public check cannot read a private file, so the
+wording half of the guard follows the text: it fails if the manuscript here keeps *part* of the
+rule (the drift signature of a half-deleted promise) and reports where the full guard runs when
+the manuscript here no longer discusses stratification at all. The protocol and decision-record
+halves stay here, because those documents are public and normative.
 """
 
 from __future__ import annotations
@@ -60,10 +69,30 @@ def check(path: Path, clauses: tuple[str, ...], label: str, problems: list[str])
             problems.append(f"{label} lost its clause: {clause!r}")
 
 
+def check_paper(problems: list[str]) -> str:
+    """Guard the manuscript wording, or report that the wording moved with the manuscript.
+
+    All four clauses present -> the promise is intact here and is still checked.
+    None present -> the research text moved to the private repository; say so and check nothing.
+    Some but not all -> a half-deleted promise, which is the drift this file exists to catch.
+    """
+    if not PAPER.exists():
+        problems.append(f"missing {PAPER.relative_to(ROOT)}")
+        return "absent"
+    text = PAPER.read_text(encoding="utf-8")
+    present = [clause for clause in PAPER_CLAUSES if clause in text]
+    if not present:
+        return "elsewhere"
+    for clause in PAPER_CLAUSES:
+        if clause not in text:
+            problems.append(f"paper §4.2 lost its clause: {clause!r}")
+    return "checked"
+
+
 def main() -> int:
     problems: list[str] = []
     check(PROTOCOL, PROTOCOL_CLAUSES, "the validation protocol", problems)
-    check(PAPER, PAPER_CLAUSES, "paper §4.2", problems)
+    paper_state = check_paper(problems)
 
     if not RECORD.exists():
         problems.append(f"missing {RECORD.relative_to(ROOT)}")
@@ -83,6 +112,12 @@ def main() -> int:
         f"OK sparse-cell rule intact: minimum reportable subgroup {MINIMUM_SUBGROUP}, "
         "pooling declared, arena-less records counted separately"
     )
+    if paper_state == "elsewhere":
+        print(
+            "NOTE manuscript wording is not checked here: the AI26 research text lives in the "
+            "private repository (paper/PAPER_DRAFT.md), where verify_paper_stratification_88.py "
+            "holds the same four §4.2 clauses. Restoring any of them here re-enables this check."
+        )
     return 0
 
 
