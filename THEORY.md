@@ -217,6 +217,17 @@ interpretation_policy:
   sentiment_is_not_affective_investment: true
 ---
 
+## Owner directive 2026-12-15 (#380): core analysis boundary
+
+The canonical core ontology, theory and method consist exclusively of Phase 1 (Kress and van Leeuwen's Multimodal Social Semiotics) and Phase 2 (Laclau and Mouffe's Discourse Theory). Phase 0 is technical preprocessing. Phase 3 is optional, experimental, explicitly opt-in and disabled by default; its dependencies, fields and failures must never block the core. All additional theoretical/methodological extensions, including Discursive-Material Knot, Assemblage Theory, New Materialism, ANT and systems theory/cybernetics, belong to Phase 3. No CDA in the core. Basic graph representation, normalization, structured outputs and ordinary validation remain supporting infrastructure. Weatherby, computational structuralism and PRH may support methodological justification, not add mandatory methods.
+
+December 31 priorities are validated core operation, EP24 compatibility/reprocessing and AI26 project plan (Ideological Contestation Over AI, no Assemblage Theory). Advanced research belongs to AC/DT Discourse Machine and a later, unspecified deadline. Preserve existing experimental artifacts and locked core behavior; no destructive migration or manuscript editing. The #293 explicit owner approval gate for both core ontologies remains in force. Phase numbering refers to analysis, not publication sequence. This directive supersedes conflicting older scope and priority statements.
+
+Collaborative revision by Tomi Toivio + LaclauGPT + Language + Internet.
+
+AI (愛) - Don't Collapse The Wave Function!
+
+
 # THEORY.md
 
 ## Purpose
