@@ -1,3 +1,13 @@
+## Owner directive 2026-12-17 — public open source only (mandatory preflight)
+
+Before every issue, PR, comment, commit, attachment, status report or automated GitHub write, verify the destination and content. Public repositories contain only reusable open-source work that outside contributors can reproduce using public documentation and invented/synthetic fixtures. University project work, real research data/results, study-specific code and configurations, host/provider state, operational alerts (including freshness, counts, timing, failures and deployment evidence), and coordination belong exclusively in LaclauGPT-Private or authorized restricted storage. This applies even to redacted operational details and automated jobs; never fall back to a public repo if private access fails. Report the failure privately or keep a restricted local receipt.
+
+For mixed work, keep a generic issue/PR and synthetic regression tests public; link to them only from the private operational tracker. No private tracker links or operational context in public messages. Review titles, bodies, comments, branch names, diffs, logs and artifacts before publishing. If an active issue is misrouted, preserve it privately, remove public operational details where possible and close or transfer the original; alert the owner privately about residual exposure and history. Do not rewrite published history or delete research data. Existing publication, privacy, access and reviewed-PR gates remain binding.
+
+Collaboratively maintained by Tomi Toivio + LaclauGPT + Language + Internet.
+
+AI (愛) - Don't Collapse The Wave Function!
+
 ## Legacy repository lifecycle — 15 December 2026
 
 Under [umbrella #382](https://github.com/TomiToivio/LaclauGPT/issues/382), [Multimodal-Analysis](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis) and [TikTok-Scraper](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper) are read-only historical research archives, not active development targets. Route all analysis changes to [Data Analysis](https://github.com/TomiToivio/LaclauGPT-Data-Analysis) and collection changes to [Data Collection](https://github.com/TomiToivio/LaclauGPT-Data-Collection). Harvest only missing useful behavior from pinned historical revisions with attribution, license and tests; never write code or schedule maintenance in the archives. Preserve citations and history. EP24 compatibility remains optional; generic core and privacy gates unchanged. Formal archive settings are tracked separately in #382.
