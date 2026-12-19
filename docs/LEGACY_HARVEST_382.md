@@ -1,13 +1,11 @@
-# Legacy harvest and retirement audit (#382)
+# Archive inventory and harvest decisions · [#391](https://github.com/TomiToivio/LaclauGPT/issues/391)
 
-**Status:** audit record. Read-only inspection of both legacy repositories at pinned revisions, compared
-against the active destinations. No code was copied in this pass; the ports that exist were landed earlier
-with per-file provenance, and that record is the evidence below.
+Compared the final archive revisions against the active destinations linked below. The filename retains the earlier audit number for stable links.
 
-| Legacy source | Pinned | Active destination |
+| Source | Frozen revision | Active destination |
 |---|---|---|
-| `LaclauGPT-Multimodal-Analysis` | `7655b88db000` (2026-12-15T05:09Z) | `LaclauGPT-Data-Analysis` |
-| `LaclauGPT-TikTok-Scraper` | `e7b819574d1b` (2026-12-14T16:04Z) | `LaclauGPT-Data-Collection` |
+| Multimodal Analysis | `5978efc74cf30cd985b4670f133170d2d581c426` | Data Analysis |
+| TikTok Scraper | `43a90a6bd22d6c035088b0fcf2d3c42db2961974` | Data Collection |
 
 ## 1. What the destination already records
 
@@ -23,27 +21,23 @@ Supporting evidence of the port:
   (`allas.py`, `import_sources.py`, `input.schema.json` all present);
 - `analytical_strategies/discourse_network_analysis/` — the DNA successor, with a feature-parity document.
 
-## 2. Legacy modules with no destination equivalent
+## 2. Modules outside the original snapshot
 
 Eleven root modules of the Multimodal repository are **not** in `PROVENANCE.json`. Each is listed with a
-decision, and none was ported in this pass:
+decision. [Analysis #957](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/pull/957) covers eligibility and scope.
 
 | Legacy module | What it does | Decision | Why |
 |---|---|---|---|
-| `ep24_eligibility.py` | non-blocking stage eligibility (#342): a partial upstream stage no longer halts the run | **port** — recommended next | a real defect fix, not a method; needs destination tests on the stage runner |
-| `ep24_scope.py` | the set of active numbered stages (#380) | **port** — recommended next | pipeline configuration, small and testable |
-| `ep24_status_identity.py` | status-tool identity arithmetic, split out of a CLI's import side effects | **port** — recommended next | pure helper; removing import side effects is always safe to add |
-| `roihu_frames.py` | pure helpers (`_clean_document`, `_bounded`) duplicated across two runners | **port** — recommended next | pure functions with no I/O; duplication is the only cost today |
-| `ep24_logging.py` / `ep24_logs.py` | one log directory and filename convention (#324) | **adapt** | the legacy pair is two versions of one idea; merging them is a review decision, not a copy |
+| `ep24_eligibility.py` | stage eligibility | already ported | `ep24_compat/eligibility.py` supports offline review |
+| `ep24_scope.py` | stage selection | already ported | `ep24_compat/scope.py` isolates historical rules |
+| `ep24_status_identity.py` | reporting arithmetic | already ported | `ep24_compat/status_identity.py` avoids CLI side effects |
+| `roihu_frames.py` | row cleanup and bounded text | defer | Frozen runners retain local helpers. Use `modality_windows.bounded_text` for current windows. No new dataframe dependency. |
+| `ep24_logging.py` / `ep24_logs.py` | log conventions | obsolete | `multimodality/logging_setup.py` owns the current convention |
 | `ep24_graph_aggregate.py` | cross-video aggregation of the step-8 event layer (#380) | **defer** | EP24-specific analytical output; belongs to the EP24 pipeline package, and Phase 3 analysis is out of scope |
 | `ep24_sna_aggregate.py` | cross-video aggregation of social events (#380) | **defer** | same reason; the generic core must stay clean |
 | `roihu_discourse_network.py` | step 7 DNA extraction for the Roihu runner | **defer** | superseded by `analytical_strategies/discourse_network_analysis/`; porting would give two DNA implementations |
 | `roihu_sna.py` | step 8 SNA for the Roihu runner | **defer** | same: the strategy package is the home, not the runner |
 | `source_record.py` | "universal minimal MongoDB source-record contract" (#438) | **already present, obsolete as a module** | the contract lives as `LaclauGPT/schemas/mongodb_source_record_v1.json`; a second Python copy would be a second source of truth |
-
-The four "port" items are small, pure and testable, which is why they are recommended; they are not done here
-because each needs a destination-side test and a review, and the December priorities take precedence over
-optional legacy enhancement.
 
 ## 3. TikTok scraper → Data Collection
 
@@ -58,38 +52,23 @@ The entire legacy repository is nineteen files. Its two functional parts are alr
 No capture-permission, platform-access or analysis-in-Collection change is implied: the destination already
 owns those boundaries.
 
-## 4. Routing and dependency audit
+## 4. Archive status and routing
 
-- **Active Hermes cron jobs: 17, of which 0 reference either legacy repository.** The only mentions in the
-  cron tree are in archived *output logs* from 2026-12-12, which are history, not configuration.
-- **No systemd unit and no crontab entry on this host references either repository.**
-- The umbrella `AGENTS.md` routes all work to the active repositories; this document is the pointer for why.
+GitHub reported both sources as archived on 19 December 2026. Both cited repositories resolve at their original URLs. No open legacy issues were returned. The notices on the default branches link to the earlier tracker #382. Follow [#391](https://github.com/TomiToivio/LaclauGPT/issues/391) for current work. Preserve the notices in place.
 
-## 5. Archival notices
+| Source | Reader and agent notices | Destination inventory |
+|---|---|---|
+| [Multimodal Analysis](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis) | [README](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis/blob/5978efc74cf30cd985b4670f133170d2d581c426/README.md) · [AGENTS](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis/blob/5978efc74cf30cd985b4670f133170d2d581c426/AGENTS.md) | [Data Analysis](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/blob/0f7b90fb7153958f726eaa7fdd676aa4642cabd4/docs/LEGACY_HARVEST_382.md) |
+| [TikTok Scraper](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper) | [README](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper/blob/43a90a6bd22d6c035088b0fcf2d3c42db2961974/README.md) · [AGENTS](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper/blob/43a90a6bd22d6c035088b0fcf2d3c42db2961974/AGENTS.md) | [Data Collection](https://github.com/TomiToivio/LaclauGPT-Data-Collection/blob/e60565fdbea687fe1611bd49242e57b7e9722f51/docs/LEGACY_HARVEST_382.md) |
 
-Not duplicated here: both repositories already have an open, reviewed PR adding the ARCHIVED LEGACY notice to
-`README.md` and `AGENTS.md` — Multimodal **#461**, TikTok **#39**. Merging them is the notice step; this
-document is the harvest step beside it.
+At hub revision `a52819aa1a3e9f89793670d7851b45d691f19673` and the linked destination baselines, the tracked queue, cron, workflow and dependency files showed no active job targeting either archive. Data Analysis retains two historical Git submodules. Their gitlinks pin commits. Never update them with `--remote`. Registry branch labels describe provenance. The default pipeline requires neither checkout. This review covers repository files only.
 
-## 6. What remains, and who can do it
+## 5. Destination changes for review
 
-| Item | Owner |
-|---|---|
-| Merge the two archival-notice PRs (#461, #39) | maintenance review |
-| Port the four recommended modules, each with destination tests | a later reviewed change per module |
-| Decide the `ep24_logging` / `ep24_logs` merge | code review |
-| Archive both repositories in GitHub settings | **owner** — a settings change with no agent substitute; do not claim it as done |
+- [Analysis #991](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/pull/991) adapts the current-record allowlist in `roihu_postprocess.py` and `tests/test_step5_evidence_packet.py` into optional evidence windows. It checks checkout drift and rejects mutable imports. Prior [round-trip](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/pull/966) and [pipeline tests](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/pull/968) cover the compatibility boundary. Local synthetic checks passed 108 tests.
+- [Collection #784](https://github.com/TomiToivio/LaclauGPT-Data-Collection/pull/784) adapts `Firefox/background.js` general-search filtering before native ID deduplication in the canonical TikTok parser. Local synthetic checks passed 32 tests. Keep browser permissions and the approved capture API unchanged. Do not port autonomous browsing loops.
+- Both ports use Tomi Toivio / LaclauGPT sources. All five repositories have byte-identical CC0 1.0 license texts. Default phases remain technical preprocessing, multimodal social semiotics and discourse theory. Additional methods stay opt-in.
 
-## 7. Explicitly not done
+Collaboratively maintained by Tomi Toivio + LaclauGPT + Language + Internet.
 
-No repository renamed, deleted, rewritten or relocated. No dataset, credential, private configuration or
-restricted EP24 material imported. Nothing in the legacy repositories was edited by this audit; the notices
-belong to the two PRs named above.
-
----
-
-**Human-in-the-loop editing note.** This Markdown is written collaboratively by the collective intelligence
-assemblage **Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet**. Tomi Toivio remains
-responsible for scientific decisions and final text; agent contributions are proposals subject to human review.
-
-LaclauGPT
+AI (愛) - Don't Collapse The Wave Function!

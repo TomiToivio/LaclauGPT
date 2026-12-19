@@ -35,10 +35,8 @@ boundaries are also the permission boundaries.
 
 | Repository | Role | Why it still exists |
 | --- | --- | --- |
-| [LaclauGPT-Multimodal-Analysis](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis) | Archival (paused) | The original EP24 multimodal pipeline, run as batch jobs on CSC Roihu. Active development was paused when Stage 1 social semiotics was consolidated into Data Analysis; the repository remains the record of how the published EP24 results were produced. |
-| [LaclauGPT-TikTok-Scraper](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper) | Archival (unmaintained) | The EP24 TikTok collector, published for research documentation. Platform changes have made it unreliable; Data Collection owns acquisition now. |
-
-Harvest status for both archival repositories — what was ported with per-file provenance, the eleven unported modules and a decision for each, and what remains: [`LEGACY_HARVEST_382.md`](LEGACY_HARVEST_382.md).
+| [LaclauGPT-Multimodal-Analysis](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis) | Archival (GitHub archived) | The original EP24 multimodal pipeline, run as batch jobs on CSC Roihu. Active development was paused when Stage 1 social semiotics was consolidated into Data Analysis; the repository remains the record of how the published EP24 results were produced. |
+| [LaclauGPT-TikTok-Scraper](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper) | Archival (GitHub archived) | The EP24 TikTok collector, published for research documentation. Platform changes have made it unreliable; Data Collection owns acquisition now. |
 | [ACDT](https://github.com/TomiToivio/ACDT) | Archival (placeholder) | A reserved name with a one-line description and no content. It exists so the acronym is not claimed by someone else; it is not a codebase and nothing should be built there without an owner decision. |
 
 Neither archival repository accepts code changes. Authorized reproduction runs do not authorize changes to archival code. All fixes belong in active destinations.
@@ -102,8 +100,10 @@ collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsin
 Language + Internet. Human participants retain agency, editorial authority and responsibility.
 AI-assisted contributions are attributed to LaclauGPT.
 
-## Owner directive #382 (2026-12-15)
+## Archive routing · #391
 
-[Multimodal-Analysis](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis) and [TikTok-Scraper](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper) are read-only paper-cited archives. All fixes and useful ports belong in Data Analysis and Data Collection respectively. No code changes or routine maintenance in the archives. Preserve citations, privacy and optional EP24 compatibility; formal archival is tracked in [#382](https://github.com/TomiToivio/LaclauGPT/issues/382).
+See the [pinned inventory and disposition of remaining modules](LEGACY_HARVEST_382.md).
+
+[Multimodal-Analysis](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis) and [TikTok-Scraper](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper) are read-only paper-cited archives. All fixes and useful ports belong in Data Analysis and Data Collection respectively. No code changes or routine maintenance in the archives. Preserve citations, privacy and optional EP24 compatibility. GitHub marks both repositories archived. Keep them out of task queues and scheduled jobs. See [#391](https://github.com/TomiToivio/LaclauGPT/issues/391).
 
 AI (愛) - Don't Collapse The Wave Function!

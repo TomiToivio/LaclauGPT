@@ -10,7 +10,7 @@ AI (愛) - Don't Collapse The Wave Function!
 
 ## Legacy repository lifecycle — 15 December 2026
 
-Under [umbrella #382](https://github.com/TomiToivio/LaclauGPT/issues/382), [Multimodal-Analysis](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis) and [TikTok-Scraper](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper) are read-only historical research archives, not active development targets. Route all analysis changes to [Data Analysis](https://github.com/TomiToivio/LaclauGPT-Data-Analysis) and collection changes to [Data Collection](https://github.com/TomiToivio/LaclauGPT-Data-Collection). Harvest only missing useful behavior from pinned historical revisions with attribution, license and tests; never write code or schedule maintenance in the archives. Preserve citations and history. EP24 compatibility remains optional; generic core and privacy gates unchanged. Formal archive settings are tracked separately in #382.
+Under [umbrella #391](https://github.com/TomiToivio/LaclauGPT/issues/391), [Multimodal-Analysis](https://github.com/TomiToivio/LaclauGPT-Multimodal-Analysis) and [TikTok-Scraper](https://github.com/TomiToivio/LaclauGPT-TikTok-Scraper) are read-only historical research archives, not active development targets. Route all analysis changes to [Data Analysis](https://github.com/TomiToivio/LaclauGPT-Data-Analysis) and collection changes to [Data Collection](https://github.com/TomiToivio/LaclauGPT-Data-Collection). Harvest only missing useful behavior from pinned historical revisions with attribution, license and tests; never write code or schedule maintenance in the archives. Preserve citations and history. EP24 compatibility remains optional; generic core and privacy gates unchanged. GitHub marks both repositories archived. Keep them out of active task queues, periodic jobs and branch-based dependencies.
 
 Collaboratively maintained by Tomi Toivio + LaclauGPT + Language + Internet.
 
@@ -214,7 +214,7 @@ Implementation belongs in the owning modules:
 - Laclauian discourse analysis, directly for text-only sources and after multimodal processing for video sources; other methods are secondary and optional -> `TomiToivio/LaclauGPT-Data-Analysis`
 - dashboards/plots/maps/network visualization -> `TomiToivio/LaclauGPT-Data-Visualization`
 
-**Retired legacy repositories (#382).** `LaclauGPT-Multimodal-Analysis` and `LaclauGPT-TikTok-Scraper` are read-only paper-cited archives. Do not develop, refactor, fix or deploy there; the only permitted edits are their archival notices. Harvest status, the eleven unported modules with a decision each, and what remains: [`docs/LEGACY_HARVEST_382.md`](docs/LEGACY_HARVEST_382.md).
+**Retired legacy repositories (#391).** `LaclauGPT-Multimodal-Analysis` and `LaclauGPT-TikTok-Scraper` are read-only paper-cited archives. The archival notices are in place. Do not edit, deploy or schedule work there. See the pinned inventory and decisions for all eleven modules outside the original snapshot in [`docs/LEGACY_HARVEST_382.md`](docs/LEGACY_HARVEST_382.md).
 
 Storage is deployment infrastructure rather than a module boundary: MongoDB, Redis and S3-compatible object storage may run wherever a deployment requires them, behind each owning module's storage abstraction and the project-wide contract in `docs/STORAGE_BACKEND_CONTRACT.md`. There is no separate storage repository.
 
