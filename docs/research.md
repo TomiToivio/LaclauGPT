@@ -30,9 +30,15 @@ Palonen, M. E. E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarw
 
 [![Paper — Open Access](https://img.shields.io/badge/Paper-Open%20Access-orange)](https://hrcak.srce.hr/352155) · [Article DOI](https://doi.org/10.20901/an.23.06) · [CITATION.cff](https://github.com/TomiToivio/LaclauGPT/blob/main/CITATION.cff)
 
+The published study shows how researchers can use observations of curated feeds and field notes to interpret short election videos. Cite the article for the method and the relevant software release for the tools.
+
 ## Current manuscript · unpublished
 
-[**LaclauGPT: Ideological contestation over AI**](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI.md) is Tomi Toivio's current draft and remains his alone to write and edit. Its claims and methods are provisional; it is not the published EP24 article.
+[**LaclauGPT: Ideological contestation over AI**](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI.md) is Tomi Toivio's current draft and remains his alone to write and edit. It asks how elite, parliamentary and grassroots actors connect AI to competing social demands. Accelerationism, existential risk and critical perspectives are starting points for comparison. Their prevalence remains an open question.
+
+## HEPP seminar · 21 December 2026
+
+[Download Tomi Toivio’s presentation (PPTX, 15 slides)](https://github.com/TomiToivio/LaclauGPT/raw/refs/heads/main/docs/assets/HEPP-2026-12-21-LaclauGPT.pptx). Follow the example from digital ethnography and collection to multimodal analysis and human review, then [explore the read-only demo](https://laclaugpt.site/).
 
 ## Methodology and research design
 
