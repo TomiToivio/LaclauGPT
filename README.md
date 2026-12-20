@@ -8,6 +8,14 @@ AI (愛) - Don't Collapse The Wave Function!
 
 # LaclauGPT
 
+[Project website](https://tomitoivio.github.io/LaclauGPT/) · [Research and citation](https://tomitoivio.github.io/LaclauGPT/research/) · [Read-only demo](https://laclaugpt.site/)
+
+**Other repositories** · [Data Collection](https://github.com/TomiToivio/LaclauGPT-Data-Collection#readme) · [Data Analysis](https://github.com/TomiToivio/LaclauGPT-Data-Analysis#readme) · [Data Visualization](https://github.com/TomiToivio/LaclauGPT-Data-Visualization#readme)
+
+How does a short video make AI look like a promise or a threat? LaclauGPT helps researchers trace an interpretation from the original material through model annotations to human review.
+
+[Published short-video study](https://hrcak.srce.hr/352155) · [AI contestation draft](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI.md) · [HEPP slides, 21 December 2026 (PPTX)](https://github.com/TomiToivio/LaclauGPT/raw/refs/heads/main/presentations/HEPP-2026-12-21-LaclauGPT.pptx)
+
 Anyone can [contribute](CONTRIBUTING.md) to the public software, documentation and tests.
 Use synthetic examples in public. University projects, including their code, issues and results,
 belong in the private repository. See [where to contribute](docs/PUBLIC_PRIVATE_BOUNDARY.md).
@@ -130,15 +138,24 @@ Separate from the empirical pipeline, agent-society and ideological-formation ex
 
 ## Research and methodology
 
-[Public demo](https://laclaugpt.site/) · [Public bibliography](sources/README.md)
+Palonen et al. (2026) describe AC/DT in a published study of short videos during the 2024 European elections.
+Toivio’s draft asks how elite, parliamentary and grassroots actors give AI competing meanings.
+Critical AI studies, accelerationism and existential risk are starting points for inquiry. The draft
+proposes a research design and makes no claim about which position is most common.
 
+Digital ethnography adds field observations to post-API collection. After technical preprocessing,
+multimodal social semiotics examines how words, images and sound work together. Laclau and Mouffe’s
+discourse theory guides the second stage, linking those observations to demands and collective identities.
+Additional analytical strategies are optional and experimental. Researchers revisit the evidence,
+record uncertainty and decide which interpretations hold.
 
+- [Public bibliography](sources/README.md)
 - [AI26 project plan](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI.md) — unpublished, written and edited only by Tomi Toivio.
 - [Four-manuscript publication plan](docs/PUBLICATION_PLAN.md) — scopes and deadlines.
 - [Author-led open writing and publication](docs/OPEN_WRITING_AND_PUBLICATION.md) — who writes, how agents propose changes, and how preprints and venues are decided.
 - [Theory and methodology](https://github.com/TomiToivio/LaclauGPT/blob/main/THEORY.md) — Ernesto Laclau and Chantal Mouffe, supported by computational social science.
 - [Public bibliography](sources/BIBLIOGRAPHY.md) — metadata and DOIs only; the reading notes are private.
-- [Research website](https://tomitoivio.github.io/LaclauGPT/) · [Public demo](https://laclaugpt.site/) · [Roadmap](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/ROADMAP.md).
+- [Roadmap](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/ROADMAP.md).
 
 The [public demo](https://laclaugpt.site/) is the AI26 dashboard reading an approved, disclosure-reviewed
 extract: AI26 records only, an explicit field allowlist, no EP24, no row-level research data and no private

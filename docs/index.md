@@ -9,7 +9,7 @@ description: Open research infrastructure for computational discourse analysis.
 <h1>LACLAU<span>GPT</span></h1>
 <p class="tagline">One pipeline. Many research projects.</p>
 <p class="lede">Open-source AC/DT (Anarcho-Computational/Discourse-Theoretical) research data collection, analysis and visualization. Originally created by Tomi Toivio in HEPP for EP24. Human interpretation remains at the centre.</p>
-<div class="actions"><a class="button primary" href="{{ '/research/' | relative_url }}">Research &amp; citation</a><a class="button" href="{{ '/project/' | relative_url }}">Explore the pipeline</a><a class="button" href="https://github.com/TomiToivio/LaclauGPT">GitHub ↗</a><a class="button" href="https://doi.org/10.5281/zenodo.24714838">Zenodo DOI ↗</a><a class="button" href="https://hrcak.srce.hr/352155">Open access paper ↗</a></div>
+<div class="actions"><a class="button primary" href="{{ '/research/' | relative_url }}">Research &amp; citation</a><a class="button" href="{{ '/project/' | relative_url }}">Explore the pipeline</a><a class="button" href="https://github.com/TomiToivio/LaclauGPT">GitHub ↗</a><a class="button" href="https://doi.org/10.5281/zenodo.24714838">Zenodo DOI ↗</a><a class="button" href="https://hrcak.srce.hr/352155">Published study ↗</a></div>
 <p><a href="https://github.com/TomiToivio/LaclauGPT/blob/main/docs/ACDT_RESEARCH_STEWARDSHIP.md">Methodology and data stewardship</a> · <a href="https://laclaugpt.site/">Public demo</a> (approved public material only; no EP24 data).</p>
 <div class="signal" aria-hidden="true"><span>DA</span></div>
 </section>
@@ -18,10 +18,10 @@ description: Open research infrastructure for computational discourse analysis.
 <h2>Distributed research infrastructure</h2>
 <p>LaclauGPT is a distributed research infrastructure. Its components have different deployment requirements: collection needs a desktop environment for browser-based acquisition, large-scale textual and multimodal analysis requires supercomputing or substantial GPU resources, and visualization needs a web server to make results accessible to researchers. Separate repositories allow each component to be developed and deployed on suitable infrastructure while interoperating through shared data contracts. Co-located deployments are also possible when resources permit.</p>
 <div class="cards">
-<article><span>SCIENTIFIC HUB</span><h3>LaclauGPT</h3><p>Theory, methodology, manuscript and shared data contracts.</p><a href="https://github.com/TomiToivio/LaclauGPT">Repository ↗</a></article>
-<article><span>01 / COLLECTION · DESKTOP</span><h3>Data Collection</h3><p>Acquire and normalize source material and retain provenance.</p><a href="https://github.com/TomiToivio/LaclauGPT-Data-Collection">Repository ↗</a></article>
-<article><span>02 / ANALYSIS · GPU / HPC</span><h3>Data Analysis</h3><p>Evidence-linked LLM-assisted discourse analysis.</p><a href="https://github.com/TomiToivio/LaclauGPT-Data-Analysis">Repository ↗</a></article>
-<article><span>03 / VISUALIZATION · WEB SERVER</span><h3>Data Visualization</h3><p>Research dashboards, networks and human review.</p><a href="https://github.com/TomiToivio/LaclauGPT-Data-Visualization">Repository ↗</a></article>
+<article><span>SCIENTIFIC HUB</span><h3>LaclauGPT</h3><p>Theory, methodology, manuscript and shared data contracts.</p><a href="https://github.com/TomiToivio/LaclauGPT#readme">README ↗</a></article>
+<article><span>01 / COLLECTION · DESKTOP</span><h3>Data Collection</h3><p>Pair post-API collection with digital ethnography. Preserve the source and context of each observation.</p><a href="https://github.com/TomiToivio/LaclauGPT-Data-Collection#readme">README ↗</a></article>
+<article><span>02 / ANALYSIS · GPU / HPC</span><h3>Data Analysis</h3><p>Study how speech, images and sound work together, then trace how they connect political demands.</p><a href="https://github.com/TomiToivio/LaclauGPT-Data-Analysis#readme">README ↗</a></article>
+<article><span>03 / VISUALIZATION · WEB SERVER</span><h3>Data Visualization</h3><p>Compare provisional annotations with the evidence. Researchers decide which interpretations hold.</p><a href="https://github.com/TomiToivio/LaclauGPT-Data-Visualization#readme">README ↗</a></article>
 </div>
 <p>Collection → Analysis → Visualization · <a href="https://github.com/TomiToivio/LaclauGPT/blob/main/docs/CANONICAL_DATA_CONTRACT.md">Shared canonical data contract</a>.</p>
 </section>
@@ -39,8 +39,8 @@ description: Open research infrastructure for computational discourse analysis.
 </section>
 <section class="section">
 <div class="kicker">03 / PUBLIC DEMO</div>
-<h2>See the visualization layer on an approved extract</h2>
-<p><a href="https://laclaugpt.site/">laclaugpt.site</a> runs the AI26 dashboard on a disclosure-reviewed demo extract. It is a demonstration of how collected records, annotations and evidence become a view — not a data release.</p>
+<h2>Explore the read-only dashboard</h2>
+<p><a href="https://laclaugpt.site/">laclaugpt.site</a> runs the AI26 dashboard on a disclosure-reviewed demo extract. Try a filter and compare the network with the available evidence in the records view. A connection is a prompt for investigation. The demo does not publish the research dataset.</p>
 <div class="cards">
 <article><span>DATASET SCOPE</span><h3>AI26 only</h3><p>AI26 records from the approved platforms and window, reduced to an explicit field allowlist: source URL, timestamps and the analysis fields the views draw. EP24 is refused rather than filtered, and no other study enters the bundle.</p></article>
 <article><span>WHAT IS HELD BACK</span><h3>Everything else</h3><p>Raw payloads, media references, native ids, review state, provenance internals and all row-level research data stay in controlled storage. Captions, quotations and small groups were reviewed for re-identification before release.</p></article>
@@ -84,7 +84,9 @@ Palonen, M. E. E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarw
 
 [Current unpublished manuscript](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI.md) · [Theory and methodology](https://github.com/TomiToivio/LaclauGPT/blob/main/THEORY.md) · [Citation metadata](https://github.com/TomiToivio/LaclauGPT/blob/main/CITATION.cff)
 
-The draft is written and edited only by Tomi Toivio. Software evolves continuously; historical phases are archived.
+Tomi Toivio’s draft proposes a study of competing interpretations of AI across elite, parliamentary and grassroots discourse. The published paper above examines election videos.
+
+[HEPP seminar slides, 21 December 2026 (PowerPoint)](https://github.com/TomiToivio/LaclauGPT/raw/refs/heads/main/presentations/HEPP-2026-12-21-LaclauGPT.pptx) · [How the analysis works]({{ '/project/' | relative_url }})
 
 > Model outputs are provisional evidence-linked interpretations, not final scientific findings. Human researcher validation is essential.
 
