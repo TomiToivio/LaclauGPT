@@ -38,7 +38,7 @@ The published study shows how researchers can use observations of curated feeds 
 
 ## HEPP seminar · 21 December 2026
 
-[Download Tomi Toivio’s presentation (PPTX, 15 slides)](https://github.com/TomiToivio/LaclauGPT/raw/refs/heads/main/presentations/HEPP-2026-12-21-LaclauGPT.pptx). Follow the example from digital ethnography and collection to multimodal analysis and human review, then [explore the read-only demo](https://laclaugpt.site/).
+[Download Tomi Toivio’s presentation (PPTX, 15 slides)](https://github.com/TomiToivio/LaclauGPT/raw/refs/heads/main/docs/assets/HEPP-2026-12-21-LaclauGPT.pptx). Follow the example from digital ethnography and collection to multimodal analysis and human review, then [explore the read-only demo](https://laclaugpt.site/).
 
 ## Methodology and research design
 

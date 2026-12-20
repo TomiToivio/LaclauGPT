@@ -14,7 +14,7 @@ AI (愛) - Don't Collapse The Wave Function!
 
 How does a short video make AI look like a promise or a threat? LaclauGPT helps researchers trace an interpretation from the original material through model annotations to human review.
 
-[Published short-video study](https://hrcak.srce.hr/352155) · [AI contestation draft](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI.md) · [HEPP slides, 21 December 2026 (PPTX)](https://github.com/TomiToivio/LaclauGPT/raw/refs/heads/main/presentations/HEPP-2026-12-21-LaclauGPT.pptx)
+[Published short-video study](https://hrcak.srce.hr/352155) · [AI contestation draft](https://github.com/TomiToivio/LaclauGPT/blob/main/LaclauGPT_Ideological_Contestation_Over_AI.md) · [HEPP slides, 21 December 2026 (PPTX)](https://github.com/TomiToivio/LaclauGPT/raw/refs/heads/main/docs/assets/HEPP-2026-12-21-LaclauGPT.pptx)
 
 Anyone can [contribute](CONTRIBUTING.md) to the public software, documentation and tests.
 Use synthetic examples in public. University projects, including their code, issues and results,

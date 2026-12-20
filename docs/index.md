@@ -86,7 +86,7 @@ Palonen, M. E. E., Alekseev, A., Toivio, T., Koljonen, J., Carrilho, K., & Agarw
 
 Tomi Toivio’s draft proposes a study of competing interpretations of AI across elite, parliamentary and grassroots discourse. The published paper above examines election videos.
 
-[HEPP seminar slides, 21 December 2026 (PowerPoint)](https://github.com/TomiToivio/LaclauGPT/raw/refs/heads/main/presentations/HEPP-2026-12-21-LaclauGPT.pptx) · [How the analysis works]({{ '/project/' | relative_url }})
+[HEPP seminar slides, 21 December 2026 (PowerPoint)](https://github.com/TomiToivio/LaclauGPT/raw/refs/heads/main/docs/assets/HEPP-2026-12-21-LaclauGPT.pptx) · [How the analysis works]({{ '/project/' | relative_url }})
 
 > Model outputs are provisional evidence-linked interpretations, not final scientific findings. Human researcher validation is essential.
 
