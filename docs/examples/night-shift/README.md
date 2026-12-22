@@ -11,7 +11,7 @@ With Node 18+ and both reviewed checkouts side by side, run from their parent di
 ~~~sh
 node NooPunk/experiments/night-shift/check.cjs
 node NooPunk/experiments/night-shift/check.cjs --pair > pair.json
-node LaclauGPT/examples/night-shift/compare.cjs pair.json
+node LaclauGPT/docs/examples/night-shift/compare.cjs pair.json
 ~~~
 
 For an exported game, pass its JSON filename to check.cjs instead of --pair. It recomputes every state and compares the entire log. The comparator accepts the fixed pair in off/on order and checks continuity and expected results. A single run cannot establish a general effect.
