@@ -65,6 +65,8 @@ jobs:
           python scripts/verify_codebooks.py
       - name: Verify the shared artifact-location contract (#337)
         run: python scripts/verify_artifact_locations.py
+      - name: Verify the optional Stage 3 Knot reproducibility example (#409)
+        run: python scripts/verify_stage3_knot_409.py
       - name: Verify the unified ontology layer contract (#293)
         run: |
           python scripts/verify_ontology_layers.py

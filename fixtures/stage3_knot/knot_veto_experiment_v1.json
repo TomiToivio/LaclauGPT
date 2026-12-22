@@ -1,0 +1,1218 @@
+{
+ "schema_version": "stage3-knot-experiment/1.0",
+ "issue": "LaclauGPT#409",
+ "companion": "TomiToivio/NooPunk#1358",
+ "engine": "TomiToivio/NooPunk src/social_sim/knot_game.py",
+ "rules_version": "knot-game-v1",
+ "scenario": "Who owns the night shift? — Helsinki, 2045",
+ "seed": 7,
+ "script": [
+  [
+   "lab_oversight",
+   "reroute_compute"
+  ],
+  [
+   "jobs",
+   "bargain_substation"
+  ],
+  [
+   "neighbourhood_power",
+   "reroute_compute"
+  ],
+  [
+   "neighbourhood_power",
+   "reroute_compute"
+  ],
+  [
+   "neighbourhood_power",
+   "reroute_compute"
+  ],
+  [
+   "neighbourhood_power",
+   "reroute_compute"
+  ]
+ ],
+ "changed_variable": "coop_veto",
+ "runs": {
+  "with_veto": {
+   "game": "who-owns-the-night-shift",
+   "rules_version": "knot-game-v1",
+   "seed": 7,
+   "coop_veto": true,
+   "script": [
+    [
+     "lab_oversight",
+     "reroute_compute"
+    ],
+    [
+     "jobs",
+     "bargain_substation"
+    ],
+    [
+     "neighbourhood_power",
+     "reroute_compute"
+    ],
+    [
+     "neighbourhood_power",
+     "reroute_compute"
+    ],
+    [
+     "neighbourhood_power",
+     "reroute_compute"
+    ],
+    [
+     "neighbourhood_power",
+     "reroute_compute"
+    ]
+   ],
+   "events": [
+    {
+     "seq": 0,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 1,
+     "actor": "coop",
+     "action": "link_demand",
+     "demand": "lab_oversight",
+     "resource": "safety_chain",
+     "before": {
+      "safety_chain": [],
+      "trust": {
+       "mesh": 30,
+       "city": 20
+      }
+     },
+     "after": {
+      "safety_chain": [
+       "lab_oversight"
+      ],
+      "trust": {
+       "mesh": 35,
+       "city": 50
+      },
+      "salience": {
+       "lab_oversight": 1
+      }
+     },
+     "rule": "articulation.link_demand",
+     "detail": "new link: \"safe AI\" now = lab_oversight",
+     "event_id": "knot-7dac65f3c4c2cab7"
+    },
+    {
+     "seq": 1,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 1,
+     "actor": "city",
+     "action": "join_coalition",
+     "demand": "",
+     "resource": "coalition",
+     "before": {
+      "allies": [
+       "coop"
+      ]
+     },
+     "after": {
+      "allies": [
+       "coop",
+       "city"
+      ]
+     },
+     "rule": "coalition.join",
+     "detail": "city joins the coalition (link_demand); trust=50",
+     "event_id": "knot-24c97046fc11433c"
+    },
+    {
+     "seq": 2,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 1,
+     "actor": "coop",
+     "action": "reroute_compute",
+     "demand": "",
+     "resource": "cluster",
+     "before": {
+      "cluster_control": "lab_north"
+     },
+     "after": {
+      "cluster_control": "lab_north"
+     },
+     "rule": "capacity.requires_access",
+     "detail": "blocked: the cooperative has no access right to the east feeder",
+     "event_id": "knot-90498df415cdd6a7"
+    },
+    {
+     "seq": 3,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 1,
+     "actor": "lab_north",
+     "action": "transfer_request",
+     "demand": "",
+     "resource": "substation.east",
+     "before": {
+      "substation.east": "locked"
+     },
+     "after": {
+      "substation.east": "locked"
+     },
+     "rule": "veto.operator",
+     "detail": "blocked: the cooperative's operator vetoes the transfer of the east feeder",
+     "event_id": "knot-ec4693511e2372de"
+    },
+    {
+     "seq": 4,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 2,
+     "actor": "coop",
+     "action": "link_demand",
+     "demand": "jobs",
+     "resource": "safety_chain",
+     "before": {
+      "safety_chain": [
+       "lab_oversight"
+      ],
+      "trust": {
+       "mesh": 35,
+       "city": 50
+      }
+     },
+     "after": {
+      "safety_chain": [
+       "lab_oversight",
+       "jobs"
+      ],
+      "trust": {
+       "mesh": 55,
+       "city": 55
+      },
+      "salience": {
+       "lab_oversight": 1,
+       "jobs": 1
+      }
+     },
+     "rule": "articulation.link_demand",
+     "detail": "new link: \"safe AI\" now = lab_oversight, jobs",
+     "event_id": "knot-7a577ee6b4629c66"
+    },
+    {
+     "seq": 5,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 2,
+     "actor": "mesh",
+     "action": "join_coalition",
+     "demand": "",
+     "resource": "coalition",
+     "before": {
+      "allies": [
+       "coop",
+       "city"
+      ]
+     },
+     "after": {
+      "allies": [
+       "coop",
+       "mesh",
+       "city"
+      ]
+     },
+     "rule": "coalition.join",
+     "detail": "mesh joins the coalition (link_demand); trust=55",
+     "event_id": "knot-dab59f6fee8eefb4"
+    },
+    {
+     "seq": 6,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 2,
+     "actor": "coop",
+     "action": "bargain_substation",
+     "demand": "",
+     "resource": "substation.east",
+     "before": {
+      "substation.east": "locked"
+     },
+     "after": {
+      "substation.east": "coop"
+     },
+     "rule": "capacity.ally_opens_substation",
+     "detail": "the coalition opens the locked east substation",
+     "event_id": "knot-5d5735d613f53144"
+    },
+    {
+     "seq": 7,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 3,
+     "actor": "coop",
+     "action": "link_demand",
+     "demand": "neighbourhood_power",
+     "resource": "safety_chain",
+     "before": {
+      "safety_chain": [
+       "lab_oversight",
+       "jobs"
+      ],
+      "trust": {
+       "mesh": 55,
+       "city": 55
+      }
+     },
+     "after": {
+      "safety_chain": [
+       "lab_oversight",
+       "jobs",
+       "neighbourhood_power"
+      ],
+      "trust": {
+       "mesh": 75,
+       "city": 70
+      },
+      "salience": {
+       "lab_oversight": 1,
+       "jobs": 1,
+       "neighbourhood_power": 1
+      }
+     },
+     "rule": "articulation.link_demand",
+     "detail": "new link: \"safe AI\" now = lab_oversight, jobs, neighbourhood_power",
+     "event_id": "knot-7128412989fe0118"
+    },
+    {
+     "seq": 8,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 3,
+     "actor": "coop",
+     "action": "reroute_compute",
+     "demand": "",
+     "resource": "cluster",
+     "before": {
+      "cluster_control": "lab_north"
+     },
+     "after": {
+      "cluster_control": "coop"
+     },
+     "rule": "deterritorialisation.reroute",
+     "detail": "compute is rerouted onto the cooperative's grid (new dependency)",
+     "event_id": "knot-440a60c955c4473b"
+    },
+    {
+     "seq": 9,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 3,
+     "actor": "dispatcher",
+     "action": "shed_load",
+     "demand": "",
+     "resource": "power.residential",
+     "before": {
+      "power.residential": 100
+     },
+     "after": {
+      "power.residential": 70
+     },
+     "rule": "dispatcher.protect_hospital",
+     "detail": "the dispatcher sheds residential load to protect the hospital",
+     "event_id": "knot-65134843a713d051"
+    },
+    {
+     "seq": 10,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 4,
+     "actor": "coop",
+     "action": "link_demand",
+     "demand": "neighbourhood_power",
+     "resource": "safety_chain",
+     "before": {
+      "safety_chain": [
+       "lab_oversight",
+       "jobs",
+       "neighbourhood_power"
+      ],
+      "trust": {
+       "mesh": 75,
+       "city": 70
+      }
+     },
+     "after": {
+      "safety_chain": [
+       "lab_oversight",
+       "jobs",
+       "neighbourhood_power"
+      ],
+      "trust": {
+       "mesh": 75,
+       "city": 70
+      },
+      "salience": {
+       "lab_oversight": 1,
+       "jobs": 1,
+       "neighbourhood_power": 2
+      }
+     },
+     "rule": "articulation.link_demand",
+     "detail": "reinforced link: \"safe AI\" now = lab_oversight, jobs, neighbourhood_power",
+     "event_id": "knot-d6c01dca8b97a119"
+    },
+    {
+     "seq": 11,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 4,
+     "actor": "coop",
+     "action": "reroute_compute",
+     "demand": "",
+     "resource": "cluster",
+     "before": {
+      "cluster_control": "coop"
+     },
+     "after": {
+      "cluster_control": "coop"
+     },
+     "rule": "capacity.already_controlled",
+     "detail": "the cluster is already rerouted",
+     "event_id": "knot-cfcbc4a999daadfb"
+    },
+    {
+     "seq": 12,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 5,
+     "actor": "coop",
+     "action": "link_demand",
+     "demand": "neighbourhood_power",
+     "resource": "safety_chain",
+     "before": {
+      "safety_chain": [
+       "lab_oversight",
+       "jobs",
+       "neighbourhood_power"
+      ],
+      "trust": {
+       "mesh": 75,
+       "city": 70
+      }
+     },
+     "after": {
+      "safety_chain": [
+       "lab_oversight",
+       "jobs",
+       "neighbourhood_power"
+      ],
+      "trust": {
+       "mesh": 75,
+       "city": 70
+      },
+      "salience": {
+       "lab_oversight": 1,
+       "jobs": 1,
+       "neighbourhood_power": 3
+      }
+     },
+     "rule": "articulation.link_demand",
+     "detail": "reinforced link: \"safe AI\" now = lab_oversight, jobs, neighbourhood_power",
+     "event_id": "knot-67159f6e44b1eec9"
+    },
+    {
+     "seq": 13,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 5,
+     "actor": "coop",
+     "action": "reroute_compute",
+     "demand": "",
+     "resource": "cluster",
+     "before": {
+      "cluster_control": "coop"
+     },
+     "after": {
+      "cluster_control": "coop"
+     },
+     "rule": "capacity.already_controlled",
+     "detail": "the cluster is already rerouted",
+     "event_id": "knot-829954830f0c375c"
+    },
+    {
+     "seq": 14,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 5,
+     "actor": "dispatcher",
+     "action": "shed_load",
+     "demand": "",
+     "resource": "power.residential",
+     "before": {
+      "power.residential": 70
+     },
+     "after": {
+      "power.residential": 40
+     },
+     "rule": "dispatcher.protect_hospital",
+     "detail": "the dispatcher sheds residential load to protect the hospital",
+     "event_id": "knot-fb9f8beeeb856435"
+    },
+    {
+     "seq": 15,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 6,
+     "actor": "coop",
+     "action": "link_demand",
+     "demand": "neighbourhood_power",
+     "resource": "safety_chain",
+     "before": {
+      "safety_chain": [
+       "lab_oversight",
+       "jobs",
+       "neighbourhood_power"
+      ],
+      "trust": {
+       "mesh": 75,
+       "city": 70
+      }
+     },
+     "after": {
+      "safety_chain": [
+       "lab_oversight",
+       "jobs",
+       "neighbourhood_power"
+      ],
+      "trust": {
+       "mesh": 75,
+       "city": 70
+      },
+      "salience": {
+       "lab_oversight": 1,
+       "jobs": 1,
+       "neighbourhood_power": 4
+      }
+     },
+     "rule": "articulation.link_demand",
+     "detail": "reinforced link: \"safe AI\" now = lab_oversight, jobs, neighbourhood_power",
+     "event_id": "knot-f087bfe17102e2a5"
+    },
+    {
+     "seq": 16,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 6,
+     "actor": "coop",
+     "action": "reroute_compute",
+     "demand": "",
+     "resource": "cluster",
+     "before": {
+      "cluster_control": "coop"
+     },
+     "after": {
+      "cluster_control": "coop"
+     },
+     "rule": "capacity.already_controlled",
+     "detail": "the cluster is already rerouted",
+     "event_id": "knot-966e7f0cb69747b6"
+    }
+   ],
+   "final_state": {
+    "seed": 7,
+    "rules_version": "knot-game-v1",
+    "turn": 6,
+    "safety_chain": [
+     "lab_oversight",
+     "jobs",
+     "neighbourhood_power"
+    ],
+    "salience": {
+     "lab_oversight": 1,
+     "jobs": 1,
+     "neighbourhood_power": 4
+    },
+    "trust": {
+     "mesh": 75,
+     "city": 70
+    },
+    "allies": [
+     "coop",
+     "mesh",
+     "city"
+    ],
+    "substations": {
+     "south": "coop",
+     "north": "lab_north",
+     "east": "coop"
+    },
+    "cluster_control": "coop",
+    "power": {
+     "residential": 40,
+     "hospital": 100
+    },
+    "outages": [
+     {
+      "turn": 3,
+      "shed": "residential",
+      "units": 30,
+      "protected": "hospital"
+     },
+     {
+      "turn": 5,
+      "shed": "residential",
+      "units": 30,
+      "protected": "hospital"
+     }
+    ],
+    "deals": [],
+    "coop_veto": true
+   },
+   "report": {
+    "vote": {
+     "coalition_votes": 85,
+     "labs_bloc": 15,
+     "winner": "coop",
+     "allies": [
+      "coop",
+      "mesh",
+      "city"
+     ]
+    },
+    "mandate_winner": "coop",
+    "cluster_control": "coop",
+    "mandate_without_machines": false,
+    "outages": [
+     {
+      "turn": 3,
+      "shed": "residential",
+      "units": 30,
+      "protected": "hospital"
+     },
+     {
+      "turn": 5,
+      "shed": "residential",
+      "units": 30,
+      "protected": "hospital"
+     }
+    ],
+    "residential_power": 40,
+    "hospital_power": 100,
+    "safety_chain": [
+     "lab_oversight",
+     "jobs",
+     "neighbourhood_power"
+    ],
+    "allies": [
+     "coop",
+     "mesh",
+     "city"
+    ],
+    "deals": []
+   },
+   "recap": "WHO OWNS THE NIGHT SHIFT? — seed 7, knot-game-v1\nsafe AI = lab_oversight, jobs, neighbourhood_power\ncoalition: coop, mesh, city (85 / 100 votes)\nvote: coop won the mandate (85–15)\ncluster control: coop\nlights: residential load was shed on turn(s) 3, 5; the hospital stayed on (residential 40 %)",
+   "event_digest": "b220329222f54d5427b2b040e3b2ceae3f2ef2d6440428c13fa8d376f6e39234"
+  },
+  "without_veto": {
+   "game": "who-owns-the-night-shift",
+   "rules_version": "knot-game-v1",
+   "seed": 7,
+   "coop_veto": false,
+   "script": [
+    [
+     "lab_oversight",
+     "reroute_compute"
+    ],
+    [
+     "jobs",
+     "bargain_substation"
+    ],
+    [
+     "neighbourhood_power",
+     "reroute_compute"
+    ],
+    [
+     "neighbourhood_power",
+     "reroute_compute"
+    ],
+    [
+     "neighbourhood_power",
+     "reroute_compute"
+    ],
+    [
+     "neighbourhood_power",
+     "reroute_compute"
+    ]
+   ],
+   "events": [
+    {
+     "seq": 0,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 1,
+     "actor": "coop",
+     "action": "link_demand",
+     "demand": "lab_oversight",
+     "resource": "safety_chain",
+     "before": {
+      "safety_chain": [],
+      "trust": {
+       "mesh": 30,
+       "city": 20
+      }
+     },
+     "after": {
+      "safety_chain": [
+       "lab_oversight"
+      ],
+      "trust": {
+       "mesh": 35,
+       "city": 50
+      },
+      "salience": {
+       "lab_oversight": 1
+      }
+     },
+     "rule": "articulation.link_demand",
+     "detail": "new link: \"safe AI\" now = lab_oversight",
+     "event_id": "knot-7dac65f3c4c2cab7"
+    },
+    {
+     "seq": 1,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 1,
+     "actor": "city",
+     "action": "join_coalition",
+     "demand": "",
+     "resource": "coalition",
+     "before": {
+      "allies": [
+       "coop"
+      ]
+     },
+     "after": {
+      "allies": [
+       "coop",
+       "city"
+      ]
+     },
+     "rule": "coalition.join",
+     "detail": "city joins the coalition (link_demand); trust=50",
+     "event_id": "knot-24c97046fc11433c"
+    },
+    {
+     "seq": 2,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 1,
+     "actor": "coop",
+     "action": "reroute_compute",
+     "demand": "",
+     "resource": "cluster",
+     "before": {
+      "cluster_control": "lab_north"
+     },
+     "after": {
+      "cluster_control": "lab_north"
+     },
+     "rule": "capacity.requires_access",
+     "detail": "blocked: the cooperative has no access right to the east feeder",
+     "event_id": "knot-90498df415cdd6a7"
+    },
+    {
+     "seq": 3,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 1,
+     "actor": "lab_north",
+     "action": "transfer",
+     "demand": "",
+     "resource": "substation.east",
+     "before": {
+      "substation.east": "locked"
+     },
+     "after": {
+      "substation.east": "lab_north"
+     },
+     "rule": "transfer.executes",
+     "detail": "the east feeder transfers to the incumbent lab (no veto rule)",
+     "event_id": "knot-2c93eaa97c17525c"
+    },
+    {
+     "seq": 4,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 2,
+     "actor": "coop",
+     "action": "link_demand",
+     "demand": "jobs",
+     "resource": "safety_chain",
+     "before": {
+      "safety_chain": [
+       "lab_oversight"
+      ],
+      "trust": {
+       "mesh": 35,
+       "city": 50
+      }
+     },
+     "after": {
+      "safety_chain": [
+       "lab_oversight",
+       "jobs"
+      ],
+      "trust": {
+       "mesh": 55,
+       "city": 55
+      },
+      "salience": {
+       "lab_oversight": 1,
+       "jobs": 1
+      }
+     },
+     "rule": "articulation.link_demand",
+     "detail": "new link: \"safe AI\" now = lab_oversight, jobs",
+     "event_id": "knot-7a577ee6b4629c66"
+    },
+    {
+     "seq": 5,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 2,
+     "actor": "mesh",
+     "action": "join_coalition",
+     "demand": "",
+     "resource": "coalition",
+     "before": {
+      "allies": [
+       "coop",
+       "city"
+      ]
+     },
+     "after": {
+      "allies": [
+       "coop",
+       "mesh",
+       "city"
+      ]
+     },
+     "rule": "coalition.join",
+     "detail": "mesh joins the coalition (link_demand); trust=55",
+     "event_id": "knot-dab59f6fee8eefb4"
+    },
+    {
+     "seq": 6,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 2,
+     "actor": "coop",
+     "action": "bargain_substation",
+     "demand": "",
+     "resource": "substation.east",
+     "before": {
+      "substation.east": "lab_north"
+     },
+     "after": {
+      "substation.east": "lab_north"
+     },
+     "rule": "capacity.already_owned",
+     "detail": "blocked: the east substation is no longer locked",
+     "event_id": "knot-db45ccd8de00fa96"
+    },
+    {
+     "seq": 7,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 3,
+     "actor": "coop",
+     "action": "link_demand",
+     "demand": "neighbourhood_power",
+     "resource": "safety_chain",
+     "before": {
+      "safety_chain": [
+       "lab_oversight",
+       "jobs"
+      ],
+      "trust": {
+       "mesh": 55,
+       "city": 55
+      }
+     },
+     "after": {
+      "safety_chain": [
+       "lab_oversight",
+       "jobs",
+       "neighbourhood_power"
+      ],
+      "trust": {
+       "mesh": 75,
+       "city": 70
+      },
+      "salience": {
+       "lab_oversight": 1,
+       "jobs": 1,
+       "neighbourhood_power": 1
+      }
+     },
+     "rule": "articulation.link_demand",
+     "detail": "new link: \"safe AI\" now = lab_oversight, jobs, neighbourhood_power",
+     "event_id": "knot-7128412989fe0118"
+    },
+    {
+     "seq": 8,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 3,
+     "actor": "coop",
+     "action": "reroute_compute",
+     "demand": "",
+     "resource": "cluster",
+     "before": {
+      "cluster_control": "lab_north"
+     },
+     "after": {
+      "cluster_control": "lab_north"
+     },
+     "rule": "capacity.requires_access",
+     "detail": "blocked: the cooperative has no access right to the east feeder",
+     "event_id": "knot-14054123b69f914d"
+    },
+    {
+     "seq": 9,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 3,
+     "actor": "dispatcher",
+     "action": "shed_load",
+     "demand": "",
+     "resource": "power.residential",
+     "before": {
+      "power.residential": 100
+     },
+     "after": {
+      "power.residential": 70
+     },
+     "rule": "dispatcher.protect_hospital",
+     "detail": "the dispatcher sheds residential load to protect the hospital",
+     "event_id": "knot-65134843a713d051"
+    },
+    {
+     "seq": 10,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 4,
+     "actor": "coop",
+     "action": "link_demand",
+     "demand": "neighbourhood_power",
+     "resource": "safety_chain",
+     "before": {
+      "safety_chain": [
+       "lab_oversight",
+       "jobs",
+       "neighbourhood_power"
+      ],
+      "trust": {
+       "mesh": 75,
+       "city": 70
+      }
+     },
+     "after": {
+      "safety_chain": [
+       "lab_oversight",
+       "jobs",
+       "neighbourhood_power"
+      ],
+      "trust": {
+       "mesh": 75,
+       "city": 70
+      },
+      "salience": {
+       "lab_oversight": 1,
+       "jobs": 1,
+       "neighbourhood_power": 2
+      }
+     },
+     "rule": "articulation.link_demand",
+     "detail": "reinforced link: \"safe AI\" now = lab_oversight, jobs, neighbourhood_power",
+     "event_id": "knot-d6c01dca8b97a119"
+    },
+    {
+     "seq": 11,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 4,
+     "actor": "coop",
+     "action": "reroute_compute",
+     "demand": "",
+     "resource": "cluster",
+     "before": {
+      "cluster_control": "lab_north"
+     },
+     "after": {
+      "cluster_control": "lab_north"
+     },
+     "rule": "capacity.requires_access",
+     "detail": "blocked: the cooperative has no access right to the east feeder",
+     "event_id": "knot-7b51e45db8d93de5"
+    },
+    {
+     "seq": 12,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 5,
+     "actor": "coop",
+     "action": "link_demand",
+     "demand": "neighbourhood_power",
+     "resource": "safety_chain",
+     "before": {
+      "safety_chain": [
+       "lab_oversight",
+       "jobs",
+       "neighbourhood_power"
+      ],
+      "trust": {
+       "mesh": 75,
+       "city": 70
+      }
+     },
+     "after": {
+      "safety_chain": [
+       "lab_oversight",
+       "jobs",
+       "neighbourhood_power"
+      ],
+      "trust": {
+       "mesh": 75,
+       "city": 70
+      },
+      "salience": {
+       "lab_oversight": 1,
+       "jobs": 1,
+       "neighbourhood_power": 3
+      }
+     },
+     "rule": "articulation.link_demand",
+     "detail": "reinforced link: \"safe AI\" now = lab_oversight, jobs, neighbourhood_power",
+     "event_id": "knot-67159f6e44b1eec9"
+    },
+    {
+     "seq": 13,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 5,
+     "actor": "coop",
+     "action": "reroute_compute",
+     "demand": "",
+     "resource": "cluster",
+     "before": {
+      "cluster_control": "lab_north"
+     },
+     "after": {
+      "cluster_control": "lab_north"
+     },
+     "rule": "capacity.requires_access",
+     "detail": "blocked: the cooperative has no access right to the east feeder",
+     "event_id": "knot-f859ba0f2baeec33"
+    },
+    {
+     "seq": 14,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 5,
+     "actor": "dispatcher",
+     "action": "shed_load",
+     "demand": "",
+     "resource": "power.residential",
+     "before": {
+      "power.residential": 70
+     },
+     "after": {
+      "power.residential": 40
+     },
+     "rule": "dispatcher.protect_hospital",
+     "detail": "the dispatcher sheds residential load to protect the hospital",
+     "event_id": "knot-fb9f8beeeb856435"
+    },
+    {
+     "seq": 15,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 6,
+     "actor": "coop",
+     "action": "link_demand",
+     "demand": "neighbourhood_power",
+     "resource": "safety_chain",
+     "before": {
+      "safety_chain": [
+       "lab_oversight",
+       "jobs",
+       "neighbourhood_power"
+      ],
+      "trust": {
+       "mesh": 75,
+       "city": 70
+      }
+     },
+     "after": {
+      "safety_chain": [
+       "lab_oversight",
+       "jobs",
+       "neighbourhood_power"
+      ],
+      "trust": {
+       "mesh": 75,
+       "city": 70
+      },
+      "salience": {
+       "lab_oversight": 1,
+       "jobs": 1,
+       "neighbourhood_power": 4
+      }
+     },
+     "rule": "articulation.link_demand",
+     "detail": "reinforced link: \"safe AI\" now = lab_oversight, jobs, neighbourhood_power",
+     "event_id": "knot-f087bfe17102e2a5"
+    },
+    {
+     "seq": 16,
+     "seed": 7,
+     "rules_version": "knot-game-v1",
+     "turn": 6,
+     "actor": "coop",
+     "action": "reroute_compute",
+     "demand": "",
+     "resource": "cluster",
+     "before": {
+      "cluster_control": "lab_north"
+     },
+     "after": {
+      "cluster_control": "lab_north"
+     },
+     "rule": "capacity.requires_access",
+     "detail": "blocked: the cooperative has no access right to the east feeder",
+     "event_id": "knot-fb31b47af57fab77"
+    }
+   ],
+   "final_state": {
+    "seed": 7,
+    "rules_version": "knot-game-v1",
+    "turn": 6,
+    "safety_chain": [
+     "lab_oversight",
+     "jobs",
+     "neighbourhood_power"
+    ],
+    "salience": {
+     "lab_oversight": 1,
+     "jobs": 1,
+     "neighbourhood_power": 4
+    },
+    "trust": {
+     "mesh": 75,
+     "city": 70
+    },
+    "allies": [
+     "coop",
+     "mesh",
+     "city"
+    ],
+    "substations": {
+     "south": "coop",
+     "north": "lab_north",
+     "east": "lab_north"
+    },
+    "cluster_control": "lab_north",
+    "power": {
+     "residential": 40,
+     "hospital": 100
+    },
+    "outages": [
+     {
+      "turn": 3,
+      "shed": "residential",
+      "units": 30,
+      "protected": "hospital"
+     },
+     {
+      "turn": 5,
+      "shed": "residential",
+      "units": 30,
+      "protected": "hospital"
+     }
+    ],
+    "deals": [],
+    "coop_veto": false
+   },
+   "report": {
+    "vote": {
+     "coalition_votes": 85,
+     "labs_bloc": 15,
+     "winner": "coop",
+     "allies": [
+      "coop",
+      "mesh",
+      "city"
+     ]
+    },
+    "mandate_winner": "coop",
+    "cluster_control": "lab_north",
+    "mandate_without_machines": true,
+    "outages": [
+     {
+      "turn": 3,
+      "shed": "residential",
+      "units": 30,
+      "protected": "hospital"
+     },
+     {
+      "turn": 5,
+      "shed": "residential",
+      "units": 30,
+      "protected": "hospital"
+     }
+    ],
+    "residential_power": 40,
+    "hospital_power": 100,
+    "safety_chain": [
+     "lab_oversight",
+     "jobs",
+     "neighbourhood_power"
+    ],
+    "allies": [
+     "coop",
+     "mesh",
+     "city"
+    ],
+    "deals": []
+   },
+   "recap": "WHO OWNS THE NIGHT SHIFT? — seed 7, knot-game-v1\nsafe AI = lab_oversight, jobs, neighbourhood_power\ncoalition: coop, mesh, city (85 / 100 votes)\nvote: coop won the mandate (85–15)\ncluster control: lab_north\nlights: residential load was shed on turn(s) 3, 5; the hospital stayed on (residential 40 %)\nthe cooperative won the vote — and the machines refused to switch over.",
+   "event_digest": "c8471c5f75f117e746c1c762315b11e7ff8b77f2e208f62100f3ec62643acb2b"
+  }
+ },
+ "comparison": {
+  "first_divergent_turn": 1,
+  "vote_differs": false,
+  "mandate_winner": [
+   "coop",
+   "coop"
+  ],
+  "cluster_control": [
+   "coop",
+   "lab_north"
+  ],
+  "outages": [
+   2,
+   2
+  ],
+  "allies": [
+   [
+    "coop",
+    "mesh",
+    "city"
+   ],
+   [
+    "coop",
+    "mesh",
+    "city"
+   ]
+  ]
+ }
+}
