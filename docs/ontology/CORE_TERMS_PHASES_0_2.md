@@ -2,6 +2,8 @@
 
 For the current two-phase implementation and EP24 mapping, see the [source profile](SOURCE_PROFILE.md). The inventory below includes historical and deferred vocabulary.
 
+**Related:** [Glossary of Stage 2 terms](GLOSSARY.md) · [Unified ontology layers](UNIFIED_LAYERS.md) · [Application profile](TWO_PHASE_APPLICATION_PROFILE.md) · [Theory grounding](THEORY.md)
+
 2026-12-10 | #293 | Working list only; no new definitions, manuscript prose, ontology imports or scientific changes. Phase and Stage are synonymous here. Scope: Schema.org, Wikidata, Discourse Graphs, local LaclauGPT vocabulary. Existing parliamentary APIs remain enrichment sources, not mandatory ontology imports. No Phase 3 work until core is operational and verified.
 
 ## Phase 0 — preprocessing
