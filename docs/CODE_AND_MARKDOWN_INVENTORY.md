@@ -7,11 +7,11 @@ reader starts, and what is still a gap. Component repositories keep their own in
 
 ## Files by area
 
-Totals: **446 files — 36 Python, 301 Markdown**.
+Totals: **447 files — 36 Python, 302 Markdown**.
 
 | Area | Files | Markdown |
 | --- | --- | --- |
-| `docs/` | 272 | 229 |
+| `docs/` | 273 | 230 |
 | `research/` | 46 | 42 |
 | `scripts/` | 29 | – |
 | `schemas/` | 22 | – |
@@ -24,7 +24,7 @@ Totals: **446 files — 36 Python, 301 Markdown**.
 | `sources/` | 2 | 2 |
 | `assets/` | 1 | – |
 
-`docs/`: 115 entries at the root (96 Markdown) plus subfolders — `reports/` 98, `hepp-2026/` 26,
+`docs/`: 102 files at the root (97 Markdown) plus subfolders — `reports/` 98, `hepp-2026/` 26,
 `ontology/` 18, `architecture/` 8, `proposals/` 6, `glossary-sources/` 4, `examples/` 3,
 `validation/` 2, and one each for `_layouts`, `assets`, `installation`, `releases`, `templates`,
 `topics`. `research/` keeps the four manuscript material folders (drafts, pilots) and the archival
@@ -57,7 +57,7 @@ directives and the #421 shared standards floor), `docs/CANONICAL_DATA_CONTRACT.m
 `docs/REPOSITORY_ROLES.md`, `docs/PUBLICATION_PLAN.md`, `docs/ACDT_RESEARCH_STEWARDSHIP.md`,
 `skills/laclaugpt/references/research-practice.md`, `docs/releases/december-2026-status.md`.
 
-300 Markdown files: `docs/` 228, `research/` 42, `skills/` 10, `.github/` 3, `fixtures/` 2,
+302 Markdown files: `docs/` 230, `research/` 42, `skills/` 10, `.github/` 3, `fixtures/` 2,
 `sources/` 2, `codebooks/` 1, `deploy/` 1, root README/AGENTS and others.
 
 **Triage status (keep / revise / combine / retire): not yet recorded.** The first candidates to
@@ -70,9 +70,40 @@ review:
   the consolidation already merged in PR #427/#428.
 - `research/` — archival manuscript filenames; **human manuscripts are never agent-edited**.
 
+### First-pass triage — ontology, architecture and proposals (23 files)
+
+These are title-level decisions for the three small cross-cutting groups; a full per-file table for the
+remaining `docs/` files is still open.
+
+| File | Decision | Basis |
+| --- | --- | --- |
+| `docs/ontology/CORE_TERMS_PHASES_0_2.md` | Keep | current ontology term inventory |
+| `docs/ontology/COVERAGE.md` | Keep | ontology coverage contract (#293) |
+| `docs/ontology/GLOSSARY.md` | Keep | Stage 2 glossary (#287) |
+| `docs/ontology/SEMPARL_CROSSWALK.md` | Keep | vocabulary crosswalk (#321) |
+| `docs/ontology/SOURCE_PROFILE.md` | Keep | one source view for two phases |
+| `docs/ontology/STAGE_0_TIKTOK_EXAMPLE.md` | Keep | worked Stage 0 example |
+| `docs/ontology/THEORY.md` | Keep | theory lineage (#287) |
+| `docs/ontology/TWO_PHASE_APPLICATION_PROFILE.md` | Keep | owner application-profile directive |
+| `docs/ontology/UNIFIED_LAYERS.md` | Keep | unified ontology authority (#293) |
+| `docs/architecture/ENTRY_POINT_INVENTORY.md` | Keep | entry-point inventory |
+| `docs/architecture/KNOWLEDGE_GRAPH_ARCHITECTURE.md` | Keep | cross-module graph architecture |
+| `docs/architecture/MODULAR_ARCHITECTURE.md` | Keep | modular architecture |
+| `docs/architecture/MULTI_PROJECT_RESEARCH.md` | Keep | multi-project architecture (#140) |
+| `docs/architecture/PLUGIN_PLATFORM_ARCHITECTURE.md` | Keep | plugin platform architecture |
+| `docs/architecture/SOURCE_SEMANTIC_PROFILE.md` | Keep | Semantic Web source profile proposal |
+| `docs/architecture/TECHNOLOGY_RADAR.md` | Keep | technology radar |
+| `docs/architecture/THIN_SLICE_DESIGNS.md` | Keep | thin-slice design notes |
+| `docs/proposals/DMAGT_RESEARCH_ROADMAP.md` | Keep (proposal record) | research roadmap |
+| `docs/proposals/NEURO_SYMBOLIC_CYBERNETIC_QUANTUM.md` | Keep (proposal record) | optional strategy frames (#284) |
+| `docs/proposals/QUANTUM_SOCIAL_SCIENCE_IMPLEMENTATION.md` | Keep (proposal record) | implementation plan |
+| `docs/proposals/SAUSSUREAN_SIGNIFIER.md` | Keep (proposal record) | Stage 1 signifier definition (#228) |
+| `docs/proposals/STAGE1_MINIMAL_ONTOLOGY_MAPPING.md` | Keep (proposal record) | Stage 1 mapping review draft (#228) |
+| `docs/proposals/STAGE3_KNOT_GAME_409.md` | Keep (proposal record) | optional Stage 3 game (#409) |
+
 ## Gaps
 
-- The per-file keep/revise/combine/retire table for `docs/` (and `research/` read-only review).
+- The full per-file keep/revise/combine/retire table for the remaining `docs/` files (and `research/` read-only review); the first pass covers ontology/architecture/proposals above.
 - Timeboxed reading of `docs/reports/` for overlap with component docs (no edits to archival text).
 - Hub-level synthetic walkthrough: added as `docs/PYTHON_PIPELINE_WALKTHROUGH.md`, built on the
   existing `fixtures/cross_module/canonical_parity_v1.json` and `scripts/verify_cross_module_fixture.py`;
