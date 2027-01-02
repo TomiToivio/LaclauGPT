@@ -37,12 +37,17 @@ none is a research step). The largest functions by `ast` (lines / branches):
 
 | Function | Lines | Branches |
 | --- | --- | --- |
-| `scripts/verify_artifact_locations.py::main` | 112 | 24 |
-| `scripts/ai26_stage_watchdog.py::main` | 95 | 11 |
-| `scripts/verify_stage3_knot_409.py::check_fixture` | 68 | 32 |
-| `scripts/verify_schema_examples.py::check_trace` | 62 | 19 |
+| `scripts/ai26_stage_watchdog.py::main` | 96 | 11 |
+| `tools/entity_resolution/rules.py::check` | 74 | 32 |
+| `scripts/verify_stage3_knot_409.py::check_fixture` | 69 | 32 |
+| `scripts/verify_schema_examples.py::check_trace` | 63 | 19 |
+| `scripts/verify_two_machine_policy.py::check_model_options` | 60 | 6 |
+| `tools/hermes/installation_health.py::main` | 58 | 8 |
+| `scripts/verify_editing_policy.py::check_range` | 57 | 12 |
+| `scripts/verify_ontology_theory.py::check` | 55 | 21 |
 
 None of them is on the critical research path; the hub is documentation and contract checks.
+`verify_artifact_locations.py::main` (112 lines / 24 branches) was split into helpers under #421/#430.
 The codebook check (`verify_codebooks.py`, originally 91 lines / 47 branches) was split into
 `_check_*` helpers under #421, `december_release_status.py::build_report` (originally 117 lines /
 6 branches) was split into `_render_*` helpers, and `report_ontology_coverage.py::render` (originally
