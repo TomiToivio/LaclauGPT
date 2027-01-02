@@ -55,3 +55,9 @@ The full index — every public example, the upstream specification it follows, 
 Public methods site: https://tomitoivio.github.io/LaclauGPT/ ; demo: https://laclaugpt.site/ . Public demo must display actual dataset scope and release, not infer scope from the project plan.
 
 LaclauGPT
+
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language +
+Internet. Human participants retain agency, editorial authority and responsibility. AI-assisted contributions are
+attributed to LaclauGPT.
