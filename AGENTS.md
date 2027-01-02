@@ -1,11 +1,11 @@
-## Language policy (owner decision 2027-01-02, LaclauGPT #412)
+## Language policy (owner decision 2027-01-02, LaclauGPT #412; extended by #415)
 
 Code in this repository follows the canonical three-tier language policy in
 [`LaclauGPT/docs/LANGUAGE_POLICY.md`](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/LANGUAGE_POLICY.md).
 
 - **Primary — Python**: default for new code, pipeline orchestration, scientific methods and integration.
 - **Secondary — JavaScript, R**: visualization and interfaces (JavaScript); statistical analysis and computational social science (R).
-- **Tertiary — Rust, Julia, Hy (Lisp), SWI-Prolog, Datalog, ProbLog, SPARQL**: specialized, justified, modular components (documented scientific/engineering justification, profiling or benchmark, stable Python-facing interface or data contract, tests, pinned environment, reproducible install).
+- **Tertiary — Rust, Julia, Hy (Lisp), Lean 4, SWI-Prolog, Datalog, ProbLog, SPARQL**: specialized, justified, modular components (documented scientific/engineering justification, profiling or benchmark, stable Python-facing interface or data contract, tests, pinned environment, reproducible install).
 - **Experimental only — MeTTa / OpenCog Hyperon**: isolated research prototypes, never a required dependency.
 
 Tertiary and experimental languages are allowed where justified; they are never required, and existing working implementations are not rewritten merely to introduce a language.
