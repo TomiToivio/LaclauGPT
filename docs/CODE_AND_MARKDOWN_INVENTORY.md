@@ -37,7 +37,6 @@ none is a research step). The largest functions by `ast` (lines / branches):
 
 | Function | Lines | Branches |
 | --- | --- | --- |
-| `scripts/december_release_status.py::build_report` | 117 | 6 |
 | `scripts/verify_artifact_locations.py::main` | 112 | 24 |
 | `scripts/ai26_stage_watchdog.py::main` | 95 | 11 |
 | `scripts/report_ontology_coverage.py::render` | 94 | 7 |
@@ -46,7 +45,8 @@ none is a research step). The largest functions by `ast` (lines / branches):
 
 None of them is on the critical research path; the hub is documentation and contract checks.
 The codebook check (`verify_codebooks.py`, originally 91 lines / 47 branches) was split into
-`_check_*` helpers under #421.
+`_check_*` helpers under #421, and `december_release_status.py::build_report` (originally 117 lines /
+6 branches) was split into `_render_*` helpers.
 The code simplifications in PR #427 (`tools/entity_resolution/codebook.py`,
 `scripts/verify_editing_policy.py`) are the start of this list's readability work.
 
