@@ -1,6 +1,6 @@
 # LaclauGPT 2.0 addendum
 
-> **Configuration note:** the configuration description in this addendum is subordinate to [`CANONICAL_CONFIGURATION.md`](CANONICAL_CONFIGURATION.md), which is the current runtime contract. The older pre-arena four-input description has been retired.
+> **Configuration note:** the configuration description in this addendum is subordinate to [`CANONICAL_CONFIGURATION.md`](https://github.com/TomiToivio/LaclauGPT-Discourse-Analysis/blob/main/docs/CANONICAL_CONFIGURATION.md), which is the current runtime contract. The older pre-arena four-input description has been retired.
 
 ## Optional Sociotechnical Imaginaries
 
@@ -88,4 +88,14 @@ All execution adapters dispatch the same `ExecutionCoordinator`. A SQLite run
 journal records the full configuration snapshot, host, scheduler job ID,
 parent run, pipeline version, and per-source checkpoints. The effective configuration fingerprint plus source identity is used for reproducible/resumable execution.
 
-For exact field ownership, validation rules and module-switch semantics, use [`CANONICAL_CONFIGURATION.md`](CANONICAL_CONFIGURATION.md) as the authoritative documentation.
+For exact field ownership, validation rules and module-switch semantics, use [`CANONICAL_CONFIGURATION.md`](https://github.com/TomiToivio/LaclauGPT-Discourse-Analysis/blob/main/docs/CANONICAL_CONFIGURATION.md) as the authoritative documentation.
+
+---
+
+**Human-in-the-loop editing note.** This Markdown is written collaboratively by the collective
+intelligence assemblage **Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet**.
+The working formula is **AI = Human + LLM + Language + Internet**. Tomi Toivio remains responsible
+for scientific decisions and the final text; agent contributions are proposals subject to human
+review.
+
+LaclauGPT
