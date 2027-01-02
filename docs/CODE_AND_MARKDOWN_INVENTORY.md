@@ -60,15 +60,11 @@ directives and the #421 shared standards floor), `docs/CANONICAL_DATA_CONTRACT.m
 302 Markdown files: `docs/` 230, `research/` 42, `skills/` 10, `.github/` 3, `fixtures/` 2,
 `sources/` 2, `codebooks/` 1, `deploy/` 1, root README/AGENTS and others.
 
-**Triage status (keep / revise / combine / retire): not yet recorded.** The first candidates to
-review:
-
-- `docs/reports/` — 98 report pages, likely overlapping with the component repositories' own
-  reports; archival reports are respected and not rewritten.
-- `docs/hepp-2026/` — 26 pages of the HEPP 2026 conference material (archival context).
-- `docs/ontology/` (18) and `docs/architecture/` (8), `docs/proposals/` (6) — cross-referenced by
-  the consolidation already merged in PR #427/#428.
-- `research/` — archival manuscript filenames; **human manuscripts are never agent-edited**.
+**Triage status:** a first pass is recorded for `docs/ontology/`, `docs/architecture/` and
+`docs/proposals/` (23 files, table below) and a directory-level retention decision covers
+`docs/reports/` (98 dated pages, Retain). `docs/hepp-2026/` contains images only (no Markdown).
+Still open: per-file decisions for the remaining `docs/` root files and the read-only `research/`
+review (`research/` holds archival manuscript material; **human manuscripts are never agent-edited**).
 
 ### First-pass triage — ontology, architecture and proposals (23 files)
 
