@@ -315,6 +315,16 @@ Storage topology must not change canonical record semantics.
 
 Never commit runtime research datasets, operational/private settings, researcher review databases, real transcripts/OCR/frames, private target lists or machine-specific deployment state. Public-safe AI26 methodology and source-family examples are allowed when they contain no credentials, private endpoints, non-public lists or row-level research data.
 
+## Language policy (#412)
+
+The canonical three-tier language policy is [`docs/LANGUAGE_POLICY.md`](docs/LANGUAGE_POLICY.md):
+**Python** is primary; **JavaScript** and **R** are secondary; **Rust, Julia, Hy, SWI-Prolog,
+Datalog, ProbLog, SPARQL** are tertiary (justified, modular components); **MeTTa** is experimental
+only. Python remains the default for new core code; tertiary components need a documented
+scientific or engineering justification, profiling and reproducible benchmarks, and a stable
+Python-facing interface or data contract. Component repositories carry the same hierarchy in
+their `AGENTS.md`.
+
 ## Validation
 
 Top-level CI validates meta-repository integrity. Full unit/integration, runtime-path and storage round-trip tests belong to the implementation repositories. Agents should report cross-module inconsistencies explicitly and create implementation issues in the owning module rather than hiding them in umbrella documentation.

@@ -62,10 +62,15 @@ additional general-purpose languages.
 
 ## Component repositories
 
-This document is the canonical policy. Component repositories (Data Collection,
-Data Analysis, Data Visualization, Discourse-Analysis) carry the same hierarchy
-in their own `AGENTS.md`/developer documentation; this section is expanded by the
-propagation task in [#412](https://github.com/TomiToivio/LaclauGPT/issues/412).
+This document is the canonical policy. Component repositories carry the same
+hierarchy in their own `AGENTS.md`:
+
+- [LaclauGPT-Data-Collection](https://github.com/TomiToivio/LaclauGPT-Data-Collection/blob/main/AGENTS.md)
+- [LaclauGPT-Data-Analysis](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/blob/main/AGENTS.md)
+- [LaclauGPT-Data-Visualization](https://github.com/TomiToivio/LaclauGPT-Data-Visualization/blob/main/AGENTS.md)
+
+Propagation to the component repositories is tracked in
+[#412](https://github.com/TomiToivio/LaclauGPT/issues/412).
 
 *This document is edited collaboratively by the collective intelligence: an
 assemblage of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language +
