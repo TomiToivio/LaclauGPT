@@ -111,9 +111,10 @@ further.
 
 ## December 2026 release
 
-The year-end release target is **31 December 2026**: finish and freeze the simple generic
-pipeline, the first AI26 paper and the datasets. The live checklist, evidence and days
-remaining are in [December 2026 release status](docs/releases/december-2026-status.md).
+The year-end release target was **31 December 2026**: finish and freeze the simple generic
+pipeline, the first AI26 paper and the datasets. The point-in-time checklist and evidence
+are in [December 2026 release status](docs/releases/december-2026-status.md); the page is a
+snapshot, not a live countdown.
 The tracker measures status; it does not edit the issue, the manuscript or a release.
 
 ## Legacy repositories — EP24
