@@ -37,14 +37,16 @@ What the command verifies:
 2. JSON, JSONL, CSV and SQLite round trips each preserve the complete canonical semantics — the
    reconstructed record must equal the original object, not merely contain the same fields.
 
-Missing or malformed input fails closed: `assert_contract` raises `Unexpected or missing <field>`
-(for example after removing `content.frames`), and a non-object JSON payload raises
-`Expected one JSON object`.
+Missing or malformed input exits non-zero. For example, removing `content.frames` fails the
+explicit invariant check; a non-object JSON payload fails with `Expected one JSON object`.
+Missing required nested keys can instead fail with the missing key name.
 
 ## Where the components continue the trace
 
-The hub fixture stops at the shared contract boundary. The component repositories walk the same
-invented material through the rest of the workflow:
+The hub fixture stops at the shared contract boundary. The component repositories provide their own
+invented examples for the remaining workflow. They illustrate component behavior but are not a single
+record transported end to end through all three modules. Cross-module parity and component-specific
+walkthrough tests are separate checks.
 
 - **Collection** — cross-module handoff: [Researcher walkthrough](https://github.com/TomiToivio/LaclauGPT-Data-Collection/blob/main/docs/RESEARCHER_WALKTHROUGH.md) and the runnable `examples/synthetic_walkthrough/`.
 - **Analysis** — stage order, request preparation and proposal application: [Active pipeline walkthrough](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/blob/main/docs/ACTIVE_PIPELINE_WALKTHROUGH.md) and `examples/synthetic_walkthrough/`.
@@ -56,12 +58,18 @@ Before and after any refactor that touches the fixture, its schema or the verifi
 
 ```bash
 python scripts/verify_cross_module_fixture.py
+python -m unittest discover -s scripts -p test_cross_module_fixture.py
+python -O -m unittest discover -s scripts -p test_cross_module_fixture.py
 git diff --name-only
 ```
 
 If the verifier still prints the line above, the canonical fixture survived. If a round trip changes
 any nested field, identity or review state, it exits non-zero and names the failed check — do not
-merge the change with a weakened assertion.
+merge the change with a weakened check. The two test commands exercise both successful and failing
+cases, including nested metadata drift that does not change identity or review status, even when
+Python's `assert` statements are disabled.
+
+AI (愛) - Don't Collapse The Wave Function!
 
 ---
 

@@ -7,11 +7,11 @@ reader starts, and what is still a gap. Component repositories keep their own in
 
 ## Files by area
 
-Totals: **449 files — 38 Python, 302 Markdown**.
+Totals: **450 files — 38 Python, 303 Markdown**.
 
 | Area | Files | Markdown |
 | --- | --- | --- |
-| `docs/` | 273 | 230 |
+| `docs/` | 274 | 231 |
 | `research/` | 46 | 42 |
 | `scripts/` | 31 | – |
 | `schemas/` | 22 | – |
@@ -65,7 +65,7 @@ directives and the #421 shared standards floor), `docs/CANONICAL_DATA_CONTRACT.m
 `docs/REPOSITORY_ROLES.md`, `docs/PUBLICATION_PLAN.md`, `docs/ACDT_RESEARCH_STEWARDSHIP.md`,
 `skills/laclaugpt/references/research-practice.md`, `docs/releases/december-2026-status.md`.
 
-302 Markdown files: `docs/` 230, `research/` 42, `skills/` 10, `.github/` 3, `fixtures/` 2,
+303 Markdown files: `docs/` 231, `research/` 42, `skills/` 10, `.github/` 3, `fixtures/` 2,
 `sources/` 2, `codebooks/` 1, `deploy/` 1, root README/AGENTS and others.
 
 **Triage status:** a first pass is recorded for `docs/ontology/`, `docs/architecture/` and
