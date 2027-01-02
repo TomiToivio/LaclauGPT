@@ -1,5 +1,42 @@
 ## Language policy (owner decision 2027-01-02, LaclauGPT #412; extended by #415)
 
+## Shared LaclauGPT coding standards (issue #421)
+
+These standards apply across all component repositories. Every change must respect them.
+
+### Python code quality
+
+- One clearly named file per research or processing step. Group related steps in plainly named directories.
+- Use descriptive snake_case filenames showing execution order in the pipeline.
+- Keep functions small, inputs and outputs explicit, control flow straightforward.
+- Separate research logic from file access, configuration, and CLI handling.
+- Remove verified dead code, duplication, and unnecessary abstractions.
+- Follow PEP 8, PEP 257, and local lint settings.
+- Type public functions; avoid import-time side effects.
+- Catch specific exceptions and give actionable error messages.
+- Never silently drop records — always log or return failures.
+- Write plain-language docstrings covering purpose, inputs, outputs, and assumptions.
+- Comment why methodological choices matter for interpretation.
+- Define unfamiliar abbreviations on first use.
+
+### Documentation standards
+
+- Review every maintained Markdown file alongside the code it supports.
+- Identify what to keep, revise, combine, or retire — respect archival material.
+- Merge overlapping documents where practical; preserve unique content and citations.
+- Remove verified obsolete guidance and repair links, anchors, and examples.
+- Write clear, accessible academic prose. Distinguish evidence from assumptions.
+- Cite relevant primary research, methods, or technical sources.
+- Each document should answer: what does this step do, what does it take in, what does it produce?
+
+### Agent collaboration
+
+1. Read the issue discussion, active PRs, and recent commits before working.
+2. Commit and push small coherent changes frequently; always open a linked pull request.
+3. Keep branches current and address feedback promptly.
+4. After merging, report verification results and remaining work on the issue.
+
+
 Code in this repository follows the canonical three-tier language policy in
 [`LaclauGPT/docs/LANGUAGE_POLICY.md`](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/LANGUAGE_POLICY.md).
 
