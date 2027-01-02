@@ -5,8 +5,8 @@ description: Use when appraising sources, designing a comparative sample, analys
 
 # Research practice skill (version 1, 2026-12-09)
 
-Companion to [docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md](../docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md) and the
-[comparative source registry](../docs/COMPARATIVE_SOURCE_REGISTRY.md). Issue [#247](https://github.com/TomiToivio/LaclauGPT/issues/247).
+Companion to [docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md](../../docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md) and the
+[comparative source registry](../../docs/COMPARATIVE_SOURCE_REGISTRY.md). Issue [#247](https://github.com/TomiToivio/LaclauGPT/issues/247).
 
 Six components the research plan asks for, each with a procedure and a failure mode it exists to prevent.
 **Attribution:** any public message this skill produces ends with a standalone `LaclauGPT` line; commits are
