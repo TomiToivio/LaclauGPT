@@ -1007,3 +1007,10 @@ Use [Leifeld & Garic (2026)](https://doi.org/10.1111/jcms.70119) for temporal fr
 **Cross-proposal consistency:** the AI26 5,844-result snapshot in §14 is earlier than the 5,846-object exact-join audit in the [results proposal](PHASE_3_DRAFT_PROPOSAL.md), R3 (18:02:16 UTC). Neither implies a frozen validated cohort. R3–R4 distinguish exact-source deduplication, ready-source reach, classification stability and observed review status. Do not replace the earlier snapshot or graph counts with newer values from a different unit. The 5,226 EP24 statements across 12 runs remain a dated artifact inventory, not 5,226 independent reviewed cases or evidence of completion. The elite language mismatch in §14.1 calls for a declared eligibility decision, not silent resampling.
 
 **Merge verification:** Appendix B contains the five pilot decisions, provenance manifest, EP24 roster guard and reading list from PR #115 (closed without a merge); its substance was carried through #116 and later revisions. Parts C and D preserve the de-duplicated literature and genuine DNA verification. No live database, native GUI, rDNA, new CI run or current module deployment was independently tested in this editorial pass; dated implementation checks retain their original status.
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language +
+Internet. Human participants retain agency, editorial authority and responsibility. AI-assisted contributions are
+attributed to LaclauGPT.

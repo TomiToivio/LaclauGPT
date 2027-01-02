@@ -992,3 +992,10 @@ The reference list now reflects the R2.5 check rather than repeating the pre-che
 **Suggested results paragraph for Tomi to rewrite:** A dated operational audit found 5,846 analysis objects corresponding to 4,087 source URLs. Repeated analysis altered the candidate coding: the positive formula-assessment frequency was 7.6% over binary result objects but 4.9% over the latest binary result per source. This discrepancy, strongly uneven source processing and conflicting codes for repeated sources demonstrate why analysis-unit selection and validation must precede political interpretation. These are properties of the instrument and its observed material, not estimates of populism in society. At the audited instant no review status was recorded in the queried result field; independent interpretation and eligibility checks remain necessary.
 
 **Verification:** arithmetic and consistency check of R3.1–R3.7, R2.1 and earlier §3/§8, at repository commit `1c20208`, 2026-11-30. R3's underlying database query remains attributed to Ai; neither its raw results nor review events were independently re-executed or inspected in this pass. No manuscript, schema, codebook or dataset change.
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language +
+Internet. Human participants retain agency, editorial authority and responsibility. AI-assisted contributions are
+attributed to LaclauGPT.

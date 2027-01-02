@@ -86,3 +86,10 @@ TODO: List data, validation, implementation, and analytical gaps that must be re
 
 ## References
 TODO: Add only sources actually used in the final Phase 3 manuscript.
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language +
+Internet. Human participants retain agency, editorial authority and responsibility. AI-assisted contributions are
+attributed to LaclauGPT.

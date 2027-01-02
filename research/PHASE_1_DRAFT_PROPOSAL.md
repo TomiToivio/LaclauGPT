@@ -1192,3 +1192,10 @@ The 2026-11-30 daily report attributes "DNA 3.1.x ships an updated polarisation 
 **Suggested connective passage for Tomi to rewrite:** The political interpretation of AI discourse depends on how signifiers, demands, collective subjects and antagonistic frontiers are articulated, not on an assignment to mutually exclusive ideological types. Computational pre-analysis proposes evidence-linked readings of these relations. The empirical account reports both the material reachable by the instrument and the uncertainty of the resulting classifications; these are distinct from a researcher-validated account of ideological contestation.
 
 **Verification:** comparison of the three proposal files, author draft and reference case at commit `1c20208`, 2026-11-30. Historical manuscript link in the independent editorial block repaired to the original path at commit `b9ef99d`; GitHub returned the same manuscript blob `ad6b5786a7dfb342e0d76309b6b837971c98c4b1` at `b9ef99d` and `b6bf48d`. No new database query or external literature verification; previous source checks are retained with their own provenance.
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language +
+Internet. Human participants retain agency, editorial authority and responsibility. AI-assisted contributions are
+attributed to LaclauGPT.

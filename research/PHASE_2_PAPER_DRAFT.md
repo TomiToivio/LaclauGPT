@@ -991,3 +991,10 @@ The arrows represent transformations among analytical representations, not theor
 # Working methodological thesis
 
 > **LaclauGPT Phase 2 should not turn discourse theory into network analysis. It should make interpretive discourse analysis interoperable with discourse-network and social-network methods while preserving the distinct theoretical meaning of each analytical layer.**
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language +
+Internet. Human participants retain agency, editorial authority and responsibility. AI-assisted contributions are
+attributed to LaclauGPT.
