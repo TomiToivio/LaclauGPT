@@ -26,7 +26,7 @@ README = ROOT / "README.md"
 REQUIRED_POLICY_TOKENS = [
     "Primary", "Python",
     "Secondary", "JavaScript", "R",
-    "Tertiary", "Rust", "Julia", "Hy", "Lean", "SWI-Prolog", "Datalog", "ProbLog", "SPARQL",
+    "Tertiary", "Rust", "Julia", "Hy", "SWI-Prolog", "Datalog", "ProbLog", "SPARQL", "Lean 4",
     "Experimental only", "MeTTa",
 ]
 

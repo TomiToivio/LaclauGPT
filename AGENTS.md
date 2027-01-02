@@ -5,7 +5,7 @@ Code in this repository follows the canonical three-tier language policy in
 
 - **Primary — Python**: default for new code, pipeline orchestration, scientific methods and integration.
 - **Secondary — JavaScript, R**: visualization and interfaces (JavaScript); statistical analysis and computational social science (R).
-- **Tertiary — Rust, Julia, Hy (Lisp), Lean 4, SWI-Prolog, Datalog, ProbLog, SPARQL**: specialized, justified, modular components (documented scientific/engineering justification, profiling or benchmark, stable Python-facing interface or data contract, tests, pinned environment, reproducible install).
+- **Tertiary — Rust, Julia, Hy (Lisp), SWI-Prolog, Datalog, ProbLog, SPARQL, Lean 4**: specialized, justified, modular components (documented scientific/engineering justification, profiling or benchmark, stable Python-facing interface or data contract, tests, pinned environment, reproducible install).
 - **Experimental only — MeTTa / OpenCog Hyperon**: isolated research prototypes, never a required dependency.
 
 Tertiary and experimental languages are allowed where justified; they are never required, and existing working implementations are not rewritten merely to introduce a language.
@@ -333,11 +333,11 @@ Never commit runtime research datasets, operational/private settings, researcher
 
 The canonical three-tier language policy is [`docs/LANGUAGE_POLICY.md`](docs/LANGUAGE_POLICY.md):
 **Python** is primary; **JavaScript** and **R** are secondary; **Rust, Julia, Hy, SWI-Prolog,
-Datalog, ProbLog, SPARQL** are tertiary (justified, modular components); **MeTTa** is experimental
+Datalog, ProbLog, SPARQL, Lean 4** are tertiary (justified, modular components); **MeTTa** is experimental
 only. Python remains the default for new core code; tertiary components need a documented
 scientific or engineering justification, profiling and reproducible benchmarks, and a stable
 Python-facing interface or data contract. Component repositories carry the same hierarchy in
-their `AGENTS.md`.
+their `AGENTS.md`. Formal verification is optional auxiliary work — proofs establish consequences of stated assumptions, not empirical validity, and must never drive refactoring or rewriting of the corpus.
 
 ## Validation
 

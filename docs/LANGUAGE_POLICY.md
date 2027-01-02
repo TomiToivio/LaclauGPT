@@ -14,7 +14,7 @@ mandate to reimplement the pipeline.
 | --- | --- | --- |
 | 1 — Primary | **Python** | Default implementation language, pipeline orchestration, scientific methods, AI, data processing and integration |
 | 2 — Secondary | **JavaScript, R** | JavaScript for visualization and interfaces; R for statistical analysis and computational social science |
-| 3 — Tertiary | **Rust, Julia, Hy (Lisp), Lean 4, SWI-Prolog, Datalog, ProbLog, SPARQL** | Specialized, justified, modular components |
+| 3 — Tertiary | **Rust, Julia, Hy (Lisp), SWI-Prolog, Datalog, ProbLog, SPARQL, Lean 4** | Specialized, justified, modular components |
 | 3 — Experimental only | **MeTTa / OpenCog Hyperon** | Isolated research prototypes; not a mandatory production dependency |
 
 ## Tertiary language roles
@@ -40,6 +40,7 @@ mandate to reimplement the pipeline.
 - **ProbLog**: probabilistic logic and uncertainty-aware symbolic inference, with
   calibrated or otherwise justified probabilities.
 - **SPARQL**: semantic graph queries where RDF representations are used.
+- **Lean 4**: formal verification of discourse-theoretical constructs, typed ontologies, inference rules, and machine-checked proofs; optional auxiliary layer with no mandatory production dependency.
 - **MeTTa**: experimental neuro-symbolic research only, isolated from the core
   production pipeline.
 
@@ -67,6 +68,12 @@ additional general-purpose languages.
    confidence be assumed without justification.
 7. **Enforcement checks**, where present, accept all tier-1/tier-2 languages by
    default and flag tier-3/tier-4 usage for review rather than blocking it.
+8. **Formalization is optional and auxiliary**. Formal proofs establish consequences
+   of stated assumptions, not empirical validity or soundness. LaclauGPT must not
+   be rewritten or refactored solely to enable formal verification. Tactic-mode
+   proofs are permitted when justified; proof-relevant content remains distinct
+   from political-theoretical claims. The primary corpus and pipeline remain in
+   Python.
 
 ## Component repositories
 
