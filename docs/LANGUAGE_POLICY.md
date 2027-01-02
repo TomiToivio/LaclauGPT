@@ -1,0 +1,74 @@
+# Language policy
+
+Owner decision 2027-01-02 ([#412](https://github.com/TomiToivio/LaclauGPT/issues/412)).
+The project remains **Python-first**. This policy defines the canonical three-tier
+language hierarchy for all LaclauGPT components, documentation and enforcement
+checks. Existing Python/R/JavaScript workflows remain supported and unchanged;
+tertiary and experimental languages are allowed for justified uses, never a
+mandate to reimplement the pipeline.
+
+## Hierarchy
+
+| Tier | Allowed languages | Intended use |
+| --- | --- | --- |
+| 1 — Primary | **Python** | Default implementation language, pipeline orchestration, scientific methods, AI, data processing and integration |
+| 2 — Secondary | **JavaScript, R** | JavaScript for visualization and interfaces; R for statistical analysis and computational social science |
+| 3 — Tertiary | **Rust, Julia, Hy (Lisp), SWI-Prolog, Datalog, ProbLog, SPARQL** | Specialized, justified, modular components |
+| 3 — Experimental only | **MeTTa / OpenCog Hyperon** | Isolated research prototypes; not a mandatory production dependency |
+
+## Tertiary language roles
+
+- **Rust**: benchmark-driven acceleration, memory-efficient data processing, graph
+  algorithms and infrastructure; prefer existing Python bindings and use
+  PyO3/maturin for custom extensions where justified.
+- **Julia**: numerical scientific computing, complex systems, dynamical systems
+  and agent-based social simulation (ABSS); take advantage of Julia support on
+  CSC Roihu.
+- **Hy**: Lisp-style symbolic expressions, macros and domain-specific languages
+  integrated with Python.
+- **SWI-Prolog**: general-purpose logic programming and explicit symbolic
+  inference; consider Janus for Python integration.
+- **Datalog**: declarative and recursive discourse graph queries.
+- **ProbLog**: probabilistic logic and uncertainty-aware symbolic inference, with
+  calibrated or otherwise justified probabilities.
+- **SPARQL**: semantic graph queries where RDF representations are used.
+- **MeTTa**: experimental neuro-symbolic research only, isolated from the core
+  production pipeline.
+
+Python-accessible symbolic and accelerated libraries such as miniKanren (kanren),
+egglog, SymPy, Polars and rustworkx may be evaluated without treating them as
+additional general-purpose languages.
+
+## Rules
+
+1. **Python is the primary integration layer** and the default for new core code.
+2. **JavaScript and R keep their existing secondary roles**: visualization and
+   interfaces (JavaScript), statistical analysis and computational social
+   science (R).
+3. **Tertiary components require a documented scientific or engineering
+   justification**, with profiling and reproducible benchmarks for
+   performance-driven changes.
+4. **Tertiary implementations stay modular**, with stable Python-facing
+   interfaces or documented data contracts, tests, pinned environments and
+   reproducible installation instructions (including CSC Roihu where relevant).
+5. **Experimental dependencies remain optional**; do not rewrite existing
+   working implementations solely to introduce a new language.
+6. **Evidence and provenance are preserved**; empirical annotations are
+   distinguished from derived symbolic inferences. Laclauian equivalence must
+   not be conflated with mathematical equality, nor should probabilistic
+   confidence be assumed without justification.
+7. **Enforcement checks**, where present, accept all tier-1/tier-2 languages by
+   default and flag tier-3/tier-4 usage for review rather than blocking it.
+
+## Component repositories
+
+This document is the canonical policy. Component repositories (Data Collection,
+Data Analysis, Data Visualization, Discourse-Analysis) carry the same hierarchy
+in their own `AGENTS.md`/developer documentation; this section is expanded by the
+propagation task in [#412](https://github.com/TomiToivio/LaclauGPT/issues/412).
+
+*This document is edited collaboratively by the collective intelligence: an
+assemblage of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language +
+Internet.*
+
+AI (愛) - Don't Collapse The Wave Function!
