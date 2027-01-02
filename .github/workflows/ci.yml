@@ -33,6 +33,10 @@ jobs:
           test ! -d tests
       - name: Verify cross-module canonical parity fixture
         run: python scripts/verify_cross_module_fixture.py
+      - name: Test fixture invariants with and without Python assertions
+        run: |
+          python -m unittest discover -s scripts -p test_cross_module_fixture.py
+          python -O -m unittest discover -s scripts -p test_cross_module_fixture.py
       - name: Verify the shared project description has not drifted
         run: python scripts/sync_shared_description.py --check README.md
       - name: Verify public examples, tool documentation and the synthetic trace (#244)
