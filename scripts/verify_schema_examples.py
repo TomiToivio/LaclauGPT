@@ -37,7 +37,16 @@ TOOL_DOCS = {
     "Pydantic": "https://docs.pydantic.dev/",
 }
 
-PATH_PREFIXES = ("schemas/", "fixtures/", "docs/", "codebooks/", "deploy/", "scripts/", "src/", "analysis/")
+PATH_PREFIXES = (
+    "schemas/",
+    "fixtures/",
+    "docs/",
+    "codebooks/",
+    "deploy/",
+    "scripts/",
+    "src/",
+    "analysis/",
+)
 
 
 def doc_text() -> str:
@@ -60,12 +69,18 @@ def check_paths(paths: list[str]) -> list[str]:
     for rel in paths:
         matches = glob.glob(str(ROOT / rel))
         if not matches:
-            failures.append(f"{rel}: named in docs/SCHEMA_EXAMPLES.md but does not exist")
+            failures.append(
+                f"{rel}: named in docs/SCHEMA_EXAMPLES.md but does not exist"
+            )
     return failures
 
 
 def check_tool_docs(text: str) -> list[str]:
-    return [f"{name}: documentation link {url} is not cited" for name, url in TOOL_DOCS.items() if url not in text]
+    return [
+        f"{name}: documentation link {url} is not cited"
+        for name, url in TOOL_DOCS.items()
+        if url not in text
+    ]
 
 
 def check_schema_index(text: str) -> list[str]:
@@ -75,24 +90,34 @@ def check_schema_index(text: str) -> list[str]:
         if schema.is_dir() or schema.name.startswith("."):
             continue
         if schema.name not in text:
-            failures.append(f"schemas/{schema.name}: on disk but not described in docs/SCHEMA_EXAMPLES.md")
+            failures.append(
+                f"schemas/{schema.name}: on disk but not described in docs/SCHEMA_EXAMPLES.md"
+            )
     return failures
 
 
-def check_trace() -> list[str]:
-    """The documented path: collection provenance -> provisional analysis object -> review state."""
+def _check_trace_fields(record: dict) -> list[str]:
     failures: list[str] = []
-    record = json.loads(FIXTURE.read_text(encoding="utf-8"))
-
-    for field in ("source_url", "source_native_ids", "source", "content", "analysis", "provenance", "review"):
+    for field in (
+        "source_url",
+        "source_native_ids",
+        "source",
+        "content",
+        "analysis",
+        "provenance",
+        "review",
+    ):
         if field not in record:
             failures.append(f"fixture: missing top-level field {field!r}")
-
     stages = {p.get("stage") for p in record.get("provenance", [])}
     for stage in ("collection", "analysis"):
         if stage not in stages:
             failures.append(f"fixture: no provenance entry for stage {stage!r}")
+    return failures
 
+
+def _check_trace_analysis(record: dict) -> list[str]:
+    failures: list[str] = []
     analysis = record.get("analysis", {})
     if not analysis.get("codebook_refs"):
         failures.append("fixture: analysis carries no codebook reference")
@@ -107,12 +132,18 @@ def check_trace() -> list[str]:
     else:
         obj = objects[0]
         if obj.get("epistemic_type") != "CANDIDATE_INTERPRETATION":
-            failures.append("fixture: analysis object is not typed as CANDIDATE_INTERPRETATION")
+            failures.append(
+                "fixture: analysis object is not typed as CANDIDATE_INTERPRETATION"
+            )
         if obj.get("review_status") != "PROVISIONAL":
             failures.append("fixture: analysis object is not PROVISIONAL")
     if record.get("review", {}).get("status") != "PROVISIONAL":
         failures.append("fixture: record review is not PROVISIONAL")
+    return failures
 
+
+def _check_acdt_fixtures() -> list[str]:
+    failures: list[str] = []
     # The AC/DT fixtures are two-sided on purpose: some are current-schema results, the rest are legacy-shaped
     # inputs that the adapter has to normalise. A set that lost one side would stop testing the contract.
     schema = json.loads(ACDT_SCHEMA.read_text(encoding="utf-8"))
@@ -124,34 +155,59 @@ def check_trace() -> list[str]:
             current += 1
             missing = required - set(payload)
             if missing:
-                failures.append(f"{sample.relative_to(ROOT)}: missing required AC/DT fields {sorted(missing)}")
+                failures.append(
+                    f"{sample.relative_to(ROOT)}: missing required AC/DT fields {sorted(missing)}"
+                )
         else:
             legacy += 1
     if not current:
         failures.append("fixtures/acdt: no current-schema AC/DT result left")
     if not legacy:
-        failures.append("fixtures/acdt: no legacy-shaped input left to test the adapter")
+        failures.append(
+            "fixtures/acdt: no legacy-shaped input left to test the adapter"
+        )
+    return failures
 
-    # The JSON-LD example must still resolve its context through a real file.
+
+def _check_jsonld() -> list[str]:
     jsonld = ROOT / "fixtures" / "knowledge_graph" / "example.jsonld"
     graph = json.loads(jsonld.read_text(encoding="utf-8"))
     context = graph.get("@context")
     if not context:
-        failures.append("fixtures/knowledge_graph/example.jsonld: no @context")
-    elif not (jsonld.parent / context).resolve().is_file():
-        failures.append(f"fixtures/knowledge_graph/example.jsonld: @context {context!r} does not resolve")
+        return ["fixtures/knowledge_graph/example.jsonld: no @context"]
+    if not (jsonld.parent / context).resolve().is_file():
+        return [
+            f"fixtures/knowledge_graph/example.jsonld: @context {context!r} does not resolve"
+        ]
+    return []
 
+
+def check_trace() -> list[str]:
+    """The documented path: collection provenance -> provisional analysis object -> review state."""
+    record = json.loads(FIXTURE.read_text(encoding="utf-8"))
+    failures: list[str] = []
+    failures.extend(_check_trace_fields(record))
+    failures.extend(_check_trace_analysis(record))
+    failures.extend(_check_acdt_fixtures())
+    failures.extend(_check_jsonld())
     return failures
 
 
 def main() -> int:
     text = doc_text()
     paths = referenced_paths(text)
-    failures = check_paths(paths) + check_tool_docs(text) + check_schema_index(text) + check_trace()
+    failures = (
+        check_paths(paths)
+        + check_tool_docs(text)
+        + check_schema_index(text)
+        + check_trace()
+    )
 
     print(f"docs/SCHEMA_EXAMPLES.md: {len(paths)} repository paths checked")
     print(f"schemas/: {len(list(SCHEMAS.glob('*.*')))} files indexed")
-    print("trace: collection provenance -> CANDIDATE_INTERPRETATION -> PROVISIONAL review")
+    print(
+        "trace: collection provenance -> CANDIDATE_INTERPRETATION -> PROVISIONAL review"
+    )
 
     if failures:
         print("\nFAILED:")
