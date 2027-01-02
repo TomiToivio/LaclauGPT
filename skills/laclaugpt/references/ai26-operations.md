@@ -123,7 +123,7 @@ Do not invent formation assignments for diagnostics.
 ### 5. Visualization
 
 Verify `LaclauGPT-Data-Visualization` using the current
-[`schemas/laskin-service-ports.json`](../../schemas/laskin-service-ports.json)
+[`schemas/laskin-service-ports.json`](../../../schemas/laskin-service-ports.json)
 inventory, not a previous daily report or a cached maintenance prompt.
 
 - On Laskin, the sole active dashboard is `ai26-dashboard.service` on port

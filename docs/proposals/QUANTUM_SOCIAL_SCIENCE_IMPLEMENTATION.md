@@ -4,7 +4,7 @@
 (owner research agenda, section A.3)](https://github.com/TomiToivio/LaclauGPT/issues/284);
 companion to [`NEURO_SYMBOLIC_CYBERNETIC_QUANTUM.md`](NEURO_SYMBOLIC_CYBERNETIC_QUANTUM.md)
 (scope proposals, merged) and
-[`../research/drafts/2026-12-10-speculative-realism-quantum-social-science-proposal.md`](../research/drafts/2026-12-10-speculative-realism-quantum-social-science-proposal.md)
+[`../../research/drafts/2026-12-10-speculative-realism-quantum-social-science-proposal.md`](../../research/drafts/2026-12-10-speculative-realism-quantum-social-science-proposal.md)
 (strategy reading, merged). **Nothing here is approved, implemented or required.** No core prompt,
 schema, codebook, routing or deployment changes follow from this document. Each element needs its own
 scoped issue and an owner decision before code exists.
