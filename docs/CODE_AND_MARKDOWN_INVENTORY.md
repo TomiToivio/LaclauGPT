@@ -101,9 +101,15 @@ remaining `docs/` files is still open.
 | `docs/proposals/STAGE1_MINIMAL_ONTOLOGY_MAPPING.md` | Keep (proposal record) | Stage 1 mapping review draft (#228) |
 | `docs/proposals/STAGE3_KNOT_GAME_409.md` | Keep (proposal record) | optional Stage 3 game (#409) |
 
+### Directory-level triage — `docs/reports/` (98 files)
+
+All 98 dated report pages under `docs/reports/` are **Retain** as issue-window evidence. They are
+historical records of what was verified on a given day and are not rewritten or merged into later
+reports; new findings go to new dated pages.
+
 ## Gaps
 
-- The full per-file keep/revise/combine/retire table for the remaining `docs/` files (and `research/` read-only review); the first pass covers ontology/architecture/proposals above.
+- The full per-file keep/revise/combine/retire table for the remaining `docs/` files (and `research/` read-only review); the first pass covers ontology/architecture/proposals above and the directory-level retention policy for `docs/reports/` (98 files).
 - Timeboxed reading of `docs/reports/` for overlap with component docs (no edits to archival text).
 - Hub-level synthetic walkthrough: added as `docs/PYTHON_PIPELINE_WALKTHROUGH.md`, built on the
   existing `fixtures/cross_module/canonical_parity_v1.json` and `scripts/verify_cross_module_fixture.py`;
