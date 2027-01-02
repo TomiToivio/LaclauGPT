@@ -7,11 +7,11 @@ reader starts, and what is still a gap. Component repositories keep their own in
 
 ## Files by area
 
-Totals: **449 files — 38 Python, 302 Markdown**.
+Totals: **450 files — 38 Python, 303 Markdown**.
 
 | Area | Files | Markdown |
 | --- | --- | --- |
-| `docs/` | 273 | 230 |
+| `docs/` | 274 | 231 |
 | `research/` | 46 | 42 |
 | `scripts/` | 31 | – |
 | `schemas/` | 22 | – |
@@ -24,7 +24,7 @@ Totals: **449 files — 38 Python, 302 Markdown**.
 | `sources/` | 2 | 2 |
 | `assets/` | 1 | – |
 
-`docs/`: 102 files at the root (97 Markdown) plus subfolders — `reports/` 98, `hepp-2026/` 26,
+`docs/`: 103 files at the root (98 Markdown) plus subfolders — `reports/` 98, `hepp-2026/` 26,
 `ontology/` 18, `architecture/` 8, `proposals/` 6, `glossary-sources/` 4, `examples/` 3,
 `validation/` 2, and one each for `_layouts`, `assets`, `installation`, `releases`, `templates`,
 `topics`. `research/` keeps the four manuscript material folders (drafts, pilots) and the archival
@@ -65,7 +65,7 @@ directives and the #421 shared standards floor), `docs/CANONICAL_DATA_CONTRACT.m
 `docs/REPOSITORY_ROLES.md`, `docs/PUBLICATION_PLAN.md`, `docs/ACDT_RESEARCH_STEWARDSHIP.md`,
 `skills/laclaugpt/references/research-practice.md`, `docs/releases/december-2026-status.md`.
 
-302 Markdown files: `docs/` 230, `research/` 42, `skills/` 10, `.github/` 3, `fixtures/` 2,
+303 Markdown files: `docs/` 231, `research/` 42, `skills/` 10, `.github/` 3, `fixtures/` 2,
 `sources/` 2, `codebooks/` 1, `deploy/` 1, root README/AGENTS and others.
 
 **Triage status:** a first pass is recorded for `docs/ontology/`, `docs/architecture/` and
@@ -111,7 +111,7 @@ All 98 dated report pages under `docs/reports/` are **Retain** as issue-window e
 historical records of what was verified on a given day and are not rewritten or merged into later
 reports; new findings go to new dated pages.
 
-### First-pass triage — remaining docs/ files (109 files)
+### First-pass triage — remaining docs/ files (110 files)
 
 Title-level decisions for the remaining docs/ pages not covered by the ontology/architecture/proposals
 table or the docs/reports/ retention policy. No document is changed by this pass.
@@ -200,6 +200,7 @@ table or the docs/reports/ retention policy. No document is changed by this pass
 | `docs/RDMKIT_LIFECYCLE_ASSESSMENT.md` | Keep | maintained top-level document |
 | `docs/REPOSITORY_ROLES.md` | Keep | maintained top-level document |
 | `docs/RESEARCH_AGENDA.md` | Keep | maintained top-level document |
+| `docs/RESEARCHER_WALKTHROUGH.md` | Keep | maintained top-level walkthrough |
 | `docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md` | Keep | maintained top-level document |
 | `docs/ROADMAP.md` | Keep | maintained top-level document |
 | `docs/RUNTIME_DATA.md` | Keep | maintained top-level document |
