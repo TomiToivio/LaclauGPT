@@ -220,9 +220,16 @@ table or the docs/reports/ retention policy. No document is changed by this pass
 | `docs/validation/ENTITY_LAYER.md` | Keep | validation record |
 | `docs/validation/ENTITY_LAYER_MEASUREMENT.md` | Keep | validation record |
 
+### Read-only review — `research/` (42 files)
+
+The 42 Markdown files under `research/` are archival proposals, drafts, reports and research notes.
+They are **Retain, read-only**: agents do not edit human manuscript material, and the older drafts are
+kept for provenance rather than merged into current guides. New research writing goes to new dated
+files with human authorship.
+
 ## Gaps
 
-- The per-file keep/revise/combine/retire table now covers all `docs/` Markdown files at title level (ontology/architecture/proposals, the root and remaining subfolders, plus the `docs/reports/` Retain policy). The `research/` read-only review remains open; human manuscripts are never agent-edited.
+- The triage record now covers every Markdown file: all `docs/` pages at title level (per-file rows plus the `docs/reports/` Retain policy) and the `research/` Retain read-only policy. No per-file triage gap remains; any future consolidation still needs Tomi's decision and is tracked as separate PRs.
 - Timeboxed reading of `docs/reports/` for overlap with component docs (no edits to archival text).
 - Hub-level synthetic walkthrough: added as `docs/PYTHON_PIPELINE_WALKTHROUGH.md`, built on the
   existing `fixtures/cross_module/canonical_parity_v1.json` and `scripts/verify_cross_module_fixture.py`;
