@@ -228,6 +228,8 @@ See [`docs/installation/FULL_SYSTEM.md`](docs/installation/FULL_SYSTEM.md) for t
 - [Runtime data](docs/RUNTIME_DATA.md) · [Canonical data contract](docs/CANONICAL_DATA_CONTRACT.md)
 - [Artifact locations](docs/ARTIFACT_LOCATIONS.md) — where datasets, codebooks, knowledge, sources, settings and entity rules live, and what may never be tracked
 - [Historical research](docs/LEGACY_RESEARCH.md) · [Research archive](research/README.md)
+- [Code and Markdown inventory](docs/CODE_AND_MARKDOWN_INVENTORY.md) — tracked files, sizes, largest functions and the triage state of the hub documents
+- [Python pipeline walkthrough](docs/PYTHON_PIPELINE_WALKTHROUGH.md) — the hub scripts and a runnable synthetic record fixture
 
 <!-- project-background:start -->
 ## Project background and funding
