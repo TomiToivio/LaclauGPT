@@ -1,8 +1,10 @@
+> **Historical link note (2027-01-02):** the former `PAPER_DRAFT.md` path was retired. Links that once pointed to it now point to its successor, [`LaclauGPT_Ideological_Contestation_Over_AI.md`](../LaclauGPT_Ideological_Contestation_Over_AI.md), as recorded in [research/README.md](README.md).
+
 # LaclauGPT Phase 4: Final results and synthesis
 
 > **Status:** Draft content plan for AI26 Phase 4. This file plans the final-results/synthesis paper and contains no invented empirical findings.
 > **Source roadmap issue:** [#54](https://github.com/TomiToivio/LaclauGPT/issues/54)
-> **Phase progression:** [Phase 1](../PAPER_DRAFT.md) · [Phase 2](PHASE_2_PAPER_DRAFT.md) · [Phase 3](PHASE_3_PAPER_DRAFT.md) · [Phase 4](PHASE_4_PAPER_DRAFT.md)
+> **Phase progression:** [Phase 1](../LaclauGPT_Ideological_Contestation_Over_AI.md) · [Phase 2](PHASE_2_PAPER_DRAFT.md) · [Phase 3](PHASE_3_PAPER_DRAFT.md) · [Phase 4](PHASE_4_PAPER_DRAFT.md)
 > **Constraint:** Final claims must remain human-in-the-loop, evidence-linked, reproducible, and proportionate to validation.
 
 ## Abstract
@@ -102,3 +104,10 @@ TODO: Verify that the manuscript explicitly distinguishes:
 
 ## References
 TODO: Add only sources actually used in the final Phase 4 manuscript.
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language +
+Internet. Human participants retain agency, editorial authority and responsibility. AI-assisted contributions are
+attributed to LaclauGPT.
