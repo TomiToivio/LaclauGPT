@@ -32,8 +32,20 @@ ROOT = Path(__file__).resolve().parents[1]
 FIXTURE = ROOT / "fixtures" / "stage3_knot" / "knot_veto_experiment_v1.json"
 DOC = ROOT / "docs" / "proposals" / "STAGE3_KNOT_GAME_409.md"
 
-EVENT_FIELDS = ("seq", "event_id", "seed", "rules_version", "turn", "actor", "action",
-                "demand", "resource", "before", "after", "rule")
+EVENT_FIELDS = (
+    "seq",
+    "event_id",
+    "seed",
+    "rules_version",
+    "turn",
+    "actor",
+    "action",
+    "demand",
+    "resource",
+    "before",
+    "after",
+    "rule",
+)
 
 VOTE_WEIGHTS = {"coop": 30, "mesh": 25, "city": 30}
 
@@ -73,14 +85,16 @@ def check_run(name: str, run: dict, failures: list[str]) -> None:
         failures.append(f"{name}: shed_load events != report outages")
     if report.get("hospital_power") != 100:
         failures.append(f"{name}: hospital power is not protected")
-    if sum(o.get("units", 0) for o in report.get("outages", [])) != 100 - report.get("residential_power", 100):
+    if sum(o.get("units", 0) for o in report.get("outages", [])) != 100 - report.get(
+        "residential_power", 100
+    ):
         failures.append(f"{name}: residential power does not match the shed units")
     coalition = sum(VOTE_WEIGHTS.get(f, 0) for f in report.get("allies", []))
     if report.get("vote", {}).get("coalition_votes") != coalition:
         failures.append(f"{name}: vote coalition_votes != sum of ally weights")
 
 
-def check_fixture(fixture: dict) -> list[str]:
+def _check_fixture_header(fixture: dict) -> list[str]:
     failures: list[str] = []
     if fixture.get("schema_version") != "stage3-knot-experiment/1.0":
         failures.append("schema_version is not stage3-knot-experiment/1.0")
@@ -91,7 +105,12 @@ def check_fixture(fixture: dict) -> list[str]:
     script = fixture.get("script") or []
     if len(script) != 6:
         failures.append(f"script does not have six turns: {len(script)}")
+    return failures
 
+
+def _check_fixture_runs(fixture: dict) -> list[str]:
+    failures: list[str] = []
+    script = fixture.get("script") or []
     runs = fixture.get("runs") or {}
     for name in ("with_veto", "without_veto"):
         if name not in runs:
@@ -102,10 +121,11 @@ def check_fixture(fixture: dict) -> list[str]:
         if runs[name].get("seed") != fixture.get("seed"):
             failures.append(f"{name}: seed differs")
         check_run(name, runs[name], failures)
+    return failures
 
-    if failures:
-        return failures
 
+def _check_veto_pair(fixture: dict, runs: dict) -> list[str]:
+    failures: list[str] = []
     a, b = runs["with_veto"], runs["without_veto"]
     if a.get("coop_veto") is not True or b.get("coop_veto") is not False:
         failures.append("the runs do not differ exactly in coop_veto")
@@ -120,14 +140,20 @@ def check_fixture(fixture: dict) -> list[str]:
             break
     comp = fixture.get("comparison") or {}
     if first is None or first != comp.get("first_divergent_turn"):
-        failures.append(f"first divergent turn {first} != comparison {comp.get('first_divergent_turn')}")
+        failures.append(
+            f"first divergent turn {first} != comparison {comp.get('first_divergent_turn')}"
+        )
     if first != 1:
         failures.append("the documented divergence is on turn 1")
     if not any(e["rule"] == "veto.operator" for e in a["events"] if e["turn"] == 1):
         failures.append("with_veto: no veto.operator event on turn 1")
     if not any(e["rule"] == "transfer.executes" for e in b["events"] if e["turn"] == 1):
         failures.append("without_veto: no transfer.executes event on turn 1")
+    return failures
 
+
+def _check_reports(a: dict, b: dict, comp: dict) -> list[str]:
+    failures: list[str] = []
     ra, rb = a["report"], b["report"]
     if (ra["mandate_winner"], rb["mandate_winner"]) != ("coop", "coop"):
         failures.append("both runs should have the coop winning the mandate")
@@ -137,7 +163,10 @@ def check_fixture(fixture: dict) -> list[str]:
         failures.append("coalition membership differs between the runs")
     if len(ra["outages"]) != len(rb["outages"]):
         failures.append("outage counts differ between the runs")
-    if ra["mandate_without_machines"] is not False or rb["mandate_without_machines"] is not True:
+    if (
+        ra["mandate_without_machines"] is not False
+        or rb["mandate_without_machines"] is not True
+    ):
         failures.append("mandate_without_machines flags are not False/True")
     if comp.get("cluster_control") != ["coop", "lab_north"]:
         failures.append("comparison.cluster_control is not (coop, lab_north)")
@@ -145,7 +174,22 @@ def check_fixture(fixture: dict) -> list[str]:
         failures.append("comparison.outages does not match the reports")
     if comp.get("allies") != [ra["allies"], rb["allies"]]:
         failures.append("comparison.allies does not match the reports")
+    return failures
 
+
+def check_fixture(fixture: dict) -> list[str]:
+    failures = _check_fixture_header(fixture)
+    failures.extend(_check_fixture_runs(fixture))
+    if failures:
+        return failures
+
+    runs = fixture["runs"]
+    failures.extend(_check_veto_pair(fixture, runs))
+    failures.extend(
+        _check_reports(
+            runs["with_veto"], runs["without_veto"], fixture.get("comparison") or {}
+        )
+    )
     if not DOC.exists():
         failures.append(f"missing mapping document {DOC.relative_to(ROOT)}")
     return failures
@@ -162,9 +206,11 @@ def main(argv: list[str] | None = None) -> int:
         for f in failures:
             print(" -", f)
         return 1
-    print("stage3 knot example: all checks hold "
-          f"({len(fixture['runs']['with_veto']['events'])} events x 2 runs, "
-          f"first divergence turn {fixture['comparison']['first_divergent_turn']})")
+    print(
+        "stage3 knot example: all checks hold "
+        f"({len(fixture['runs']['with_veto']['events'])} events x 2 runs, "
+        f"first divergence turn {fixture['comparison']['first_divergent_turn']})"
+    )
     return 0
 
 
