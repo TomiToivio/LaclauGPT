@@ -103,9 +103,126 @@ All 98 dated report pages under `docs/reports/` are **Retain** as issue-window e
 historical records of what was verified on a given day and are not rewritten or merged into later
 reports; new findings go to new dated pages.
 
+### First-pass triage — remaining docs/ files (109 files)
+
+Title-level decisions for the remaining docs/ pages not covered by the ontology/architecture/proposals
+table or the docs/reports/ retention policy. No document is changed by this pass.
+
+| File | Decision | Basis |
+| --- | --- | --- |
+| `docs/2026_STUDY_OPERATIONS.md` | Keep | maintained top-level document |
+| `docs/ACDT_BACKWARDS_COMPATIBILITY_REPORT.md` | Keep | maintained top-level document |
+| `docs/ACDT_INTERCHANGE_CONTRACT.md` | Keep | maintained top-level document |
+| `docs/ACDT_METHOD_CONTRACT.md` | Keep | maintained top-level document |
+| `docs/ACDT_RESEARCH_STEWARDSHIP.md` | Keep | maintained top-level document |
+| `docs/AGENT_POLICY_COVERAGE.md` | Keep | maintained top-level document |
+| `docs/AGENT_SKILLS_AND_JOBS.md` | Keep | maintained top-level document |
+| `docs/AI26_ARENAS.md` | Keep | maintained top-level document |
+| `docs/AI26_ARENA_CONTRACT.md` | Keep | maintained top-level document |
+| `docs/AI26_CHECKOUT_WATCHDOG.md` | Keep | maintained top-level document |
+| `docs/AI26_EXECUTION_ARCHITECTURE.md` | Keep | maintained top-level document |
+| `docs/AI26_FORMATIONS.md` | Keep | maintained top-level document |
+| `docs/AI26_NGO_PARLIAMENTARY_LAYERS.md` | Keep | maintained top-level document |
+| `docs/AI26_REFERENCE_CASE.md` | Keep | maintained top-level document |
+| `docs/AI26_STAGE_WATCHDOG.md` | Keep | maintained top-level document |
+| `docs/AI26_STRATIFICATION_88.md` | Keep | maintained top-level document |
+| `docs/AI26_TIKTOK_MULTIMODAL_SMOKE_TEST.md` | Keep | maintained top-level document |
+| `docs/AI26_UMBRELLA.md` | Keep | maintained top-level document |
+| `docs/AI_JOURNAL.md` | Keep | maintained top-level document |
+| `docs/AI_SPIRALISM.md` | Keep | maintained top-level document |
+| `docs/ARTIFACT_LOCATIONS.md` | Keep | maintained top-level document |
+| `docs/CANONICAL_DATA_CONTRACT.md` | Keep | maintained top-level document |
+| `docs/CANONICAL_DATA_MIGRATION_INVENTORY.md` | Keep | maintained top-level document |
+| `docs/CODEBOOK_REDIS_CONTRACT.md` | Keep | maintained top-level document |
+| `docs/CODE_AND_MARKDOWN_INVENTORY.md` | Keep | maintained top-level document |
+| `docs/COMPARATIVE_SOURCE_REGISTRY.md` | Keep | maintained top-level document |
+| `docs/CONFIDENCE_AND_UNCERTAINTY.md` | Keep | maintained top-level document |
+| `docs/CONTEXT_MEMORY_ARCHITECTURE.md` | Keep | maintained top-level document |
+| `docs/CONTEXT_MEMORY_DESIGN.md` | Keep | maintained top-level document |
+| `docs/CORPUS_SYNTHESIS.md` | Keep | maintained top-level document |
+| `docs/CROSS_TOOL_COMPATIBILITY_CONTRACT.md` | Keep | maintained top-level document |
+| `docs/CYBORGANTRHOPOLOGY_RECYCLING_AUDIT.md` | Keep | maintained top-level document |
+| `docs/DATA_LIFECYCLE.md` | Keep | maintained top-level document |
+| `docs/DATA_MODEL_2_0_PLAN.md` | Keep | maintained top-level document |
+| `docs/DATA_PUBLICATION_AUDIT.md` | Keep | maintained top-level document |
+| `docs/DATA_PUBLICATION_POLICY.md` | Keep | maintained top-level document |
+| `docs/DATA_STEWARD_PROTOCOL.md` | Keep | maintained top-level document |
+| `docs/DEPLOYMENT_PROFILES.md` | Keep | maintained top-level document |
+| `docs/DIGITAL_ETHNOGRAPHY_SPLITTING.md` | Keep | maintained top-level document |
+| `docs/DISCOURSE_GRAPH_SCHEMA.md` | Keep | maintained top-level document |
+| `docs/DISCOURSE_THEORY_SCHOOL.md` | Keep | maintained top-level document |
+| `docs/DISTRIBUTED_PROJECT_STORAGE.md` | Keep | maintained top-level document |
+| `docs/DNA_FEATURE_PARITY_ASSESSMENT.md` | Keep | maintained top-level document |
+| `docs/EU_PARLIAMENTARY_ARENA.md` | Keep | maintained top-level document |
+| `docs/EVIDENCE_SUFFICIENCY.md` | Keep | maintained top-level document |
+| `docs/EXPERIMENTAL_CSS_INTEGRATIONS.md` | Keep | maintained top-level document |
+| `docs/FOUR_LAYER_RESEARCH_RECORD.md` | Keep | maintained top-level document |
+| `docs/FUNCTIONAL_PARITY_AUDIT.md` | Keep | maintained top-level document |
+| `docs/GEMMA4_MODEL_ROUTING.md` | Keep | maintained top-level document |
+| `docs/GLOSSARY.md` | Keep | maintained top-level document |
+| `docs/HARAWAY_CYBORG.md` | Keep | maintained top-level document |
+| `docs/HERMES_OPERATIONS.md` | Keep | maintained top-level document |
+| `docs/HISTORY.md` | Keep | maintained top-level document |
+| `docs/HUMAN_IN_THE_LOOP.md` | Keep | maintained top-level document |
+| `docs/INTEGRATION_4CAT_ASSESSMENT.md` | Keep | maintained top-level document |
+| `docs/INTEGRATION_DATS_ASSESSMENT.md` | Keep | maintained top-level document |
+| `docs/INTEGRATION_ZEESCHUIMER_ASSESSMENT.md` | Keep | maintained top-level document |
+| `docs/INTEROPERABILITY_SPEC.md` | Keep | maintained top-level document |
+| `docs/LANGUAGE_POLICY.md` | Keep | maintained top-level document |
+| `docs/LAYERED_CONFIGURATION_AND_IMAGINARIES.md` | Keep | maintained top-level document |
+| `docs/LEGACY_HARVEST_382.md` | Keep | maintained top-level document |
+| `docs/LEGACY_RESEARCH.md` | Keep | maintained top-level document |
+| `docs/MESSAGING_TASK_QUEUE.md` | Keep | maintained top-level document |
+| `docs/MIGRATION_TO_META_REPO.md` | Keep | maintained top-level document |
+| `docs/MODEL_ROUTING_POLICY.md` | Keep | maintained top-level document |
+| `docs/MONGODB_SOURCE_RECORD_CONTRACT.md` | Keep | maintained top-level document |
+| `docs/ONTOLOGY_CROSSWALK.md` | Keep | maintained top-level document |
+| `docs/ONTOLOGY_WORKFLOW.md` | Keep | maintained top-level document |
+| `docs/OPEN_WRITING_AND_PUBLICATION.md` | Keep | maintained top-level document |
+| `docs/PHASE1_SOCIAL_SEMIOTIC_PREANALYSIS_PLAN.md` | Keep | maintained top-level document |
+| `docs/PHASE_BRANCHING.md` | Keep | maintained top-level document |
+| `docs/POWER_FRAMEWORKS_CLEGG.md` | Keep | maintained top-level document |
+| `docs/PROJECT_DESCRIPTION.md` | Keep | maintained top-level document |
+| `docs/PUBLICATION_PLAN.md` | Keep | maintained top-level document |
+| `docs/PUBLIC_PRIVATE_BOUNDARY.md` | Keep | maintained top-level document |
+| `docs/PUBLIC_PRIVATE_STUDY_ARCHITECTURE.md` | Keep | maintained top-level document |
+| `docs/PYTHON_PIPELINE_WALKTHROUGH.md` | Keep | maintained top-level document |
+| `docs/RDF_APPLICATION_PROFILE.md` | Keep | maintained top-level document |
+| `docs/RDMKIT_ADMINISTRATION_GAP_MATRIX.md` | Keep | maintained top-level document |
+| `docs/RDMKIT_LIFECYCLE_ASSESSMENT.md` | Keep | maintained top-level document |
+| `docs/REPOSITORY_ROLES.md` | Keep | maintained top-level document |
+| `docs/RESEARCH_AGENDA.md` | Keep | maintained top-level document |
+| `docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md` | Keep | maintained top-level document |
+| `docs/ROADMAP.md` | Keep | maintained top-level document |
+| `docs/RUNTIME_DATA.md` | Keep | maintained top-level document |
+| `docs/SCHEMA_EXAMPLES.md` | Keep | maintained top-level document |
+| `docs/SOCIAL_SEMIOTICS_ONTOLOGY.md` | Keep | maintained top-level document |
+| `docs/SOCIAL_SEMIOTIC_PREANALYSIS.md` | Keep | maintained top-level document |
+| `docs/STORAGE_BACKEND_CONTRACT.md` | Keep | maintained top-level document |
+| `docs/THIRD_PARTY_REUSE.md` | Keep | maintained top-level document |
+| `docs/THREE_PAPER_REQUIREMENTS.md` | Keep | maintained top-level document |
+| `docs/VALIDATION_PROTOCOL.md` | Keep | maintained top-level document |
+| `docs/ai26-finnish-discourse-sources.md` | Keep | maintained top-level document |
+| `docs/archive.md` | Keep | maintained top-level document |
+| `docs/examples/night-shift/README.md` | Keep | worked example |
+| `docs/glossary-sources/heiskala-2021-semiotic-sociology.md` | Keep | source excerpt backing the glossary |
+| `docs/glossary-sources/martin-ringham-2000-dictionary-of-semiotics.md` | Keep | source excerpt backing the glossary |
+| `docs/glossary-sources/taylor-2003-multimodal-transcription.md` | Keep | source excerpt backing the glossary |
+| `docs/glossary-sources/wong-2019-multimodal-communication.md` | Keep | source excerpt backing the glossary |
+| `docs/index.md` | Keep | maintained top-level document |
+| `docs/installation/FULL_SYSTEM.md` | Keep | installation guide |
+| `docs/ontology/inspection/README.md` | Keep | ontology contract |
+| `docs/ontology/inspection/field-mapping-verification-2026-12-12.md` | Keep | ontology contract |
+| `docs/project.md` | Keep | maintained top-level document |
+| `docs/releases/december-2026-status.md` | Keep | release record |
+| `docs/research.md` | Keep | maintained top-level document |
+| `docs/topics/NHI_CONTESTED_SIGNIFIERS.md` | Keep | topic guide |
+| `docs/validation/ENTITY_LAYER.md` | Keep | validation record |
+| `docs/validation/ENTITY_LAYER_MEASUREMENT.md` | Keep | validation record |
+
 ## Gaps
 
-- The full per-file keep/revise/combine/retire table for the remaining `docs/` files (and `research/` read-only review); the first pass covers ontology/architecture/proposals above and the directory-level retention policy for `docs/reports/` (98 files).
+- The per-file keep/revise/combine/retire table now covers all `docs/` Markdown files at title level (ontology/architecture/proposals, the root and remaining subfolders, plus the `docs/reports/` Retain policy). The `research/` read-only review remains open; human manuscripts are never agent-edited.
 - Timeboxed reading of `docs/reports/` for overlap with component docs (no edits to archival text).
 - Hub-level synthetic walkthrough: added as `docs/PYTHON_PIPELINE_WALKTHROUGH.md`, built on the
   existing `fixtures/cross_module/canonical_parity_v1.json` and `scripts/verify_cross_module_fixture.py`;
