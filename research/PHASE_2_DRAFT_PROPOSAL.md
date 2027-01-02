@@ -1,9 +1,11 @@
+> **Historical link note (2027-01-02):** the former `PAPER_DRAFT.md` path was retired. Links that once pointed to it now point to its successor, [`LaclauGPT_Ideological_Contestation_Over_AI.md`](../LaclauGPT_Ideological_Contestation_Over_AI.md), as recorded in [research/README.md](README.md).
+
 # Phase 2 — consolidated draft proposal (issue #52)
 
 > **Cross-proposal reconciliation (ChatGPT, 2026-11-30):** See the [integrated manuscript synthesis and merge audit](drafts/0006-draft-integrated-paper-synthesis.md) and Revision 4 at the end for the current reading of the historical material.
 
 > [!NOTE]
-> **Archived working document.** Phases were retired on 2026-11-30: the project now has one paper draft, [PAPER_DRAFT.md](../PAPER_DRAFT.md), written by Tomi, and the next version may mix material that this file files under "Phase 2" with material from the other proposals. This file is therefore **not a plan and not a queue** — it is a working record whose sources, measurements and corrections remain usable. The manuscript is read-only for agents.
+> **Archived working document.** Phases were retired on 2026-11-30: the project now has one paper draft, [PAPER_DRAFT.md](../LaclauGPT_Ideological_Contestation_Over_AI.md), written by Tomi, and the next version may mix material that this file files under "Phase 2" with material from the other proposals. This file is therefore **not a plan and not a queue** — it is a working record whose sources, measurements and corrections remain usable. The manuscript is read-only for agents.
 >
 
 ## What the mixed paper can take from this file
@@ -658,7 +660,7 @@ Do not declare a universal F1 target before defining the application and cost of
 
 ## A.6. References and reading priorities
 
-Metadata and conceptual claims checked against publisher/author/software records or prior documented repository source reading on 30 November 2026. A link is not evidence of having read an entire book; where based on an existing repository summary or publisher record, treat as a reading recommendation. See network/cybernetics source notes (private archive, #153), reading suggestions (private archive, #153) and [Phase 1](../PAPER_DRAFT.md) for inherited literature.
+Metadata and conceptual claims checked against publisher/author/software records or prior documented repository source reading on 30 November 2026. A link is not evidence of having read an entire book; where based on an existing repository summary or publisher record, treat as a reading recommendation. See network/cybernetics source notes (private archive, #153), reading suggestions (private archive, #153) and [Phase 1](../LaclauGPT_Ideological_Contestation_Over_AI.md) for inherited literature.
 
 **Core (read first):**
 - Laclau, E. (2005). *On Populist Reason*. Verso. [Publisher](https://www.versobooks.com/en-gb/products/1941-on-populist-reason). Alongside Laclau & Mouffe and Palonen already in Phase 1; preserve articulation and contingency, not a universal coding ontology.

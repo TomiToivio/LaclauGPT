@@ -1,10 +1,12 @@
+> **Historical link note (2027-01-02):** the former `PAPER_DRAFT.md` path was retired. Links that once pointed to it now point to its successor, [`LaclauGPT_Ideological_Contestation_Over_AI.md`](../LaclauGPT_Ideological_Contestation_Over_AI.md), as recorded in [research/README.md](README.md).
+
 # LaclauGPT Phase 2: Advanced theoretical and methodological framework
 
 > **STATUS: PRELIMINARY CONTENT PLAN / WORKING DRAFT / NOT PUBLISHED**
 >
 > This document is an unpublished planning outline for a possible Phase 2 paper. It is **not a completed manuscript, not peer reviewed, and not a published research output**. Section order, terminology, theoretical synthesis, methods, and references are provisional.
 >
-> **Phase progression:** [Phase 1](../PAPER_DRAFT.md) · [Phase 2](PHASE_2_PAPER_DRAFT.md) · [Phase 3](PHASE_3_PAPER_DRAFT.md) · [Phase 4](PHASE_4_PAPER_DRAFT.md)
+> **Phase progression:** [Phase 1](../LaclauGPT_Ideological_Contestation_Over_AI.md) · [Phase 2](PHASE_2_PAPER_DRAFT.md) · [Phase 3](PHASE_3_PAPER_DRAFT.md) · [Phase 4](PHASE_4_PAPER_DRAFT.md)
 >
 > **Relationship to Phase 1:** Phase 2 continues from Phase 1 rather than rewriting it. Phase 1 remains the primary statement of the existing LaclauGPT discourse-theoretical framework, AI26 research context, LLM-assisted workflow, research arenas, and initial validation principles. Phase 2 expands the architecture toward Discourse Network Analysis (DNA), Social Network Analysis (SNA), artificial communication, digital society, and interoperability with established Python/R social-data-science tools.
 >

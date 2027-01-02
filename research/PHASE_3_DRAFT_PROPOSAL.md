@@ -1,9 +1,11 @@
+> **Historical link note (2027-01-02):** the former `PAPER_DRAFT.md` path was retired. Links that once pointed to it now point to its successor, [`LaclauGPT_Ideological_Contestation_Over_AI.md`](../LaclauGPT_Ideological_Contestation_Over_AI.md), as recorded in [research/README.md](README.md).
+
 # Phase 3 — preliminary-results paper: draft proposal (issue #53)
 
 > **Cross-proposal reconciliation (ChatGPT, 2026-11-30):** See the [integrated manuscript synthesis and merge audit](drafts/0006-draft-integrated-paper-synthesis.md) and Revision 4 at the end for the current reading of the historical material. In particular, use 4.9% latest-source binary assessments as a candidate frequency; 6.1% any-true and 3.9% all-true are sensitivity counts. The reported ready-record ratios need an explicit ready intersection; no persisted review status does not exclude offline review.
 
 > [!NOTE]
-> **Archived working document.** Phases were retired on 2026-11-30: the project now has one paper draft, [PAPER_DRAFT.md](../PAPER_DRAFT.md), written by Tomi, and the next version may mix material that this file files under "Phase 3" with material from the other proposals. This file is therefore **not a plan and not a queue** — it is a working record whose sources, measurements and corrections remain usable. The manuscript is read-only for agents.
+> **Archived working document.** Phases were retired on 2026-11-30: the project now has one paper draft, [PAPER_DRAFT.md](../LaclauGPT_Ideological_Contestation_Over_AI.md), written by Tomi, and the next version may mix material that this file files under "Phase 3" with material from the other proposals. This file is therefore **not a plan and not a queue** — it is a working record whose sources, measurements and corrections remain usable. The manuscript is read-only for agents.
 >
 
 ## What the mixed paper can take from this file
@@ -463,7 +465,7 @@ The abstract is deliberately a **proposal for the current evidence state**; repl
 | RQ3: conditions for AI as nodal, floating or tendentially empty signifier | candidate safety/pacing/innovation signifier patterns; no confirmed role estimates | show how relations organize meaning, contestation and claims to represent heterogeneous demands; frequency is retrieval only |
 | RQ4: operationalisation, reliability, validity and characteristic errors | observed label drift, alias normalization sensitivity, pipeline retries and accessibility | independent held-out task-specific validation and interpretive error analysis |
 
-The study is weighted towards US/EU/FI as specified in [Phase 1](../PAPER_DRAFT.md), not representative of those populations. Each arena has its own access and source logic; actors may participate across arenas. Do not expand selection after seeing findings without an explicit new exploratory frame. Keep EP24 as separate development evidence: its statements and multimodal tests are not AI26 results.
+The study is weighted towards US/EU/FI as specified in [Phase 1](../LaclauGPT_Ideological_Contestation_Over_AI.md), not representative of those populations. Each arena has its own access and source logic; actors may participate across arenas. Do not expand selection after seeing findings without an explicit new exploratory frame. Keep EP24 as separate development evidence: its statements and multimodal tests are not AI26 results.
 
 ## A.3. Preliminary results I — corpus composition and observability (§2)
 
@@ -661,7 +663,7 @@ Pachocki (22 Nov), European Council (13 Nov), Sanders (14 Nov): full titles/link
 | E2 | [Phase 2 proposal §§14,16,18,R3](PHASE_2_DRAFT_PROPOSAL.md), prior agent count_documents and sample-import verification | read recorded results; no direct store access nor new test |
 | E3 | [Daily report 23 Nov](../docs/reports/2026-11-23.md), evaluation frame and evening normalization | read historical report; not current rerun |
 | E7 | [#444](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/444), [#460](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/460), [#459](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/459), [#452](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/452) | independent empirical agent read historical issue audits; not rerun or blinded validation |
-| E4 | [Phase 1](../PAPER_DRAFT.md), [reference case](../docs/AI26_REFERENCE_CASE.md), [#53 plan](https://github.com/TomiToivio/LaclauGPT/issues/53#issuecomment-5720331407) | read canonical research design and instructions |
+| E4 | [Phase 1](../LaclauGPT_Ideological_Contestation_Over_AI.md), [reference case](../docs/AI26_REFERENCE_CASE.md), [#53 plan](https://github.com/TomiToivio/LaclauGPT/issues/53#issuecomment-5720331407) | read canonical research design and instructions |
 | E5 | §4.4 linked primary pages | retrieved by independent empirical agent and ChatGPT; membership not verified |
 | E6 | Scholarly references above | Phase 1/2 reference audits plus independent methodological agent's publisher check of Halterman & Keith, Senger, Görnemann, Wachinger, Grimmer, Lindgren, Palonen, Vulović & Palonen and Leifeld & Garic; no blanket full-text review claim |
 

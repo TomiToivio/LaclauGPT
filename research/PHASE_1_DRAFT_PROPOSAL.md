@@ -1,9 +1,11 @@
+> **Historical link note (2027-01-02):** the former `PAPER_DRAFT.md` path was retired. Links that once pointed to it now point to its successor, [`LaclauGPT_Ideological_Contestation_Over_AI.md`](../LaclauGPT_Ideological_Contestation_Over_AI.md), as recorded in [research/README.md](README.md).
+
 # Phase 1 — consolidated draft proposal (issues #76 and #81)
 
 > **Cross-proposal reconciliation (ChatGPT, 2026-11-30):** See the [integrated manuscript synthesis and merge audit](drafts/0006-draft-integrated-paper-synthesis.md) and Revision 6 at the end for the current reading of the historical material.
 
 > [!NOTE]
-> **Archived working document.** Phases were retired on 2026-11-30: the project now has one paper draft, [PAPER_DRAFT.md](../PAPER_DRAFT.md), written by Tomi, and the next version may mix material that this file files under "Phase 1" with material from the other proposals. This file is therefore **not a plan and not a queue** — it is a working record whose sources, measurements and corrections remain usable. The manuscript is read-only for agents.
+> **Archived working document.** Phases were retired on 2026-11-30: the project now has one paper draft, [PAPER_DRAFT.md](../LaclauGPT_Ideological_Contestation_Over_AI.md), written by Tomi, and the next version may mix material that this file files under "Phase 1" with material from the other proposals. This file is therefore **not a plan and not a queue** — it is a working record whose sources, measurements and corrections remain usable. The manuscript is read-only for agents.
 >
 
 ## What the mixed paper can take from this file
@@ -885,7 +887,7 @@ The following sources were added to Tomi's `Sources` library on 2026-11-30. A se
 **Status: pending Tomi's review; not a manuscript.**
 **Prepared by:** ChatGPT, 30 November 2026.
 **Issues:** [#76](https://github.com/TomiToivio/LaclauGPT/issues/76), [#81](https://github.com/TomiToivio/LaclauGPT/issues/81).
-**Base:** authors' public manuscript [`PAPER_DRAFT.md`](../PAPER_DRAFT.md), blob `ad6b5786a7dfb342e0d76309b6b837971c98c4b1`, retrieved 2026-11-30. Authorship is TOMI-LOCKED. This is a separate editorial working document, not authorization to change the paper or its implementation.
+**Base:** authors' public manuscript [`PAPER_DRAFT.md`](../LaclauGPT_Ideological_Contestation_Over_AI.md), blob `ad6b5786a7dfb342e0d76309b6b837971c98c4b1`, retrieved 2026-11-30. Authorship is TOMI-LOCKED. This is a separate editorial working document, not authorization to change the paper or its implementation.
 
 ## A.1. Recommendation and relationship to prior work
 
