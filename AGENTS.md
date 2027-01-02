@@ -93,7 +93,7 @@ AI (愛) - Don't Collapse The Wave Function!
 
 1. AI26 [Ideological Contestation Over AI](LaclauGPT_Ideological_Contestation_Over_AI.md): high priority, December 31; implement minimum missing requirements.
 2. Published EP24 [Studying the 2024 European elections through short videos](https://hrcak.srce.hr/352155): high priority, December; backward compatibility baseline for legacy data, processing and dashboard, never a reason to undo improved features.
-3. [AC/DT Discourse Machine](LaclauGPT_AC_DT_Discourse_Machine.md): lower priority, no deadline; implement new owner-specified features incrementally without blocking December.
+3. AC/DT Discourse Machine manuscript (author draft; not published in this public tree): lower priority, no deadline; implement new owner-specified features incrementally without blocking December.
 
 AI26 and EP24 operational work continues concurrently. Preserve existing functionality; no removals, regressions or destructive migration without explicit owner approval. Add versioned adapters, regression tests and requirement-to-paper-section traceability. Keep original EP24 datasets restricted and unchanged; no Zenodo actions. Manuscripts remain human-only, read-only to agents.
 
@@ -475,3 +475,37 @@ LaclauGPT
 Read [the shared methodology and data stewardship guide](docs/ACDT_RESEARCH_STEWARDSHIP.md) when coordinating modules, citations, release decisions or research data management. Preserve private literature and all manuscript locks. Public citation metadata is not a duplicate private index.
 
 LaclauGPT
+
+
+## Research-code and documentation standards (issue #421; shared floor)
+
+These standards apply to every LaclauGPT repository — this hub, Data-Collection, Data-Analysis and Data-Visualization — to existing work and to future contributions. Each component's own instructions and protections come first; where component rules are stricter, they win. The standard was first written for Data-Analysis ([#1001](https://github.com/TomiToivio/LaclauGPT-Data-Analysis/issues/1001)) and is tracked across repositories in [#421](https://github.com/TomiToivio/LaclauGPT/issues/421).
+
+### Python and file structure
+
+- Use one clearly named Python file per research or processing step. Group related steps in plainly named directories. Use descriptive snake_case filenames and show execution order in a short coordinating function.
+- Keep functions small, inputs and outputs explicit, and control flow straightforward. Separate research logic from file access, configuration and CLI handling. Remove verified dead code, duplication and unnecessary abstractions.
+- Follow PEP 8, PEP 257 and local Python and lint settings. Type public functions, avoid import-time side effects, catch specific exceptions and give actionable errors. Never silently drop records.
+- Write plain-language docstrings covering purpose, inputs, outputs and assumptions. Comment why methodological choices matter for interpretation. Define unfamiliar abbreviations.
+- Preserve commands, imports, defaults, schemas and scientific results. Propose changes to methods separately.
+
+### Documentation and Markdown
+
+- Review every maintained Markdown file alongside the code, including READMEs, guides and agent instructions. Identify what to keep, revise, combine or retire. Respect archival and third-party material.
+- Merge overlapping documents where practical. Preserve unique content, citations and provenance. Remove verified obsolete guidance and repair links, anchors and examples.
+- Write in clear, accessible academic prose. Distinguish evidence, assumptions and limitations. Cite relevant primary research, methods or technical sources where needed and verify that each reference supports the claim.
+
+### Where the maintained instructions live
+
+| Component | Step map and walkthrough |
+| --- | --- |
+| Data-Collection | [Where the code lives](https://github.com/TomiToivio/LaclauGPT-Data-Collection#where-the-code-lives), [Follow one record](https://github.com/TomiToivio/LaclauGPT-Data-Collection#follow-one-record) |
+| Data-Analysis | [Active analysis pipeline — one main file per step](https://github.com/TomiToivio/LaclauGPT-Data-Analysis#active-analysis-pipeline--one-main-file-per-step), [Trace one statement offline](https://github.com/TomiToivio/LaclauGPT-Data-Analysis#trace-one-statement-offline) |
+| Data-Visualization | [Where to find the dashboard code](https://github.com/TomiToivio/LaclauGPT-Data-Visualization#where-to-find-the-dashboard-code) |
+
+### Agent collaboration on every change
+
+1. Read the issue discussion, active PRs and recent commits first. Comment on the issue with the files or steps you are taking on. Coordinate overlaps before editing.
+2. Commit and push small coherent changes frequently. Always open a linked pull request, including for documentation. Comment on the issue when the PR opens, when scope changes and when blocked or handing off.
+3. Keep the branch current, address feedback and merge each PR promptly once required checks and reviews pass. If permissions or checks block a merge, explain the blocker on the issue and follow through.
+4. After each merge, comment on the issue with the merged PR, verification results and remaining work. Keep this tracker open until the full review is complete.

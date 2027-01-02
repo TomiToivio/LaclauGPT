@@ -4,6 +4,23 @@
 
 It contains no real research data, no credentials, no private source lists, and no network-dependent references. All URLs use `example.invalid` or `fixture://` identifiers.
 
+## Trace one invented record
+
+Run `python scripts/verify_cross_module_fixture.py` from the hub root.
+The [checker](../../scripts/verify_cross_module_fixture.py) reads
+[record-001](canonical_parity_v1.json) and reconstructs it in memory.
+
+| Step | What to compare | Why it matters |
+| --- | --- | --- |
+| Collection | `source_url` and the legacy ID | A storage change must preserve the link to the source. |
+| Analysis | The first analysis object and the uncertainty target | A proposed interpretation needs its evidence and qualifications. |
+| Visualization | Candidate and record review status | Both remain `PROVISIONAL` when presented for review. |
+
+Expect `Cross-module canonical parity fixture passed JSON/JSONL/CSV/SQLite regression checks.`
+This checks data preservation. The component repositories test their own readers and views.
+
+AI (愛) - Don't Collapse The Wave Function!
+
 ## Invariants
 
 Every module that consumes this fixture must preserve these invariants:
@@ -35,7 +52,7 @@ JSON is the reference wire representation. JSONL, CSV and SQLite are transport/s
 
 MongoDB/S3/Redis are not required in CI for this fixture. Their adapters should preserve the same logical contract:
 
-- MongoDB stores/querys the canonical durable record and review state.
+- MongoDB stores and queries the canonical durable record and review state.
 - S3/Allas stores referenced large/raw artefacts rather than changing record semantics.
 - Redis carries references, coordination and transient state, never the sole durable canonical record.
 

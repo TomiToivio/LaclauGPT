@@ -4,6 +4,8 @@ This is the theoretical foundation document required by #287. It is **not** the 
 what a term means operationally and how it is coded; this file says where the term comes from, what it
 inherits, what it refuses, and what the pipeline must therefore never do with it.
 
+**Related:** [Glossary of Stage 2 terms](GLOSSARY.md) · [Core terms inventory (Phases 0–2)](CORE_TERMS_PHASES_0_2.md) · [Unified ontology layers](UNIFIED_LAYERS.md) · [Application profile](TWO_PHASE_APPLICATION_PROFILE.md)
+
 It is also **not** the root `THEORY.md`, which is the canonical theory-and-methodology contract for the
 analysis as a whole (sources, the formula of populism, normative rules for agents). This file is narrower and
 historical: the lineage of the concepts #287 must define, traced from Marx to Laclau, with the locators a
@@ -285,3 +287,10 @@ the corpus holds the second, the schema holds the third; this document is only a
 
 This document is edited collaboratively by the collective intelligence: an assemblage of Tomi Toivio
 (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet.
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language +
+Internet. Human participants retain agency, editorial authority and responsibility. AI-assisted contributions are
+attributed to LaclauGPT.

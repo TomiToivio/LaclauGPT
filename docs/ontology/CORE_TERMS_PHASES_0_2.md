@@ -2,6 +2,8 @@
 
 For the current two-phase implementation and EP24 mapping, see the [source profile](SOURCE_PROFILE.md). The inventory below includes historical and deferred vocabulary.
 
+**Related:** [Glossary of Stage 2 terms](GLOSSARY.md) · [Unified ontology layers](UNIFIED_LAYERS.md) · [Application profile](TWO_PHASE_APPLICATION_PROFILE.md) · [Theory grounding](THEORY.md)
+
 2026-12-10 | #293 | Working list only; no new definitions, manuscript prose, ontology imports or scientific changes. Phase and Stage are synonymous here. Scope: Schema.org, Wikidata, Discourse Graphs, local LaclauGPT vocabulary. Existing parliamentary APIs remain enrichment sources, not mandatory ontology imports. No Phase 3 work until core is operational and verified.
 
 ## Phase 0 — preprocessing
@@ -58,3 +60,10 @@ This is a consolidated review list, not exhaustive field-by-field coverage certi
 Edited collaboratively by Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet.
 
 AI (愛) - Don't Collapse The Wave Function!
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language +
+Internet. Human participants retain agency, editorial authority and responsibility. AI-assisted contributions are
+attributed to LaclauGPT.

@@ -44,7 +44,7 @@ AI26: unofficial research project; restrict source records and research outputs 
 The full index — every public example, the upstream specification it follows, and the trace through one synthetic record — is [public examples and schemas](SCHEMA_EXAMPLES.md). Quick pointers:
 
 - [Codebooks](../codebooks/README.md), [canonical record contract](CANONICAL_DATA_CONTRACT.md), [MongoDB example schema](../schemas/mongodb_source_record_v1.json) ([MongoDB docs](https://www.mongodb.com/docs/)).
-- [RDF profile](../schemas/laclaugpt-rdf-profile.ttl), [SHACL](../schemas/laclaugpt-rdf.shacl.ttl), [synthetic Turtle example](fixtures/interoperability/rdf_profile_example.ttl) ([RDF docs](https://www.w3.org/RDF/)).
+- [RDF profile](../schemas/laclaugpt-rdf-profile.ttl), [SHACL](../schemas/laclaugpt-rdf.shacl.ttl), [synthetic Turtle example](../fixtures/interoperability/rdf_profile_example.ttl) ([RDF docs](https://www.w3.org/RDF/)).
 - [Graph schema](DISCOURSE_GRAPH_SCHEMA.md) ([FalkorDB docs](https://docs.falkordb.com/)); [AC/DT result JSON schema](../schemas/acdt_result.v1.schema.json) ([Pydantic docs](https://docs.pydantic.dev/)). JSON schema is an interchange contract, not evidence that a Python model implements it.
 - [Synthetic cross-module fixture](../fixtures/cross_module/README.md): run `python scripts/verify_cross_module_fixture.py` in the umbrella checkout and `python tools/verify_contracts.py` in each active module. Confirm stable source identity, annotation provenance and provisional review status reach the generic view. Backend and rendered demo verification are separate gates; never report them passed based only on documentation.
 
@@ -55,3 +55,9 @@ The full index — every public example, the upstream specification it follows, 
 Public methods site: https://tomitoivio.github.io/LaclauGPT/ ; demo: https://laclaugpt.site/ . Public demo must display actual dataset scope and release, not infer scope from the project plan.
 
 LaclauGPT
+
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language +
+Internet. Human participants retain agency, editorial authority and responsibility. AI-assisted contributions are
+attributed to LaclauGPT.

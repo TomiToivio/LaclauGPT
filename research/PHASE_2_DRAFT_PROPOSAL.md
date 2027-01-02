@@ -1,9 +1,11 @@
+> **Historical link note (2027-01-02):** the former `PAPER_DRAFT.md` path was retired. Links that once pointed to it now point to its successor, [`LaclauGPT_Ideological_Contestation_Over_AI.md`](../LaclauGPT_Ideological_Contestation_Over_AI.md), as recorded in [research/README.md](README.md).
+
 # Phase 2 — consolidated draft proposal (issue #52)
 
 > **Cross-proposal reconciliation (ChatGPT, 2026-11-30):** See the [integrated manuscript synthesis and merge audit](drafts/0006-draft-integrated-paper-synthesis.md) and Revision 4 at the end for the current reading of the historical material.
 
 > [!NOTE]
-> **Archived working document.** Phases were retired on 2026-11-30: the project now has one paper draft, [PAPER_DRAFT.md](../PAPER_DRAFT.md), written by Tomi, and the next version may mix material that this file files under "Phase 2" with material from the other proposals. This file is therefore **not a plan and not a queue** — it is a working record whose sources, measurements and corrections remain usable. The manuscript is read-only for agents.
+> **Archived working document.** Phases were retired on 2026-11-30: the project now has one paper draft, [PAPER_DRAFT.md](../LaclauGPT_Ideological_Contestation_Over_AI.md), written by Tomi, and the next version may mix material that this file files under "Phase 2" with material from the other proposals. This file is therefore **not a plan and not a queue** — it is a working record whose sources, measurements and corrections remain usable. The manuscript is read-only for agents.
 >
 
 ## What the mixed paper can take from this file
@@ -658,7 +660,7 @@ Do not declare a universal F1 target before defining the application and cost of
 
 ## A.6. References and reading priorities
 
-Metadata and conceptual claims checked against publisher/author/software records or prior documented repository source reading on 30 November 2026. A link is not evidence of having read an entire book; where based on an existing repository summary or publisher record, treat as a reading recommendation. See network/cybernetics source notes (private archive, #153), reading suggestions (private archive, #153) and [Phase 1](../PAPER_DRAFT.md) for inherited literature.
+Metadata and conceptual claims checked against publisher/author/software records or prior documented repository source reading on 30 November 2026. A link is not evidence of having read an entire book; where based on an existing repository summary or publisher record, treat as a reading recommendation. See network/cybernetics source notes (private archive, #153), reading suggestions (private archive, #153) and [Phase 1](../LaclauGPT_Ideological_Contestation_Over_AI.md) for inherited literature.
 
 **Core (read first):**
 - Laclau, E. (2005). *On Populist Reason*. Verso. [Publisher](https://www.versobooks.com/en-gb/products/1941-on-populist-reason). Alongside Laclau & Mouffe and Palonen already in Phase 1; preserve articulation and contingency, not a universal coding ontology.
@@ -1005,3 +1007,10 @@ Use [Leifeld & Garic (2026)](https://doi.org/10.1111/jcms.70119) for temporal fr
 **Cross-proposal consistency:** the AI26 5,844-result snapshot in §14 is earlier than the 5,846-object exact-join audit in the [results proposal](PHASE_3_DRAFT_PROPOSAL.md), R3 (18:02:16 UTC). Neither implies a frozen validated cohort. R3–R4 distinguish exact-source deduplication, ready-source reach, classification stability and observed review status. Do not replace the earlier snapshot or graph counts with newer values from a different unit. The 5,226 EP24 statements across 12 runs remain a dated artifact inventory, not 5,226 independent reviewed cases or evidence of completion. The elite language mismatch in §14.1 calls for a declared eligibility decision, not silent resampling.
 
 **Merge verification:** Appendix B contains the five pilot decisions, provenance manifest, EP24 roster guard and reading list from PR #115 (closed without a merge); its substance was carried through #116 and later revisions. Parts C and D preserve the de-duplicated literature and genuine DNA verification. No live database, native GUI, rDNA, new CI run or current module deployment was independently tested in this editorial pass; dated implementation checks retain their original status.
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language +
+Internet. Human participants retain agency, editorial authority and responsibility. AI-assisted contributions are
+attributed to LaclauGPT.

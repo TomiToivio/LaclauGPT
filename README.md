@@ -99,6 +99,9 @@ LaclauGPT is a distributed research infrastructure. Its components have differen
 | [LaclauGPT-Data-Analysis](https://github.com/TomiToivio/LaclauGPT-Data-Analysis) | Evidence-linked LLM-assisted discourse analysis | Supercomputer or GPU-equipped compute server |
 | [LaclauGPT-Data-Visualization](https://github.com/TomiToivio/LaclauGPT-Data-Visualization) | Dashboards, exploration and human review | Web server |
 
+
+
+**Where to read the code:** each component keeps one plain-language map from research step to Python file and to its inputs and outputs — [Data-Collection](https://github.com/TomiToivio/LaclauGPT-Data-Collection#where-the-code-lives) and [Follow one record](https://github.com/TomiToivio/LaclauGPT-Data-Collection#follow-one-record), [Data-Analysis](https://github.com/TomiToivio/LaclauGPT-Data-Analysis#active-analysis-pipeline--one-main-file-per-step) and [Trace one statement offline](https://github.com/TomiToivio/LaclauGPT-Data-Analysis#trace-one-statement-offline), [Data-Visualization](https://github.com/TomiToivio/LaclauGPT-Data-Visualization#where-to-find-the-dashboard-code). Shared standards: [AGENTS.md](AGENTS.md#research-code-and-documentation-standards-issue-421-shared-floor).
 `Collection → Analysis → Visualization` · Shared [canonical data contract](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/CANONICAL_DATA_CONTRACT.md).
 
 The four rows above are the working surface. [Repository roles and handoff](docs/REPOSITORY_ROLES.md) adds the
@@ -108,9 +111,10 @@ further.
 
 ## December 2026 release
 
-The year-end release target is **31 December 2026**: finish and freeze the simple generic
-pipeline, the first AI26 paper and the datasets. The live checklist, evidence and days
-remaining are in [December 2026 release status](docs/releases/december-2026-status.md).
+The year-end release target was **31 December 2026**: finish and freeze the simple generic
+pipeline, the first AI26 paper and the datasets. The point-in-time checklist and evidence
+are in [December 2026 release status](docs/releases/december-2026-status.md); the page is a
+snapshot, not a live countdown.
 The tracker measures status; it does not edit the issue, the manuscript or a release.
 
 ## Legacy repositories — EP24
@@ -224,6 +228,8 @@ See [`docs/installation/FULL_SYSTEM.md`](docs/installation/FULL_SYSTEM.md) for t
 - [Runtime data](docs/RUNTIME_DATA.md) · [Canonical data contract](docs/CANONICAL_DATA_CONTRACT.md)
 - [Artifact locations](docs/ARTIFACT_LOCATIONS.md) — where datasets, codebooks, knowledge, sources, settings and entity rules live, and what may never be tracked
 - [Historical research](docs/LEGACY_RESEARCH.md) · [Research archive](research/README.md)
+- [Code and Markdown inventory](docs/CODE_AND_MARKDOWN_INVENTORY.md) — tracked files, sizes, largest functions and the triage state of the hub documents
+- [Python pipeline walkthrough](docs/PYTHON_PIPELINE_WALKTHROUGH.md) — the hub scripts and a runnable synthetic record fixture
 
 <!-- project-background:start -->
 ## Project background and funding

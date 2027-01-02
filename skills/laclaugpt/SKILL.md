@@ -45,7 +45,7 @@ AI (愛) - Don't Collapse The Wave Function!
 
 ## Owner directive 2026-12-14: three sources of truth and additive implementation
 
-1. AI26 [Ideological Contestation Over AI](LaclauGPT_Ideological_Contestation_Over_AI.md): high priority, December 31; implement minimum missing requirements.
+1. AI26 [Ideological Contestation Over AI](../../LaclauGPT_Ideological_Contestation_Over_AI.md): high priority, December 31; implement minimum missing requirements.
 2. Published EP24 [Studying the 2024 European elections through short videos](https://hrcak.srce.hr/352155): high priority, December; backward compatibility baseline for legacy data, processing and dashboard, never a reason to undo improved features.
 3. AC/DT Discourse Machine (private author draft): lower priority, no deadline; implement new owner-specified features incrementally without blocking December.
 

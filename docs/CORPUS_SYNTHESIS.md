@@ -120,7 +120,7 @@ The older dashboard modules remain implementation/compatibility views. New proje
 
 Corpus synthesis may use a caller-provided narrative model, but the default local routing has **not** been silently changed. Issue #136 requires a reproducible benchmark before changing `STAGE_ROUTING`.
 
-See [`MODEL_ROUTING_BENCHMARK.md`](MODEL_ROUTING_BENCHMARK.md) for the candidate Gemma 4 / EmbeddingGemma / Qwen3 methodology, executable local-only benchmark harness and decision rule.
+See [`MODEL_ROUTING_BENCHMARK.md`](https://github.com/TomiToivio/LaclauGPT-Discourse-Analysis/blob/main/docs/MODEL_ROUTING_BENCHMARK.md) for the candidate Gemma 4 / EmbeddingGemma / Qwen3 methodology, executable local-only benchmark harness and decision rule.
 
 ## Safeguards
 
@@ -129,3 +129,13 @@ See [`MODEL_ROUTING_BENCHMARK.md`](MODEL_ROUTING_BENCHMARK.md) for the candidate
 - Exact evidence-bearing document IDs are retained.
 - Machine-readable structure is never replaced by prose.
 - No private operational targets, hostnames, credentials or private datasets belong in public synthesis configuration.
+
+---
+
+**Human-in-the-loop editing note.** This Markdown is written collaboratively by the collective
+intelligence assemblage **Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet**.
+The working formula is **AI = Human + LLM + Language + Internet**. Tomi Toivio remains responsible
+for scientific decisions and the final text; agent contributions are proposals subject to human
+review.
+
+LaclauGPT

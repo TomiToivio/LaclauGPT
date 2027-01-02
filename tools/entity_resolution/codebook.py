@@ -13,8 +13,9 @@ record each signed field. That is what turns "the codebooks need improving" into
 from __future__ import annotations
 
 import json
+from collections.abc import Iterable, Mapping
 from pathlib import Path
-from typing import Any, Iterable, Mapping
+from typing import Any
 
 REQUIRED_FIELDS = ("id", "kind", "label", "definition", "status", "version")
 KINDS = {
@@ -56,6 +57,16 @@ def validate_entry(entry: Mapping[str, Any]) -> list[str]:
     return problems
 
 
+#: Alias record template used during v1 migration; every field carries an explicit default.
+_BARE_ALIAS_TEMPLATE = {
+    "language": "",
+    "scope": "",
+    "valid_from": "",
+    "valid_to": "",
+    "reviewed_by": "",
+}
+
+
 def migrate_v1(entries: Iterable[Mapping[str, Any]], *, version: str = "2.0.0") -> list[dict[str, Any]]:
     """Turn bare-alias entries into v2 alias objects without inventing any metadata.
 
@@ -64,41 +75,43 @@ def migrate_v1(entries: Iterable[Mapping[str, Any]], *, version: str = "2.0.0") 
     """
     migrated: list[dict[str, Any]] = []
     for raw in entries:
-        aliases = []
-        for alias in raw.get("aliases", []) or []:
-            if isinstance(alias, str):
-                aliases.append({
-                    "label": alias.strip(),
-                    "language": "",
-                    "scope": "",
-                    "valid_from": "",
-                    "valid_to": "",
-                    "reviewed_by": "",
-                })
-            else:
-                aliases.append(dict(alias))
-        entry = {
-            "id": raw.get("id") or raw.get("label", ""),
-            "kind": raw.get("kind", "topic"),
-            "label": raw.get("label", ""),
-            "definition": raw.get("definition", ""),
-            "inclusion": raw.get("inclusion", ""),
-            "exclusion": raw.get("exclusion", ""),
-            "scope": raw.get("scope", ""),
-            "provenance_class": raw.get("provenance_class", "public"),
-            "sources": list(raw.get("sources", []) or []),
-            "aliases": aliases,
-            "authority_ids": list(raw.get("authority_ids", []) or []),
-            "synthetic_examples": list(raw.get("synthetic_examples", []) or []),
-            "ambiguity_flags": list(raw.get("ambiguity_flags", []) or []),
-            "version": version,
-            "status": raw.get("status", "proposed"),
-            "reviewed_by": raw.get("reviewed_by", ""),
-            "reviewed_on": raw.get("reviewed_on", ""),
-            "migrated_from": "v1",
-        }
+        aliases = [_make_alias(a) for a in raw.get("aliases") or []]
+        entry = _build_entry(raw, version, aliases)
         migrated.append(entry)
     return migrated
+
+
+def _make_alias(alias: str | Mapping[str, Any]) -> dict[str, Any]:
+    """Convert one alias from the input format to a v2 alias object."""
+    if isinstance(alias, str):
+        out = dict(_BARE_ALIAS_TEMPLATE)
+        out["label"] = alias.strip()
+        return out
+    return dict(alias)
+
+
+def _build_entry(raw: Mapping[str, Any], version: str, aliases: list[dict[str, Any]]) -> dict[str, Any]:
+    """Assemble one v2 entry from a raw source row."""
+    return {
+        "id": raw.get("id") or raw.get("label", ""),
+        "kind": raw.get("kind", "topic"),
+        "label": raw.get("label", ""),
+        "definition": raw.get("definition", ""),
+        "inclusion": raw.get("inclusion", ""),
+        "exclusion": raw.get("exclusion", ""),
+        "scope": raw.get("scope", ""),
+        "provenance_class": raw.get("provenance_class", "public"),
+        "sources": list(raw.get("sources") or []),
+        "aliases": aliases,
+        "authority_ids": list(raw.get("authority_ids") or []),
+        "synthetic_examples": list(raw.get("synthetic_examples") or []),
+        "ambiguity_flags": list(raw.get("ambiguity_flags") or []),
+        "version": version,
+        "status": raw.get("status", "proposed"),
+        "reviewed_by": raw.get("reviewed_by", ""),
+        "reviewed_on": raw.get("reviewed_on", ""),
+        "migrated_from": "v1",
+    }
 
 
 def _dedupe(items: Iterable[str]) -> list[str]:
@@ -249,11 +262,12 @@ def regressions(result: Mapping[str, Any], baseline: Mapping[str, Any], *, toler
 
 
 def _read_document(path: Path) -> Any:
+    """Load a codebook document from JSON or YAML."""
     text = path.read_text(encoding="utf-8")
     if path.suffix.lower() == ".json":
         return json.loads(text)
     try:
-        import yaml  # noqa: PLC0415 - only YAML codebooks need it
+        import yaml  # only YAML codebooks need it; handled below
     except ModuleNotFoundError as exc:  # pragma: no cover - CI installs PyYAML
         raise SystemExit(f"{path}: reading a YAML codebook needs PyYAML (pip install pyyaml)") from exc
     return yaml.safe_load(text)

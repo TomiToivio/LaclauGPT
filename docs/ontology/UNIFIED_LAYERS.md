@@ -4,6 +4,8 @@
 the layers, names **which existing file is the authority** for each, and makes the join between them
 checkable (`schemas/ontology_layers.v1.yaml`, `scripts/verify_ontology_layers.py`).
 
+**Related:** [Glossary of Stage 2 terms](GLOSSARY.md) · [Core terms inventory (Phases 0–2)](CORE_TERMS_PHASES_0_2.md) · [Application profile](TWO_PHASE_APPLICATION_PROFILE.md) · [Theory grounding](THEORY.md)
+
 ## 1. The problem this solves
 
 Eight issues describe parts of one model: source capture (#293 Schema.org extension), entity resolution
@@ -194,3 +196,10 @@ assemblage **Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Inte
 responsible for scientific decisions and final text; agent contributions are proposals subject to human review.
 
 LaclauGPT
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language +
+Internet. Human participants retain agency, editorial authority and responsibility. AI-assisted contributions are
+attributed to LaclauGPT.

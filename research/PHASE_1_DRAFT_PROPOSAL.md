@@ -1,9 +1,11 @@
+> **Historical link note (2027-01-02):** the former `PAPER_DRAFT.md` path was retired. Links that once pointed to it now point to its successor, [`LaclauGPT_Ideological_Contestation_Over_AI.md`](../LaclauGPT_Ideological_Contestation_Over_AI.md), as recorded in [research/README.md](README.md).
+
 # Phase 1 — consolidated draft proposal (issues #76 and #81)
 
 > **Cross-proposal reconciliation (ChatGPT, 2026-11-30):** See the [integrated manuscript synthesis and merge audit](drafts/0006-draft-integrated-paper-synthesis.md) and Revision 6 at the end for the current reading of the historical material.
 
 > [!NOTE]
-> **Archived working document.** Phases were retired on 2026-11-30: the project now has one paper draft, [PAPER_DRAFT.md](../PAPER_DRAFT.md), written by Tomi, and the next version may mix material that this file files under "Phase 1" with material from the other proposals. This file is therefore **not a plan and not a queue** — it is a working record whose sources, measurements and corrections remain usable. The manuscript is read-only for agents.
+> **Archived working document.** Phases were retired on 2026-11-30: the project now has one paper draft, [PAPER_DRAFT.md](../LaclauGPT_Ideological_Contestation_Over_AI.md), written by Tomi, and the next version may mix material that this file files under "Phase 1" with material from the other proposals. This file is therefore **not a plan and not a queue** — it is a working record whose sources, measurements and corrections remain usable. The manuscript is read-only for agents.
 >
 
 ## What the mixed paper can take from this file
@@ -885,7 +887,7 @@ The following sources were added to Tomi's `Sources` library on 2026-11-30. A se
 **Status: pending Tomi's review; not a manuscript.**
 **Prepared by:** ChatGPT, 30 November 2026.
 **Issues:** [#76](https://github.com/TomiToivio/LaclauGPT/issues/76), [#81](https://github.com/TomiToivio/LaclauGPT/issues/81).
-**Base:** authors' public manuscript [`PAPER_DRAFT.md`](../PAPER_DRAFT.md), blob `ad6b5786a7dfb342e0d76309b6b837971c98c4b1`, retrieved 2026-11-30. Authorship is TOMI-LOCKED. This is a separate editorial working document, not authorization to change the paper or its implementation.
+**Base:** authors' public manuscript [`PAPER_DRAFT.md`](../LaclauGPT_Ideological_Contestation_Over_AI.md), blob `ad6b5786a7dfb342e0d76309b6b837971c98c4b1`, retrieved 2026-11-30. Authorship is TOMI-LOCKED. This is a separate editorial working document, not authorization to change the paper or its implementation.
 
 ## A.1. Recommendation and relationship to prior work
 
@@ -1190,3 +1192,10 @@ The 2026-11-30 daily report attributes "DNA 3.1.x ships an updated polarisation 
 **Suggested connective passage for Tomi to rewrite:** The political interpretation of AI discourse depends on how signifiers, demands, collective subjects and antagonistic frontiers are articulated, not on an assignment to mutually exclusive ideological types. Computational pre-analysis proposes evidence-linked readings of these relations. The empirical account reports both the material reachable by the instrument and the uncertainty of the resulting classifications; these are distinct from a researcher-validated account of ideological contestation.
 
 **Verification:** comparison of the three proposal files, author draft and reference case at commit `1c20208`, 2026-11-30. Historical manuscript link in the independent editorial block repaired to the original path at commit `b9ef99d`; GitHub returned the same manuscript blob `ad6b5786a7dfb342e0d76309b6b837971c98c4b1` at `b9ef99d` and `b6bf48d`. No new database query or external literature verification; previous source checks are retained with their own provenance.
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language +
+Internet. Human participants retain agency, editorial authority and responsibility. AI-assisted contributions are
+attributed to LaclauGPT.
