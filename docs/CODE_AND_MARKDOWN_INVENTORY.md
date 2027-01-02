@@ -7,13 +7,13 @@ reader starts, and what is still a gap. Component repositories keep their own in
 
 ## Files by area
 
-Totals: **448 files — 37 Python, 302 Markdown**.
+Totals: **449 files — 38 Python, 302 Markdown**.
 
 | Area | Files | Markdown |
 | --- | --- | --- |
 | `docs/` | 273 | 230 |
 | `research/` | 46 | 42 |
-| `scripts/` | 30 | – |
+| `scripts/` | 31 | – |
 | `schemas/` | 22 | – |
 | `fixtures/` | 18 | 2 |
 | `codebooks/` | 11 | 1 |
@@ -32,7 +32,7 @@ Totals: **448 files — 37 Python, 302 Markdown**.
 
 ## Python
 
-37 Python files, 30 of them under `scripts/` (verification, reporting and watchdog helpers;
+38 Python files, 31 of them under `scripts/` (verification, reporting and watchdog helpers;
 none is a research step). The largest functions by `ast` (lines / branches):
 
 | Function | Lines | Branches |
