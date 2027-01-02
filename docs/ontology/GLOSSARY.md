@@ -4,6 +4,8 @@ One term per entry, in the sequence the issue specifies: **definition → source
 example and counterexample → evidence requirement → mapping**. Everything here is `draft` until Tomi approves
 it; nothing in this file is authoritative for code or prompts yet.
 
+**Related:** [Core terms inventory (Phases 0–2)](CORE_TERMS_PHASES_0_2.md) · [Unified ontology layers](UNIFIED_LAYERS.md) · [Application profile](TWO_PHASE_APPLICATION_PROFILE.md) · [Theory grounding](THEORY.md)
+
 **Rules this file follows.**
 
 1. A definition that the text does not support is not used. Where the issue's own paraphrase and the book
@@ -771,3 +773,10 @@ memberships, not a per-record code.
 
 This document is edited collaboratively by the collective intelligence: an assemblage of Tomi Toivio
 (tomi.toivio@helsinki.fi) + LaclauGPT + Language + Internet.
+
+---
+
+**Editing regime: HUMAN-IN-THE-LOOP.** This document is collaboratively written and maintained by a
+collective-intelligence assemblage consisting of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language +
+Internet. Human participants retain agency, editorial authority and responsibility. AI-assisted contributions are
+attributed to LaclauGPT.
