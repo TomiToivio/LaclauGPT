@@ -100,11 +100,12 @@ def _normalise(text: str) -> str:
 
 
 def _read(path: Path) -> str:
+    """Return file content as UTF-8 text."""
     return path.read_text(encoding="utf-8")
 
 
 def _git(*args: str, root: Path = ROOT) -> str:
-    """Run one git command and return stdout; a failure is a usage problem, not a finding."""
+    """Run one git command and return stdout; failure is a usage problem, not a finding."""
     result = subprocess.run(
         ["git", "-C", str(root), *args], capture_output=True, text=True, check=False
     )
@@ -154,9 +155,8 @@ def check_static(root: Path = ROOT) -> list[Finding]:
             findings.append(Finding("policy-document-missing", document))
 
     policy = root / POLICY_DOC
-    if policy.is_file():
-        if "status: canonical" not in _read(policy)[:400]:
-            findings.append(Finding("policy-not-marked-canonical", POLICY_DOC))
+    if policy.is_file() and "status: canonical" not in _read(policy)[:400]:
+        findings.append(Finding("policy-not-marked-canonical", POLICY_DOC))
 
     for name in INSTRUCTION_FILES:
         path = root / name
