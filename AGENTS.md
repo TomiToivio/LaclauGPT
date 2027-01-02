@@ -1,4 +1,4 @@
-## Language policy (owner decision 2027-01-02, LaclauGPT #412)
+## Language policy (owner decision 2027-01-02, LaclauGPT #412; extended by #415)
 
 Code in this repository follows the canonical three-tier language policy in
 [`LaclauGPT/docs/LANGUAGE_POLICY.md`](https://github.com/TomiToivio/LaclauGPT/blob/main/docs/LANGUAGE_POLICY.md).
@@ -337,7 +337,7 @@ Datalog, ProbLog, SPARQL, Lean 4** are tertiary (justified, modular components);
 only. Python remains the default for new core code; tertiary components need a documented
 scientific or engineering justification, profiling and reproducible benchmarks, and a stable
 Python-facing interface or data contract. Component repositories carry the same hierarchy in
-their `AGENTS.md`.
+their `AGENTS.md`. Formal verification is optional auxiliary work — proofs establish consequences of stated assumptions, not empirical validity, and must never drive refactoring or rewriting of the corpus.
 
 ## Validation
 

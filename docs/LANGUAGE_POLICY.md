@@ -1,6 +1,7 @@
 # Language policy
 
-Owner decision 2027-01-02 ([#412](https://github.com/TomiToivio/LaclauGPT/issues/412); [#415](https://github.com/TomiToivio/LaclauGPT/issues/415)).
+Owner decision 2027-01-02 ([#412](https://github.com/TomiToivio/LaclauGPT/issues/412)).
+Extended by owner decision 2027-01-02 ([#415](https://github.com/TomiToivio/LaclauGPT/issues/415): add Lean 4 as a tertiary specialized language).
 The project remains **Python-first**. This policy defines the canonical three-tier
 language hierarchy for all LaclauGPT components, documentation and enforcement
 checks. Existing Python/R/JavaScript workflows remain supported and unchanged;
@@ -26,16 +27,20 @@ mandate to reimplement the pipeline.
   CSC Roihu.
 - **Hy**: Lisp-style symbolic expressions, macros and domain-specific languages
   integrated with Python.
+- **Lean 4** [#415]: optional formalization of discourse-theoretical constructs,
+  typed ontologies, inference rules and machine-checked proofs of computational
+  invariants. Formal proofs establish consequences of stated assumptions, not
+  empirical validity of social theory. Modules must be isolated, reproducible,
+  tested with pinned toolchains, and expose documented interfaces. No mandatory
+  production dependency or rewrite; Jac is a separate candidate and not approved
+  by this issue.
 - **SWI-Prolog**: general-purpose logic programming and explicit symbolic
   inference; consider Janus for Python integration.
 - **Datalog**: declarative and recursive discourse graph queries.
 - **ProbLog**: probabilistic logic and uncertainty-aware symbolic inference, with
   calibrated or otherwise justified probabilities.
 - **SPARQL**: semantic graph queries where RDF representations are used.
-- **Lean 4**: formalizing discourse-theoretical constructs, typed ontologies, inference rules and
-  machine-checked proofs of computational invariants. Formal proofs establish consequences of
-  stated assumptions, not empirical validity of social theory. Pinned toolchains and documented
-  interfaces required; no mandatory production dependency or rewrite.
+- **Lean 4**: formal verification of discourse-theoretical constructs, typed ontologies, inference rules, and machine-checked proofs; optional auxiliary layer with no mandatory production dependency.
 - **MeTTa**: experimental neuro-symbolic research only, isolated from the core
   production pipeline.
 
@@ -63,6 +68,12 @@ additional general-purpose languages.
    confidence be assumed without justification.
 7. **Enforcement checks**, where present, accept all tier-1/tier-2 languages by
    default and flag tier-3/tier-4 usage for review rather than blocking it.
+8. **Formalization is optional and auxiliary**. Formal proofs establish consequences
+   of stated assumptions, not empirical validity or soundness. LaclauGPT must not
+   be rewritten or refactored solely to enable formal verification. Tactic-mode
+   proofs are permitted when justified; proof-relevant content remains distinct
+   from political-theoretical claims. The primary corpus and pipeline remain in
+   Python.
 
 ## Component repositories
 
@@ -74,7 +85,7 @@ hierarchy in their own `AGENTS.md`:
 - [LaclauGPT-Data-Visualization](https://github.com/TomiToivio/LaclauGPT-Data-Visualization/blob/main/AGENTS.md)
 
 Propagation to the component repositories is tracked in
-[#412](https://github.com/TomiToivio/LaclauGPT/issues/412).
+[#412](https://github.com/TomiToivio/LaclauGPT/issues/412) and extended by [#415](https://github.com/TomiToivio/LaclauGPT/issues/415).
 
 *This document is edited collaboratively by the collective intelligence: an
 assemblage of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language +
