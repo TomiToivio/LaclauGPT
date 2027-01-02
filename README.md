@@ -86,7 +86,7 @@ Renaming **documents and prose**. It does not rename repositories, packages, mod
 variables, Mongo collections, dashboard fields or data fields: those need a separate, authorised migration
 with a data-steward record, and the four manuscripts are human-written and untouched by naming.
 
-Project-wide research practice and agent attribution are defined in [`docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md`](docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md); implementation coverage is in [`docs/AGENT_POLICY_COVERAGE.md`](docs/AGENT_POLICY_COVERAGE.md). The canonical programming-language hierarchy is defined in [`docs/LANGUAGE_POLICY.md`](docs/LANGUAGE_POLICY.md) (Python-first; see [#412](https://github.com/TomiToivio/LaclauGPT/issues/412)).
+Project-wide research practice and agent attribution are defined in [`docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md`](docs/RESEARCH_PRACTICE_AND_ATTRIBUTION.md); implementation coverage is in [`docs/AGENT_POLICY_COVERAGE.md`](docs/AGENT_POLICY_COVERAGE.md). The canonical programming-language hierarchy is defined in [`docs/LANGUAGE_POLICY.md`](docs/LANGUAGE_POLICY.md) (Python-first; see [#412](https://github.com/TomiToivio/LaclauGPT/issues/412), extended by [#415](https://github.com/TomiToivio/LaclauGPT/issues/415)).
 
 ## Current project repositories
 

@@ -1,6 +1,7 @@
 # Language policy
 
 Owner decision 2027-01-02 ([#412](https://github.com/TomiToivio/LaclauGPT/issues/412)).
+Extended by owner decision 2027-01-02 ([#415](https://github.com/TomiToivio/LaclauGPT/issues/415): add Lean 4 as a tertiary specialized language).
 The project remains **Python-first**. This policy defines the canonical three-tier
 language hierarchy for all LaclauGPT components, documentation and enforcement
 checks. Existing Python/R/JavaScript workflows remain supported and unchanged;
@@ -26,6 +27,13 @@ mandate to reimplement the pipeline.
   CSC Roihu.
 - **Hy**: Lisp-style symbolic expressions, macros and domain-specific languages
   integrated with Python.
+- **Lean 4** [#415]: optional formalization of discourse-theoretical constructs,
+  typed ontologies, inference rules and machine-checked proofs of computational
+  invariants. Formal proofs establish consequences of stated assumptions, not
+  empirical validity of social theory. Modules must be isolated, reproducible,
+  tested with pinned toolchains, and expose documented interfaces. No mandatory
+  production dependency or rewrite; Jac is a separate candidate and not approved
+  by this issue.
 - **SWI-Prolog**: general-purpose logic programming and explicit symbolic
   inference; consider Janus for Python integration.
 - **Datalog**: declarative and recursive discourse graph queries.
@@ -77,8 +85,7 @@ hierarchy in their own `AGENTS.md`:
 - [LaclauGPT-Data-Visualization](https://github.com/TomiToivio/LaclauGPT-Data-Visualization/blob/main/AGENTS.md)
 
 Propagation to the component repositories is tracked in
-[#412](https://github.com/TomiToivio/LaclauGPT/issues/412) and
-[#415](https://github.com/TomiToivio/LaclauGPT/issues/415) (Lean 4).
+[#412](https://github.com/TomiToivio/LaclauGPT/issues/412) and extended by [#415](https://github.com/TomiToivio/LaclauGPT/issues/415).
 
 *This document is edited collaboratively by the collective intelligence: an
 assemblage of Tomi Toivio (tomi.toivio@helsinki.fi) + LaclauGPT + Language +
