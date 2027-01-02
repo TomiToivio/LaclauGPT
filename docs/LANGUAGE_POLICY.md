@@ -1,6 +1,6 @@
 # Language policy
 
-Owner decision 2027-01-02 ([#412](https://github.com/TomiToivio/LaclauGPT/issues/412)).
+Owner decision 2027-01-02 ([#412](https://github.com/TomiToivio/LaclauGPT/issues/412); [#415](https://github.com/TomiToivio/LaclauGPT/issues/415)).
 The project remains **Python-first**. This policy defines the canonical three-tier
 language hierarchy for all LaclauGPT components, documentation and enforcement
 checks. Existing Python/R/JavaScript workflows remain supported and unchanged;
@@ -13,7 +13,7 @@ mandate to reimplement the pipeline.
 | --- | --- | --- |
 | 1 — Primary | **Python** | Default implementation language, pipeline orchestration, scientific methods, AI, data processing and integration |
 | 2 — Secondary | **JavaScript, R** | JavaScript for visualization and interfaces; R for statistical analysis and computational social science |
-| 3 — Tertiary | **Rust, Julia, Hy (Lisp), SWI-Prolog, Datalog, ProbLog, SPARQL** | Specialized, justified, modular components |
+| 3 — Tertiary | **Rust, Julia, Hy (Lisp), SWI-Prolog, Datalog, ProbLog, SPARQL, Lean 4** | Specialized, justified, modular components |
 | 3 — Experimental only | **MeTTa / OpenCog Hyperon** | Isolated research prototypes; not a mandatory production dependency |
 
 ## Tertiary language roles
@@ -32,6 +32,10 @@ mandate to reimplement the pipeline.
 - **ProbLog**: probabilistic logic and uncertainty-aware symbolic inference, with
   calibrated or otherwise justified probabilities.
 - **SPARQL**: semantic graph queries where RDF representations are used.
+- **Lean 4**: formalizing discourse-theoretical constructs, typed ontologies, inference rules and
+  machine-checked proofs of computational invariants. Formal proofs establish consequences of
+  stated assumptions, not empirical validity of social theory. Pinned toolchains and documented
+  interfaces required; no mandatory production dependency or rewrite.
 - **MeTTa**: experimental neuro-symbolic research only, isolated from the core
   production pipeline.
 
